@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "papers": [
     {
       "title": "Supporting-electrolyte-free electrosynthesis of hydroquinone in solid polymer electrolyte electrolyzers",
@@ -121,6 +121,150 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "机械光催化：迈向一种可推广的方法，用于溶剂用量最小化的光驱动有机合成反应（论文数据）",
       "corresponding_affiliations_zh": [],
+      "translation_version": 2,
+      "toc_url": "",
+      "toc_kind": ""
+    },
+    {
+      "title": "Recent Advances in Synthetic Strategies for Fluorinated Thiophenes and Potential Applications",
+      "authors": [
+        "Vinicius R. Nascimento",
+        "João Pedro Nogueira",
+        "Marina Themoteo Varela",
+        "Luiz Guilherme S. do Amaral",
+        "Liliane de Fátima Antônio Oliveira",
+        "Francielle D. Aguiar",
+        "Luiza R. Cruz",
+        "Gleiston Gonçalves Dias"
+      ],
+      "journal": "ACS Omega",
+      "date": "2026-11-27",
+      "doi": "10.1021/acsomega.6c11731",
+      "url": "https://doi.org/10.1021/acsomega.6c11731",
+      "abstract": "Fluorinated thiophenes have potential applications as structural motifs in medicinal and materials chemistry driven by the unique electronic and physicochemical effects introduced by fluorine. Although thiophene is a well-established heterocycle, its fluorinated derivatives have historically been difficult to access, which has limited their broader exploration. Recent advances in synthetic methodology, including transition-metal methods, hypervalent iodine chemistry, radical, photochemical, and electrochemical approaches, have significantly expanded the strategies available for introducing fluorine, difluoromethyl, and trifluoromethyl substituents into thiophene cores. These methodologies have provided improved chemoselectivity and regioselectivity, functional group tolerance, and operational simplicity, enabling the preparation of this motif with several substitution patterns. This Review highlights recent key synthetic breakthroughs of the past decade and their implications for expanding the utility of fluorinated thiophenes with potential functional applications.",
+      "tags": [
+        "Electrochemistry",
+        "Photocatalysis",
+        "Difluoromethylation"
+      ],
+      "relevance": 84,
+      "corresponding_authors": [
+        "Luiz Carlos Dias"
+      ],
+      "corresponding_affiliations": [
+        "Universidade Estadual de Campinas (UNICAMP), Brazil"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "氟化噻吩合成策略的最新进展及其潜在应用",
+      "corresponding_affiliations_zh": [
+        "Estadual De Campinas大学，巴西"
+      ],
+      "translation_version": 2,
+      "toc_url": "",
+      "toc_kind": ""
+    },
+    {
+      "title": "Remote C(sp3)–H Functionalization via Visible-Light-Mediated Generation of Amidyl Radicals from Readily Accessible Arylsulfonamides",
+      "authors": [
+        "Kippei Hirao",
+        "Masashi Okamoto",
+        "Mai Fukuda",
+        "Yuya Komatani",
+        "Norihito Arichi",
+        "Hiroaki Ohno",
+        "Shinsuke Inuki"
+      ],
+      "journal": "Organic Letters",
+      "date": "2026-11-27",
+      "doi": "10.1021/acs.orglett.6c04621",
+      "url": "https://doi.org/10.1021/acs.orglett.6c04621",
+      "abstract": "We report a remote C(sp3)–H functionalization based on a visible-light-mediated method for generating amidyl radicals from readily accessible arylsulfonamides. Evaluation of arylsulfonyl groups identified the benzothiazolesulfonyl group as an efficient precursor for amidyl radical generation. The reaction exhibited broad substrate scope, including amino acid and peptide derivatives, and was applicable to continuous-flow synthesis. Mechanistic studies support a pathway involving single-electron transfer from the photocatalyst and provide insight into the roles of additives in product formation.",
+      "tags": [
+        "Photocatalysis"
+      ],
+      "relevance": 70,
+      "corresponding_authors": [
+        "Shinsuke Inuki"
+      ],
+      "corresponding_affiliations": [
+        "Kyoto University, Japan",
+        "Tokushima University, Japan"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "通过可见光介导的易得芳基磺酰胺酰胺基自由基的生成实现远程C(sp3)–H官能化",
+      "corresponding_affiliations_zh": [
+        "京都大学，日本",
+        "德岛大学，日本"
+      ],
+      "translation_version": 2,
+      "toc_url": "",
+      "toc_kind": ""
+    },
+    {
+      "title": "Composable physicochemical intelligence guides catalyst discovery for chemical synthesis",
+      "authors": [
+        "Xiaonan Wang",
+        "Wentao Li",
+        "Qilong Cai",
+        "Qi Lei",
+        "Jinxing Chen",
+        "Ruixuan Chen",
+        "Jiangjie Qiu",
+        "Botian Wang"
+      ],
+      "journal": "Research Square",
+      "date": "2026-11-27",
+      "doi": "10.21203/rs.3.rs-11778774/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-11778774/v1",
+      "abstract": "Catalyst discovery for chemical synthesis is limited by the fragmentation of physicochemical knowledge across experimental observations, computational data and catalysis subdisciplines. To overcome this challenge, we present Composable Catalytic Intelligence (CatAI), a physics-grounded modular AI framework that learns 1.8 million structure-property relations and organizes them into 30 physicochemical encoders. This reusable intermediate layer enables task-specific models to guide catalyst discovery for targeted reactions and objectives. Across benchmark tasks, CatAI achieves a 7.8% lower task-averaged prediction error than the next-best models. In experimental validation, CatAI identified a new confined-passable pocket catalyst applicable in industrial homogeneous polymer synthesis with 9 times the activity of the commercial benchmark. In parallel, it guided autonomous closed-loop optimization of a highly active Cu-based geminal-atom photocatalyst for C–O coupling reactions surpassing the traditional Ni-based systems. This approach connects property-level data to catalytic objectives, guiding catalyst discovery for chemical synthesis through computational screening and iterative model-experiment feedback.",
+      "tags": [
+        "Photocatalysis"
+      ],
+      "relevance": 54,
+      "corresponding_authors": [
+        "Xiaonan Wang"
+      ],
+      "corresponding_affiliations": [
+        "Tsinghua University, China"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "可组合的物理化学智能指导化学合成催化剂的发现",
+      "corresponding_affiliations_zh": [
+        "清华大学，中国"
+      ],
+      "translation_version": 2,
+      "toc_url": "",
+      "toc_kind": ""
+    },
+    {
+      "title": "Thermoresponsive N -Vinylpyrrolidone-Based Copolymer-Coated Palladium Nanoparticles as Catalyst for Suzuki Coupling in Water",
+      "authors": [
+        "Jitu Padhee",
+        "Pousali Samanta",
+        "Juthi Pal",
+        "Sharmita Bera",
+        "Dibakar Dhara"
+      ],
+      "journal": "ACS Omega",
+      "date": "2026-11-27",
+      "doi": "10.1021/acsomega.6c10081",
+      "url": "https://doi.org/10.1021/acsomega.6c10081",
+      "abstract": "Polymer-supported palladium nanoparticles represent a promising class of heterogeneous catalysts for sustainable carbon–carbon bond-forming reactions. In the present study, a series of new N-vinylpyrrolidone (NVP)-based polymers with different cloud points (CPs) were synthesized via RAFT polymerization and utilized as stabilizing agents for palladium nanoparticles. Ethyl-substituted NVP (C2NVP) was synthesized and randomly copolymerized with NVP to prepare a set of three copolymers. By changing the feed ratio of the two monomers, the cloud point (CP) of the polymers was varied, which was determined from transmittance and DLS measurements. In situ reduction of K2PdCl4 with NaBH4 in the presence of the polymers yielded well-dispersed Pd nanoparticles, as characterized by UV–vis, XPS, DLS, FESEM, and HR-TEM. The catalytic performance of the resulting nanoparticles was tested in the Suzuki–Miyaura coupling of iodobenzene and phenylboronic acid in water. Under optimized conditions, the catalyst achieved 94% conversion within 30 min at 70 °C. It was found that the catalytic activity was strongly influenced by the cloud point of the polymer. The reaction carried out at temperatures above the cloud point of the coated polymer was completed in significantly less time than that at temperatures below the cloud point. This behavior is attributed to the formation of a hydrophobic microenvironment around the palladium nanoparticles, which promotes the local enrichment of hydrophobic reactants near the catalytic centers. The developed catalyst combines high activity, aqueous compatibility, and good recyclability, providing a versatile platform for sustainable Suzuki–Miyaura cross-coupling reactions.",
+      "tags": [
+        "Boron Chemistry"
+      ],
+      "relevance": 49,
+      "corresponding_authors": [
+        "Dibakar Dhara"
+      ],
+      "corresponding_affiliations": [
+        "Indian Institute of Technology Kharagpur, India"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "基于N-乙烯基吡咯烷酮的热敏性共聚物包覆钯纳米粒子作为水中铃木偶联反应的催化剂",
+      "corresponding_affiliations_zh": [
+        "理工学院Kharagpur，印度"
+      ],
       "translation_version": 2,
       "toc_url": "",
       "toc_kind": ""
@@ -319,7 +463,7 @@
       "date": "2026-11-25",
       "doi": "10.1039/d6ra08547d",
       "url": "https://doi.org/10.1039/d6ra08547d",
-      "abstract": "4CzIPN-catalyzed visible-light photoredox reactions provide efficient access to diverse N-heterocycles. This review highlights recent metal-free ring-formation strategies, classified by molecular frameworks.",
+      "abstract": "Nitrogen-containing heterocyclic compounds are prevalent and play important roles across various fields, including medicine, natural products, agrochemicals, pharmaceuticals, and organometallic chemistry. The ongoing demand for novel techniques to synthesize these compounds has led to the growing popularity of ring-formation reactions, which enhance synthetic efficiency by enabling the simultaneous formation of multiple rings in a single transformation. Recently, visible-light-mediated photoredox catalysis has attracted attention for its clean and efficient approach, particularly in the context of green chemistry. Transition metal-free photoredox catalysis has emerged as a promising area, with the organophotocatalyst 4CzIPN standing out for its excellent redox potential, strong stability, and cost-effectiveness, which make it versatile for various applications. Despite the growing field of research on visible-light photoredox methods and the use of 4CzIPN, there is a lack of comprehensive analysis regarding its role in ring-formation reactions for synthesizing N-heterocycles. This review aims to fill that gap by summarizing recent advancements in 4CzIPN-catalyzed ring-formation reactions from 2020 to the present. It will provide a mechanistic overview, discuss the advantages and disadvantages of various synthetic protocols, and explore new opportunities for sustainable methods to create structurally diverse N-heterocycles. The review is organized into seven sections based on the structural formation of N-heterocycles, including the synthesis of oxindoles, quinolinones/quinolines/isoquinolines, quinazolinones/fused quinazolinones, phenanthridines, indoles/pyrrolo[1,2-a]indoles, indole[2,1-a]isoquinolinones/benzimidazo[2,1-a]isoquinolinones, and miscellaneous compounds.",
       "tags": [
         "Photocatalysis"
       ],
@@ -404,6 +548,38 @@
       "title_zh": "氧化还原活性草酰胺-镍络合物：C–C键形成的电子结构、磁学性质和反应性",
       "corresponding_affiliations_zh": [
         "广州中山大学，中国"
+      ],
+      "translation_version": 2,
+      "toc_url": "",
+      "toc_kind": ""
+    },
+    {
+      "title": "Enantioselective C(sp 3)–C(sp 3) Radical Coupling Through Photoinduced Electron Donor–Acceptor Activation",
+      "authors": [
+        "Zhuzhu Zhang",
+        "Yuyang Bai",
+        "Huaye Li",
+        "Lingling Chu"
+      ],
+      "journal": "Angewandte Chemie International Edition",
+      "date": "2026-11-24",
+      "doi": "10.1002/anie.3874961",
+      "url": "https://doi.org/10.1002/anie.3874961",
+      "abstract": "The enantioselective construction of C(sp3)-C(sp3) bonds via radical pathways remains a formidable challenge, particularly when two transient alkyl radicals must be selectively coupled within a chiral catalytic environment. Here we report a photoinduced enantioselective C(sp3)-C(sp3) radical coupling for the synthesis of α-fluoroalkylated secondary alcohols, enabled by dual electron donor-acceptor (EDA) activation and chiral nickel catalysis. Central to this approach are two EDA activation events: one directly generates a primary alkyl radical from a carboxylic acid-derived redox ester, whereas the other generates an alkoxy radical that undergoes intramolecular 1,2-hydrogen atom transfer to form a secondary α-oxy alkyl radical. Stereocontrolled interception of these radicals by a chiral nickel complex enables enantioselective C(sp3)-C(sp3) bond formation. The reaction exhibits broad substrate scope and functional-group tolerance, including the late-stage functionalization of complex bioactive molecules. Mechanistic studies further support the proposed asymmetric radical coupling pathway.",
+      "tags": [
+        "Photocatalysis"
+      ],
+      "relevance": 82,
+      "corresponding_authors": [
+        "Lingling Chu"
+      ],
+      "corresponding_affiliations": [
+        "Donghua University, China"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "通过光诱导电子给体-受体活化实现对映选择性C(sp 3)–C(sp 3)自由基偶联",
+      "corresponding_affiliations_zh": [
+        "东华大学，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -516,38 +692,6 @@
       "toc_kind": ""
     },
     {
-      "title": "Enantioselective C(sp 3)–C(sp 3) Radical Coupling Through Photoinduced Electron Donor–Acceptor Activation",
-      "authors": [
-        "Zhuzhu Zhang",
-        "Yuyang Bai",
-        "Huaye Li",
-        "Lingling Chu"
-      ],
-      "journal": "Angewandte Chemie International Edition",
-      "date": "2026-11-24",
-      "doi": "10.1002/anie.3874961",
-      "url": "https://doi.org/10.1002/anie.3874961",
-      "abstract": "The enantioselective construction of C(sp 3)–C(sp 3) bonds via radical pathways remains a formidable challenge, particularly when two transient alkyl radicals must be selectively coupled within a chiral catalytic environment. Here we report a photoinduced enantioselective C(sp 3)–C(sp 3) radical coupling for the synthesis of α‐fluoroalkylated secondary alcohols, enabled by dual electron donor–acceptor (EDA) activation and chiral nickel catalysis. Central to this approach are two EDA activation events: one directly generates a primary alkyl radical from a carboxylic acid‐derived redox ester, whereas the other generates an alkoxy radical that undergoes intramolecular 1,2‐hydrogen atom transfer to form a secondary α‐oxy alkyl radical. Stereocontrolled interception of these radicals by a chiral nickel complex enables enantioselective C(sp 3)–C(sp 3) bond formation. The reaction exhibits broad substrate scope and functional‐group tolerance, including the late‐stage functionalization of complex bioactive molecules. Mechanistic studies further support the proposed asymmetric radical coupling pathway.",
-      "tags": [
-        "Photocatalysis"
-      ],
-      "relevance": 76,
-      "corresponding_authors": [
-        "Lingling Chu"
-      ],
-      "corresponding_affiliations": [
-        "Donghua University, China"
-      ],
-      "corresponding_source": "openalex_explicit",
-      "title_zh": "通过光诱导电子给体-受体活化实现对映选择性C(sp 3)–C(sp 3)自由基偶联",
-      "corresponding_affiliations_zh": [
-        "东华大学，中国"
-      ],
-      "translation_version": 2,
-      "toc_url": "",
-      "toc_kind": ""
-    },
-    {
       "title": "Palladium-Catalyzed TMM-Based Annulation Reactions: Mechanistic Manifolds and C–C, C–N, and C–O Bond Formation",
       "authors": [
         "Xin Huang",
@@ -608,7 +752,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "通过光氧化还原介导的脱羧C–N偶联实现氨基酸的衍生化",
       "corresponding_affiliations_zh": [
-        "默沙东公司，新泽西州拉韦市，美国"
+        "Merck & Co., Inc., Rahway, NJ, USA（），美国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -918,7 +1062,7 @@
       "title_zh": "钴催化的氧配体向碳自由基的转移",
       "corresponding_affiliations_zh": [
         "匹兹堡大学，美国",
-        "普渡大学西拉法叶分校，美国"
+        "普渡大学西拉斐特分校，美国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -1004,11 +1148,11 @@
       "date": "2026-11-23",
       "doi": "10.1002/tcr.70274",
       "url": "https://doi.org/10.1002/tcr.70274",
-      "abstract": ")─X bond functionalization. Historically, XAT chemistry has been dominated by tin- and silicon-based radical systems, with more recent advancements showcasing the role of nonmetal-based XAT mediators such as boryl radicals, α-aminoalkyl radicals, or aryl radicals. Recent advancements have expanded the applications of aryl radicals in halogen abstraction, enabling the generation of alkyl radicals under milder conditions, which are safer and more sustainable. This review surveys the scope and state-of-the-art in aryl radical-mediated XAT transformations, with a special focus on the means of generating the key aryl radical species, the reaction mechanisms and the application of this strategy toward diverse synthetic transformations. We hope that this review sheds light on the uniqueness and advantages of aryl radicals as XAT mediators and helps researchers design and develop improved radical-based organic transformations, using aryl radical chemistry as a gateway to access diverse radical species.",
+      "abstract": "Halogen atom transfers (XATs) have long been an important means of facilitating C(sp3)─X bond functionalization. Historically, XAT chemistry has been dominated by tin- and silicon-based radical systems, with more recent advancements showcasing the role of nonmetal-based XAT mediators such as boryl radicals, α-aminoalkyl radicals, or aryl radicals. Recent advancements have expanded the applications of aryl radicals in halogen abstraction, enabling the generation of alkyl radicals under milder conditions, which are safer and more sustainable. This review surveys the scope and state-of-the-art in aryl radical-mediated XAT transformations, with a special focus on the means of generating the key aryl radical species, the reaction mechanisms and the application of this strategy toward diverse synthetic transformations. We hope that this review sheds light on the uniqueness and advantages of aryl radicals as XAT mediators and helps researchers design and develop improved radical-based organic transformations, using aryl radical chemistry as a gateway to access diverse radical species.",
       "tags": [
         "Boron Chemistry"
       ],
-      "relevance": 48,
+      "relevance": 54,
       "corresponding_authors": [
         "Veera Reddy Yatham"
       ],
@@ -1217,14 +1361,20 @@
       ],
       "relevance": 58,
       "corresponding_authors": [
+        "Weimin Zheng",
+        "Zhitong Zhao",
         "Chaofeng Zhang"
       ],
       "corresponding_affiliations": [
+        "Nanjing Medical University, China",
+        "Taiyuan University of Technology, China",
         "Nanjing Forestry University, China"
       ],
-      "corresponding_source": "last_author_fallback",
+      "corresponding_source": "openalex_explicit",
       "title_zh": "软木原木质素向具有肿瘤选择性细胞毒性的苯并噁唑分子的标准化转化",
       "corresponding_affiliations_zh": [
+        "南京医科大学，中国",
+        "太原理工大学，中国",
         "南京林业大学，中国"
       ],
       "translation_version": 2,
@@ -1868,7 +2018,7 @@
       "corresponding_affiliations_zh": [
         "原子能与替代能源委员会，法国",
         "巴黎-萨克雷大学，法国",
-        "原子能与替代能源委员会（CEA）巴黎-萨克雷中心，法国",
+        "原子能与替代能源委员会巴黎-萨克雷中心，法国",
         "药品与健康技术，法国"
       ],
       "translation_version": 2,
@@ -2397,7 +2547,7 @@
       "title_zh": "配体介导的长程相互作用实现H2O2的选择性活化，从而高效净化水",
       "corresponding_affiliations_zh": [
         "同济大学，中国",
-        "上海市环境污染控制与生态安全研究院，中国"
+        "上海环境污染防治与生态安全研究院，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -2777,7 +2927,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "光氧化还原效率的动力学起源",
       "corresponding_affiliations_zh": [
-        "瓦隆大区在生命科学和生物技术领域的卓越成就，比利时",
+        "瓦隆大区在生命科学和生物技术领域的卓越表现，比利时",
         "鲁汶天主教大学，比利时"
       ],
       "translation_version": 2,
@@ -2969,7 +3119,7 @@
       "corresponding_affiliations_zh": [
         "Ikerbasque，西班牙",
         "的里雅斯特大学，意大利",
-        "国家材料科学与技术大学间联合会，意大利"
+        "国家材料科学与技术大学间联合体，意大利"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -3071,7 +3221,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "功能有机材料的性质导向催化骨架编辑",
       "corresponding_affiliations_zh": [
-        "理化学研究所先导研究机构，日本",
+        "理研先导研究机构，日本",
         "东京大学，日本",
         "理研可持续资源科学中心，日本"
       ],
@@ -3998,7 +4148,7 @@
         "<g id=\"487\"/><g id=\"490\"> Ｃｅｎｔｒｅ Ｎａｔｉｏｎａｌ ｄｅ Ｌａ Ｒｅｃｈｅｒｃｈｅ Ｓｃｉｅｎｔｉｆｉｑｕｅ， ｅｄ．</g>，法国",
         "巴黎高科化学学院 - PSL，法国",
         "大学研究院，法国",
-        "巴黎文理哲学与人文大学，法国",
+        "巴黎文理人文大学，法国",
         "生命与健康科学化学研究所，法国"
       ],
       "translation_version": 2,
@@ -5215,7 +5365,7 @@
       "corresponding_affiliations_zh": [
         "原子能与替代能源委员会，法国",
         "巴黎-萨克雷大学，法国",
-        "国家农业、食品与环境研究所，法国",
+        "国家农业、粮食与环境研究所，法国",
         "药品与健康技术，法国"
       ],
       "translation_version": 2,
@@ -5424,7 +5574,7 @@
       "title_zh": "抑制阳极消耗的不对称交流电解苯甲醇脱氧",
       "corresponding_affiliations_zh": [
         "宁波工程学院，中国",
-        "宁波理工大学，中国"
+        "宁波理工学院，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -5507,7 +5657,7 @@
         "柏林亥姆霍兹材料与能源中心，德国",
         "米卢斯材料科学研究所，法国",
         "莱布尼茨复合材料研究所有限公司，德国",
-        "莱茵兰-普法尔茨州凯撒斯劳滕-兰道应用技术大学，德国"
+        "莱茵兰-普法尔茨州凯撒斯劳滕-兰道理工大学，德国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -6811,7 +6961,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "重氮盐：在现代键形成和经典命名反应中的应用",
       "corresponding_affiliations_zh": [
-        "贾米亚·米利亚·伊斯兰亚大学，印度"
+        "贾米亚·米利亚太伊斯兰大学，印度"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -7471,7 +7621,7 @@
       "title_zh": "拓扑绝缘体支持的有机 π 二聚体可实现异质 conPET 光催化惰性 C-X 键功能化",
       "corresponding_affiliations_zh": [
         "电子科技大学，中国",
-        "合肥微尺度物质科学国家研究中心，中国"
+        "合肥国家纳米尺度物理科学中心，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -9192,7 +9342,7 @@
       "title_zh": "键功能化化学的工业应用",
       "corresponding_affiliations_zh": [
         "国家科学教育与研究学院，印度",
-        "霍米·巴巴国家研究所，印度"
+        "霍米·巴巴国立研究所，印度"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -9496,8 +9646,6 @@
         "Qiuling Song"
       ],
       "corresponding_affiliations": [
-        "Henan University, China",
-        "Chinese Academy of Sciences, China",
         "Shanghai Institute of Organic Chemistry, China",
         "University of Chinese Academy of Sciences, China",
         "State Key Laboratory of Organometallic Chemistry, China",
@@ -9505,11 +9653,9 @@
         "Fuzhou University, China",
         "Nanjing University, China"
       ],
-      "corresponding_source": "openalex_explicit_author_profile",
+      "corresponding_source": "openalex_explicit",
       "title_zh": "通过铜催化对映选择性组装带有邻位硼/碳立构中心的手性α-全氟烷基硼烷",
       "corresponding_affiliations_zh": [
-        "河南大学，中国",
-        "科学院，中国",
         "科学院上海有机化学研究所，中国",
         "科学院大学，中国",
         "有机金属化学国家重点实验室，中国",
