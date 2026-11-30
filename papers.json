@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "papers": [
     {
       "title": "Supporting-electrolyte-free electrosynthesis of hydroquinone in solid polymer electrolyte electrolyzers",
@@ -95,6 +95,39 @@
       "title_zh": "噁二唑和三唑连接的β-酮酯的合成、光谱表征、溶剂依赖性酮–烯醇互变异构和电化学行为",
       "corresponding_affiliations_zh": [
         "伊拉克济加尔大学"
+      ],
+      "translation_version": 2,
+      "toc_url": "",
+      "toc_kind": ""
+    },
+    {
+      "title": "Light‐Induced Organic Transformations: Applications in Synthesis, Biomass Conversion, and Polymer Recycling",
+      "authors": [
+        "Xiao‐Feng Wu",
+        "Wei Shu",
+        "Wen‐Jing Xiao"
+      ],
+      "journal": "Wiley eBooks",
+      "date": "2026-12-23",
+      "doi": "10.1002/9783527854752",
+      "url": "https://doi.org/10.1002/9783527854752",
+      "abstract": "Photochemical organic transformations from small molecules to polymer recycling Photochemical reactions provide distinctive reactivity unattainable through conventional thermal methods, enabling sustainable synthesis under mild conditions. Light-Induced Organic Transformations: Applications in Synthesis, Biomass Conversion, and Polymer Recycling offers an in-depth treatment of recent advances. Assembled by an international team of experts, this reference covers foundational concepts, practical methodologies, and industrial applications. Volume 1 addresses light-induced carbonylation, carboxylation, and decarbonylation reactions of small molecules, alongside transformations of alkanes and other hydrocarbons. Volume 2 shifts focus to photochemical conversion of biomass into fine and bulk chemicals as well as transformations of polymers. Readers will also find: Detailed photocatalytic strategies for converting greenhouse gases into value-added organic products under environmentally favorable reaction conditions Coverage of light-driven C-H bond functionalization reactions relevant to pharmaceutical and fine chemical manufacturing process development Methods for depolymerizing waste plastics using photochemical approaches, contributing to circular economy and sustainable materials recovery efforts This reference serves organic chemists, catalytic chemists, polymer chemists, and chemical engineers working in sustainable synthesis, energy conversion, or polymer recycling. Researchers in both academia and the chemical industry will find targeted guidance for applying photochemical methods to current challenges in green and sustainable chemistry.",
+      "tags": [
+        "Photocatalysis"
+      ],
+      "relevance": 48,
+      "corresponding_authors": [
+        "Wen‐Jing Xiao"
+      ],
+      "corresponding_affiliations": [
+        "Central China Normal University, China",
+        "Kunming Institute of Precious Metals, China"
+      ],
+      "corresponding_source": "last_author_fallback_author_profile",
+      "title_zh": "光诱导有机转化：在合成、生物质转化和聚合物回收中的应用",
+      "corresponding_affiliations_zh": [
+        "10511 华中师范大学，中国",
+        "昆明贵金属研究所，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -201,6 +234,104 @@
       "toc_kind": ""
     },
     {
+      "title": "Emerging electrochemical transformations of allenes: synthesis, functionalization, and annulation",
+      "authors": [
+        "Kanak Kanti Das",
+        "Mamata Ojha",
+        "Krishna Biswas"
+      ],
+      "journal": "Academia Catalysis",
+      "date": "2026-11-27",
+      "doi": "10.20935/acadcatal8657",
+      "url": "https://doi.org/10.20935/acadcatal8657",
+      "abstract": "Allenes are versatile synthetic intermediates in which orthogonal π-bonds facilitate diverse ionic, radical, and organometallic transformations. Recent advances in organic electrosynthesis have created new opportunities for both their preparation and selective functionalization under mild redox conditions. This Review evaluates electrochemical allene synthesis and conversion with particular attention to the mechanistic roles of the electrodes. Cathodic processes generate carbanions, radicals, and low-valent catalysts, whereas anodic processes enable direct substrate oxidation, mediator activation, and carbon- or heteroatom-centered radical formation. Current, potential, catalyst identity, proton source, and reactor design can thereby control regioselectivity, radical–polar crossover, CO 2 incorporation, and product topology. Cobalt-electrocatalytic annulation has emerged as a particularly well-developed area, encompassing asymmetric transformations and continuous-flow applications. Future development will benefit from broader engagement of unactivated substrates, general asymmetric allene-forming methods, reduced reliance on sacrificial cell components, and standardized reporting of electrochemical parameters.",
+      "tags": [
+        "Electrochemistry"
+      ],
+      "relevance": 70,
+      "corresponding_authors": [
+        "Kanak Kanti Das"
+      ],
+      "corresponding_affiliations": [
+        "University of Bonn, Germany"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "丙二烯的新兴电化学转化：合成、官能团化和环化",
+      "corresponding_affiliations_zh": [
+        "波恩大学，德国"
+      ],
+      "translation_version": 2,
+      "toc_url": "",
+      "toc_kind": ""
+    },
+    {
+      "title": "Recent Advances and Prospects in Enantioselective Cyanation",
+      "authors": [
+        "Lakshmi Prasad Sivadam",
+        "P. S. Devi",
+        "Saithalavi Anas",
+        "Gopinathan Anilkumar"
+      ],
+      "journal": "Asian Journal of Organic Chemistry",
+      "date": "2026-11-27",
+      "doi": "10.1002/ajoc.70600",
+      "url": "https://doi.org/10.1002/ajoc.70600",
+      "abstract": "Cyanation reactions are indispensable tools in organic synthesis, enabling the direct installation of the nitrile group, an essential moiety in pharmaceuticals, agrochemicals, and advanced materials. In particular, the enantioselective cyanation of prochiral substrates has emerged as a cornerstone methodology, furnishing optically active nitriles that can be readily transformed into valuable chiral building blocks. Traditionally driven by stoichiometric chiral auxiliaries and metal‐based reagents, the field has progressively transitioned toward greener and more sustainable practices. The advent of organocatalysis, asymmetric transition‐metal catalysis, photoredox‐mediated pathways, and electrocatalytic systems has significantly broadened the synthetic horizon. Herein, we present a critical overview of the evolution of enantioselective cyanation methods, spanning from classical cyanation strategies to recent breakthroughs in catalytic and environmentally benign protocols reported from 2020 to the present.",
+      "tags": [
+        "Photocatalysis"
+      ],
+      "relevance": 62,
+      "corresponding_authors": [
+        "Gopinathan Anilkumar"
+      ],
+      "corresponding_affiliations": [
+        "Mahatma Gandhi University, India"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "对映选择性氰化反应的最新进展和前景",
+      "corresponding_affiliations_zh": [
+        "圣雄甘地大学，印度"
+      ],
+      "translation_version": 2,
+      "toc_url": "",
+      "toc_kind": ""
+    },
+    {
+      "title": "Electrochemical Site‐Selective C–H Sulfonylation of Benzophospholes",
+      "authors": [
+        "Bintao Liu",
+        "Shan Han",
+        "Rongfeng Huang",
+        "Siao Lu",
+        "Yulin Feng",
+        "Fangling Lu"
+      ],
+      "journal": "Asian Journal of Organic Chemistry",
+      "date": "2026-11-27",
+      "doi": "10.1002/ajoc.70610",
+      "url": "https://doi.org/10.1002/ajoc.70610",
+      "abstract": "The site‑selective C–H functionalization of benzophospholes is challenging, often requiring harsh conditions and suffering from limited substrate scope. In this study, we report an electrochemical protocol for the site‑selective sulfonylation of phospholes under mild, metal‑free, external oxidant‑free, reductant‑free, and base‑free conditions. This approach features a broad substrate scope (28 examples, up to 98% yield) and allows gram‑scale synthesis (3 mmol). Mechanistic investigations suggest that the sulfonyl radical, generated via cathodic reduction of sulfonyl selenides, is likely the key intermediate in this transformation.",
+      "tags": [
+        "Electrochemistry"
+      ],
+      "relevance": 60,
+      "corresponding_authors": [
+        "Yulin Feng",
+        "Fangling Lu"
+      ],
+      "corresponding_affiliations": [
+        "Jiangxi University of Traditional Chinese Medicine, China"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "苯并磷杂戊烯的电化学位点选择性C–H磺酰化",
+      "corresponding_affiliations_zh": [
+        "江西中医药大学，中国"
+      ],
+      "translation_version": 2,
+      "toc_url": "",
+      "toc_kind": ""
+    },
+    {
       "title": "Composable physicochemical intelligence guides catalyst discovery for chemical synthesis",
       "authors": [
         "Xiaonan Wang",
@@ -264,6 +395,78 @@
       "title_zh": "基于N-乙烯基吡咯烷酮的热敏性共聚物包覆钯纳米粒子作为水中铃木偶联反应的催化剂",
       "corresponding_affiliations_zh": [
         "理工学院Kharagpur，印度"
+      ],
+      "translation_version": 2,
+      "toc_url": "",
+      "toc_kind": ""
+    },
+    {
+      "title": "Iron Complexes for Sustainable Ring-Opening (Co)polymerization: Catalyst Design, Mechanism, and Polymer Properties",
+      "authors": [
+        "Qaiser Mahmood",
+        "Yanping Ma",
+        "Farooq Khurum Shehzad",
+        "Wenjuan Zhang",
+        "Wen‐Hua Sun"
+      ],
+      "journal": "Polymer science & technology.",
+      "date": "2026-11-27",
+      "doi": "10.1021/polymscitech.6c00176",
+      "url": "https://doi.org/10.1021/polymscitech.6c00176",
+      "abstract": "Iron complexes have emerged as promising catalysts for the synthesis of biodegradable polyesters and polycarbonates through ring-opening polymerization (ROP) and ring-opening copolymerization (ROCOP). Their low cost, earth abundance, low toxicity, and versatile coordination chemistry provide attractive advantages for the development of sustainable polymerization systems. This review summarizes recent advances in well-defined iron complexes as (pre)catalysts for the ROP of cyclic esters and lactones and the ROCOP of epoxides, carbon dioxide, cyclic anhydrides, and related monomers. The effects of ligand architectures, including bidentate, tridentate, tetradentate, monodentate, and heterometallic frameworks, on iron coordination environments, monomer activation, initiation pathways, propagation behavior, and polymerization selectivity are systematically discussed. Particular attention is given to the correlation between catalyst structure, polymerization performance, and resulting polymer properties, including molecular weight control, dispersity, stereoselectivity, and microstructure. Recent advances in redox-controlled catalysis, stereoselective polymerization, high-molecular-weight polyester synthesis, cyclic polymer formation, and copolymerization strategies are highlighted. Finally, future perspectives for the design of efficient iron catalysts toward precision synthesis of sustainable polymer materials are discussed.",
+      "tags": [
+        "Fe Catalysis"
+      ],
+      "relevance": 48,
+      "corresponding_authors": [
+        "Qaiser Mahmood",
+        "Wen‐Hua Sun"
+      ],
+      "corresponding_affiliations": [
+        "Chemistry and Chemical Engineering Guangdong Laboratory, Shantou, China, 515031",
+        "Chinese Academy of Sciences, China"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "用于可持续开环（共）聚合的铁络合物：催化剂设计、机理和聚合物性质",
+      "corresponding_affiliations_zh": [
+        "广东省化学与化工实验室，中国汕头，515031",
+        "科学院，中国"
+      ],
+      "translation_version": 2,
+      "toc_url": "",
+      "toc_kind": ""
+    },
+    {
+      "title": "Electrochemical Oxyselenocyclization of 2‐ O ‐Tethered Alkenyl Phenylmethanol With Diselenide: Access to Selenium‐Functionalized Eight‐Membered Oxaheterocycles",
+      "authors": [
+        "Ruiqi Lv",
+        "Licheng Wang",
+        "Wenrong Zhu",
+        "Ruibo Xu",
+        "Jiaojiao Li",
+        "Surong Lu",
+        "Xue Ma",
+        "Qiang Liu"
+      ],
+      "journal": "Asian Journal of Organic Chemistry",
+      "date": "2026-11-27",
+      "doi": "10.1002/ajoc.70605",
+      "url": "https://doi.org/10.1002/ajoc.70605",
+      "abstract": "A straightforward electrochemical oxyselenocyclization of o ‐alkenoxybenzyl alcohols with diselenides is reported for the construction of benzo[b][1,5]dioxocane derivatives. The reaction proceeds in an undivided cell with Pt electrodes under mild, transition‐metal‐ and oxidant‐free conditions. With good functional group tolerance this method offers a green route to selenium‐containing eight‐membered oxygen heterocycles. Gram‐scale experiments were performed, demonstrating the feasibility of large‐scale preparation.",
+      "tags": [
+        "Electrochemistry"
+      ],
+      "relevance": 48,
+      "corresponding_authors": [
+        "Qiang Liu"
+      ],
+      "corresponding_affiliations": [
+        "Jiangsu Ocean University, China"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "2‐ O ‐连接的烯基苯甲醇与二硒化物的电化学硒氧化环化：合成硒官能化的八元氧杂环",
+      "corresponding_affiliations_zh": [
+        "江苏海洋大学，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -752,7 +955,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "通过光氧化还原介导的脱羧C–N偶联实现氨基酸的衍生化",
       "corresponding_affiliations_zh": [
-        "Merck & Co., Inc., Rahway, NJ, USA（），美国"
+        "默沙东公司，新泽西州拉威，美国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -1162,7 +1365,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "芳基自由基作为卤原子转移（XAT）介体",
       "corresponding_affiliations_zh": [
-        "科学教育与研究学院蒂鲁瓦南塔普勒姆分院，印度"
+        "蒂鲁瓦南塔普勒姆科学教育与研究学院，印度"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -2018,8 +2221,8 @@
       "corresponding_affiliations_zh": [
         "原子能与替代能源委员会，法国",
         "巴黎-萨克雷大学，法国",
-        "原子能与替代能源委员会巴黎-萨克雷中心，法国",
-        "药品与健康技术，法国"
+        "原子能与替代能源委员会（CEA）巴黎-萨克雷中心，法国",
+        "药品和健康技术，法国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -2927,7 +3130,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "光氧化还原效率的动力学起源",
       "corresponding_affiliations_zh": [
-        "瓦隆大区在生命科学和生物技术领域的卓越表现，比利时",
+        "瓦隆大区在生命科学和生物技术领域的卓越成就，比利时",
         "鲁汶天主教大学，比利时"
       ],
       "translation_version": 2,
@@ -3744,7 +3947,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "BH 和 NH 改性 g-C3N4 光催化剂上 CO2 光还原生成 HCOOH 的机理见解",
       "corresponding_affiliations_zh": [
-        "德州理工大学，美国",
+        "德克萨斯理工大学，美国",
         "航空技术学院，巴西"
       ],
       "translation_version": 2,
@@ -4148,7 +4351,7 @@
         "<g id=\"487\"/><g id=\"490\"> Ｃｅｎｔｒｅ Ｎａｔｉｏｎａｌ ｄｅ Ｌａ Ｒｅｃｈｅｒｃｈｅ Ｓｃｉｅｎｔｉｆｉｑｕｅ， ｅｄ．</g>，法国",
         "巴黎高科化学学院 - PSL，法国",
         "大学研究院，法国",
-        "巴黎文理人文大学，法国",
+        "巴黎文理哲学与人文大学，法国",
         "生命与健康科学化学研究所，法国"
       ],
       "translation_version": 2,
@@ -5179,7 +5382,7 @@
         "María Tomás‐Gamasa",
         "Mauro Mato",
         "Pablo del Pino",
-        "Jose Luis Mascarenas"
+        "José L. Mascareñas"
       ],
       "corresponding_affiliations": [
         "Universidade de Santiago de Compostela, Spain"
@@ -5365,8 +5568,8 @@
       "corresponding_affiliations_zh": [
         "原子能与替代能源委员会，法国",
         "巴黎-萨克雷大学，法国",
-        "国家农业、粮食与环境研究所，法国",
-        "药品与健康技术，法国"
+        "国家农业、食品与环境研究所，法国",
+        "药品和健康技术，法国"
       ],
       "translation_version": 2,
       "toc_url": "https://www.beilstein-journals.org/bjoc/content/figures/1860-5397-22-126-graphical-abstract.svg?max-width=637&background=FFFFFF",
@@ -5574,7 +5777,7 @@
       "title_zh": "抑制阳极消耗的不对称交流电解苯甲醇脱氧",
       "corresponding_affiliations_zh": [
         "宁波工程学院，中国",
-        "宁波理工学院，中国"
+        "宁波理工大学，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -6320,7 +6523,7 @@
       "corresponding_affiliations_zh": [
         "图尔大学，法国",
         "<g id=\"487\"/><g id=\"490\"> Ｃｅｎｔｒｅ Ｎａｔｉｏｎａｌ ｄｅ Ｌａ Ｒｅｃｈｅｒｃｈｅ Ｓｃｉｅｎｔｉｆｉｑｕｅ， ｅｄ．</g>，法国",
-        "凡尔赛-圣康坦-昂伊夫林大学，法国",
+        "凡尔赛-圣康坦昂伊夫林大学，法国",
         "巴黎-萨克雷大学，法国",
         "凡尔赛拉瓦锡学院，法国",
         "化学与跨学科性、合成、分析、建模，法国",
@@ -6361,7 +6564,7 @@
       "title_zh": "蛋白质支架调节硫胺素焦磷酸依赖性自由基生物催化中常见酮基自由基中间体的电子结构：来自 EPR 和 ENDOR 光谱的见解",
       "corresponding_affiliations_zh": [
         "加利福尼亞大學戴維斯分校，美国",
-        "加州大学圣巴巴拉分校，美国"
+        "加州大学圣塔芭芭拉分校，美国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -7621,7 +7824,7 @@
       "title_zh": "拓扑绝缘体支持的有机 π 二聚体可实现异质 conPET 光催化惰性 C-X 键功能化",
       "corresponding_affiliations_zh": [
         "电子科技大学，中国",
-        "合肥国家纳米尺度物理科学中心，中国"
+        "合肥微尺度物质科学国家研究中心，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -9342,7 +9545,7 @@
       "title_zh": "键功能化化学的工业应用",
       "corresponding_affiliations_zh": [
         "国家科学教育与研究学院，印度",
-        "霍米·巴巴国立研究所，印度"
+        "霍米·巴巴国家研究所，印度"
       ],
       "translation_version": 2,
       "toc_url": "",
