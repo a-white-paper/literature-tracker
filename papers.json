@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "papers": [
     {
       "title": "Supporting-electrolyte-free electrosynthesis of hydroquinone in solid polymer electrolyte electrolyzers",
@@ -159,6 +159,73 @@
       "toc_kind": ""
     },
     {
+      "title": "Dinuclear Gold-Photocatalyzed Atom-Transfer σ-Bond Metathesis and Sequential Heck-Type Coupling",
+      "authors": [
+        "Sourav Pal",
+        "Pintu Kumbhakar",
+        "Theertha Babu T",
+        "Malekul Islam",
+        "Suman De Sarkar"
+      ],
+      "journal": "ACS Catalysis",
+      "date": "2026-12-01",
+      "doi": "10.1021/acscatal.6c07565",
+      "url": "https://doi.org/10.1021/acscatal.6c07565",
+      "abstract": "A dinuclear gold photocatalytic approach for strain-release σ-bond metathesis has been developed by combining inner-sphere electron transfer (ISET) and radical ligand transfer (RLT) mechanisms. This strategy facilitates atom-transfer reactions via C−I bond cleavage, radical translocation, and ligand transfer, yielding a wide range of spirocyclobutyl oxindoles with good substrate diversity and atom economy. Additionally, the produced C(sp3)−I bond functions as a versatile handle for selective Heck-type coupling with alkenes. Mechanistic investigations indicate a combined ISET-RLT pathway, where sequential excitation and excited-state aurophilic interactions between high-valent gold centers weaken the Au−I bond and enable ligand transfer. Gram-scale synthesis and further derivatizations highlight the synthetic utility of this methodology.",
+      "tags": [
+        "Photocatalysis"
+      ],
+      "relevance": 64,
+      "corresponding_authors": [
+        "Suman De Sarkar"
+      ],
+      "corresponding_affiliations": [
+        "Indian Institute of Science Education and Research Kolkata, India"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "双核金光催化原子转移σ键复分解和顺序Heck型偶联",
+      "corresponding_affiliations_zh": [
+        "科学教育研究所加尔各答，印度"
+      ],
+      "translation_version": 2,
+      "toc_url": "",
+      "toc_kind": ""
+    },
+    {
+      "title": "Co–Mabiq Photocatalyzed Acylation of Styrenes via Visible-Light-Induced Homolysis",
+      "authors": [
+        "Oaikhena Zekeri Esezobor",
+        "Sayonika Chakraborty",
+        "Matthías Huber",
+        "Corinna R. Hess"
+      ],
+      "journal": "Inorganic Chemistry",
+      "date": "2026-12-01",
+      "doi": "10.1021/acs.inorgchem.6c02488",
+      "url": "https://doi.org/10.1021/acs.inorgchem.6c02488",
+      "abstract": "A photoinduced Co-Mabiq-catalyzed method for generation and controlled addition of acyl radicals to styrenes has been developed. In contrast to the traditional reactivity of acyl radicals, more efficient coupling is observed with styrenes bearing electron-donating groups. The Co-Mabiq catalyst adopts several roles, whereby the formal CoI-form undergoes net oxidative addition to acyl chloride to furnish CoIII-acyl species; the acyl radical is subsequently generated via visible-light-induced homolysis from the CoIII-species; and styrene addition and hydrogen atom transfer steps likely occur within the Co coordination environment. Access to the different catalytically active states of the Co-Mabiq complex obviates the need for a supplementary oxidant and photocatalyst.",
+      "tags": [
+        "Photocatalysis"
+      ],
+      "relevance": 48,
+      "corresponding_authors": [
+        "Corinna R. Hess"
+      ],
+      "corresponding_affiliations": [
+        "University of Regensburg, Germany",
+        "Technical University of Munich, Germany"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "Co-Mabiq 通过可见光诱导均质作用光催化苯乙烯酰化",
+      "corresponding_affiliations_zh": [
+        "雷根斯堡大学，德国",
+        "慕尼黑工业大学，德国"
+      ],
+      "translation_version": 2,
+      "toc_url": "",
+      "toc_kind": ""
+    },
+    {
       "title": "Multicopper oxidase-mediated single-carbon insertion for skeletal editing of aromatic sulfonamides",
       "authors": [
         "Bo Jiang",
@@ -188,6 +255,37 @@
       "title_zh": "多铜氧化酶介导的单碳插入用于芳香磺酰胺的骨架编辑",
       "corresponding_affiliations_zh": [
         "西湖大学，中国"
+      ],
+      "translation_version": 2,
+      "toc_url": "",
+      "toc_kind": ""
+    },
+    {
+      "title": "The Importance of Base and Solvent in the Ni‐Mediated Decarboxylation of Pentafluorobenzoic Acid",
+      "authors": [
+        "Megan Sosalla",
+        "Rabina Basnet",
+        "Jessica M. Hoover"
+      ],
+      "journal": "European Journal of Organic Chemistry",
+      "date": "2026-11-30",
+      "doi": "10.1002/ejoc.71028",
+      "url": "https://doi.org/10.1002/ejoc.71028",
+      "abstract": "An experimental kinetic study of the decarboxylation of pentafluorobenzoic acid is reported. This work demonstrates a thermal decarboxylation pathway that is operative under conditions commonly employed for catalytic decarboxylative coupling reactions. This work also reveals a dramatic rate enhancement for the benzoate salt relative to the neutral acid and the importance of basic additives in accelerating the decarboxylation of the pentafluorobenzoic acid. Additionally, decarboxylation of the acid displays a strong solvent dependence with the polar aprotic solvent DMA leading to more rapid thermal decarboxylation as well as an increased influence of Ni additives.",
+      "tags": [
+        "Decarboxylative Coupling"
+      ],
+      "relevance": 62,
+      "corresponding_authors": [
+        "Jessica M. Hoover"
+      ],
+      "corresponding_affiliations": [
+        "University of Minnesota, United States"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "碱和溶剂在镍介导的五氟苯甲酸脱羧反应中的重要性",
+      "corresponding_affiliations_zh": [
+        "明尼苏达大学，美国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -327,7 +425,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "氟化噻吩合成策略的最新进展及其潜在应用",
       "corresponding_affiliations_zh": [
-        "坎皮纳斯大学 (UNICAMP)，巴西"
+        "Estadual De Campinas大学，巴西"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -2452,7 +2550,7 @@
       "corresponding_source": "last_author_fallback",
       "title_zh": "用于光驱动不对称有机转化的独立光活性手性铜络合物",
       "corresponding_affiliations_zh": [
-        "SRM科学技术学院，印度"
+        "SRM科学技术研究所，印度"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -3484,7 +3582,7 @@
       "corresponding_affiliations_zh": [
         "伊克尔巴斯克语，西班牙",
         "的里雅斯特大学，意大利",
-        "全国材料科学与技术大学联盟，意大利"
+        "国家材料科学与技术大学联盟，意大利"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -3586,7 +3684,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "功能有机材料的性质导向催化骨架编辑",
       "corresponding_affiliations_zh": [
-        "理研先导研究机构，日本",
+        "RIKEN先锋研究所，日本",
         "东京大学，日本",
         "理化学研究所可持续资源科学中心，日本"
       ],
@@ -4146,7 +4244,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "合成双氮杂芳烃的光催化氧化 SNAr 策略",
       "corresponding_affiliations_zh": [
-        "莫哈利科学教育研究所，印度",
+        "莫哈里科学教育研究所，印度",
         "理工学院孟买分校，印度"
       ],
       "translation_version": 2,
@@ -7118,7 +7216,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "阴离子光催化剂作为有机合成中的激发态超级还原剂",
       "corresponding_affiliations_zh": [
-        "莫哈利科学教育研究所，印度"
+        "莫哈里科学教育研究所，印度"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -8444,7 +8542,7 @@
       "title_zh": "壳聚糖和聚 L-赖氨酸钛植入物的电荷驱动工程，具有双重防粘和防腐功能",
       "corresponding_affiliations_zh": [
         "圣保罗大学，巴西",
-        "坎皮纳斯大学 (UNICAMP)，巴西"
+        "Estadual De Campinas大学，巴西"
       ],
       "translation_version": 2,
       "toc_url": "",
