@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "papers": [
     {
       "title": "Supporting-electrolyte-free electrosynthesis of hydroquinone in solid polymer electrolyte electrolyzers",
@@ -213,6 +213,116 @@
       "toc_kind": ""
     },
     {
+      "title": "Orange-Light-Driven Skeletal Editing: Low-Energy Photoredox Furan-to-Pyrrole Conversion",
+      "authors": [
+        "Ramandeep Kaur",
+        "Luke D. Fasse",
+        "Md Mubarak Hossain",
+        "Waleed K. Yual",
+        "Thomas L. Gianetti"
+      ],
+      "journal": "ACS Catalysis",
+      "date": "2026-12-03",
+      "doi": "10.1021/acscatal.6c07634",
+      "url": "https://doi.org/10.1021/acscatal.6c07634",
+      "abstract": "Long-wavelength photoredox catalysis is constrained by the reduced excited-state redox power available at lower photon energies. Here, we report fluorinated azadioxotriangulenium (2FADOTA+) photocatalysts that combine orange-light absorption with strong excited-state oxidizing power (E*red = +1.76 to +1.89 V vs SCE). These catalysts enable furan-to-pyrrole skeletal editing under 595-nm irradiation across diverse furans and nitrogen nucleophiles, including amino acid esters and complex amines. The reaction is scalable to gram quantities, and Stern–Volmer studies support reductive quenching by the furan substrate. These results establish fluorination as a strategy for expanding long-wavelength organic photoredox catalysis.",
+      "tags": [
+        "Photocatalysis",
+        "Skeletal Editing"
+      ],
+      "relevance": 82,
+      "corresponding_authors": [
+        "Thomas L. Gianetti"
+      ],
+      "corresponding_affiliations": [
+        "University of Arizona, United States"
+      ],
+      "corresponding_source": "last_author_fallback",
+      "title_zh": "橙光驱动的骨架编辑：低能光氧化还原呋喃至吡咯转化",
+      "corresponding_affiliations_zh": [
+        "亚利桑那大学，美国"
+      ],
+      "translation_version": 2,
+      "toc_url": "",
+      "toc_kind": ""
+    },
+    {
+      "title": "Ultrafast Charge Separation Controlled by Aromatic Guests in a Perylene Dimer",
+      "authors": [
+        "Giovanni Bressan",
+        "Erico M Braun",
+        "Denis Hartmann",
+        "Ismael A. Heisler",
+        "Timothy Andrew Barendt"
+      ],
+      "journal": "The Journal of Physical Chemistry Letters",
+      "date": "2026-12-03",
+      "doi": "10.1021/acs.jpclett.6c02820",
+      "url": "https://doi.org/10.1021/acs.jpclett.6c02820",
+      "abstract": "Engineering charge separation and recombination through noncovalent interactions offers a powerful route to functional photoactive materials without the need for covalent re-engineering. Here, we investigate the ultrafast excited-state dynamics of host-guest complexes formed between a valinol-bridged perylene diimide (PDI) dimer macrocycle and polycyclic aromatic hydrocarbon (PAH) guests using sub-50 fs time-resolved transient absorption spectroscopy. Macrocycle complexation with pyrene, perylene, and coronene introduces efficient charge transfer pathways absent in the free host. Photoexcitation of the PDI dimer host leads to rapid quenching of stimulated emission and subpicosecond formation of PDI radical anions, providing direct evidence for ultrafast hole transfer from the excited host to the PAH guest. The resulting charge-separated states persist for hundreds of picoseconds to nanoseconds before recombination. Analysis within the Marcus framework reveals that charge separation proceeds in a nearly barrierless regime, whereas charge recombination lies deep in the Marcus inverted region, accounting for long-lived radical pair states. These results establish aromatic guest binding as a noncovalent handle for accessing fast hole transfer enabling long-lived charge-separated states in supramolecular donor-acceptor assemblies, relevant to light harvesting, photoredox catalysis, and organic electronics.",
+      "tags": [
+        "Photocatalysis"
+      ],
+      "relevance": 56,
+      "corresponding_authors": [
+        "Giovanni Bressan",
+        "Timothy Andrew Barendt"
+      ],
+      "corresponding_affiliations": [
+        "University of East Anglia, United Kingdom",
+        "University of Birmingham, United Kingdom"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "由芳香客体控制的苝二聚体超快电荷分离",
+      "corresponding_affiliations_zh": [
+        "东英吉利大学，英国",
+        "伯明翰大学，英国"
+      ],
+      "translation_version": 2,
+      "toc_url": "",
+      "toc_kind": ""
+    },
+    {
+      "title": "Hexafluorodimethyl Sulfoxide (DMSO-F 6): An Efficient Radical Trifluoromethylating Reagent",
+      "authors": [
+        "Changwei Jiang",
+        "Xinyao Li",
+        "Hong Zhang",
+        "Qingxuan Kong",
+        "Ning Jiao",
+        "Pingping Tang",
+        "Song Song"
+      ],
+      "journal": "CCS Chemistry",
+      "date": "2026-12-02",
+      "doi": "10.31635/ccschem.026.202608848",
+      "url": "https://doi.org/10.31635/ccschem.026.202608848",
+      "abstract": "Trifluoromethylated organic compounds have gained growing significance in the fields of pharmaceuticals, materials science and agrochemicals. Due to its strongly electron-withdrawing nature and high lipophilicity, the introduction of trifluoromethyl group into drug molecules has attracted much attention. However, most of the existing trifluoromethylating reagents suffer from complex synthesis, poor atom economy, and limited reactivity. Therefore, the development of trifluoromethylating reagents that overcome all the above drawbacks is urgently needed. Here, we report the application of hexafluorodimethyl sulfoxide (DMSO-F 6 ) as a new radical trifluoromethylating reagent. This reagent enables iron-catalyzed aromatic trifluoromethylation of arenes and photocatalyzed hydroxytrifluoromethylation of olefins with broad substrate scope and good functional group tolerance. The facile synthesis, high atom economy, and diverse reactivity of DMSO-F 6 make it an ideal reagent for the synthesis of trifluoromethylated compounds and late-stage functionalization of complex molecules.",
+      "tags": [
+        "Photocatalysis",
+        "Fe Catalysis"
+      ],
+      "relevance": 84,
+      "corresponding_authors": [
+        "Song Song"
+      ],
+      "corresponding_affiliations": [
+        "Peking University, China",
+        "Peking University First Hospital, China",
+        "State Key Laboratory of Natural and Biomimetic Drugs, China"
+      ],
+      "corresponding_source": "last_author_fallback",
+      "title_zh": "六氟二甲基亚砜（DMSO-F 6 ）：一种高效的自由基三氟甲基化试剂",
+      "corresponding_affiliations_zh": [
+        "北京大学，中国",
+        "Peking University First Hospital，中国",
+        "天然药物及仿生药物国家重点实验室，中国"
+      ],
+      "translation_version": 2,
+      "toc_url": "",
+      "toc_kind": ""
+    },
+    {
       "title": "Recent advances in the synthesis of imidazo[2,1- a]isoquinolines and their core-embedded heterocycles",
       "authors": [
         "Jian-Ping Tan",
@@ -274,6 +384,49 @@
       "title_zh": "环状二芳基碘鎓盐的开环硼化反应生成2-碘-2’-硼基联芳基",
       "corresponding_affiliations_zh": [
         "东北大学，日本"
+      ],
+      "translation_version": 2,
+      "toc_url": "",
+      "toc_kind": ""
+    },
+    {
+      "title": "Synthesis of Enantioenriched Spiro‐γ‐Lactams Through Sequential Gold and Palladium Catalysis",
+      "authors": [
+        "Nicolas Al Hajj Aassaf",
+        "Jérôme Marrot",
+        "Alexis Archambeau",
+        "Clément Ghiazza",
+        "Xavier Moreau"
+      ],
+      "journal": "Advanced Synthesis & Catalysis",
+      "date": "2026-12-02",
+      "doi": "10.1002/adsc.70929",
+      "url": "https://doi.org/10.1002/adsc.70929",
+      "abstract": "A series of novel spiro‐γ‐lactams containing two quaternary carbon atoms and three contiguous stereocenters was prepared through a sequential Au(I)‐catalyzed cycloisomerisation followed by a Pd‐catalyzed decarboxylative (3 + 2) cycloaddition. This methodology accommodates a wide range of functional handles and provides densely functionalized scarce spiro‐heterocycles in moderate to good yields with good to excellent stereoselectivity. The developed protocol capitalizes on commercially available catalytic systems, making this strategy broadly applicable for a rapid implementation of spiro structures.",
+      "tags": [
+        "Decarboxylative Coupling"
+      ],
+      "relevance": 48,
+      "corresponding_authors": [
+        "Alexis Archambeau",
+        "Clément Ghiazza",
+        "Xavier Moreau"
+      ],
+      "corresponding_affiliations": [
+        "Centre National de la Recherche Scientifique, France",
+        "École Polytechnique, France",
+        "Université de Versailles Saint-Quentin-en-Yvelines, France",
+        "Université Paris-Saclay, France",
+        "Institut Lavoisier de Versailles, France"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "通过金和钯的串联催化合成富对映体的螺-γ-内酰胺",
+      "corresponding_affiliations_zh": [
+        "<g id=\"487\"/><g id=\"490\"> Ｃｅｎｔｒｅ Ｎａｔｉｏｎａｌ ｄｅ Ｌａ Ｒｅｃｈｅｒｃｈｅ Ｓｃｉｅｎｔｉｆｉｑｕｅ， ｅｄ．</g>，法国",
+        "巴黎综合理工学院，法国",
+        "凡尔赛-圣康坦-昂伊夫林大学，法国",
+        "巴黎-萨克雷大学，法国",
+        "凡尔赛拉瓦锡学院，法国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -1366,7 +1519,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "通过光氧化还原介导的脱羧C–N偶联实现氨基酸的衍生化",
       "corresponding_affiliations_zh": [
-        "Merck & Co., Inc.，新泽西州拉韦，美国"
+        "默沙东公司，新泽西州拉威，美国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -1776,7 +1929,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "芳基自由基作为卤原子转移（XAT）介体",
       "corresponding_affiliations_zh": [
-        "科学教育与研究学院蒂鲁瓦南塔布勒姆分院，印度"
+        "科学教育与研究学院蒂鲁瓦南塔普勒姆分院，印度"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -3161,7 +3314,7 @@
       "title_zh": "配体介导的长程相互作用实现H2O2的选择性活化，从而高效净化水",
       "corresponding_affiliations_zh": [
         "同济大学，中国",
-        "上海市环境污染控制与生态安全研究院，中国"
+        "上海市环境监测中心，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -3541,7 +3694,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "光氧化还原效率的动力学起源",
       "corresponding_affiliations_zh": [
-        "瓦隆大区在生命科学和生物技术领域的卓越表现，比利时",
+        "瓦隆大区在生命科学和生物技术领域的卓越成就，比利时",
         "鲁汶天主教大学，比利时"
       ],
       "translation_version": 2,
@@ -3719,11 +3872,22 @@
         "Photocatalysis"
       ],
       "relevance": 66,
-      "corresponding_authors": [],
-      "corresponding_affiliations": [],
-      "corresponding_source": "",
+      "corresponding_authors": [
+        "Maurizio Prato",
+        "Giacomo Filippini"
+      ],
+      "corresponding_affiliations": [
+        "Ikerbasque, Spain",
+        "University of Trieste, Italy",
+        "National Interuniversity Consortium of Materials Science and Technology, Italy"
+      ],
+      "corresponding_source": "openalex_explicit",
       "title_zh": "绿光活性碳点作为原子转移自由基加成的光氧化还原催化剂",
-      "corresponding_affiliations_zh": [],
+      "corresponding_affiliations_zh": [
+        "Ikerbasque，西班牙",
+        "的里雅斯特大学，意大利",
+        "国家材料科学与技术大学间联合体，意大利"
+      ],
       "translation_version": 2,
       "toc_url": "",
       "toc_kind": ""
@@ -3824,7 +3988,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "功能有机材料的性质导向催化骨架编辑",
       "corresponding_affiliations_zh": [
-        "理化学研究所先导研究机构，日本",
+        "理研先导研究机构，日本",
         "东京大学，日本",
         "理研可持续资源科学中心，日本"
       ],
@@ -4347,7 +4511,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "BH 和 NH 改性 g-C3N4 光催化剂上 CO2 光还原生成 HCOOH 的机理见解",
       "corresponding_affiliations_zh": [
-        "德州理工大学，美国",
+        "德克萨斯理工大学，美国",
         "航空技术学院，巴西"
       ],
       "translation_version": 2,
@@ -6260,7 +6424,7 @@
         "柏林亥姆霍兹材料与能源中心，德国",
         "米卢斯材料科学研究所，法国",
         "莱布尼茨复合材料研究所有限公司，德国",
-        "莱茵兰-普法尔茨州凯撒斯劳滕-兰道理工大学，德国"
+        "莱茵兰-普法尔茨州凯撒斯劳滕-兰道应用技术大学，德国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -6362,12 +6526,12 @@
         "Shu‐Yu Zhang"
       ],
       "corresponding_affiliations": [
-        "Shanghai Jiao Tong University, China"
+        "State Key Laboratory of Synergistic Chem-Bio Synthesis, Shanghai Jiao Tong University, Shanghai, P. R. China. zhangsy16@sjtu.edu.cn"
       ],
       "corresponding_source": "openalex_explicit",
       "title_zh": "电化学酶激发的多烯自由基级联环化使集体全合成成为可能",
       "corresponding_affiliations_zh": [
-        "上海交通大学，中国"
+        "上海交通大学协同化学生物合成教育部重点实验室，中国上海。zhangsy16@sjtu.edu.cn"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -6879,7 +7043,7 @@
       "title_zh": "镍催化炔烃的区域和立体选择性三组分双官能化",
       "corresponding_affiliations_zh": [
         "贵州工程职业学院，中国",
-        "绍兴大学，中国",
+        "绍兴文理学院，中国",
         "华中科技大学，中国"
       ],
       "translation_version": 2,
@@ -6964,7 +7128,7 @@
       "title_zh": "蛋白质支架调节硫胺素焦磷酸依赖性自由基生物催化中常见酮基自由基中间体的电子结构：来自 EPR 和 ENDOR 光谱的见解",
       "corresponding_affiliations_zh": [
         "加利福尼亞大學戴維斯分校，美国",
-        "加州大学圣塔芭芭拉分校，美国"
+        "加州大学圣巴巴拉分校，美国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -6999,7 +7163,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "TMSN 3在光电催化有机合成中的应用",
       "corresponding_affiliations_zh": [
-        "黄淮海大学，中国"
+        "黄淮学院，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -7564,7 +7728,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "重氮盐：在现代键形成和经典命名反应中的应用",
       "corresponding_affiliations_zh": [
-        "贾米亚·米利亚太伊斯兰大学，印度"
+        "贾米亚·米利亚·伊斯兰亚大学，印度"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -8224,7 +8388,7 @@
       "title_zh": "拓扑绝缘体支持的有机 π 二聚体可实现异质 conPET 光催化惰性 C-X 键功能化",
       "corresponding_affiliations_zh": [
         "电子科技大学，中国",
-        "合肥国家纳米尺度物理科学中心，中国"
+        "合肥微尺度物质科学国家研究中心，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -9655,7 +9819,7 @@
       "title_zh": "催化 Si/B 交换缩合能够模块化合成炔基间隔共轭低聚硼烷和聚硼烷",
       "corresponding_affiliations_zh": [
         "维尔茨堡大学，德国",
-        "巴伐利亚聚合物研究所，德国"
+        "巴伐利亚州聚合物研究所，德国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -9945,7 +10109,7 @@
       "title_zh": "键功能化化学的工业应用",
       "corresponding_affiliations_zh": [
         "国家科学教育与研究学院，印度",
-        "霍米·巴巴国家研究所，印度"
+        "霍米·巴巴国立研究所，印度"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -10307,7 +10471,7 @@
       "title_zh": "铁电子离域能够实现催化选择性三硅烷化：超越空间位阻",
       "corresponding_affiliations_zh": [
         "南开大学，中国",
-        "川北医学院，中国",
+        "北川医科大学，中国",
         "重庆大学，中国",
         "杭州师范大学，中国",
         "科学院上海有机化学研究所，中国",
@@ -10382,7 +10546,7 @@
       "title_zh": "芳基羧酸的快速交替极性电化学脱羧硼化",
       "corresponding_affiliations_zh": [
         "哥廷根大学，德国",
-        "阿斯利康 ()，瑞典"
+        "阿斯利康（），瑞典"
       ],
       "translation_version": 2,
       "toc_url": "",
