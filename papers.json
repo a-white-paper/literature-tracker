@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "papers": [
     {
       "title": "Supporting-electrolyte-free electrosynthesis of hydroquinone in solid polymer electrolyte electrolyzers",
@@ -213,6 +213,107 @@
       "toc_kind": ""
     },
     {
+      "title": "Traceless Polarity Modulation for Radical Hydroalkylation of Unactivated Alkenes",
+      "authors": [
+        "Bojing Deng",
+        "Fangzhuo Qin",
+        "Shiqin Qiu",
+        "Wenting Lai",
+        "Peng Xu"
+      ],
+      "journal": "Organic Letters",
+      "date": "2026-12-04",
+      "doi": "10.1021/acs.orglett.6c03767",
+      "url": "https://doi.org/10.1021/acs.orglett.6c03767",
+      "abstract": "Here, we report an iron photocatalysis platform that enables traceless polarity modulation for the hydroalkylation of unactivated alkenes with readily available malonic acids. By leveraging photoinduced ligand-to-metal charge transfe from ferrimalonate complexes, the reaction generates electrophilic α-carboxyl alkyl radicals that add efficiently to unactivated alkenes and then undergo hydrogen-atom transfer to furnish a carboxyl intermediate. This intermediate then participates in a sequential hydrodecarboxylation to deliver the desired products.",
+      "tags": [
+        "Photocatalysis",
+        "Decarboxylative Coupling"
+      ],
+      "relevance": 66,
+      "corresponding_authors": [
+        "Peng Xu"
+      ],
+      "corresponding_affiliations": [
+        "Shanghai University, China"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "非活化烯烃自由基加氢烷基化的无痕极性调制",
+      "corresponding_affiliations_zh": [
+        "上海交通大学，中国"
+      ],
+      "translation_version": 2,
+      "toc_url": "",
+      "toc_kind": ""
+    },
+    {
+      "title": "Controllable formal homologation of electron-deficient alkenes via a sew-and-cut strategy",
+      "authors": [
+        "Hao-Luo Jiang",
+        "Xiaojian Wang",
+        "Lin-Yuan Zhu",
+        "Bing Han"
+      ],
+      "journal": "Nature Synthesis",
+      "date": "2026-12-04",
+      "doi": "10.1038/s44160-026-01218-x",
+      "url": "https://doi.org/10.1038/s44160-026-01218-x",
+      "abstract": "Homologation plays a critical role in pharmaceuticals, natural products, agrochemicals, and petroleum products due to its capacity to insert carbon-based units and precisely control carbon chain growth. However, compared to homologation of other polar func-tional groups, the homologation of electron-deficient alkenes，particularly direct and controllable carbon-increasing homologation remains challenging. Here, we report a photoinduced strategy to selectively achieve tunable carbon-increasing homologation of electron-deficient alkenes with cycloalkyl hydroperoxides as carbon-based units. This process encompasses oxygen radical-mediated C–C bond cleavage, followed by in situ Giese-type addition, and a second C–C bond scission mediated by the Norrish type II reaction. The approach is demonstrated broad substrate scope (such as mono-, 1,1-di, 1,2-di and 1,2,3-trisubstituted olefins) and excellent functional group compatibility (such as cyano, free carboxylic acids, primary amines, and alcohols). Moreover, this protocol provides direct tunable (CH2)n (n = 1-8…) insertion without multi-step iterative reactions, only by adjusting the size of the ring of the cycloalkyl hydroperoxides.",
+      "tags": [
+        "Photocatalysis"
+      ],
+      "relevance": 64,
+      "corresponding_authors": [
+        "Bing Han"
+      ],
+      "corresponding_affiliations": [
+        "Lanzhou University, China"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "通过“缝合-切割”策略实现缺电子烯烃的可控形式同源化",
+      "corresponding_affiliations_zh": [
+        "兰州大学，中国"
+      ],
+      "translation_version": 2,
+      "toc_url": "",
+      "toc_kind": ""
+    },
+    {
+      "title": "Green bottom-up synthesis of crystalline carbon dots and their application as electrochemical performance enhancers",
+      "authors": [
+        "Rita M. Martins",
+        "Manuela F. Frasco",
+        "Adélio Miguel Magalhães Mendes",
+        "Çağlar Elbüken",
+        "M. Goreti F. Sales"
+      ],
+      "journal": "Materials Science and Engineering B",
+      "date": "2026-12-04",
+      "doi": "10.1016/j.mseb.2026.120045",
+      "url": "https://doi.org/10.1016/j.mseb.2026.120045",
+      "abstract": "We report a rapid, sustainable sonochemical route to carbon dots (CDs) bearing ordered, few-layer graphitic domains, synthesized from plant-derived pigments under mild, benchtop conditions. TEM, HR-TEM, XRD, XPS, FTIR, and Raman spectroscopy establish sub-3 nm particles (2.21 nm) with an ordered sp 2 core and a predominantly oxygen-functionalized surface, presenting a degree of ordering uncommon among bottom-up, green-synthesized CDs, which are typically more amorphous. Drop-cast onto low-cost paper-based screen-printed electrodes (SPEs), the CDs increased the electroactive area by 70% and the heterogeneous electron-transfer rate constant by 25%, and reduced the charge-transfer resistance from 277 to 36 Ω. Additionally, integrating these CDs onto the SPE's working electrode effectively amplified the electrochemical signal of hydrogen peroxide, paving the way for future enzymatic metabolite detection in point-of-care scenarios with lower limits of detection. Overall, this work highlights the potential of bottom-up sonochemical synthesis methodology for producing advanced carbon nanomaterials and the use of green-synthesized CDs as promising electrochemical enhancers for electrochemical diagnostic devices.",
+      "tags": [
+        "Electrochemistry"
+      ],
+      "relevance": 48,
+      "corresponding_authors": [
+        "Rita M. Martins"
+      ],
+      "corresponding_affiliations": [
+        "Universidade do Porto, Portugal",
+        "University of Coimbra, Portugal"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "晶态碳点的绿色自下而上合成及其作为电化学性能增强剂的应用",
+      "corresponding_affiliations_zh": [
+        "波尔图大学，葡萄牙",
+        "科英布拉大学，葡萄牙"
+      ],
+      "translation_version": 2,
+      "toc_url": "",
+      "toc_kind": ""
+    },
+    {
       "title": "Orange-Light-Driven Skeletal Editing: Low-Energy Photoredox Furan-to-Pyrrole Conversion",
       "authors": [
         "Ramandeep Kaur",
@@ -415,6 +516,9 @@
       "corresponding_affiliations": [
         "Centre National de la Recherche Scientifique, France",
         "École Polytechnique, France",
+        "École Nationale Supérieure de Techniques Avancées, France",
+        "Laboratoire de Synthèse Organique, France",
+        "Institut Polytechnique de Paris, France",
         "Université de Versailles Saint-Quentin-en-Yvelines, France",
         "Université Paris-Saclay, France",
         "Institut Lavoisier de Versailles, France"
@@ -423,6 +527,9 @@
       "title_zh": "通过金和钯的串联催化合成富对映体的螺-γ-内酰胺",
       "corresponding_affiliations_zh": [
         "<g id=\"487\"/><g id=\"490\"> Ｃｅｎｔｒｅ Ｎａｔｉｏｎａｌ ｄｅ Ｌａ Ｒｅｃｈｅｒｃｈｅ Ｓｃｉｅｎｔｉｆｉｑｕｅ， ｅｄ．</g>，法国",
+        "巴黎综合理工学院，法国",
+        "国立高等先进技术学院，法国",
+        "有机合成实验室，法国",
         "巴黎综合理工学院，法国",
         "凡尔赛-圣康坦-昂伊夫林大学，法国",
         "巴黎-萨克雷大学，法国",
@@ -460,6 +567,39 @@
       "title_zh": "双核金光催化原子转移σ键复分解和顺序Heck型偶联",
       "corresponding_affiliations_zh": [
         "加尔各答科学教育与研究学院，印度"
+      ],
+      "translation_version": 2,
+      "toc_url": "",
+      "toc_kind": ""
+    },
+    {
+      "title": "Developing reaction generality through substrate-adaptive optimization: Modular access to functionalized activated olefins",
+      "authors": [
+        "Shaoting Peng",
+        "Woonkee S. Jo",
+        "Daniel Pacheco Gutiérrez",
+        "Chaemin Kim",
+        "Alan R. Healy"
+      ],
+      "journal": "Cell Reports Physical Science",
+      "date": "2026-12-01",
+      "doi": "10.1016/j.xcrp.2026.103695",
+      "url": "https://doi.org/10.1016/j.xcrp.2026.103695",
+      "abstract": "Reaction generality is commonly pursued through a single set of conditions that accommodates a broad substrate scope. However, many widely used transformations also rely on accumulated knowledge that enables efficient substrate-specific adaptation of the method. Building this knowledge can require decades of community effort, delaying the adoption of promising methods. Here, we demonstrate how accessible machine learning tools can use compact reaction-development datasets as reusable prior knowledge to enable substrate-adaptive optimization. We apply this approach to the modular synthesis of functionalized activated olefins via decarboxylative olefination. Bayesian optimization across representative substrate pairs generates a 120-experiment dataset that serves as prior knowledge for active transfer learning, enabling high-yielding conditions to be identified for new substrate combinations with limited additional experimentation. The resulting platform unifies access to α,β-unsaturated thioesters, esters, and amides; expands access to α-functionalized olefins, including α-halo derivatives; and provides substrate-specific conditions for challenging and complex substrates.",
+      "tags": [
+        "Decarboxylative Coupling"
+      ],
+      "relevance": 60,
+      "corresponding_authors": [
+        "Alan R. Healy"
+      ],
+      "corresponding_affiliations": [
+        "New York University Abu Dhabi, AE"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "通过底物自适应优化实现反应普遍性：模块化合成官能化活化烯烃",
+      "corresponding_affiliations_zh": [
+        "阿联酋纽约大学阿布扎比分校"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -628,7 +768,7 @@
       "title_zh": "用于未活化烷基溴的流动硼化反应的铜集成复合催化膜",
       "corresponding_affiliations_zh": [
         "南京工业大学，中国",
-        "材料化工国家重点实验室，中国"
+        "材料化学工程国家重点实验室，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -1519,7 +1659,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "通过光氧化还原介导的脱羧C–N偶联实现氨基酸的衍生化",
       "corresponding_affiliations_zh": [
-        "默沙东公司，新泽西州拉威，美国"
+        "默克公司，新泽西州拉韦市，美国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -1829,7 +1969,7 @@
       "title_zh": "钴催化的氧配体向碳自由基的转移",
       "corresponding_affiliations_zh": [
         "匹兹堡大学，美国",
-        "普渡大学西拉法叶分校，美国"
+        "普渡大学西拉斐特分校，美国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -1929,7 +2069,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "芳基自由基作为卤原子转移（XAT）介体",
       "corresponding_affiliations_zh": [
-        "科学教育与研究学院蒂鲁瓦南塔普勒姆分院，印度"
+        "蒂鲁瓦南塔普勒姆科学教育与研究学院，印度"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -2786,7 +2926,7 @@
         "原子能与替代能源委员会，法国",
         "巴黎-萨克雷大学，法国",
         "原子能与替代能源委员会（CEA）巴黎-萨克雷中心，法国",
-        "药品和健康技术，法国"
+        "药品与健康技术，法国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -3314,7 +3454,7 @@
       "title_zh": "配体介导的长程相互作用实现H2O2的选择性活化，从而高效净化水",
       "corresponding_affiliations_zh": [
         "同济大学，中国",
-        "上海市环境监测中心，中国"
+        "上海市环境工程设计研究院有限公司，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -4511,7 +4651,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "BH 和 NH 改性 g-C3N4 光催化剂上 CO2 光还原生成 HCOOH 的机理见解",
       "corresponding_affiliations_zh": [
-        "德克萨斯理工大学，美国",
+        "德州理工大学，美国",
         "航空技术学院，巴西"
       ],
       "translation_version": 2,
@@ -4844,7 +4984,7 @@
       "title_zh": "氮掺杂碳封装镍钴合金中的界面电子调节可实现高电流硝酸盐到氨的电合成",
       "corresponding_affiliations_zh": [
         "南京工业大学，中国",
-        "材料化工国家重点实验室，中国",
+        "材料化学工程国家重点实验室，中国",
         "南洋理工大学，新加坡"
       ],
       "translation_version": 2,
@@ -4915,7 +5055,7 @@
         "<g id=\"487\"/><g id=\"490\"> Ｃｅｎｔｒｅ Ｎａｔｉｏｎａｌ ｄｅ Ｌａ Ｒｅｃｈｅｒｃｈｅ Ｓｃｉｅｎｔｉｆｉｑｕｅ， ｅｄ．</g>，法国",
         "巴黎高科化学学院 - PSL，法国",
         "大学研究院，法国",
-        "巴黎文理人文大学，法国",
+        "巴黎文理哲学与人文科学大学，法国",
         "生命与健康科学化学研究所，法国"
       ],
       "translation_version": 2,
@@ -6132,8 +6272,8 @@
       "corresponding_affiliations_zh": [
         "原子能与替代能源委员会，法国",
         "巴黎-萨克雷大学，法国",
-        "国家农业、食品与环境研究所，法国",
-        "药品和健康技术，法国"
+        "国家农业、粮食与环境研究所，法国",
+        "药品与健康技术，法国"
       ],
       "translation_version": 2,
       "toc_url": "https://www.beilstein-journals.org/bjoc/content/figures/1860-5397-22-126-graphical-abstract.svg?max-width=637&background=FFFFFF",
@@ -6424,7 +6564,7 @@
         "柏林亥姆霍兹材料与能源中心，德国",
         "米卢斯材料科学研究所，法国",
         "莱布尼茨复合材料研究所有限公司，德国",
-        "莱茵兰-普法尔茨州凯撒斯劳滕-兰道应用技术大学，德国"
+        "莱茵兰-普法尔茨州凯撒斯劳滕-兰道理工大学，德国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -6526,12 +6666,12 @@
         "Shu‐Yu Zhang"
       ],
       "corresponding_affiliations": [
-        "State Key Laboratory of Synergistic Chem-Bio Synthesis, Shanghai Jiao Tong University, Shanghai, P. R. China. zhangsy16@sjtu.edu.cn"
+        "Shanghai Jiao Tong University, China"
       ],
       "corresponding_source": "openalex_explicit",
       "title_zh": "电化学酶激发的多烯自由基级联环化使集体全合成成为可能",
       "corresponding_affiliations_zh": [
-        "上海交通大学协同化学生物合成教育部重点实验室，中国上海。zhangsy16@sjtu.edu.cn"
+        "上海交通大学，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -7163,7 +7303,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "TMSN 3在光电催化有机合成中的应用",
       "corresponding_affiliations_zh": [
-        "黄淮学院，中国"
+        "黄淮大学，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -7728,7 +7868,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "重氮盐：在现代键形成和经典命名反应中的应用",
       "corresponding_affiliations_zh": [
-        "贾米亚·米利亚·伊斯兰亚大学，印度"
+        "贾米亚·米利亚·伊斯兰大学，印度"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -7798,7 +7938,7 @@
       "corresponding_affiliations_zh": [
         "<g id=\"487\"/><g id=\"490\"> Ｃｅｎｔｒｅ Ｎａｔｉｏｎａｌ ｄｅ Ｌａ Ｒｅｃｈｅｒｃｈｅ Ｓｃｉｅｎｔｉｆｉｑｕｅ， ｅｄ．</g>，法国",
         "巴黎-萨克雷大学，法国",
-        "生物分子：概念、分离、合成，法国"
+        "生物分子：构思、分离、合成，法国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -8388,7 +8528,7 @@
       "title_zh": "拓扑绝缘体支持的有机 π 二聚体可实现异质 conPET 光催化惰性 C-X 键功能化",
       "corresponding_affiliations_zh": [
         "电子科技大学，中国",
-        "合肥微尺度物质科学国家研究中心，中国"
+        "合肥国家纳米尺度物理科学中心，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -8431,7 +8571,7 @@
       "title_zh": "三线态氮宾通过双自由基中继引发亚半频哪醇重排",
       "corresponding_affiliations_zh": [
         "拜罗伊特大学，德国",
-        "哈雷-维滕贝格马丁·路德大学，德国",
+        "哈勒-维滕贝格马丁·路德大学，德国",
         "贵州大学，中国",
         "浙江理工大学，中国"
       ],
@@ -8503,7 +8643,7 @@
       "title_zh": "质子门控钴催化将持久亚磺酰基偶联重定向至对映选择性 C-S 键形成",
       "corresponding_affiliations_zh": [
         "南京工业大学，中国",
-        "材料化工国家重点实验室，中国"
+        "材料化学工程国家重点实验室，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -9612,7 +9752,7 @@
       "corresponding_affiliations_zh": [
         "赛诺菲（），德国",
         "萨里亚化学学院，西班牙",
-        "拉蒙·柳利大学，西班牙"
+        "拉蒙·尤洛大学，西班牙"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -10109,7 +10249,7 @@
       "title_zh": "键功能化化学的工业应用",
       "corresponding_affiliations_zh": [
         "国家科学教育与研究学院，印度",
-        "霍米·巴巴国立研究所，印度"
+        "霍米·巴巴国家研究所，印度"
       ],
       "translation_version": 2,
       "toc_url": "",
