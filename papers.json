@@ -1,6 +1,41 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "papers": [
+    {
+      "title": "Replacing precious metal catalysts in photocatalytic decarboxylation chemistry",
+      "authors": [
+        "Emily G. Allen",
+        "Alexander C. Hendrich",
+        "Benedetta Marchegiani",
+        "Vinsents Sivacovs",
+        "Matthew Southern",
+        "Michael C. Willis"
+      ],
+      "journal": "Green Chemistry",
+      "date": "2027-01-01",
+      "doi": "10.1039/d6gc04744k",
+      "url": "https://doi.org/10.1039/d6gc04744k",
+      "abstract": "Photocatalytic decarboxylation of carboxylic acids has become a well-established strategy for the generation of C-centred radicals. While carboxylic acids are widely considered to be sustainable feedstocks due to their high abundance, low cost, and availability from renewable sources, historically the most explored synthetic methods of performing photocatalytic decarboxylation rely on precious metals such as Ir and Ru. This review summarises recent efforts to reduce reliance on precious metal photocatalysts in decarboxylative chemistry, with emphasis on the sustainability implications of the catalysts, solvents, and reaction conditions employed. Approaches using organic photocatalysts and non-precious metal catalysis, including those based on Fe, Cu, Ce, and Ti are discussed, with a focus on the environmental impact of each. A range of reaction types including Giese reactions and other C-C bond forming processes, together with C-N, C-O, C-S, and C-halogen bond formations are explored, and enabling technologies are also considered.",
+      "tags": [
+        "Photocatalysis",
+        "Decarboxylative Coupling"
+      ],
+      "relevance": 68,
+      "corresponding_authors": [
+        "Michael C. Willis"
+      ],
+      "corresponding_affiliations": [
+        "University of Oxford, United Kingdom"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "在光催化脱羧化学中替代贵金属催化剂",
+      "corresponding_affiliations_zh": [
+        "牛津大学，英国"
+      ],
+      "translation_version": 2,
+      "toc_url": "",
+      "toc_kind": ""
+    },
     {
       "title": "Supporting-electrolyte-free electrosynthesis of hydroquinone in solid polymer electrolyte electrolyzers",
       "authors": [
@@ -112,7 +147,7 @@
         "昂热分子科学与技术研究所，法国",
         "昂热大学，法国",
         "环境年代学实验室，法国",
-        "玛丽与路易·巴斯德大学，法国",
+        "玛丽和路易·巴斯德大学，法国",
         "渥太华大学，加拿大"
       ],
       "translation_version": 2,
@@ -145,6 +180,38 @@
       "title_zh": "噁二唑和三唑连接的β-酮酯的合成、光谱表征、溶剂依赖性酮–烯醇互变异构和电化学行为",
       "corresponding_affiliations_zh": [
         "伊拉克济加尔大学"
+      ],
+      "translation_version": 2,
+      "toc_url": "",
+      "toc_kind": ""
+    },
+    {
+      "title": "Photochemical hydroacylation of cyclobutenes",
+      "authors": [
+        "Naya A. Stini",
+        "Petros L. Gkizis",
+        "Manos V. G. Lantzanakis",
+        "Christoforos G. Kokotos"
+      ],
+      "journal": "Green Chemistry",
+      "date": "2027-01-01",
+      "doi": "10.1039/d6gc06379a",
+      "url": "https://doi.org/10.1039/d6gc06379a",
+      "abstract": "A photochemical method enables the synthesis of tetrasubstituted, fused cyclobutyl derivatives via hydroacylation from aldehydes.",
+      "tags": [
+        "Photocatalysis"
+      ],
+      "relevance": 48,
+      "corresponding_authors": [
+        "Christoforos G. Kokotos"
+      ],
+      "corresponding_affiliations": [
+        "National and Kapodistrian University of Athens, Greece"
+      ],
+      "corresponding_source": "last_author_fallback",
+      "title_zh": "环丁烯的光化学加氢酰化",
+      "corresponding_affiliations_zh": [
+        "雅典国立卡波季斯特里亚大学，希腊"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -213,6 +280,107 @@
       "toc_kind": ""
     },
     {
+      "title": "Copper-Catalyzed Oxidative C(sp3)−H Difunctionalization of Xanthene Derivatives to Construct Triaryl Tertiary Alcohols",
+      "authors": [
+        "Xinyan Yu",
+        "He Zhao",
+        "Qinghao Song",
+        "Yong Dai",
+        "Guiyun Yu"
+      ],
+      "journal": "The Journal of Organic Chemistry",
+      "date": "2026-12-09",
+      "doi": "10.1021/acs.joc.6c01972",
+      "url": "https://doi.org/10.1021/acs.joc.6c01972",
+      "abstract": "Under aerobic copper catalysis, an unprecedented direct selective synthesis of triaryl-substituted tertiary alcohols via single-electron-oxidation-induced coupling of xanthenes and O2 with aromatic amines is presented. The protocol provides an atom-economical approach to chemoselective C−C and C−O bond formation, proceeding with the merits of broad scope of aniline derivatives, operational simplicity, good functional group compatibility for various aromatic amines, and mild reaction conditions. Mechanistic studies by CV, EPR, and radical-trapping experiments support a single-electron-oxidation-induced radical coupling pathway.",
+      "tags": [
+        "Cu Catalysis"
+      ],
+      "relevance": 76,
+      "corresponding_authors": [
+        "He Zhao",
+        "Guiyun Yu"
+      ],
+      "corresponding_affiliations": [
+        "Yancheng Institute of Technology, China",
+        "South China University of Technology, China"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "黄原衍生物的铜催化氧化C(sp3)−H双官能化以构建三芳基叔醇",
+      "corresponding_affiliations_zh": [
+        "盐城工学院，中国",
+        "华南理工大学，中国"
+      ],
+      "translation_version": 2,
+      "toc_url": "",
+      "toc_kind": ""
+    },
+    {
+      "title": "Rapid NHC Surface Deposition Utilizing Visible Light",
+      "authors": [
+        "Julius Gemen",
+        "Himadri Sekhar Sasmal",
+        "Arne Nalop",
+        "Ayan Jati",
+        "Frank Glorius"
+      ],
+      "journal": "Angewandte Chemie International Edition",
+      "date": "2026-12-09",
+      "doi": "10.1002/anie.4399686",
+      "url": "https://doi.org/10.1002/anie.4399686",
+      "abstract": "While N-heterocyclic carbenes (NHCs) have emerged as versatile and robust platforms for engineering organic-metal interfaces, deposition techniques that combine operational simplicity, broad substrate tolerance, and, most importantly, external spatiotemporal control over carbene generation remain lacking. Here, we develop two complementary visible-light-triggered strategies for the formation of NHC monolayers. In addition to a photoredox-based approach that relies on the activation of readily available tetraphenylborate salts, we also introduce a photobase-generator strategy that enables NHC deposition within seconds. Both approaches exhibit fast kinetics, tolerance toward a broad range of reaction parameters and substrates, and high reproducible immobilization of NHCs, as confirmed by extensive x-ray photoelectron spectroscopy (XPS) and time-of-flight secondary ion mass spectrometry (ToF-SIMS) analyses. By bridging photocatalysis and surface chemistry, our method not only expands the toolbox for NHC surface functionalization but also establishes a possible foundation for laser-based micro- and nanoscale patterning of functional organic-metal interfaces.",
+      "tags": [
+        "Photocatalysis"
+      ],
+      "relevance": 66,
+      "corresponding_authors": [
+        "Frank Glorius"
+      ],
+      "corresponding_affiliations": [
+        "University of Münster, Germany"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "利用可见光实现快速NHC表面沉积",
+      "corresponding_affiliations_zh": [
+        "明斯特大学，德国"
+      ],
+      "translation_version": 2,
+      "toc_url": "",
+      "toc_kind": ""
+    },
+    {
+      "title": "Recent Advances in Electrochemical Direct Synthesis of Functionalized Nitrogen-Containing Heterocycles",
+      "authors": [
+        "Emanuele Cartamina",
+        "Sara Colombo",
+        "Camilla Loro",
+        "Gianluigi Broggini"
+      ],
+      "journal": "Catalysts",
+      "date": "2026-12-08",
+      "doi": "10.3390/catal16121106",
+      "url": "https://doi.org/10.3390/catal16121106",
+      "abstract": "In recent years, organic electrosynthesis has emerged as a powerful, sustainable, and environmentally benign methodology for constructing nitrogen-containing heterocycles, overcoming the environmental and operational limitations traditionally associated with toxic metal catalysts, stoichiometric chemical oxidants, and harsh reaction conditions. By utilizing clean electricity as a direct redox agent, electrochemical protocols enable the generation of highly reactive intermediates—such as radicals, radical cations, and ions—to facilitate intricate molecular transformations with excellent functional group tolerance and operational simplicity. This review highlights significant recent advances in the electrochemical direct synthesis of functionalized nitrogen-containing heterocycles, focusing on key chemical transformations driven by alkynes, alkenes, alkanes, arenes, and various cycloaddition domino reactions. These advanced electrochemical strategies—including cascade radical cyclizations, intramolecular C-H aminations, and atom-economical multi-component processes—provide streamlined, sustainable routes to access complex molecular scaffolds, pharmaceutically active compounds, and advanced functional materials without requiring traditional hazardous reagents. Ultimately, these methods drive organic synthesis toward enhanced scalability, atom economy, and a cleaner, greener future.",
+      "tags": [
+        "Electrochemistry"
+      ],
+      "relevance": 76,
+      "corresponding_authors": [
+        "Gianluigi Broggini"
+      ],
+      "corresponding_affiliations": [
+        "University of Insubria, Italy"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "官能化含氮杂环的电化学直接合成的最新进展",
+      "corresponding_affiliations_zh": [
+        "因苏布里亚大学，意大利"
+      ],
+      "translation_version": 2,
+      "toc_url": "",
+      "toc_kind": ""
+    },
+    {
       "title": "Derivatization of indoles with CO 2: benchmark and showcase of CO 2 fixation reactions",
       "authors": [
         "Sha Li",
@@ -248,35 +416,78 @@
       "toc_kind": ""
     },
     {
-      "title": "Replacing precious metal catalysts in photocatalytic decarboxylation chemistry",
+      "title": "Templated on‐DNA Synthesis Using PNA‐Catalyst Conjugates: Improved Site Selectivity, Reaction Rates, and Yields",
       "authors": [
-        "Emily G. Allen",
-        "Alexander C. Hendrich",
-        "Benedetta Marchegiani",
-        "Vinsents Sivacovs",
-        "Matthew Southern",
-        "Michael C. Willis"
+        "Chanhyung Lee",
+        "Mikyeong Park",
+        "Ha Yeong Park",
+        "Jihoon Lee",
+        "Gil Tae Hwang",
+        "Minsoo Song",
+        "Ki Tae Kim"
       ],
-      "journal": "Green Chemistry",
-      "date": "2026-12-07",
-      "doi": "10.1039/d6gc04744k",
-      "url": "https://doi.org/10.1039/d6gc04744k",
-      "abstract": "Photocatalytic decarboxylation of carboxylic acids has become a well-established strategy for the generation of C-centred radicals. While carboxylic acids are widely considered to be sustainable feedstocks due to their high abundance, low cost, and availability from renewable sources, historically the most explored synthetic methods of performing photocatalytic decarboxylation rely on precious metals such as Ir and Ru. This review summarises recent efforts to reduce reliance on precious metal photocatalysts in decarboxylative chemistry, with emphasis on the sustainability implications of the catalysts, solvents, and reaction conditions employed. Approaches using organic photocatalysts and non-precious metal catalysis, including those based on Fe, Cu, Ce, and Ti are discussed, with a focus on the environmental impact of each. A range of reaction types including Giese reactions and other C-C bond forming processes, together with C-N, C-O, C-S, and C-halogen bond formations are explored, and enabling technologies are also considered.",
+      "journal": "Angewandte Chemie",
+      "date": "2026-12-08",
+      "doi": "10.1002/ange.9105102",
+      "url": "https://doi.org/10.1002/ange.9105102",
+      "abstract": "The development of efficient DNA-compatible synthetic methodologies that minimize DNA damage remains a critical challenge in the field of DNA-encoded libraries (DELs). Herein, we report a novel templated on-DNA synthesis platform based on a PNA-catalyst conjugate that hybridizes complementarily with a DNA headpiece, bringing the catalyst into close proximity to the reaction substrate. This proximity-driven strategy enables site-selective transformations at the warhead region and can facilitate on-DNA reactions while potentially reducing DNA damage. The versatility of this platform was demonstrated across a broad range of photocatalytic transformations, including riboflavin tetraacetate (RFTA)-catalyzed benzyl alcohol oxidation and decarboxylative alkylation, tris(2,2'-bipyridyl)ruthenium(II)-catalyzed azide reduction and 1,2-amino alcohol synthesis, and Eosin Y-catalyzed β-keto sulfone formation. Collectively, the PNA-guided catalytic system generally afforded higher reaction rates and conversion yields than free catalyst systems for substrates attached to both standard (6-bp) and extended (36-bp) DNA headpieces. Furthermore, the PNA-catalyst conjugate reduced DNA damage in the RFTA-mediated oxidation, as confirmed by qPCR analysis. The PNA used could be completely removed by standard ethanol precipitation while maintaining high DNA recovery. This approach has the potential to broaden the scope of catalysts compatible with on-DNA synthesis and serve as a practical tool for more efficient DEL construction.",
       "tags": [
         "Photocatalysis",
         "Decarboxylative Coupling"
       ],
       "relevance": 68,
       "corresponding_authors": [
-        "Michael C. Willis"
+        "Ki Tae Kim"
       ],
       "corresponding_affiliations": [
-        "University of Oxford, United Kingdom"
+        "Chungbuk National University, South Korea"
+      ],
+      "corresponding_source": "last_author_fallback",
+      "title_zh": "使用PNA-催化剂缀合物的DNA模板合成：改善的位点选择性、反应速率和产率",
+      "corresponding_affiliations_zh": [
+        "忠北国立大学，韩国"
+      ],
+      "translation_version": 2,
+      "toc_url": "",
+      "toc_kind": ""
+    },
+    {
+      "title": "Polarity-mismatched alkylation of radicals with unactivated alkenes",
+      "authors": [
+        "Zhiqiang Wei",
+        "Tongkun Wang",
+        "Caiming Wang",
+        "Chen‐Fei Liu",
+        "Kang Zheng Yap",
+        "Suh Mei Fong",
+        "Xiao‐Song Xue",
+        "Ming Joo Koh"
+      ],
+      "journal": "ChemRxiv",
+      "date": "2026-12-08",
+      "doi": "10.26434/chemrxiv.15013537/v1",
+      "url": "https://doi.org/10.26434/chemrxiv.15013537/v1",
+      "abstract": "In contrast to the classic Giese reaction, the addition of electron-rich carbon-centered radicals to electronically unbiased aliphatic alkenes is polarity-mismatched and remains a fundamental challenge in radical chemistry. Here we present a zinc-mediated photocatalytic strategy that promotes the direct and regioselective alkylation of nucleophilic radicals with unactivated alkenes. An extensive array of electron-rich carbon-centered radical precursors and alkylsubstituted alkenes were successfully coupled, furnishing C(sp3)-rich adducts of broad diversity and complexity. Through this advancement in free radical addition logic, synthetic routes to complex bioactive molecules could be redesigned, significantly truncating steps and streamlining organic synthesis. Mechanistic investigations revealed the in situ generation of a Lewis acidic zinc(II) species that coordinates and enhances the electrophilicity of the alkene πelectrons, consequently lowering the energy barrier for radical C‒C bond formation.",
+      "tags": [
+        "Photocatalysis"
+      ],
+      "relevance": 66,
+      "corresponding_authors": [
+        "Zhiqiang Wei",
+        "Xiao‐Song Xue",
+        "Ming Joo Koh"
+      ],
+      "corresponding_affiliations": [
+        "National University of Singapore, Singapore",
+        "Shanghai Institute of Organic Chemistry, China",
+        "University of Chinese Academy of Sciences, China"
       ],
       "corresponding_source": "openalex_explicit",
-      "title_zh": "在光催化脱羧化学中替代贵金属催化剂",
+      "title_zh": "自由基与未活化烯烃的极性不匹配烷基化",
       "corresponding_affiliations_zh": [
-        "牛津大学，英国"
+        "国立大学，新加坡",
+        "科学院上海有机化学研究所，中国",
+        "科学院大学，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -313,6 +524,42 @@
       "title_zh": "硫酸氧化钒(IV)催化N-杂环的可见光酰化",
       "corresponding_affiliations_zh": [
         "萨萨里大学，意大利"
+      ],
+      "translation_version": 2,
+      "toc_url": "",
+      "toc_kind": ""
+    },
+    {
+      "title": "Mechanisms of C–F Bond Activation for PFAS Destruction in Water: A Critical Review",
+      "authors": [
+        "Marwa Al-Ani",
+        "Siham Bouabbaci",
+        "Ahmed M. Elgarahy",
+        "Noora Hamad S. Al-Qahtani"
+      ],
+      "journal": "Catalysts",
+      "date": "2026-12-07",
+      "doi": "10.3390/catal16121102",
+      "url": "https://doi.org/10.3390/catal16121102",
+      "abstract": "Per- and polyfluoroalkyl substances (PFAS) resist chemical and thermal degradation largely because of the stability of the carbon–fluorine (C–F) bond. Separation processes concentrate PFAS without destroying them, and complete destruction requires C–F cleavage. This review organizes the literature around C–F activation and assigns each cited study to one of three evidence levels: environmentally relevant PFAS in aqueous systems (Level I); PFAS-relevant model substrates, PFAS under non-aqueous conditions, or computational studies (Level II); and mechanistic analogies from synthetic organofluorine chemistry (Level III). Of 3565 records retrieved from Scopus and Web of Science (2015 to October 2026), the 891 unique open access records were screened by title and abstract, yielding 625 primary studies. In this sample, 62% were at Level I; about three-quarters of these used laboratory water or did not state the matrix, and 3.4% were at pilot or field scale. Chemical, light-driven, biological, electrochemical, plasma, sonochemical, and hydrothermal activation are compared using one endpoint vocabulary (parent removal, degradation, defluorination, and mineralization). Three limitations recur: the strongest reductants act unselectively, whereas selective methods are confined to synthetic substrates; mechanistic control is lost when methods move from model substrates to real PFAS; and field-scale evidence is scarce, with performance usually, but not always, lower in real matrices than in laboratory water. In one Level I study, sequential oxidation–reduction gave near-complete defluorination of most PFAS structures tested, in laboratory water and at high reagent doses. Organic photoredox catalysts have defluorinated PFAS only outside water (Level II), and the transfer of metallaphotoredox chemistry to PFAS in water remains unproven. Research priorities include reporting based on fluorine mass balance, testing in real matrices and continuous flow, molecular pre-activation, hybrid catalytic designs, and earth-abundant catalysts.",
+      "tags": [
+        "Electrochemistry",
+        "Photocatalysis"
+      ],
+      "relevance": 64,
+      "corresponding_authors": [
+        "Ahmed M. Elgarahy",
+        "Noora Hamad S. Al-Qahtani"
+      ],
+      "corresponding_affiliations": [
+        "Port Said University, EG",
+        "Qatar University, QA"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "水中PFAS降解的C–F键活化机制：一项关键综述",
+      "corresponding_affiliations_zh": [
+        "埃及塞得港大学",
+        "卡塔尔大学，卡塔尔"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -953,7 +1200,7 @@
         "国立高等先进技术学院，法国",
         "有机合成实验室，法国",
         "巴黎综合理工学院，法国",
-        "凡尔赛-圣康坦-昂伊夫林大学，法国",
+        "凡尔赛-圣康坦昂伊夫林大学，法国",
         "巴黎-萨克雷大学，法国",
         "凡尔赛拉瓦锡学院，法国"
       ],
@@ -1181,13 +1428,11 @@
         "Jessica M. Hoover"
       ],
       "corresponding_affiliations": [
-        "University of Minnesota, United States",
-        "University of Minnesota System, United States"
+        "University of Minnesota, United States"
       ],
       "corresponding_source": "openalex_explicit",
       "title_zh": "碱和溶剂在镍介导的五氟苯甲酸脱羧反应中的重要性",
       "corresponding_affiliations_zh": [
-        "明尼苏达大学，美国",
         "明尼苏达大学，美国"
       ],
       "translation_version": 2,
@@ -1664,7 +1909,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "通过金属光氧化还原催化驯化氨基甲酰基自由基以实现炔烃的选择性氨基甲酰基化",
       "corresponding_affiliations_zh": [
-        "理工学院孟买分校，印度"
+        "孟买理工学院，印度"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -2118,7 +2363,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "通过光氧化还原介导的脱羧C–N偶联实现氨基酸的衍生化",
       "corresponding_affiliations_zh": [
-        "默沙东公司，新泽西州拉韦市，美国"
+        "Merck & Co., Inc., Rahway, NJ, USA（），美国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -2154,7 +2399,7 @@
       "title_zh": "使用烷烃对氮杂尿嘧啶进行可调铁催化光氧化还原加氢烷基化和烷基化",
       "corresponding_affiliations_zh": [
         "人民大学，中国",
-        "德州大学，中国"
+        "德州学院，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -2528,7 +2773,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "芳基自由基作为卤原子转移（XAT）介体",
       "corresponding_affiliations_zh": [
-        "蒂鲁瓦南塔普勒姆科学教育与研究学院，印度"
+        "科学教育与研究学院蒂鲁瓦南塔布勒姆分院，印度"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -4483,7 +4728,7 @@
       "corresponding_affiliations_zh": [
         "Ikerbasque，西班牙",
         "的里雅斯特大学，意大利",
-        "国家材料科学与技术大学间联合会，意大利"
+        "国家材料科学与技术大学间联合体，意大利"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -5062,7 +5307,7 @@
       ],
       "relevance": 68,
       "corresponding_authors": [
-        "Vikas Tyagi"
+        "Vikas Kumar Tyagi"
       ],
       "corresponding_affiliations": [
         "Thapar Institute of Engineering & Technology, India"
@@ -5146,7 +5391,7 @@
       "title_zh": "合成双氮杂芳烃的光催化氧化 SNAr 策略",
       "corresponding_affiliations_zh": [
         "莫哈里科学教育与研究学院，印度",
-        "理工学院孟买分校，印度"
+        "孟买理工学院，印度"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -7025,7 +7270,7 @@
         "柏林亥姆霍兹材料与能源中心，德国",
         "米卢斯材料科学研究所，法国",
         "莱布尼茨复合材料研究所有限公司，德国",
-        "莱茵兰-普法尔茨州凯撒斯劳滕-兰道理工大学，德国"
+        "莱茵兰-普法尔茨州凯撒斯劳滕-兰道工业大学，德国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -7688,7 +7933,7 @@
       "corresponding_affiliations_zh": [
         "图尔大学，法国",
         "<g id=\"487\"/><g id=\"490\"> Ｃｅｎｔｒｅ Ｎａｔｉｏｎａｌ ｄｅ Ｌａ Ｒｅｃｈｅｒｃｈｅ Ｓｃｉｅｎｔｉｆｉｑｕｅ， ｅｄ．</g>，法国",
-        "凡尔赛-圣康坦-昂伊夫林大学，法国",
+        "凡尔赛-圣康坦昂伊夫林大学，法国",
         "巴黎-萨克雷大学，法国",
         "凡尔赛拉瓦锡学院，法国",
         "化学与跨学科性、合成、分析、建模，法国",
@@ -7729,7 +7974,7 @@
       "title_zh": "蛋白质支架调节硫胺素焦磷酸依赖性自由基生物催化中常见酮基自由基中间体的电子结构：来自 EPR 和 ENDOR 光谱的见解",
       "corresponding_affiliations_zh": [
         "加利福尼亞大學戴維斯分校，美国",
-        "加州大学圣塔芭芭拉分校，美国"
+        "加州大学圣巴巴拉分校，美国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -8329,7 +8574,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "重氮盐：在现代键形成和经典命名反应中的应用",
       "corresponding_affiliations_zh": [
-        "贾米亚米利亚太伊斯兰大学，印度"
+        "贾米亚·米莉亚·伊斯兰亚大学，印度"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -8541,7 +8786,7 @@
       "corresponding_affiliations": [
         "The University of Queensland, Australia"
       ],
-      "corresponding_source": "last_author_fallback_author_profile",
+      "corresponding_source": "last_author_fallback",
       "title_zh": "使用 KCN 作为氰化物源和碱对氨基酸进行可持续且可扩展的电化学脱羧氰化",
       "corresponding_affiliations_zh": [
         "取得卓越成就，澳大利亚"
@@ -9030,7 +9275,7 @@
       "title_zh": "三线态氮宾通过双自由基中继引发亚半频哪醇重排",
       "corresponding_affiliations_zh": [
         "拜罗伊特大学，德国",
-        "哈雷-维滕贝格马丁·路德大学，德国",
+        "哈勒-维滕贝格马丁·路德大学，德国",
         "贵州大学，中国",
         "浙江理工大学，中国"
       ],
@@ -10706,7 +10951,7 @@
       "title_zh": "键功能化化学的工业应用",
       "corresponding_affiliations_zh": [
         "国家科学教育与研究学院，印度",
-        "霍米·巴巴国立研究所，印度"
+        "霍米·巴巴国家研究所，印度"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -11070,7 +11315,7 @@
       "title_zh": "铁电子离域能够实现催化选择性三硅烷化：超越空间位阻",
       "corresponding_affiliations_zh": [
         "南开大学，中国",
-        "北川医科大学，中国",
+        "川北医学院，中国",
         "重庆大学，中国",
         "杭州师范大学，中国",
         "科学院上海有机化学研究所，中国",
