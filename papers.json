@@ -1,6 +1,79 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "papers": [
+    {
+      "title": "Harnessing carbyne reactivity from stabilized phosphorus ylides: the skeletal editing of indenes via single-carbon insertion",
+      "authors": [
+        "Jia Song",
+        "Weiwei Cheng",
+        "Xian‐Rong Song",
+        "Yong Qin He",
+        "Wan‐Fa Tian",
+        "Qiang Xiao"
+      ],
+      "journal": "Chemical Science",
+      "date": "2027-01-01",
+      "doi": "10.1039/d6sc06407h",
+      "url": "https://doi.org/10.1039/d6sc06407h",
+      "abstract": "Herein, we report that stabilized phosphorus ylides can serve as formal carbyne precursors for selective one-carbon insertion into indenes, affording naphthalenes under photoredox/cobalt dual catalysis. Compared with commonly employed α-iodonium diazo carbyne precursors, phosphorus ylides represent a safe and practical alternative. This protocol exhibits excellent functional-group tolerance, furnishing a diverse array of naphthalenes incorporating trifluoromethyl, cyano, iodo, and olefin moieties, as well as various heterocycles (e.g., furan, thiophene, thiazole, and benzothiophene). The good compatibility of the protocol is also demonstrated via the late-stage modification of drug-like molecules. Finally, a mechanism involving a cyclopropane radical intermediate and a hydrogen atom transfer (HAT)-induced aromatization process was proposed.",
+      "tags": [
+        "Photocatalysis",
+        "Skeletal Editing"
+      ],
+      "relevance": 82,
+      "corresponding_authors": [
+        "Yong Qin He",
+        "Wan‐Fa Tian",
+        "Qiang Xiao"
+      ],
+      "corresponding_affiliations": [
+        "Nanchang University, China",
+        "Jiangxi Science and Technology Normal University, China",
+        "Jiangxi Normal University, China"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "利用稳定的磷叶立德的碳炔反应性：通过单碳插入对茚进行骨架编辑",
+      "corresponding_affiliations_zh": [
+        "南昌大学，中国",
+        "江西科技师范大学，中国",
+        "江西师范大学，中国"
+      ],
+      "translation_version": 2,
+      "toc_url": "",
+      "toc_kind": ""
+    },
+    {
+      "title": "Photocatalytic polarity-reversed Corey–Chaykovsky cyclopropanation",
+      "authors": [
+        "Arsala Kamal",
+        "Juan S. Dato-Santiago",
+        "Vittoria Martini",
+        "Olga García Mancheño"
+      ],
+      "journal": "Chemical Science",
+      "date": "2027-01-01",
+      "doi": "10.1039/d6sc06014e",
+      "url": "https://doi.org/10.1039/d6sc06014e",
+      "abstract": "Cyclopropanes are ubiquitous structural motifs in biologically active molecules and functional materials, yet their synthesis remains largely either dependent on carbene-based approaches or limited to activated electron deficient π-systems. Herein, we report a photocatalytic polarity-reversed Corey-Chaykovsky cyclopropanation that exploits the single electron oxidative activation of sulfoxonium ylides to generate electrophilic carbon-centered radicals to access cyclopropanes from electron rich alkenes following a radical-polar crossover process. This strategy enables the efficient, mild and selective synthesis of functionalized cyclopropanes from non-activated alkenes, while avoiding the use of hazardous diazo reagents. Beyond expanding the synthetic utility of sulfoxonium ylides in cyclopropane synthesis, this work establishes photocatalytic oxidative activation of sulfur ylides as a powerful platform for polarity-reversed C-C bond construction.",
+      "tags": [
+        "Photocatalysis"
+      ],
+      "relevance": 70,
+      "corresponding_authors": [
+        "Olga García Mancheño"
+      ],
+      "corresponding_affiliations": [
+        "Leibniz Institute for Catalysis, Germany"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "光催化极性反转科里-柴可夫斯基环丙烷化",
+      "corresponding_affiliations_zh": [
+        "莱布尼茨催化研究所，德国"
+      ],
+      "translation_version": 2,
+      "toc_url": "",
+      "toc_kind": ""
+    },
     {
       "title": "Replacing precious metal catalysts in photocatalytic decarboxylation chemistry",
       "authors": [
@@ -64,7 +137,83 @@
       "title_zh": "在固体聚合物电解质电解槽中进行对苯二酚的无支撑电解质电合成",
       "corresponding_affiliations_zh": [
         "横滨国立大学，日本",
-        "科学技术署，日本"
+        "科学技术振兴机构，日本"
+      ],
+      "translation_version": 2,
+      "toc_url": "",
+      "toc_kind": ""
+    },
+    {
+      "title": "Dearomative cyclopropanation and aziridination reactions of unactivated quinolines using sulfones as carbene equivalents",
+      "authors": [
+        "Charles Reece Teeples",
+        "Ellia H. Osofsky",
+        "Larry Murphy",
+        "Sidney M. Wilkerson‐Hill"
+      ],
+      "journal": "Chemical Science",
+      "date": "2027-01-01",
+      "doi": "10.1039/d6sc05621k",
+      "url": "https://doi.org/10.1039/d6sc05621k",
+      "abstract": "The Büchner ring expansion is a powerful transformation that converts 2-dimensional aromatic feedstocks to cycloheptatrienes via 3-dimensional cyclopropane products. When using metallocarbenes, this reaction is mainly limited to electron-rich aromatics such as benzenes, naphthalenes, indoles, and pyrroles. Herein, we report a tandem cyclopropanation-aziridination sequence of quinolines and isoquinolines using magnesiated sulfone reagents to afford benzannulated cyclopropylaziridines (18 examples 36-94%, 1H NMR), which in some cases are isolable. The resulting aziridines readily undergo solvolysis reactions or nucleophilic additions to afford ring-opened products (16 examples, 34-75% yield over 2 steps). Quinolines with substituents on the 2- and 3-positions undergo cyclopropanation without tandem aziridination, leaving imine functionality intact (4 examples, 47-60% yield). The rates of deprotonation of different (tert-butyl)(alkyl)sulfones and (aryl)(alkyl)sulfones were measured using deuterium labeling, which revealed important structural effects that correlate to the efficiency of the tandem cyclopropanation-aziridination reaction.",
+      "tags": [
+        "Skeletal Editing"
+      ],
+      "relevance": 58,
+      "corresponding_authors": [
+        "Sidney M. Wilkerson‐Hill"
+      ],
+      "corresponding_affiliations": [
+        "University of North Carolina at Chapel Hill, United States"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "使用砜作为卡宾等价物的未活化喹啉的脱芳香环丙烷化和氮丙啶化反应",
+      "corresponding_affiliations_zh": [
+        "北卡罗来纳大学教堂山分校，美国"
+      ],
+      "translation_version": 2,
+      "toc_url": "",
+      "toc_kind": ""
+    },
+    {
+      "title": "Biosynthesis of the octadrides viburspiran and botryoanhydride and the novel heptadride viburnadride – rings within rings",
+      "authors": [
+        "Claudio Greco",
+        "Kate M. J. de Mattos-Shipley",
+        "Daniel E. O’Flynn",
+        "A. Shah",
+        "Maowei Zhu",
+        "Nicholas P. Mulholland",
+        "Jason L Vincent",
+        "Zhongshu Song"
+      ],
+      "journal": "Chemical Science",
+      "date": "2027-01-01",
+      "doi": "10.1039/d6sc07152j",
+      "url": "https://doi.org/10.1039/d6sc07152j",
+      "abstract": "Biosynthetic investigations into the polyketide-derived maleidride viburspiran are described using isotopic labelling studies and gene disruption experiments, combined with isolation and characterisation of pathway-derived metabolites. Two novel compounds were isolated and fully characterised: dehydroviburspiran, the apparent immediate biosynthetic precursor to viburspiran, and the novel product viburnadride, assembled on an unusual bicyclo[3.2.2]nonane skeleton. Genome analysis led to the discovery of two maleidride biosynthetic gene clusters (BGCs): the viburspiran BGC (vib) was confirmed by knockout experiments; and the structurally related botryoanhydride (bot) BGC was identified by homology. These results are in accord with a novel biosynthetic pathway to the octadride viburspiran involving formation of a heptadride intermediate followed by oxidative ring expansion.",
+      "tags": [
+        "Skeletal Editing"
+      ],
+      "relevance": 58,
+      "corresponding_authors": [
+        "Claudio Greco",
+        "Russell Cox",
+        "Katherine Williams"
+      ],
+      "corresponding_affiliations": [
+        "University of Bristol, United Kingdom",
+        "Swansea University, United Kingdom",
+        "Leibniz University Hannover, Germany",
+        "University of the West of England, United Kingdom"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "八环素 viburspiran 和葡萄酸酐以及新型七环素 viburnadride 的生物合成——环中环",
+      "corresponding_affiliations_zh": [
+        "布里斯托大学，英国",
+        "斯旺西大学，英国",
+        "汉诺威莱布尼茨大学，德国",
+        "西英格兰大学，英国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -143,11 +292,11 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "未取代的氮杂苯并稠环�鈥撔i亚胺和双氮杂冠烯二亚胺的意外光化学合成及其光电性质",
       "corresponding_affiliations_zh": [
-        "<g id=\"487\"/><g id=\"490\"> Ｃｅｎｔｒｅ Ｎａｔｉｏｎａｌ ｄｅ Ｌａ Ｒｅｃｈｅｒｃｈｅ Ｓｃｉｅｎｔｉｆｉｑｕｅ， ｅｄ．</g>，法国",
-        "昂热分子科学与技术研究所，法国",
+        "国家科学研究中心，法国",
+        "昂热分子科学技术研究所，法国",
         "昂热大学，法国",
-        "环境年代学实验室，法国",
-        "玛丽和路易·巴斯德大学，法国",
+        "时间环境实验室，法国",
+        "玛丽和路易巴斯德大学，法国",
         "渥太华大学，加拿大"
       ],
       "translation_version": 2,
@@ -243,7 +392,7 @@
       "corresponding_source": "last_author_fallback_author_profile",
       "title_zh": "光诱导有机转化：在合成、生物质转化和聚合物回收中的应用",
       "corresponding_affiliations_zh": [
-        "10511 华中师范大学，中国",
+        "华中师范大学，中国",
         "昆明贵金属研究所，中国"
       ],
       "translation_version": 2,
@@ -274,6 +423,71 @@
       "title_zh": "机械光催化：迈向一种可推广的方法，用于溶剂用量最小化的光驱动有机合成反应（论文数据）",
       "corresponding_affiliations_zh": [
         "圣安德鲁斯大学，英国"
+      ],
+      "translation_version": 2,
+      "toc_url": "",
+      "toc_kind": ""
+    },
+    {
+      "title": "Improved synthesis of eflornithine via diisocyanide difluoromethylation with R-22 and sodium chlorodifluoroacetate",
+      "authors": [
+        "Jazmín García-Ramírez",
+        "Viridiana Olín‐Sandoval",
+        "Edgar Morales‐Ríos",
+        "J. Armando Luján‐Montelongo"
+      ],
+      "journal": "Figshare",
+      "date": "2026-12-10",
+      "doi": "10.6084/m9.figshare.35276564",
+      "url": "https://doi.org/10.6084/m9.figshare.35276564",
+      "abstract": "Traditional syntheses of eflornithine (DFMO) suffer from reproducibility issues, low-yielding alkylation steps, complex protecting-group schemes, and extended reaction times; the conventional use of chlorodifluoromethane (R-22) as the difluoromethyl source adds environmental concerns due to ozone depletion. Herein, we report the optimization of the key difluoromethylation step of an L-ornithine diisocyanide intermediate. Screening of organic and inorganic bases showed that organolithium reagents dramatically accelerate the reaction: n-butyllithium afforded the difluoromethylated intermediate in 57% yield within 4 h, versus 37% yield and 96 h under the original NaH/DMF conditions. Sodium chlorodifluoroacetate (SCDA), a bench-stable solid, was also introduced as a sustainable R-22 alternative; using Cs2CO3 in DMF at 100 °C, the target intermediate was obtained in 58% yield within 4 h. Both routes deliver DFMO hydrochloride upon acidic hydrolysis. A grey twelve-pointed star background features the bold white letters F P O at its center, surrounded by triangular patterns.",
+      "tags": [
+        "Difluoromethylation"
+      ],
+      "relevance": 62,
+      "corresponding_authors": [
+        "J. Armando Luján‐Montelongo"
+      ],
+      "corresponding_affiliations": [
+        "Instituto Politécnico Nacional, Mexico",
+        "Centro de Investigación y de Estudios Avanzados del Instituto Politécnico Nacional, Mexico"
+      ],
+      "corresponding_source": "last_author_fallback_author_profile",
+      "title_zh": "使用 R-22 和氯二氟乙酸钠通过二异氰化物二氟甲基化改进依氟鸟氨酸的合成",
+      "corresponding_affiliations_zh": [
+        "国立理工学院，墨西哥",
+        "国立理工大学研究中心和研究中心，墨西哥"
+      ],
+      "translation_version": 2,
+      "toc_url": "",
+      "toc_kind": ""
+    },
+    {
+      "title": "Direct Synthesis of Fluorohalomethy Esters from Carboxylic Acids",
+      "authors": [
+        "Renate Vaisgerberga",
+        "Estere Zazerska",
+        "Dzintars Začs"
+      ],
+      "journal": "ChemRxiv",
+      "date": "2026-12-10",
+      "doi": "10.26434/chemrxiv.15013705/v1",
+      "url": "https://doi.org/10.26434/chemrxiv.15013705/v1",
+      "abstract": "The synthesis of fluorohalomethyl carboxylic esters has been mainly limited to the preparation of difluoromethyl esters using various difluorocarbene sources. Moreover, mixed halogen methyl esters, such as fluorochloromethyl and fluorobromomethyl esters, have not been reported to date. Herein, we describe a simple and practical method for the synthesis of a series of mixed fluorohalomethylated carboxylic esters using relatively unexplored diarylfluorohalomethyl sulfonium salts under mild conditions.",
+      "tags": [
+        "Difluoromethylation"
+      ],
+      "relevance": 56,
+      "corresponding_authors": [
+        "Renate Vaisgerberga"
+      ],
+      "corresponding_affiliations": [
+        "National Institute of Research and Innovation, LV"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "由羧酸直接合成氟代卤代甲基酯",
+      "corresponding_affiliations_zh": [
+        "LV 国家研究与创新研究院"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -486,7 +700,7 @@
       "title_zh": "自由基与未活化烯烃的极性不匹配烷基化",
       "corresponding_affiliations_zh": [
         "国立大学，新加坡",
-        "科学院上海有机化学研究所，中国",
+        "上海有机化学研究所，中国",
         "科学院大学，中国"
       ],
       "translation_version": 2,
@@ -628,7 +842,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "由杂双官能双氟甲基化试剂实现的双（双氟甲基化）丙二烯的电化学合成",
       "corresponding_affiliations_zh": [
-        "科技大学，韩国"
+        "浦项科技大学，韩国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -659,7 +873,7 @@
       "corresponding_source": "last_author_fallback",
       "title_zh": "镍催化自由基C–S偶联中的立体化学转移",
       "corresponding_affiliations_zh": [
-        "英属哥伦比亚大学，加拿大"
+        "不列颠哥伦比亚大学，加拿大"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -800,10 +1014,10 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "通过光增强析氢实现氧化还原偶联促进的烯烃电化学磷酸化环化",
       "corresponding_affiliations_zh": [
-        "昆明学院，中国",
+        "昆明大学，中国",
         "云南开放大学，中国",
         "昆明贵金属研究所，中国",
-        "铂族金属综合利用先进技术国家重点实验室，中国"
+        "铂金属综合利用先进技术国家重点实验室，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -874,7 +1088,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "非活化烯烃自由基加氢烷基化的无痕极性调制",
       "corresponding_affiliations_zh": [
-        "上海交通大学，中国"
+        "上海大学，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -1045,7 +1259,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "由芳香客体控制的苝二聚体超快电荷分离",
       "corresponding_affiliations_zh": [
-        "东英吉利大学，英国",
+        "东安格利亚大学，英国",
         "伯明翰大学，英国"
       ],
       "translation_version": 2,
@@ -1085,8 +1299,8 @@
       "title_zh": "六氟二甲基亚砜（DMSO-F 6 ）：一种高效的自由基三氟甲基化试剂",
       "corresponding_affiliations_zh": [
         "北京大学，中国",
-        "Peking University First Hospital，中国",
-        "天然药物及仿生药物国家重点实验室，中国"
+        "北京大学第一医院，中国",
+        "天然与仿生药物国家重点实验室，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -1195,14 +1409,14 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "通过金和钯的串联催化合成富对映体的螺-γ-内酰胺",
       "corresponding_affiliations_zh": [
-        "<g id=\"487\"/><g id=\"490\"> Ｃｅｎｔｒｅ Ｎａｔｉｏｎａｌ ｄｅ Ｌａ Ｒｅｃｈｅｒｃｈｅ Ｓｃｉｅｎｔｉｆｉｑｕｅ， ｅｄ．</g>，法国",
+        "国家科学研究中心，法国",
         "巴黎综合理工学院，法国",
-        "国立高等先进技术学院，法国",
+        "国立高等技术学院，法国",
         "有机合成实验室，法国",
         "巴黎综合理工学院，法国",
-        "凡尔赛-圣康坦昂伊夫林大学，法国",
-        "巴黎-萨克雷大学，法国",
-        "凡尔赛拉瓦锡学院，法国"
+        "凡尔赛大学伊夫林省圣康坦大学，法国",
+        "巴黎萨克雷大学，法国",
+        "凡尔赛拉瓦锡研究所，法国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -1265,7 +1479,7 @@
       "corresponding_affiliations": [
         "New York University Abu Dhabi, AE"
       ],
-      "corresponding_source": "openalex_explicit",
+      "corresponding_source": "last_author_fallback",
       "title_zh": "通过底物自适应优化实现反应普遍性：模块化合成官能化活化烯烃",
       "corresponding_affiliations_zh": [
         "阿联酋纽约大学阿布扎比分校"
@@ -1573,7 +1787,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "氟化噻吩合成策略的最新进展及其潜在应用",
       "corresponding_affiliations_zh": [
-        "Estadual De Campinas大学，巴西"
+        "坎皮纳斯大学 (UNICAMP)，巴西"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -1777,7 +1991,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "基于N-乙烯基吡咯烷酮的热敏性共聚物包覆钯纳米粒子作为水中铃木偶联反应的催化剂",
       "corresponding_affiliations_zh": [
-        "理工学院Kharagpur，印度"
+        "卡拉格普尔理工学院，印度"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -1909,7 +2123,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "通过金属光氧化还原催化驯化氨基甲酰基自由基以实现炔烃的选择性氨基甲酰基化",
       "corresponding_affiliations_zh": [
-        "孟买理工学院，印度"
+        "理工学院孟买分校，印度"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -2158,7 +2372,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "氧化还原活性草酰胺-镍络合物：C–C键形成的电子结构、磁学性质和反应性",
       "corresponding_affiliations_zh": [
-        "广州中山大学，中国"
+        "中山大学，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -2221,7 +2435,7 @@
       "corresponding_source": "last_author_fallback",
       "title_zh": "锆介导的链行走SH2反应：由烯烃和羧酸制备季碳",
       "corresponding_affiliations_zh": [
-        "-普林斯顿大学，美国"
+        "普林斯顿大学，美国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -2256,7 +2470,7 @@
       "title_zh": "铁光催化配体到金属的电荷转移与镍催化SH2偶联用于游离羧酸和NHPI酯的脱羧sp3–sp3偶联",
       "corresponding_affiliations_zh": [
         "科学院，中国",
-        "福建物质结构研究所，中国",
+        "福建省物质结构研究所，中国",
         "结构化学国家重点实验室，中国",
         "福建省光电信息科技创新实验室，中国"
       ],
@@ -2295,7 +2509,7 @@
       "title_zh": "1,3-二烯的区域选择性和对映选择性烯丙基硼化反应",
       "corresponding_affiliations_zh": [
         "巴塞罗那自治大学，西班牙",
-        "圣地亚哥-德孔波斯特拉大学，西班牙",
+        "圣地亚哥德孔波斯特拉大学，西班牙",
         "加利西亚创新局，西班牙"
       ],
       "translation_version": 2,
@@ -2332,7 +2546,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "钯催化的基于TMM的环化反应：机理多样性和C–C、C–N和C–O键的形成",
       "corresponding_affiliations_zh": [
-        "赣南医学院，中国"
+        "赣南医科大学，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -2363,7 +2577,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "通过光氧化还原介导的脱羧C–N偶联实现氨基酸的衍生化",
       "corresponding_affiliations_zh": [
-        "Merck & Co., Inc., Rahway, NJ, USA（），美国"
+        "Merck & Co., Inc.，新泽西州罗韦（），美国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -2431,7 +2645,7 @@
       "corresponding_source": "last_author_fallback",
       "title_zh": "通过无痕羧酸酯导向基团实现的光热亲核芳香取代",
       "corresponding_affiliations_zh": [
-        "-普林斯顿大学，美国"
+        "普林斯顿大学，美国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -2536,7 +2750,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "使用苂蒽作为光氧化还原催化剂，通过可见光驱动的间苯二甲醛还原偶联合成羟基官能化聚（间-二甲苯基）",
       "corresponding_affiliations_zh": [
-        "近畿大学，日本"
+        "近代大学，日本"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -2673,7 +2887,7 @@
       "title_zh": "钴催化的氧配体向碳自由基的转移",
       "corresponding_affiliations_zh": [
         "匹兹堡大学，美国",
-        "普渡大学西拉法叶分校，美国"
+        "普渡大学西拉斐特分校，美国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -2773,7 +2987,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "芳基自由基作为卤原子转移（XAT）介体",
       "corresponding_affiliations_zh": [
-        "科学教育与研究学院蒂鲁瓦南塔布勒姆分院，印度"
+        "科学教育研究所特里凡得琅，印度"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -3099,7 +3313,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "用于α-氟化季立体中心的对映选择性构建的协同路易斯碱有机催化和电催化",
       "corresponding_affiliations_zh": [
-        "电子科技大学，中国",
+        "科学技术大学，中国",
         "安徽大学，中国"
       ],
       "translation_version": 2,
@@ -3138,7 +3352,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "通过氧气电还原为过氧化氢并耦合原位电芬顿反应驱动甲苯选择性氧化为苯甲醛",
       "corresponding_affiliations_zh": [
-        "加州大学圣克鲁兹分校，美国",
+        "加州大学圣克鲁斯分校，美国",
         "中南大学，中国"
       ],
       "translation_version": 2,
@@ -3241,7 +3455,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "连续和可持续的多碳酸电合成",
       "corresponding_affiliations_zh": [
-        "电子科技大学，中国"
+        "科学技术大学，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -3456,7 +3670,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "磺酰胺的制备和应用最新进展（2017–2026）",
       "corresponding_affiliations_zh": [
-        "北京理工大学，中国"
+        "北京石油化工学院，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -3625,10 +3839,10 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "用于合成碳标记甲基、氟甲基和二氟甲基基序的通用转移试剂",
       "corresponding_affiliations_zh": [
-        "原子能与替代能源委员会，法国",
-        "巴黎-萨克雷大学，法国",
-        "原子能与替代能源委员会（CEA）巴黎-萨克雷中心，法国",
-        "药品与健康技术，法国"
+        "原子能和能源替代品粮食委员会，法国",
+        "巴黎萨克雷大学，法国",
+        "CEA 巴黎萨克雷，法国",
+        "健康药物和技术，法国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -3665,7 +3879,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "通过脱氟C–C键形成实现单氟烯烃的贝叶斯优化和高通量导向合成",
       "corresponding_affiliations_zh": [
-        "广州国家实验室，中国"
+        "广州实验室，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -3696,7 +3910,7 @@
       "corresponding_source": "last_author_fallback",
       "title_zh": "用于光驱动不对称有机转化的独立光活性手性铜络合物",
       "corresponding_affiliations_zh": [
-        "SRM科学技术学院，印度"
+        "SRM科学技术研究所，印度"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -3732,7 +3946,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "通过溶剂控制的骨架歧化实现多环同分异构体的成对合成",
       "corresponding_affiliations_zh": [
-        "10511 华中师范大学，中国"
+        "华中师范大学，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -3764,7 +3978,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "用于扩展DNA编码文库（DEL）化学空间的DNA上光化学方法",
       "corresponding_affiliations_zh": [
-        "联合王国，兰卡斯特大学，英国"
+        "兰卡斯特大学，英国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -3828,7 +4042,7 @@
       "corresponding_source": "openalex_explicit_author_profile",
       "title_zh": "通过半硼酸催化实现醇的直接官能化：亲核活化、光化学和立体选择性合成的新策略",
       "corresponding_affiliations_zh": [
-        "多伦多大学，加拿大"
+        "阿尔伯塔大学，加拿大"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -4015,7 +4229,7 @@
       "corresponding_affiliations_zh": [
         "福建师范大学，中国",
         "科学院，中国",
-        "福建物质结构研究所，中国",
+        "福建省物质结构研究所，中国",
         "科学院大学，中国",
         "结构化学国家重点实验室，中国"
       ],
@@ -4156,7 +4370,7 @@
       "title_zh": "配体介导的长程相互作用实现H2O2的选择性活化，从而高效净化水",
       "corresponding_affiliations_zh": [
         "同济大学，中国",
-        "上海市环境污染控制与生态安全研究院，中国"
+        "上海市污染控制与生态安全研究所，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -4190,7 +4404,7 @@
       "corresponding_source": "last_author_fallback",
       "title_zh": "脂肪族聚醚和聚氨酯催化升级回收为α,ω-二氯烷",
       "corresponding_affiliations_zh": [
-        "催化、聚合、工艺和材料，法国"
+        "催化、聚合、过程和材料，法国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -4500,7 +4714,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "顺式梯烷的便捷光化学合成",
       "corresponding_affiliations_zh": [
-        "马尼托巴大学，加拿大",
+        "曼尼托巴大学，加拿大",
         "Paraza Pharma（），加拿大",
         "绿色化学与催化中心，加拿大",
         "蒙特利尔大学，加拿大"
@@ -4536,8 +4750,8 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "光氧化还原效率的动力学起源",
       "corresponding_affiliations_zh": [
-        "瓦隆大区在生命科学和生物技术领域的卓越成就，比利时",
-        "鲁汶天主教大学，比利时"
+        "瓦隆生命科学和生物技术领域的卓越成就，比利时",
+        "加州大学鲁汶分校，比利时"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -4605,7 +4819,7 @@
         "南开大学，中国",
         "广西师范大学，中国",
         "元素有机化学国家重点实验室，中国",
-        "南大，中国"
+        "南京大学，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -4684,11 +4898,11 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "通过氧化学势热力学引导调整单原子配位环境，以实现有效的 C-N 耦合",
       "corresponding_affiliations_zh": [
-        "宁波东方理工大学，中国",
-        "德州材料研究所，美国",
+        "宁波东方工学院，中国",
+        "德克萨斯材料研究所，美国",
         "德克萨斯大学奥斯汀分校，美国",
         "江南大学，中国",
-        "教育部合成与生物胶体重点实验室，中国",
+        "合成与生物胶体教育部重点实验室，中国",
         "北京化工大学，中国"
       ],
       "translation_version": 2,
@@ -4726,9 +4940,9 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "绿光活性碳点作为原子转移自由基加成的光氧化还原催化剂",
       "corresponding_affiliations_zh": [
-        "Ikerbasque，西班牙",
+        "伊克尔巴斯克语，西班牙",
         "的里雅斯特大学，意大利",
-        "国家材料科学与技术大学间联合体，意大利"
+        "国家材料科学与技术大学联盟，意大利"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -4830,7 +5044,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "功能有机材料的性质导向催化骨架编辑",
       "corresponding_affiliations_zh": [
-        "理研先导研究机构，日本",
+        "RIKEN先锋研究所，日本",
         "东京大学，日本",
         "理研可持续资源科学中心，日本"
       ],
@@ -4870,8 +5084,8 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "用于高效光催化析氧的星爆 A-π-D 结构 PDI/NDI 共轭聚合物的受控合成",
       "corresponding_affiliations_zh": [
-        "科技大学，中国",
-        "Guangdong University of Petrochemical Technology Transcript，中国"
+        "江西科技大学，中国",
+        "广东石油化工大学，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -4974,7 +5188,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "以核黄素为自由基引发剂的光氧化还原 Keck 烯丙基化反应",
       "corresponding_affiliations_zh": [
-        "国立自治大学教授。，墨西哥"
+        "国立自治大学，墨西哥"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -5006,7 +5220,7 @@
       "corresponding_source": "last_author_fallback",
       "title_zh": "从原型设计到日常实践：用于有机合成的耐化学性 3D 打印流动反应器",
       "corresponding_affiliations_zh": [
-        "布达佩斯理工大学，匈牙利"
+        "布达佩斯科技经济大学，匈牙利"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -5102,7 +5316,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "扩大双功能试剂的反应活性：光诱导获得亚氨基羰基化合物和四氢呋喃",
       "corresponding_affiliations_zh": [
-        "巴伦西亚大学，西班牙",
+        "瓦伦西亚大学，西班牙",
         "马德里自治大学，西班牙"
       ],
       "translation_version": 2,
@@ -5138,7 +5352,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "光氧化还原催化从 α,β-不饱和 N-酰基吲哚和 α-氨基酸到 γ-内酰胺的脱羧/转酰胺基级联",
       "corresponding_affiliations_zh": [
-        "西南大学堂，中国"
+        "西南大学，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -5180,7 +5394,7 @@
       "corresponding_affiliations_zh": [
         "香港科技大学，中国香港",
         "华东师范大学，中国",
-        "香港中文大學，中国"
+        "香港中文大学（深圳），中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -5217,7 +5431,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "以磺胺类弱配位阴离子为特征的强阳离子酸的一般介绍",
       "corresponding_affiliations_zh": [
-        "<g id=\"487\"/><g id=\"490\"> Ｃｅｎｔｒｅ Ｎａｔｉｏｎａｌ ｄｅ Ｌａ Ｒｅｃｈｅｒｃｈｅ Ｓｃｉｅｎｔｉｆｉｑｕｅ， ｅｄ．</g>，法国",
+        "国家科学研究中心，法国",
         "索邦大学，法国"
       ],
       "translation_version": 2,
@@ -5248,7 +5462,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "仿生氧化：锰催化剂引领潮流",
       "corresponding_affiliations_zh": [
-        "乌特勒支大学，荷兰"
+        "乌得勒支大学，荷兰"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -5284,7 +5498,7 @@
       "corresponding_source": "last_author_fallback",
       "title_zh": "单晶相中钛-氧代-醇盐簇的位点选择性光氧化还原反应性。",
       "corresponding_affiliations_zh": [
-        "University of Warwick，英国"
+        "华威大学，英国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -5353,8 +5567,8 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "BH 和 NH 改性 g-C3N4 光催化剂上 CO2 光还原生成 HCOOH 的机理见解",
       "corresponding_affiliations_zh": [
-        "德州理工大学，美国",
-        "航空技术学院，巴西"
+        "德克萨斯理工大学，美国",
+        "航空技术研究所，巴西"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -5390,8 +5604,8 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "合成双氮杂芳烃的光催化氧化 SNAr 策略",
       "corresponding_affiliations_zh": [
-        "莫哈里科学教育与研究学院，印度",
-        "孟买理工学院，印度"
+        "莫哈里科学教育研究所，印度",
+        "理工学院孟买分校，印度"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -5464,7 +5678,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "通过杂原子骨架编辑进行碳环扩环",
       "corresponding_affiliations_zh": [
-        "广州中山大学，中国"
+        "中山大学，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -5507,7 +5721,7 @@
       "corresponding_affiliations_zh": [
         "东北大学，中国",
         "现代配位化学国家重点实验室，中国",
-        "南大，中国"
+        "南京大学，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -5756,10 +5970,10 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "环戊二烯基配体结构对铑(III)催化芳基酮邻位-C─H芳基化的影响",
       "corresponding_affiliations_zh": [
-        "<g id=\"487\"/><g id=\"490\"> Ｃｅｎｔｒｅ Ｎａｔｉｏｎａｌ ｄｅ Ｌａ Ｒｅｃｈｅｒｃｈｅ Ｓｃｉｅｎｔｉｆｉｑｕｅ， ｅｄ．</g>，法国",
+        "国家科学研究中心，法国",
         "巴黎高科化学学院 - PSL，法国",
-        "大学研究院，法国",
-        "巴黎文理哲学与人文大学，法国",
+        "大学学院，法国",
+        "巴黎科学与文学大学，法国",
         "生命与健康科学化学研究所，法国"
       ],
       "translation_version": 2,
@@ -5865,7 +6079,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "手性铜(II)络合物-催化左旋葡聚糖类似物的位点选择性单官能化",
       "corresponding_affiliations_zh": [
-        "PROTEO，加拿大",
+        "普罗泰奥，加拿大",
         "拉瓦尔大学，加拿大"
       ],
       "translation_version": 2,
@@ -5897,7 +6111,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "苯酚邻位选择性碳官能化的加成-迁移级联",
       "corresponding_affiliations_zh": [
-        "5. 坎普尔的理工学院。，印度"
+        "坎普尔理工学院，印度"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -5932,7 +6146,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "锌酞菁-黄酮醇对中电子转移和 II 型光敏化之间的溶剂控制转换",
       "corresponding_affiliations_zh": [
-        "布拉格化工大学，捷克",
+        "布拉格化学技术大学，捷克",
         "马萨里克大学，捷克"
       ],
       "translation_version": 2,
@@ -6185,9 +6399,9 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "共轭活性调节分子模板使微晶精炼硬碳能够实现高性能钠存储",
       "corresponding_affiliations_zh": [
-        "清华大学深圳国际研究生院，中国",
+        "清华深圳国际研究生院，中国",
         "清华大学，中国",
-        "石油大学（华东），中国"
+        "石油大学，华东，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -6496,7 +6710,7 @@
       "corresponding_source": "last_author_fallback",
       "title_zh": "硫氧化态控制激进的微笑——通过环化选择性的切换来休战重排",
       "corresponding_affiliations_zh": [
-        "英属哥伦比亚大学，加拿大"
+        "不列颠哥伦比亚大学，加拿大"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -6532,7 +6746,7 @@
       "corresponding_source": "last_author_fallback",
       "title_zh": "具有可编程取代的烯烃的 C2 同系化",
       "corresponding_affiliations_zh": [
-        "科技大学，中国"
+        "南京理工大学，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -6612,7 +6826,7 @@
       "title_zh": "量子点可见光光催化程序 CO 2 用于加氢羧化和羰基化反应",
       "corresponding_affiliations_zh": [
         "科学院，中国",
-        "科学院理化技术研究所，中国",
+        "理化技术研究所，中国",
         "科学院大学，中国",
         "香港大学，中国香港"
       ],
@@ -6648,7 +6862,7 @@
       "corresponding_source": "last_author_fallback",
       "title_zh": "可极化液|液界面电合成独立式多金属氧酸盐-PEDOT杂化薄膜",
       "corresponding_affiliations_zh": [
-        "利莫瑞克大学，爱尔兰"
+        "利默里克大学，爱尔兰"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -6727,7 +6941,7 @@
       "title_zh": "1,3-烯炔的无外部电解质电化学氯烷氧基化得到氯烷氧基-炔丙基衍生物",
       "corresponding_affiliations_zh": [
         "合肥工业大学，中国",
-        "郑州大学附属第一医院，中国"
+        "郑州大学第一附属医院，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -6800,7 +7014,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "用于红光光氧化还原催化的卟啉金属有机框架平台",
       "corresponding_affiliations_zh": [
-        "圣地亚哥-德孔波斯特拉大学，西班牙"
+        "圣地亚哥德孔波斯特拉大学，西班牙"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -6905,7 +7119,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "铁催化未活化的仲卤代烷和叔卤代烷通过烯烃烷基化形成叔碳和季碳",
       "corresponding_affiliations_zh": [
-        "加利福尼亚理工学院，美国"
+        "加州理工学院，美国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -6976,10 +7190,10 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "新型吡啶基苯并咪唑基钌(II)配合物的设计和表征及其单线态氧生成的评价",
       "corresponding_affiliations_zh": [
-        "原子能与替代能源委员会，法国",
-        "巴黎-萨克雷大学，法国",
-        "国家农业、食品与环境研究所，法国",
-        "药品与健康技术，法国"
+        "原子能和能源替代品粮食委员会，法国",
+        "巴黎萨克雷大学，法国",
+        "国家农业、食品和环境研究所，法国",
+        "健康药物和技术，法国"
       ],
       "translation_version": 2,
       "toc_url": "https://www.beilstein-journals.org/bjoc/content/figures/1860-5397-22-126-graphical-abstract.svg?max-width=637&background=FFFFFF",
@@ -7015,7 +7229,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "通过铁LMCT光化学自由基介导的1,2-氮从硅迁移到碳",
       "corresponding_affiliations_zh": [
-        "Yunnan Arts University，中国"
+        "云南大学，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -7082,7 +7296,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "通过自由基环化进行杂四氢异喹啉的模块化构建",
       "corresponding_affiliations_zh": [
-        "-普林斯顿大学，美国"
+        "普林斯顿大学，美国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -7186,8 +7400,8 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "抑制阳极消耗的不对称交流电解苯甲醇脱氧",
       "corresponding_affiliations_zh": [
-        "宁波工程学院，中国",
-        "宁波理工大学，中国"
+        "宁波工业大学，中国",
+        "宁波工业大学，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -7219,7 +7433,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "跟踪和调节 C 1 /C 2 途径：金属催化剂上乙二醇氧化的原位光谱学和机理见解",
       "corresponding_affiliations_zh": [
-        "地质大学，北京，中国"
+        "地质大学（北京），中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -7265,12 +7479,12 @@
       "corresponding_affiliations_zh": [
         "弗莱堡大学，德国",
         "弗劳恩霍夫太阳能系统研究所，德国",
-        "<g id=\"487\"/><g id=\"490\"> Ｃｅｎｔｒｅ Ｎａｔｉｏｎａｌ ｄｅ Ｌａ Ｒｅｃｈｅｒｃｈｅ Ｓｃｉｅｎｔｉｆｉｑｕｅ， ｅｄ．</g>，法国",
-        "上莱茵大学，法国",
+        "国家科学研究中心，法国",
+        "上阿尔萨斯大学，法国",
         "柏林亥姆霍兹材料与能源中心，德国",
         "米卢斯材料科学研究所，法国",
         "莱布尼茨复合材料研究所有限公司，德国",
-        "莱茵兰-普法尔茨州凯撒斯劳滕-兰道工业大学，德国"
+        "凯泽斯劳滕-朗道莱茵普法尔茨工业大学，德国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -7340,7 +7554,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "用于选择性合成高功能化异喹诺酮的可持续双钴/光氧化还原催化",
       "corresponding_affiliations_zh": [
-        "马德里百年大学，西班牙",
+        "马德里康普顿斯大学，西班牙",
         "ORFEO-CINQA 研究网络，西班牙"
       ],
       "translation_version": 2,
@@ -7448,7 +7662,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "溴硼化可逆性使得炔烃 1,2-碳硼化能够用于硼掺杂多环芳烃合成",
       "corresponding_affiliations_zh": [
-        "台大，中国台湾"
+        "台湾大学，中国台湾"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -7519,7 +7733,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "电化学烯丙基官能化：烯丙基化合物升级的可持续平台",
       "corresponding_affiliations_zh": [
-        "重庆师范大学，中国",
+        "重庆教育学院，中国",
         "北京工业大学，中国"
       ],
       "translation_version": 2,
@@ -7696,7 +7910,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "通过直接电解进行交叉电耦合",
       "corresponding_affiliations_zh": [
-        "康乃尔大学，美国",
+        "康奈尔大学，美国",
         "斯坦福大学，美国"
       ],
       "translation_version": 2,
@@ -7808,7 +8022,7 @@
       "corresponding_affiliations_zh": [
         "湖南大学，中国",
         "中南林业科技大学，中国",
-        "10534 湖南科技大学，中国"
+        "湖南科技大学，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -7848,7 +8062,7 @@
       "title_zh": "N-氨基吡啶盐光催化级联环化未活化烯烃生成四氢哒嗪和二氢吡唑衍生物",
       "corresponding_affiliations_zh": [
         "郑州大学，中国",
-        "TYK Medicines, Inc.，中国"
+        "TYK 药品有限公司，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -7888,8 +8102,8 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "镍催化炔烃的区域和立体选择性三组分双官能化",
       "corresponding_affiliations_zh": [
-        "贵州工程职业学院，中国",
-        "绍兴文理学院，中国",
+        "贵州工程技术大学，中国",
+        "绍兴学院，中国",
         "华中科技大学，中国"
       ],
       "translation_version": 2,
@@ -7932,11 +8146,11 @@
       "title_zh": "光级联催化：通过氟烷基化和光氧化获得芳烃内过氧化物作为单线态氧电池",
       "corresponding_affiliations_zh": [
         "图尔大学，法国",
-        "<g id=\"487\"/><g id=\"490\"> Ｃｅｎｔｒｅ Ｎａｔｉｏｎａｌ ｄｅ Ｌａ Ｒｅｃｈｅｒｃｈｅ Ｓｃｉｅｎｔｉｆｉｑｕｅ， ｅｄ．</g>，法国",
-        "凡尔赛-圣康坦昂伊夫林大学，法国",
-        "巴黎-萨克雷大学，法国",
-        "凡尔赛拉瓦锡学院，法国",
-        "化学与跨学科性、合成、分析、建模，法国",
+        "国家科学研究中心，法国",
+        "凡尔赛大学伊夫林省圣康坦大学，法国",
+        "巴黎萨克雷大学，法国",
+        "凡尔赛拉瓦锡研究所，法国",
+        "化学与跨学科、综合、分析、建模，法国",
         "南特大学，法国"
       ],
       "translation_version": 2,
@@ -7973,8 +8187,8 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "蛋白质支架调节硫胺素焦磷酸依赖性自由基生物催化中常见酮基自由基中间体的电子结构：来自 EPR 和 ENDOR 光谱的见解",
       "corresponding_affiliations_zh": [
-        "加利福尼亞大學戴維斯分校，美国",
-        "加州大学圣巴巴拉分校，美国"
+        "加州大学戴维斯分校，美国",
+        "加州大学圣塔芭芭拉分校，美国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -8009,7 +8223,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "TMSN 3在光电催化有机合成中的应用",
       "corresponding_affiliations_zh": [
-        "黄淮海大学，中国"
+        "黄淮学院，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -8051,8 +8265,8 @@
         "科学院，中国",
         "宁夏大学，中国",
         "复旦大学，中国",
-        "科学院上海有机化学研究所，中国",
-        "有机金属化学国家重点实验室，中国"
+        "上海有机化学研究所，中国",
+        "金属有机化学国家重点实验室，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -8089,7 +8303,7 @@
       "corresponding_affiliations_zh": [
         "阿肯色州布宜诺斯艾利斯大学",
         "有机合成与光反应研究所，意大利",
-        "National Research Council.，意大利"
+        "国家研究委员会，意大利"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -8128,7 +8342,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "可见光诱导丙烯酰胺的氰甲基化/氨甲基化：氰甲基/氨甲基取代的N-杂环和无环酰胺的不同合成",
       "corresponding_affiliations_zh": [
-        "安阳师范大学，中国",
+        "安阳师范学院，中国",
         "南京林业大学，中国"
       ],
       "translation_version": 2,
@@ -8200,8 +8414,8 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "通过光介导自由基继电器实现无配体铜催化铃木宫浦型耦合",
       "corresponding_affiliations_zh": [
-        "电子科技大学，中国",
-        "大湾区大学，中国"
+        "科学技术大学，中国",
+        "大湾大学，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -8364,7 +8578,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "阴离子光催化剂作为有机合成中的激发态超级还原剂",
       "corresponding_affiliations_zh": [
-        "莫哈里科学教育与研究学院，印度"
+        "莫哈里科学教育研究所，印度"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -8574,7 +8788,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "重氮盐：在现代键形成和经典命名反应中的应用",
       "corresponding_affiliations_zh": [
-        "贾米亚·米莉亚·伊斯兰亚大学，印度"
+        "贾米亚·米利亚·伊斯兰，印度"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -8642,9 +8856,9 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "通过电子供体-受体复合物进行中氮茚的无光催化剂三氟甲基化",
       "corresponding_affiliations_zh": [
-        "<g id=\"487\"/><g id=\"490\"> Ｃｅｎｔｒｅ Ｎａｔｉｏｎａｌ ｄｅ Ｌａ Ｒｅｃｈｅｒｃｈｅ Ｓｃｉｅｎｔｉｆｉｑｕｅ， ｅｄ．</g>，法国",
-        "巴黎-萨克雷大学，法国",
-        "生物分子：概念、分离、合成，法国"
+        "国家科学研究中心，法国",
+        "巴黎萨克雷大学，法国",
+        "生物分子：构思、分离、合成，法国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -8688,7 +8902,7 @@
         "河南大学，中国",
         "西安交通大学，中国",
         "南方科技大学，中国",
-        "四川省理工学院 (SUSE)，中国"
+        "四川科技大学，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -8722,8 +8936,8 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "二氮杂硼烷硝基氮氧化物：合成、结构和电子性质",
       "corresponding_affiliations_zh": [
-        "自然科学院，俄罗斯",
-        "N.D. 泽林斯基有机化学研究所，俄罗斯"
+        "科学院，俄罗斯",
+        "N.D.泽林斯基有机化学研究所，俄罗斯"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -8757,7 +8971,7 @@
       "corresponding_source": "last_author_fallback",
       "title_zh": "立构工程：在聚（乙烯基醚）设计中将成键与立体化学控制解耦",
       "corresponding_affiliations_zh": [
-        "伊利诺伊大学厄巴纳-尚佩恩分校，美国"
+        "伊利诺伊大学厄巴纳-香槟分校，美国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -8789,7 +9003,7 @@
       "corresponding_source": "last_author_fallback",
       "title_zh": "使用 KCN 作为氰化物源和碱对氨基酸进行可持续且可扩展的电化学脱羧氰化",
       "corresponding_affiliations_zh": [
-        "取得卓越成就，澳大利亚"
+        "昆士兰大学，澳大利亚"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -8987,7 +9201,7 @@
       "corresponding_source": "last_author_fallback",
       "title_zh": "通过电子调谐钛光催化控制烷氧基自由基反应性",
       "corresponding_affiliations_zh": [
-        "纽约州立大学石溪分校，美国"
+        "石溪大学，美国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -9085,7 +9299,7 @@
       "title_zh": "吲哚不对称光有机催化烷基化的数据驱动研究",
       "corresponding_affiliations_zh": [
         "帕多瓦大学，意大利",
-        "University of Utah，美国"
+        "犹他大学，美国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -9121,7 +9335,7 @@
       "corresponding_source": "last_author_fallback",
       "title_zh": "本征手性 B20 PtGa 晶体中的手性光学特征和不对称电合成",
       "corresponding_affiliations_zh": [
-        "宁波工业技术研究院，中国"
+        "宁波工业技术学院，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -9231,8 +9445,8 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "拓扑绝缘体支持的有机 π 二聚体可实现异质 conPET 光催化惰性 C-X 键功能化",
       "corresponding_affiliations_zh": [
-        "电子科技大学，中国",
-        "合肥国家纳米尺度物理科学中心，中国"
+        "科学技术大学，中国",
+        "合肥国家纳米物理科学中心，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -9275,7 +9489,7 @@
       "title_zh": "三线态氮宾通过双自由基中继引发亚半频哪醇重排",
       "corresponding_affiliations_zh": [
         "拜罗伊特大学，德国",
-        "哈勒-维滕贝格马丁·路德大学，德国",
+        "哈勒维滕贝格马丁路德大学，德国",
         "贵州大学，中国",
         "浙江理工大学，中国"
       ],
@@ -9448,7 +9662,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "通过自由基 1,2-羰基迁移进行光化学钴催化的形式加氢酰化",
       "corresponding_affiliations_zh": [
-        "不伦瑞克工业大学，德国"
+        "布伦瑞克工业大学，德国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -9480,7 +9694,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "无序击败有序：科尔贝电解中碳微结构引导自由基路径与阳离子路径",
       "corresponding_affiliations_zh": [
-        "州立大学系统，美国"
+        "爱荷华州立大学，美国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -9618,7 +9832,7 @@
       "corresponding_source": "last_author_fallback",
       "title_zh": "通过胺诱导的断裂进行自身选择性吡啶至苯胺编辑",
       "corresponding_affiliations_zh": [
-        "英属哥伦比亚大学，加拿大"
+        "不列颠哥伦比亚大学，加拿大"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -9688,7 +9902,7 @@
       "title_zh": "壳聚糖和聚 L-赖氨酸钛植入物的电荷驱动工程，具有双重防粘和防腐功能",
       "corresponding_affiliations_zh": [
         "圣保罗大学，巴西",
-        "Estadual De Campinas大学，巴西"
+        "坎皮纳斯大学 (UNICAMP)，巴西"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -9725,7 +9939,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "光诱导连续亚铁和三价铁催化单电子转移",
       "corresponding_affiliations_zh": [
-        "Yunnan Arts University，中国"
+        "云南大学，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -9757,7 +9971,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "钯催化环丁烯通过迁移瓦克氧化环收缩",
       "corresponding_affiliations_zh": [
-        "美因茨约翰内斯·古腾堡大学，德国"
+        "美因茨约翰内斯古腾堡大学，德国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -9957,7 +10171,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "α-溴乙酰吲哚与烯烃的光催化形式[4 + 2]自由基环化：(±)-Goniomitine 的广泛范围和合成",
       "corresponding_affiliations_zh": [
-        "国立自治大学教授。，墨西哥"
+        "国立自治大学，墨西哥"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -9997,8 +10211,8 @@
       "title_zh": "镍催化炔丙衍生物光还原反应的研究",
       "corresponding_affiliations_zh": [
         "科学院，中国",
-        "科学院上海有机化学研究所，中国",
-        "有机金属化学国家重点实验室，中国",
+        "上海有机化学研究所，中国",
+        "金属有机化学国家重点实验室，中国",
         "复旦大学，中国"
       ],
       "translation_version": 2,
@@ -10105,7 +10319,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "通过间苯二酚硼酸酯的不对称烯丙基化同时安装 1,6-立体中心：在美罗环芬 A 合成中的应用",
       "corresponding_affiliations_zh": [
-        "（布里斯托大学），英国"
+        "布里斯托大学，英国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -10209,7 +10423,7 @@
       "title_zh": "选择性形成 1,2-乙硼烷(4) 和酒精驱动的 B─B 键断裂生成 H 2",
       "corresponding_affiliations_zh": [
         "斯特拉斯克莱德大学，英国",
-        "西安大略大学，加拿大"
+        "西部大学，加拿大"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -10242,7 +10456,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "在磁性阴离子交换树脂上自动合成 DNA 编码文库",
       "corresponding_affiliations_zh": [
-        "加州大学欧文分校，文学学士，美国"
+        "加州大学欧文分校，美国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -10273,7 +10487,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "通过铜金属光氧化还原催化使芳基自由基参与亚磺酰亚胺的生物电子等排调节",
       "corresponding_affiliations_zh": [
-        "-普林斯顿大学，美国"
+        "普林斯顿大学，美国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -10384,7 +10598,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "微生物二氧化碳生物转化：整合碳固定途径和可持续生物制造",
       "corresponding_affiliations_zh": [
-        "Serviço Nacional de Aprendizagem Industrial，巴西"
+        "国家工业服务公司，巴西"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -10453,8 +10667,8 @@
       "title_zh": "通过与二氧化碳进行正式杂芳碳同位素交换对腺嘌呤进行 13C/14C 标记的骨架编辑方法",
       "corresponding_affiliations_zh": [
         "赛诺菲（），德国",
-        "萨里亚化学学院，西班牙",
-        "拉蒙·柳利大学，西班牙"
+        "萨里亚奎米克研究所，西班牙",
+        "拉蒙鲁尔大学，西班牙"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -10584,7 +10798,7 @@
       "corresponding_source": "last_author_fallback",
       "title_zh": "从烷基和 α-酰氧基卤化物中直接获取类胡萝卜素以进行硼同系化：方法开发和机理见解",
       "corresponding_affiliations_zh": [
-        "德克萨斯州农工大学，美国"
+        "德克萨斯农工大学，美国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -10661,7 +10875,7 @@
       "title_zh": "催化 Si/B 交换缩合能够模块化合成炔基间隔共轭低聚硼烷和聚硼烷",
       "corresponding_affiliations_zh": [
         "维尔茨堡大学，德国",
-        "巴伐利亚州聚合物研究所，德国"
+        "巴伐利亚聚合物研究所，德国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -10796,7 +11010,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "具有基因编程敏化剂的选择性光酶的整体设计",
       "corresponding_affiliations_zh": [
-        "霍华德·休斯医学研究所，美国",
+        "霍华德休斯医学院，美国",
         "华盛顿大学，美国"
       ],
       "translation_version": 2,
@@ -10896,7 +11110,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "安装三个功能手柄的烯烃化",
       "corresponding_affiliations_zh": [
-        "新南威尔士大学（悉尼），澳大利亚"
+        "新南威尔士大学 悉尼，澳大利亚"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -10950,8 +11164,8 @@
       "corresponding_source": "last_author_fallback",
       "title_zh": "键功能化化学的工业应用",
       "corresponding_affiliations_zh": [
-        "国家科学教育与研究学院，印度",
-        "霍米·巴巴国家研究所，印度"
+        "国立科学教育研究所，印度",
+        "霍米巴巴国家研究所，印度"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -11053,7 +11267,7 @@
       "title_zh": "HFO-1234yf 作为 3,3-二氟丙炔基的来源",
       "corresponding_affiliations_zh": [
         "伦敦帝国理工学院，英国",
-        "爱丁堡爱丁堡大学，英国"
+        "爱丁堡大学，英国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -11084,7 +11298,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "钴催化的炔烃迁移硼氢化通过催化拉链样炔烃易位获得β-烯基硼酸酯",
       "corresponding_affiliations_zh": [
-        "国科大，韩国"
+        "首尔科学技术大学，韩国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -11224,7 +11438,7 @@
       "title_zh": "通过三环[4.1.0.0 2 , 7]庚烷的立体选择性双官能化模块化合成桥双取代的双环[3.1.1]庚烷",
       "corresponding_affiliations_zh": [
         "山东大学，中国",
-        "加泰罗尼亚化学研究所，西班牙"
+        "基米卡加泰罗尼亚调查研究所，西班牙"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -11266,13 +11480,13 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "通过铜催化对映选择性组装带有邻位硼/碳立构中心的手性α-全氟烷基硼烷",
       "corresponding_affiliations_zh": [
-        "科学院上海有机化学研究所，中国",
+        "上海有机化学研究所，中国",
         "科学院大学，中国",
-        "有机金属化学国家重点实验室，中国",
+        "金属有机化学国家重点实验室，中国",
         "现代配位化学国家重点实验室，中国",
         "河南师范大学，中国",
         "福州大学，中国",
-        "南大，中国"
+        "南京大学，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -11315,10 +11529,10 @@
       "title_zh": "铁电子离域能够实现催化选择性三硅烷化：超越空间位阻",
       "corresponding_affiliations_zh": [
         "南开大学，中国",
-        "川北医学院，中国",
+        "川北医科大学，中国",
         "重庆大学，中国",
         "杭州师范大学，中国",
-        "科学院上海有机化学研究所，中国",
+        "上海有机化学研究所，中国",
         "科学院大学，中国"
       ],
       "translation_version": 2,
@@ -11487,7 +11701,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "可见光照射下镍催化环烯酮的硫醇环化：轻松获得 9-磺基-2,3-二氢菲-4(1 H )-酮",
       "corresponding_affiliations_zh": [
-        "安得拉邦SRM大学，印度"
+        "安得拉邦 SRM 大学，印度"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -11547,7 +11761,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "超越Wittig ：自由基化学中作为催化剂和前体的磷化物和盐",
       "corresponding_affiliations_zh": [
-        "大湾区大学，中国"
+        "大湾大学，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -11619,7 +11833,7 @@
       "corresponding_source": "last_author_fallback",
       "title_zh": "通过低能光氧化还原催化对 CF3 烯烃的氨烷基化进行色选择性控制",
       "corresponding_affiliations_zh": [
-        "巴黎-萨克雷大学，法国"
+        "巴黎萨克雷大学，法国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -11757,7 +11971,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "通过硫醇介导的 Zn(CF 2 H) 2 (DMPU) 2 光活化实现烯烃的无光催化剂氢二氟甲基化",
       "corresponding_affiliations_zh": [
-        "科技大学，韩国"
+        "浦项科技大学，韩国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -11786,12 +12000,14 @@
         "Nisar Ahmed"
       ],
       "corresponding_affiliations": [
-        "University of Bath, United Kingdom"
+        "University of Karachi, PK",
+        "International Center for Chemical and Biological Sciences, PK"
       ],
       "corresponding_source": "last_author_fallback",
       "title_zh": "有机电合成的无线双极电化学：原理、机理见解和新兴自主系统",
       "corresponding_affiliations_zh": [
-        "巴斯大学，英国"
+        "卡拉奇大学，PK",
+        "PK 国际化学与生物科学中心"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -11823,7 +12039,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "使用光驱动还原氢化钴催化进行自由基氢官能化",
       "corresponding_affiliations_zh": [
-        "不伦瑞克工业大学，德国"
+        "布伦瑞克工业大学，德国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -11859,7 +12075,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "炔烃的二氟亚甲基化：简化获得烯丙基二氟化物的过程",
       "corresponding_affiliations_zh": [
-        "<g id=\"487\"/><g id=\"490\"> Ｃｅｎｔｒｅ Ｎａｔｉｏｎａｌ ｄｅ Ｌａ Ｒｅｃｈｅｒｃｈｅ Ｓｃｉｅｎｔｉｆｉｑｕｅ， ｅｄ．</g>，法国",
+        "国家科学研究中心，法国",
         "普瓦捷大学，法国",
         "普瓦捷环境与材料化学研究所，法国"
       ],
@@ -11896,7 +12112,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "电化学诱导烯酰胺与卡巴甲酸酯的区域和立体选择性 (E )-β-C(sp 2 )─H 烷氧基羰基化",
       "corresponding_affiliations_zh": [
-        "赣南师范大学，中国"
+        "赣南师范学院，中国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -11935,7 +12151,7 @@
       "title_zh": "4-二氟甲基-L-苯丙氨酸的合成和体内掺入蛋白质",
       "corresponding_affiliations_zh": [
         "罗德岛大学，美国",
-        "柯盖德大学，美国"
+        "科尔盖特大学，美国"
       ],
       "translation_version": 2,
       "toc_url": "",
@@ -11968,7 +12184,7 @@
       "corresponding_source": "openalex_explicit",
       "title_zh": "铁催化脱氟烷基化反应得到环状缩醛-宝石-二氟烯烃",
       "corresponding_affiliations_zh": [
-        "香港中文大學，中国香港"
+        "香港中文大学，中国香港"
       ],
       "translation_version": 2,
       "toc_url": "",
