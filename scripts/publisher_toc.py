@@ -151,6 +151,7 @@ def publisher_family(doi):
     return {
         "10.1021": "acs", "10.1039": "rsc", "10.1002": "wiley",
         "10.1038": "nature", "10.1016": "elsevier", "10.26434": "chemrxiv",
+        "10.1007": "springer",
     }.get(str(doi).lower().split("/")[0], "")
 
 
@@ -256,6 +257,33 @@ class GraphicHTMLParser(HTMLParser):
         """Process a self-closing tag and its attributes without leaking state."""
         self.handle_starttag(tag, attrs)
         self.handle_endtag(tag)
+
+
+def springer_abstract_images(markup, base, doi):
+    """Return images from the Springer abstract subheading for the requested DOI.
+
+    The caller also checks citation_doi. Match only the immediately adjacent
+    figure on the article page, never an og:image or a later body figure.
+    """
+    if urlparse(base).hostname != "link.springer.com" or not doi.startswith("10.1007/"):
+        return []
+    blocks = re.findall(
+        r'<h3\b[^>]*\bdata-test="abstract-sub-heading"[^>]*>\s*Graphical Abstract\s*</h3>'
+        r'\s*<div\b[^>]*\bdata-test="figure"[^>]*>\s*<figure>(.*?)</figure>',
+        markup, re.I | re.S,
+    )
+    if len(blocks) != 1:
+        return []
+    parser = GraphicHTMLParser(base, "springer")
+    parser.feed(blocks[0])
+    if len(set(parser.raw_images)) != 1:
+        return []
+    image = parser.raw_images[0]
+    parsed = urlparse(image)
+    if (parsed.hostname == "media.springernature.com"
+            and f"/art:{doi}/mediaobjects/" in unquote(parsed.path).lower()):
+        return [image]
+    return []
 
 
 def local_name(tag):
@@ -652,11 +680,13 @@ def image_is_accessible(image_url):
     return image_access_status(image_url) == "verified"
 
 
-def retain_recent_feed_links(index, path, today=None):
+def retain_recent_feed_links(index, path, today=None, verified=None):
     """Keep public feed URLs for 60 days while OpenAlex catches up with feeds.
 
     No image files are stored. Only entries with canonical DOI keys, a usable
     HTTPS image URL and a feed source from this run or a previous run are kept.
+    Optional verified maps DOIs to independently checked (image, source) pairs.
+    Return recent candidates and raise ValueError for a malformed cache.
     """
     today = today or datetime.now(timezone.utc).date()
     cutoff = today - timedelta(days=FEED_RETENTION_DAYS)
@@ -681,9 +711,18 @@ def retain_recent_feed_links(index, path, today=None):
                 and record.get("source")):
             retained[doi] = record
     for doi, (image, source) in index.items():
+        prior = retained.get(doi, {})
         retained[doi] = {"image": image, "source": source, "seen": today.isoformat()}
+        # A publisher rotation must not transfer verification to a fresh URL.
+        if (prior.get("image"), prior.get("source")) == (image, source) and prior.get("verified"):
+            retained[doi]["verified"] = prior["verified"]
         if publisher_family(doi) == "wiley":
             retained[doi]["evidence_version"] = WILEY_EVIDENCE_VERSION
+    for doi, (image, source) in (verified or {}).items():
+        if not matches_image_doi(image, doi) or not public_image_url(image, ""):
+            raise ValueError(f"Invalid verified feed candidate: {doi}")
+        retained[doi] = {"image": image, "source": source, "seen": today.isoformat(),
+                         "verified": today.isoformat(), "evidence_version": WILEY_EVIDENCE_VERSION}
     temporary = path.with_suffix(".tmp")
     temporary.write_text(json.dumps(retained, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     temporary.replace(path)
@@ -691,6 +730,28 @@ def retain_recent_feed_links(index, path, today=None):
     # but require new feed evidence before promoting one into papers.json.
     return {doi: (r["image"], r["source"]) for doi, r in retained.items()
             if publisher_family(doi) != "wiley" or r.get("evidence_version") == WILEY_EVIDENCE_VERSION}
+
+
+def verified_feed_links(path, today=None):
+    """Read previously byte-verified DOI tuples from path, expiring by verification date.
+
+    Candidate sightings never renew the proof. Return an empty map for missing
+    files and propagate JSON errors rather than silently losing cached data.
+    """
+    if not path.exists():
+        return {}
+    today = today or datetime.now(timezone.utc).date()
+    cutoff = today - timedelta(days=FEED_RETENTION_DAYS)
+    result = {}
+    for doi, record in json.loads(path.read_bytes()).items():
+        if not record.get("verified") or record.get("evidence_version") != WILEY_EVIDENCE_VERSION:
+            continue
+        image = record["image"]
+        if (cutoff <= date.fromisoformat(record["verified"]) <= today
+                and doi and canonical_doi(doi) == doi and matches_image_doi(image, doi)
+                and public_image_url(image, "") and record.get("source")):
+            result["doi:" + doi] = (image, "graphical abstract", record["source"])
+    return result
 
 
 if __name__ == "__main__":

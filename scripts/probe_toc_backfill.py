@@ -3,7 +3,7 @@ import json
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
-from publisher_toc import load_feed_index, canonical_doi, image_access_status
+from publisher_toc import load_feed_index, canonical_doi, image_access_status, verified_feed_links
 from archive_toc import archive_graphics, prepare_archive_rows
 from fetch_toc import backfill_batch, valid_candidate
 
@@ -27,6 +27,8 @@ def main():
     """Measure incremental verified coverage for papers already in the archive."""
     papers = json.loads((Path(__file__).resolve().parents[1] / "papers.json").read_text(encoding="utf-8"))["papers"]
     index = load_feed_index()
+    proofs = verified_feed_links(Path(__file__).resolve().parents[1] / "toc_feed_cache.json")
+    print(f"Independently verified feed cache: {len(proofs)} DOI links")
     missing = [p for p in papers if not p.get("toc_url")]
     matches = [p for p in missing if canonical_doi(p.get("doi")) in index]
     with ThreadPoolExecutor(max_workers=4) as pool:

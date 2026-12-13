@@ -25,6 +25,7 @@ from urllib.request import Request, urlopen
 from publisher_toc import (
     GraphicHTMLParser, canonical_doi, load_feed_index, publisher_family,
     image_access_status, retain_recent_feed_links, http_status, matches_image_doi,
+    verified_feed_links, springer_abstract_images,
 )
 from validate_toc import is_verified_toc
 from archive_toc import archive_graphics, prepare_archive_rows
@@ -108,6 +109,9 @@ def publisher_url_candidates(doi):
 
     if doi_lower.startswith("10.1038/") and suffix:
         add_unique_url(urls, f"https://www.nature.com/articles/{suffix}")
+
+    if doi_lower.startswith("10.1007/") and suffix:
+        add_unique_url(urls, f"https://link.springer.com/article/{doi}")
 
     if doi_lower.startswith("10.1021/"):
         add_unique_url(urls, f"https://pubs.acs.org/doi/{doi}")
@@ -261,6 +265,8 @@ def page_image_candidates(page_url, family, doi):
     parser.feed(html)
     if not doi or parser.article_dois != {doi}:
         return []
+    if family == "springer":
+        return springer_abstract_images(html, final_url, doi)
     return [url for url in dict.fromkeys(parser.images) if matches_image_doi(url, doi)]
 
 
@@ -368,7 +374,8 @@ def enrich_one(index, paper, cache, feed_index, backfill=False, archive_rows=Non
     match = feed_index.get(canonical_doi(paper.get("doi")))
     fingerprint = hashlib.sha256(match[0].encode()).hexdigest() if match else ""
     if not backfill:
-        if not paper.get("toc_url") and paper.get("toc_status") and not match:
+        if (not paper.get("toc_url") and paper.get("toc_status") and not match
+                and not any(key in cache for key in paper_cache_keys(paper))):
             return index, paper
         if (display_status(paper.get("toc_reason", "")) == "access_denied"
                 and paper.get("toc_denied_link", "") == fingerprint
@@ -407,8 +414,10 @@ def main():
     """Load papers.json, enrich its records concurrently, and save it back."""
     payload = json.loads(PAPERS_FILE.read_text(encoding="utf-8"))
     papers = payload.get("papers") or []
-    cache = load_previous_image_cache()
-    feed_index = retain_recent_feed_links(load_feed_index(), ROOT / 'toc_feed_cache.json')
+    cache_path = ROOT / "toc_feed_cache.json"
+    cache = verified_feed_links(cache_path)
+    cache.update(load_previous_image_cache())
+    feed_index = retain_recent_feed_links(load_feed_index(), cache_path)
 
     backfill = backfill_batch(papers)
     print(f"Open-access archive backfill batch: {len(backfill)} records")

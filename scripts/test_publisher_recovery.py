@@ -13,7 +13,8 @@ from archive_toc import get_bytes, graphical_refs
 from check_archive import check_archive
 from fetch_toc import backfill_batch, enrich_one, page_image_candidates
 from pmc_open import current_versions, open_graphics
-from publisher_toc import http_status, image_matches_type, parse_feed, retain_recent_feed_links
+from publisher_toc import (http_status, image_matches_type, parse_feed, retain_recent_feed_links,
+                           springer_abstract_images, verified_feed_links)
 
 DOI = "10.1002/ejoc.70884"
 FEED = "https://onlinelibrary.wiley.com/feed/10990690/most-recent"
@@ -33,6 +34,35 @@ def parse_items(items):
 
 class RecoveryTests(unittest.TestCase):
     """Exercise evidence boundaries and scheduled-update failure handling."""
+
+    def test_springer_subheading(self):
+        """Require the article subheading, immediate figure and matching encoded DOI."""
+        doi = "10.1007/s44371-026-01077-7"
+        base = "https://link.springer.com/article/" + doi
+        image = ("https://media.springernature.com/lw685/springer-static/image/"
+                 "art%3A10.1007%2Fs44371-026-01077-7/MediaObjects/44371_2026_1077_Figa_HTML.png")
+        html = (f'<meta property="og:image" content="{image}">'
+                '<h3 data-test="abstract-sub-heading">Graphical Abstract</h3>'
+                f'<div data-test="figure"><figure><picture><img src="{image}"></picture></figure></div>')
+        self.assertEqual(springer_abstract_images(html, base, doi), [image])
+        self.assertFalse(springer_abstract_images(html, base, doi + "x"))
+        self.assertFalse(springer_abstract_images(html.replace("Graphical Abstract", "Figure 1"), base, doi))
+
+    def test_independent_verification(self):
+        """A cached proof survives denial, never transfers to a changed URL and expires."""
+        with TemporaryDirectory() as folder:
+            path = Path(folder) / "cache.json"
+            checked = {DOI: (IMAGE, FEED)}
+            retain_recent_feed_links({}, path, date(2026, 1, 1), checked)
+            retain_recent_feed_links(checked, path, date(2026, 1, 20))
+            cache = verified_feed_links(path, date(2026, 1, 21))
+            with patch("fetch_toc.image_access_status", return_value="http_403_challenge"):
+                _, record = enrich_one(0, {"doi": DOI}, cache, checked)
+                self.assertEqual(record["toc_status"], "previously_verified")
+                self.assertEqual(record["toc_url"], IMAGE)
+            self.assertFalse(verified_feed_links(path, date(2026, 3, 10)))
+            retain_recent_feed_links({DOI: (IMAGE + "?fresh", FEED)}, path, date(2026, 1, 22))
+            self.assertFalse(verified_feed_links(path, date(2026, 1, 22)))
 
     def test_wiley_toc_slot(self):
         """Only accept an exact-DOI research or review slot on an audited feed."""
