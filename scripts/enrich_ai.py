@@ -56,6 +56,8 @@ def request_analysis(paper, api_key, model):
     system_prompt = (
         "你是一名严谨的化学文献分析助手。只能依据用户提供的论文标题和摘要作答。"
         "不得虚构实验、机理、底物范围、性能数据或文献比较。"
+        "若 abstract_source 表明内容来自 publisher feed summary，应将其视为简短出版商简介，"
+        "不得据此推断摘要未提供的实验细节。"
         "摘要未提供的信息必须明确写为无法从摘要判断。"
         "不要把作者声称的贡献直接断言为整个领域的首次发现。"
         "novelty_points 应表述为摘要中体现的潜在方法学贡献或区别点，"
@@ -70,6 +72,7 @@ def request_analysis(paper, api_key, model):
         "journal": paper.get("journal", ""),
         "publication_date": paper.get("date", ""),
         "abstract": (paper.get("abstract") or "")[:MAX_ABSTRACT_CHARS],
+        "abstract_source": paper.get("abstract_source", "unspecified"),
         "research_tags": paper.get("tags", []),
     }
     body = {
@@ -181,6 +184,7 @@ def main(limit=10, force=False):
                 "title": paper.get("title", ""),
                 "journal": paper.get("journal", ""),
                 "date": paper.get("date", ""),
+                "abstract_source": paper.get("abstract_source", "unspecified"),
                 "source_fingerprint": fingerprint,
                 "model": model,
                 "updated_at": datetime.now(timezone.utc).isoformat(),
