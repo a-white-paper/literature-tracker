@@ -33,6 +33,8 @@ let papers = [];
 
 // The currently selected topic filter. "All" disables topic filtering.
 let activeTopic = "All";
+let selectedResearchTags = new Set();
+let activeNoteKey = "";
 
 /**
  * Return a DOM element by its id.
@@ -61,6 +63,8 @@ async function loadPapers() {
 
     const data = await response.json();
     papers = Array.isArray(data.papers) ? data.papers : [];
+    // Expose the read-only archive to the personal-library helper for recommendations.
+    window.literaturePapers = papers;
     el("lastUpdated").textContent = `Updated ${data.updated || "recently"}`;
   } catch (error) {
     console.error(error);
@@ -69,6 +73,8 @@ async function loadPapers() {
   }
 
   renderFilters();
+  renderTagFilters();
+  renderCategoryFilter();
   renderArchiveCoverage();
   render();
 }
@@ -105,33 +111,59 @@ function filteredPapers() {
   const sort = el("sortSelect").value;
   const startDate = el("startDate").value;
   const endDate = el("endDate").value;
+  const addedStart = el("addedStartDate").value;
+  const addedEnd = el("addedEndDate").value;
+  const personalView = el("personalView").value;
+  const category = el("categoryFilter").value;
+  const onlyWithToc = el("onlyTocFilter").checked;
+  const includeUnknownAddedDate = el("includeUnknownAddedDate").checked;
+  const matchMode = el("tagMatchMode").value;
 
-  // Reject an invalid range instead of silently returning misleading results.
-  if (startDate && endDate && startDate > endDate) {
+  // Reject either invalid date range rather than returning misleading results.
+  if ((startDate && endDate && startDate > endDate) ||
+      (addedStart && addedEnd && addedStart > addedEnd)) {
     return [];
   }
 
   const result = papers.filter(paper => {
-    const topicMatch = activeTopic === "All" || (paper.tags || []).includes(activeTopic);
+    const paperTags = paper.tags || [];
+    const topicMatch = activeTopic === "All" || paperTags.includes(activeTopic);
+    const selectedTags = [...selectedResearchTags];
+    const multiTagMatch = !selectedTags.length || (
+      matchMode === "all"
+        ? selectedTags.every(tag => paperTags.includes(tag))
+        : selectedTags.some(tag => paperTags.includes(tag))
+    );
+
     const paperDate = paper.date || "";
-    // Publication dates use ISO YYYY-MM-DD strings, so inclusive string comparisons are safe.
-    const dateMatch =
+    const publicationDateMatch =
       (!startDate || (paperDate && paperDate >= startDate)) &&
       (!endDate || (paperDate && paperDate <= endDate));
 
+    // Legacy records have no reliable intake timestamp and remain identifiable as unknown.
+    const addedDate = paper.added_at || "";
+    const addedDateMatch = (!addedStart && !addedEnd) ||
+      (addedDate && (!addedStart || addedDate >= addedStart) &&
+        (!addedEnd || addedDate <= addedEnd)) ||
+      (!addedDate && includeUnknownAddedDate);
+
+    const tocMatch = !onlyWithToc || Boolean(paper.toc_url);
+    const personalMatch = window.LiteraturePersonal.matchesView(
+      paper, personalView, category, papers
+    );
+
     const haystack = [
-      paper.title,
-      paper.title_zh,
-      paper.journal,
+      paper.title, paper.title_zh, paper.journal,
       (paper.authors || []).join(" "),
       (paper.corresponding_authors || []).join(" "),
       (paper.corresponding_affiliations || []).join(" "),
       (paper.corresponding_affiliations_zh || []).join(" "),
-      paper.abstract,
-      (paper.tags || []).join(" ")
+      paper.abstract, paperTags.join(" "),
+      window.LiteraturePersonal.getNote(window.LiteraturePersonal.paperKey(paper))
     ].join(" ").toLowerCase();
 
-    return topicMatch && dateMatch && (!query || haystack.includes(query));
+    return topicMatch && multiTagMatch && publicationDateMatch && addedDateMatch &&
+      tocMatch && personalMatch && (!query || haystack.includes(query));
   });
 
   if (sort === "relevance-desc") {
@@ -146,6 +178,32 @@ function filteredPapers() {
   }
 
   return result;
+}
+
+/**
+ * Render selectable multi-topic filters from tags present in the archive.
+ */
+function renderTagFilters() {
+  const tags = [...new Set(papers.flatMap(paper => paper.tags || []))].sort();
+  const box = el("tagFilters");
+  box.innerHTML = tags.map(tag =>
+    '<label class="tag-filter-option"><input type="checkbox" data-research-tag="' +
+    escapeHTML(tag) + '"' + (selectedResearchTags.has(tag) ? " checked" : "") +
+    '><span>' + escapeHTML(tag) + '</span></label>'
+  ).join("");
+}
+
+/**
+ * Populate the personal-category filter without discarding its current choice.
+ */
+function renderCategoryFilter() {
+  const select = el("categoryFilter");
+  const current = select.value;
+  const categories = window.LiteraturePersonal.getCustomCategories();
+  select.innerHTML = '<option value="">All my categories</option>' +
+    categories.map(name => '<option value="' + escapeHTML(name) + '">' +
+      escapeHTML(name) + '</option>').join("");
+  select.value = categories.includes(current) ? current : "";
 }
 
 /**
