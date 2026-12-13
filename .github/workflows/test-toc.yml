@@ -5,6 +5,9 @@ on:
   pull_request:
     paths:
       - "scripts/publisher_toc.py"
+      - "scripts/discover_publisher_papers.py"
+      - "scripts/test_publisher_discovery.py"
+      - "scripts/fetch_papers.py"
       - "scripts/fetch_toc.py"
       - "scripts/validate_toc.py"
       - "scripts/test_publisher_toc.py"
@@ -25,8 +28,10 @@ jobs:
           python-version: "3.12"
       # Deterministic regression tests do not require publisher access.
       - name: Run regression tests
-        run: python -m unittest discover -s scripts -p test_publisher_toc.py -v
+        run: python -m unittest discover -s scripts -p "test_publisher*.py" -v
       # Network availability is diagnostic, not a deterministic unit test.
       # The smoke check prints per-feed counts and any access errors.
       - name: Probe public publisher feeds
         run: python scripts/publisher_toc.py
+      - name: Preview new relevant feed articles and verify images
+        run: python scripts/discover_publisher_papers.py --preview
