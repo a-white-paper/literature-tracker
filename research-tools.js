@@ -62,7 +62,7 @@
 
   /** Build a stable citation key from author, year and title. */
   function citationKey(paper, index) {
-    const firstAuthor = (paper.authors || ["paper"])[0].split(/\s+/).pop();
+    const firstAuthor = (paper.authors?.[0] || "paper").trim().split(/\s+/).pop();
     const year = (paper.date || "").slice(0, 4) || "nd";
     const firstWord = (paper.title || "paper").split(/\s+/)[0].replace(/[^A-Za-z0-9]/g, "");
     return (firstAuthor + year + firstWord + index).replace(/[^A-Za-z0-9]/g, "");
@@ -76,7 +76,7 @@
       const quote = value => '"' + String(value ?? "").replace(/"/g, '""') + '"';
       return "\uFEFF" + [columns.join(","), ...selected.map(paper =>
         columns.map(column => quote(Array.isArray(paper[column]) ? paper[column].join("; ") : paper[column])).join(",")
-      )].join("\\r\\n");
+      )].join("\r\n");
     }
     if (format === "bibtex") {
       return selected.map((paper, index) => {
@@ -92,9 +92,9 @@
         };
         const body = Object.entries(fields).filter(([, value]) => value)
           .map(([key, value]) => "  " + key + " = {" + bibtexEscape(value) + "}")
-          .join(",\\n");
-        return "@article{" + citationKey(paper, index) + ",\\n" + body + "\\n}";
-      }).join("\\n\\n");
+          .join(",\n");
+        return "@article{" + citationKey(paper, index) + ",\n" + body + "\n}";
+      }).join("\n\n");
     }
 
     return selected.map(paper => {
@@ -107,8 +107,8 @@
       if (paper.abstract) lines.push("AB  - " + paper.abstract.replace(/\s+/g, " "));
       (paper.tags || []).forEach(tag => lines.push("KW  - " + tag));
       lines.push("ER  - ", "");
-      return lines.join("\\r\\n");
-    }).join("\\r\\n");
+      return lines.join("\r\n");
+    }).join("\r\n");
   }
 
   /** Export the selected bibliography in the chosen format. */
@@ -209,6 +209,7 @@
     event.preventDefault();
     const userId = byId("zoteroUserId").value.trim();
     const apiKey = byId("zoteroApiKey").value.trim();
+    byId("zoteroApiKey").value = "";
     const archive = window.literaturePapers || [];
     const selected = personal.getSelectedPapers(archive);
     const unsynced = selected.filter(paper =>
@@ -288,7 +289,6 @@
 
       personal.markZoteroSynced(sentKeys);
       status.textContent = "Zotero accepted " + sentCount + " item(s). The API key was not saved.";
-      byId("zoteroApiKey").value = "";
     } catch (error) {
       console.error(error);
       status.textContent = error.message +
@@ -437,7 +437,8 @@
 
     byId("clearAdvancedFiltersBtn").addEventListener("click", () => {
       window.selectedResearchTags.clear();
-      ["personalView", "categoryFilter", "addedStartDate", "addedEndDate"].forEach(id => {
+      byId("personalView").value = "all";
+      ["categoryFilter", "addedStartDate", "addedEndDate"].forEach(id => {
         byId(id).value = "";
       });
       byId("onlyTocFilter").checked = false;
@@ -450,7 +451,7 @@
     updateSelectionControls();
   }
 
-  window.LiteratureTools = { updateSelectionControls, renderTrendPanel };
+  window.LiteratureTools = { updateSelectionControls, renderTrendPanel, serializePapers };
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", bindEvents, { once: true });
   } else {

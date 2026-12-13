@@ -77,4 +77,22 @@ library.importBackup(backup);
 assert.equal(library.isFavorite(keyA), true);
 assert.ok(saved.size > 0);
 
-console.log("Personal library tests passed.");
+assert.equal(library.matchesView({ ...paperB, tags: ["Unrelated"] }, "recommended", "", [paperA, paperB]), false);
+
+sandbox.document = { readyState: "loading", addEventListener() {} };
+sandbox.fetch = async () => ({ ok: true, json: async () => ({ papers: {} }) });
+vm.runInContext(fs.readFileSync("research-tools.js", "utf8"), sandbox);
+const { serializePapers } = sandbox.window.LiteratureTools;
+const sample = [{ ...paperA, authors: [] }, { ...paperB, authors: ["Jane Chen"] }];
+const csv = serializePapers(sample, "csv");
+assert.equal(csv.split("\r\n").length, 3);
+const ris = serializePapers(sample, "ris");
+assert.match(ris, /^TY  - JOUR\r\nTI  - Visible-light/);
+assert.equal(ris.split("ER  - \r\n").length, 3);
+const bib = serializePapers(sample, "bibtex");
+assert.match(bib, /^@article\{paper2026Visiblelight0,\n  title/);
+assert.match(bib, /\n\}\n\n@article\{Chen2026/);
+assert.deepEqual(JSON.parse(serializePapers(sample, "json")), sample);
+
+console.log("Personal library and export tests passed.");
+
