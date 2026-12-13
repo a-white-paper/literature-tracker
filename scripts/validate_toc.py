@@ -89,6 +89,7 @@ def main():
 
         paper["toc_url"] = ""
         paper["toc_kind"] = ""
+        paper["toc_source"] = ""
 
     PAPERS_FILE.write_text(
         json.dumps(payload, ensure_ascii=False, indent=2),

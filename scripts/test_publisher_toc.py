@@ -1,0 +1,118 @@
+"""Offline regression tests for strict publisher graphical-abstract extraction."""
+
+import unittest
+from unittest.mock import patch
+
+from publisher_toc import canonical_doi, parse_feed, GraphicHTMLParser, ACSListingParser
+from fetch_toc import extract_toc_for_paper
+
+
+class PublisherTOCTests(unittest.TestCase):
+    """Check exact matching, explicit evidence, and safe fallbacks."""
+
+    def test_rss_description(self):
+        raw = b"""<rss><channel>
+        <item><guid>https://doi.org/10.1039/D6SC00001A</guid>
+        <description><![CDATA[<img src="http://pubs.rsc.org/image/d6sc00001a-ga.jpg">]]></description>
+        </item><item><guid>https://doi.org/10.1039/d6sc00002a</guid>
+        <description><![CDATA[<img src="https://pubs.rsc.org/image/figure1.jpg">]]></description>
+        </item></channel></rss>"""
+        self.assertEqual(parse_feed(raw, "https://feeds.rsc.org/rss/SC", "rsc"),
+                         {"10.1039/d6sc00001a": "https://pubs.rsc.org/image/d6sc00001a-ga.jpg"})
+
+    def test_atom_explicit_label_and_lazy_image(self):
+        raw = b"""<feed xmlns="http://www.w3.org/2005/Atom">
+        <entry><id>https://doi.org/10.1002/anie.202600001</id>
+        <summary type="html">&lt;figure class="graphical-abstract"&gt;
+        &lt;img data-src="/images/article.jpg" src="/placeholder.png"&gt;&lt;/figure&gt;</summary></entry>
+        </feed>"""
+        self.assertEqual(parse_feed(raw, "https://onlinelibrary.wiley.com/feed/x", "wiley"),
+                         {"10.1002/anie.202600001": "https://onlinelibrary.wiley.com/images/article.jpg"})
+
+    def test_ambiguous_and_unrelated_images_rejected(self):
+        raw = b"""<rss><channel>
+        <item><guid>10.1021/acs.test.1</guid>
+        <description><![CDATA[<img alt="Graphical abstract" src="https://pubs.acs.org/a.jpg">
+        <img alt="Graphical abstract" src="https://pubs.acs.org/b.jpg">]]></description></item>
+        <item><guid>10.1021/acs.test.2</guid>
+        <description><![CDATA[<img src="https://example.org/figure-toc.jpg">]]></description></item>
+        <item><guid>10.1021/acs.test.3</guid>
+        <description><![CDATA[<img alt="Graphical abstract" src="https://pubs.acs.org/logo.png">]]></description></item>
+        <item><guid>10.1002/anie.123</guid>
+        <description><![CDATA[<img alt="Graphical abstract" src="https://pubs.acs.org/test.jpg">]]></description></item>
+        </channel></rss>"""
+        self.assertEqual(parse_feed(raw, "https://pubs.acs.org/rss/x", "acs"), {})
+
+    def test_page_metadata(self):
+        parser = GraphicHTMLParser("https://pubs.acs.org/article", "acs")
+        parser.feed('<meta property="og:image" content="/cover.jpg">'
+                    '<meta name="citation_graphical_abstract" content="/graphic.png">'
+                    '<img alt="Figure 1" src="/ordinary.png">')
+        self.assertEqual(parser.images, ["https://pubs.acs.org/graphic.png"])
+
+    def test_doi_matching_and_archive(self):
+        paper = {"doi": "10.1039/D6SC00001A", "title": "Example"}
+        feed = {"10.1039/d6sc00001a": ("https://pubs.rsc.org/new.png", "feed")}
+        cache = {"doi:10.1039/d6sc00001a": ("https://pubs.rsc.org/old.png", "graphical abstract", "archive")}
+        with patch("fetch_toc.article_pages") as pages, patch("fetch_toc.image_is_accessible", return_value=True):
+            self.assertEqual(extract_toc_for_paper(paper, cache, feed),
+                             ("https://pubs.rsc.org/new.png", "graphical abstract", "feed"))
+            self.assertEqual(extract_toc_for_paper(paper, cache, {}),
+                             ("https://pubs.rsc.org/old.png", "graphical abstract", "archive"))
+            pages.assert_not_called()
+
+    def test_failed_feed_image_preserves_archive(self):
+        paper = {"doi": "10.1039/d6sc00001a"}
+        feed = {"10.1039/d6sc00001a": ("https://pubs.rsc.org/new.png", "feed")}
+        cache = {"doi:10.1039/d6sc00001a": ("https://pubs.rsc.org/old.png", "graphical abstract", "archive")}
+        with patch("fetch_toc.image_is_accessible", return_value=False):
+            self.assertEqual(extract_toc_for_paper(paper, cache, feed), cache["doi:10.1039/d6sc00001a"])
+
+    def test_doi_version_preserved(self):
+        self.assertEqual(canonical_doi("https://doi.org/10.26434/chemrxiv.123/v1"),
+                         "10.26434/chemrxiv.123/v1")
+
+    def test_acs_native_listing_matches_within_card(self):
+        parser = ACSListingParser("https://pubs.acs.org/jacsat/latest-articles")
+        parser.feed("""
+        <img src="/cover.jpg">
+        <div class="al-article-box">
+          <a href="https://doi.org/10.1021/jacs.6c00001">Paper one</a>
+          <div class="featured-img-wrapper"><img data-src="/article1.jpg"></div>
+        </div>
+        <div class="al-article-box">
+          <a href="https://doi.org/10.1021/jacs.6c00002">Paper two</a>
+          <a href="https://doi.org/10.1021/jacs.6c00003">Related paper</a>
+          <div class="featured-img-wrapper"><img src="/ambiguous.jpg"></div>
+        </div>
+        <div class="al-article-box">
+          <a href="https://doi.org/10.1021/jacs.6c00004">Paper four</a>
+          <img src="/ordinary.jpg">
+        </div>
+        """)
+        self.assertEqual(parser.index,
+                         {"10.1021/jacs.6c00001": "https://pubs.acs.org/article1.jpg"})
+
+    def test_actual_publisher_feed_patterns(self):
+        acs = b"""<rss><channel><item><guid>10.1021/acs.orglett.6c04578</guid>
+        <description><![CDATA[<img src="https://acs.silverchair-cdn.com/acs/content_public/journal/orlef7/pap/10.1021_acs.orglett.6c04578/1/ol6c04578_0005.svg?Expires=2147483647&amp;Signature=example">]]></description></item>
+        <item><guid>10.1021/acs.orglett.6c04579</guid>
+        <description><![CDATA[<img src="https://acs.silverchair-cdn.com/acs/content_public/journal/orlef7/pap/10.1021_acs.orglett.6c04578/1/ol6c04578_0005.svg">]]></description></item></channel></rss>"""
+        images = parse_feed(acs, "https://pubs.acs.org/rss/orlef7/asap.xml", "acs")
+        self.assertEqual(list(images), ["10.1021/acs.orglett.6c04578"])
+        self.assertIn("&Signature=example", images["10.1021/acs.orglett.6c04578"])
+        rsc = b"""<rss><channel><item><guid>10.1039/d6sc07851f</guid>
+        <description><![CDATA[<img src="https://rscj.silverchair-cdn.com/rscj/content_public/journal/sc/pap/10.1039_d6sc07851f/1/m_d6sc07851f-ga.png">]]></description></item></channel></rss>"""
+        self.assertEqual(len(parse_feed(rsc, "http://feeds.rsc.org/rss/SC", "rsc")), 1)
+        wiley = b"""<rss><channel><item><guid>10.1002/anie.202623913</guid>
+        <description><![CDATA[<img src="https://onlinelibrary.wiley.com/cms/asset/example/anie76019-gra-0001-m.png">]]></description></item></channel></rss>"""
+        self.assertEqual(len(parse_feed(wiley, "https://onlinelibrary.wiley.com/feed/15213773/most-recent", "wiley")), 1)
+
+    def test_invalid_feed(self):
+        for raw in (b"<html/>", b"<!DOCTYPE rss><rss/>"):
+            with self.assertRaises(ValueError):
+                parse_feed(raw, "https://feeds.rsc.org/rss/SC", "rsc")
+
+
+if __name__ == "__main__":
+    unittest.main()

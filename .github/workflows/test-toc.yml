@@ -1,0 +1,32 @@
+# Validate the TOC pipeline on pull requests without updating the public archive.
+name: Test publisher TOC
+
+on:
+  pull_request:
+    paths:
+      - "scripts/publisher_toc.py"
+      - "scripts/fetch_toc.py"
+      - "scripts/validate_toc.py"
+      - "scripts/test_publisher_toc.py"
+      - ".github/workflows/test-toc.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  toc-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      # Deterministic regression tests do not require publisher access.
+      - name: Run regression tests
+        run: python -m unittest discover -s scripts -p test_publisher_toc.py -v
+      # Network availability is diagnostic, not a deterministic unit test.
+      # The smoke check prints per-feed counts and any access errors.
+      - name: Probe public publisher feeds
+        run: python scripts/publisher_toc.py
