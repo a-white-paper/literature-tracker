@@ -49,7 +49,7 @@ jobs:
       # For workflow_run events, checkout's default behavior reads the current
       # main branch, which already contains the updater's newly committed data.
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       # Configure metadata required by GitHub Pages for this repository.
       - name: Configure Pages
