@@ -27,6 +27,8 @@ on:
       - "scripts/enrich_bilingual_metadata.py"
       - "scripts/normalize_affiliation_display.py"
       - "scripts/fetch_toc.py"
+      - "scripts/publisher_toc.py"
+      - "scripts/test_publisher_toc.py"
       - "scripts/validate_toc.py"
       - "scripts/validate_papers.py"
       - ".github/workflows/update-papers.yml"
@@ -54,6 +56,10 @@ jobs:
         with:
           python-version: "3.12"
 
+      # Check TOC parsing before the scheduled job makes external requests.
+      - name: Test graphical abstract extraction
+        run: python -m unittest discover -s scripts -p test_publisher_toc.py -v
+
       # Stage 1: query OpenAlex, apply the synthetic-organic admission and
       # materials-exclusion rules, normalize accepted papers, and deduplicate.
       - name: Fetch and filter recent papers
@@ -78,8 +84,8 @@ jobs:
       - name: Normalize affiliation display
         run: python scripts/normalize_affiliation_display.py
 
-      # Stage 5: inspect publisher/article metadata for possible graphical
-      # abstracts. Candidate images are validated separately before display.
+      # Stage 5: read publisher feeds first, then inspect article pages for
+      # missing graphical abstracts. Candidate links are validated separately.
       - name: Enrich papers with TOC metadata
         run: python scripts/fetch_toc.py
 
