@@ -446,8 +446,8 @@ if __name__ == "__main__":
             with urlopen(request, timeout=15) as response:
                 mime = response.headers.get("Content-Type", "").split(";")[0]
                 prefix = response.read(1024)
-            is_image = (prefix.startswith(b"\\x89PNG\\r\\n\\x1a\\n") or
-                        prefix.startswith(b"\\xff\\xd8\\xff") or
+            is_image = (prefix.startswith(b"\x89PNG\r\n\x1a\n") or
+                        prefix.startswith(b"\xff\xd8\xff") or
                         prefix.startswith((b"GIF87a", b"GIF89a")) or
                         b"<svg" in prefix.lower() or
                         (prefix.startswith(b"RIFF") and prefix[8:12] == b"WEBP"))
