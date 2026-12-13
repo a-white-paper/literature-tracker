@@ -207,10 +207,18 @@ function bilingualMetadataBlock(paper) {
  */
 function tocBlock(paper, targetUrl) {
   if (!paper.toc_url) {
+    // Distinguish retrieval failures from articles without a discovered graphic.
+    const reasons = {
+      access_denied: "Publisher access denied / 出版商拒绝访问",
+      image_unreachable: "Image link unavailable / 图片链接暂不可用",
+      request_failed: "Lookup failed / 获取失败",
+      not_found: "No verified graphic found / 未找到图文摘要"
+    };
+    const reason = reasons[paper.toc_status] || "Verified TOC not available / 暂无图文摘要";
     return `
       <div class="toc-unavailable" aria-label="TOC graphic unavailable">
         <span>TOC</span>
-        <small>Verified TOC not available</small>
+        <small>${escapeHTML(reason)}</small>
       </div>`;
   }
 
@@ -227,7 +235,7 @@ function tocBlock(paper, targetUrl) {
           onerror="this.closest('.toc-figure').classList.add('toc-load-error'); this.remove();"
         >
       </a>
-      <figcaption>TOC / graphical abstract</figcaption>
+      <figcaption>${paper.toc_status === "previously_verified" ? "TOC / last check failed · 最近检查失败" : "TOC / graphical abstract"}</figcaption>
     </figure>`;
 }
 
