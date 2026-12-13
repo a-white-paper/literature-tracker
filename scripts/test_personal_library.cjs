@@ -1,4 +1,4 @@
-"""No code is executed here; this file is the Node.js regression test entry point."""
+// Node.js regression tests for browser-local personal library behavior.
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const vm = require("node:vm");
