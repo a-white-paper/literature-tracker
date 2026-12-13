@@ -42,6 +42,7 @@ jobs:
           python -m py_compile scripts/enrich_ai.py
           python scripts/validate_papers.py
           python scripts/check_archive.py ${{ github.event.pull_request.base.sha || github.sha }}
+          python scripts/generate_weekly_report.py
       # Network availability is diagnostic, not a deterministic unit test.
       # The smoke check prints per-feed counts and any access errors.
       - name: Probe incremental historical graphics
