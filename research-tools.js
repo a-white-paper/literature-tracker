@@ -36,7 +36,7 @@
 
   /** Update the export button with the current selected-paper count. */
   function updateSelectionControls() {
-    const count = personal.selectedCount();
+    const count = personal.getSelectedPapers(window.literaturePapers || []).length;
     byId("exportSelectedBtn").textContent = "Export selected (" + count + ")";
     byId("exportSelectedBtn").disabled = count === 0;
   }
