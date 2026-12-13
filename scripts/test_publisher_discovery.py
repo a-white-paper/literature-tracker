@@ -24,6 +24,7 @@ class DiscoveryTests(unittest.TestCase):
         self.assertEqual(rows[0]["abstract"], "Selective alkylation and cross-coupling.")
         papers, added = merge_candidates([], rows)
         self.assertEqual(len(added), 1)
+        self.assertRegex(added[0]["added_at"], r"^\d{4}-\d{2}-\d{2}$")
         self.assertIn("Photocatalysis", added[0]["tags"])
         old = dict(papers[0], toc_url="old-image", title_zh="existing")
         merged, added = merge_candidates([old], rows)
