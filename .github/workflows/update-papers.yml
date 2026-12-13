@@ -43,6 +43,7 @@ on:
       - "scripts/generate_weekly_report.py"
       - "scripts/test_weekly_report.py"
       - "scripts/enrich_ai.py"
+      - "scripts/run_local_ai.sh"
       - "ai_enrichment.json"
       - "app.js"
       - "index.html"
@@ -119,9 +120,32 @@ jobs:
       - name: Normalize affiliation display
         run: python scripts/normalize_affiliation_display.py
 
-      # Optional AI notes run only when the repository owner adds OPENAI_API_KEY
-      # as a GitHub Actions secret. AI failures do not block literature ingestion.
-      - name: Generate optional AI paper analyses
+      # No key is sent to the browser or to the local inference process.
+      - name: Choose analysis provider
+        id: provider
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          if [[ -n "$OPENAI_API_KEY" ]]; then
+            echo "name=openai" >> "$GITHUB_OUTPUT"
+          else
+            echo "name=local" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Cache the verified local model
+        if: steps.provider.outputs.name == 'local'
+        uses: actions/cache@v4
+        continue-on-error: true
+        with:
+          path: ~/.cache/literature-ai
+          key: qwen3-4b-7485fe6f
+      - name: Generate Chinese notes on the runner
+        if: steps.provider.outputs.name == 'local'
+        timeout-minutes: 12
+        continue-on-error: true
+        run: bash scripts/run_local_ai.sh 5
+      - name: Generate Chinese notes using the configured OpenAI account
+        if: steps.provider.outputs.name == 'openai'
+        timeout-minutes: 12
         continue-on-error: true
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
@@ -149,7 +173,7 @@ jobs:
           python scripts/check_archive.py
 
       # Produce a refreshed Monday-to-Sunday report from the validated archive.
-      # AI notes are included only when the optional enrichment secret is configured.
+      # Reuse available notes from either provider.
       - name: Generate weekly literature report
         run: python scripts/generate_weekly_report.py
 

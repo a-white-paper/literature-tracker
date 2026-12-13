@@ -5,6 +5,7 @@ on:
   pull_request:
     paths:
       - "scripts/*.py"
+      - "scripts/run_local_ai.sh"
       - "app.js"
       - "personal-library.js"
       - "research-tools.js"
@@ -49,3 +50,10 @@ jobs:
         run: python scripts/probe_toc_backfill.py
       - name: Preview new relevant feed articles and verify images
         run: python scripts/discover_publisher_papers.py --preview
+      # Exercise the real CPU model only when its runner or adapter changes.
+      - name: Smoke test local analysis without publishing any data
+        timeout-minutes: 8
+        run: |
+          if ! git diff --quiet HEAD^1 HEAD -- scripts/run_local_ai.sh scripts/enrich_ai.py; then
+            bash scripts/run_local_ai.sh 1
+          fi
