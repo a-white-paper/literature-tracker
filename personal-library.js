@@ -162,7 +162,10 @@
     if (view === "favorites" && !isFavorite(key)) return false;
     if (view === "read" && !isRead(key)) return false;
     if (view === "unread" && isRead(key)) return false;
-    if (view === "recommended" && recommendationScore(paper, allPapers || []) <= 0) return false;
+    if (view === "recommended" &&
+        (isFavorite(key) || isRead(key) || recommendationScore(paper, allPapers || []) <= 0)) {
+      return false;
+    }
     if (category && !getPaperCategories(key).includes(category)) return false;
     return true;
   }
@@ -250,7 +253,8 @@
     });
 
     const tags = paper.tags || [];
-    if (!profile.size) return Number(paper.relevance || 0) / 100;
+    // Do not call relevance-only sorting a personal recommendation before a profile exists.
+    if (!profile.size) return 0;
     const affinity = tags.reduce((sum, tag) => sum + (profile.get(tag) || 0), 0);
     const maxAffinity = [...profile.values()].reduce((sum, value) => sum + value, 0);
     return (affinity / Math.max(1, maxAffinity)) * 100 + Number(paper.relevance || 0) / 10;
