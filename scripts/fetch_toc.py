@@ -22,7 +22,7 @@ from urllib.request import Request, urlopen
 
 from publisher_toc import GraphicHTMLParser, canonical_doi, load_feed_index, publisher_family, image_is_accessible, retain_recent_feed_links
 from validate_toc import is_verified_toc
-from archive_toc import archive_graphics
+from archive_toc import archive_graphics, prepare_archive_rows
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -257,7 +257,7 @@ def valid_candidate(url):
     return is_verified_toc({"toc_url": url, "toc_kind": "graphical abstract"})
 
 
-def extract_toc_for_paper(paper, cache, feed_index, diagnostics=None, backfill=False):
+def extract_toc_for_paper(paper, cache, feed_index, diagnostics=None, backfill=False, archive_rows=None, archive_error=None):
     """Return a verified link; record why retrieval did not succeed if requested."""
     info = diagnostics if diagnostics is not None else {}
     doi = canonical_doi(paper.get("doi"))
@@ -281,7 +281,12 @@ def extract_toc_for_paper(paper, cache, feed_index, diagnostics=None, backfill=F
     if backfill:
         info["toc_archive_checked"] = datetime.now(timezone.utc).isoformat()
         try:
-            for image, source in archive_graphics(doi):
+            if archive_error:
+                info["toc_archive_error"] = archive_error
+                candidates = []
+            else:
+                candidates = archive_graphics(doi, archive_rows)
+            for image, source in candidates:
                 if valid_candidate(image) and image_is_accessible(image):
                     info["toc_status"] = "verified"
                     return image, "graphical abstract", source
@@ -320,10 +325,10 @@ def extract_toc_for_paper(paper, cache, feed_index, diagnostics=None, backfill=F
     return "", "", ""
 
 
-def enrich_one(index, paper, cache, feed_index, backfill=False):
+def enrich_one(index, paper, cache, feed_index, backfill=False, archive_rows=None, archive_error=None):
     """Return updated graphics and diagnostic fields without changing bibliography."""
     info = {}
-    toc_url, toc_kind, toc_source = extract_toc_for_paper(paper, cache, feed_index, info, backfill)
+    toc_url, toc_kind, toc_source = extract_toc_for_paper(paper, cache, feed_index, info, backfill, archive_rows, archive_error)
     enriched = dict(paper)
     if backfill:
         enriched.pop("toc_archive_error", None)
@@ -347,13 +352,17 @@ def main():
 
     backfill = backfill_batch(papers)
     print(f"Open-access archive backfill batch: {len(backfill)} records")
+    archive_rows, archive_errors = prepare_archive_rows([canonical_doi(papers[i].get("doi")) for i in sorted(backfill)])
+    print(f"Archive search: {len(archive_rows)} resolved searches, {len(archive_errors)} failed searches")
     enriched = [None] * len(papers)
     found_count = 0
     graphical_abstract_count = 0
 
     with ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
         futures = [
-            executor.submit(enrich_one, index, paper, cache, feed_index, index in backfill)
+            executor.submit(enrich_one, index, paper, cache, feed_index, index in backfill,
+                            archive_rows.get(canonical_doi(paper.get("doi")), []),
+                            archive_errors.get(canonical_doi(paper.get("doi"))))
             for index, paper in enumerate(papers)
         ]
 
