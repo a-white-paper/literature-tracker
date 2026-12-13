@@ -37,6 +37,7 @@ on:
       - "scripts/validate_papers.py"
       - "personal-library.js"
       - "research-tools.js"
+      - "scripts/test_personal_library.cjs"
       - "app.js"
       - "index.html"
       - "style.css"
@@ -79,6 +80,7 @@ jobs:
           node --check app.js
           node --check personal-library.js
           node --check research-tools.js
+          node scripts/test_personal_library.cjs
           python scripts/validate_papers.py
           python scripts/check_archive.py
 
