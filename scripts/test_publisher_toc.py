@@ -4,7 +4,8 @@ import unittest
 from unittest.mock import patch
 
 from publisher_toc import canonical_doi, parse_feed, GraphicHTMLParser, ACSListingParser
-from fetch_toc import extract_toc_for_paper
+from fetch_toc import extract_toc_for_paper, backfill_batch
+from archive_toc import graphical_refs
 
 
 class PublisherTOCTests(unittest.TestCase):
@@ -65,8 +66,33 @@ class PublisherTOCTests(unittest.TestCase):
         paper = {"doi": "10.1039/d6sc00001a"}
         feed = {"10.1039/d6sc00001a": ("https://pubs.rsc.org/new.png", "feed")}
         cache = {"doi:10.1039/d6sc00001a": ("https://pubs.rsc.org/old.png", "graphical abstract", "archive")}
-        with patch("fetch_toc.image_is_accessible", return_value=False):
+        with patch("fetch_toc.image_is_accessible", return_value=False), patch("fetch_toc.article_pages", return_value=[]):
             self.assertEqual(extract_toc_for_paper(paper, cache, feed), cache["doi:10.1039/d6sc00001a"])
+
+    def test_open_archive_only_explicit_graphical_abstract(self):
+        raw = b"""<article xmlns:xlink="http://www.w3.org/1999/xlink"><front><article-meta>
+        <article-id pub-id-type="doi">10.1021/test.1</article-id>
+        <abstract abstract-type="graphical"><graphic xlink:href="ga.png"/></abstract>
+        </article-meta></front><body><fig><label>Figure 1</label>
+        <graphic xlink:href="ordinary.png"/></fig></body></article>"""
+        self.assertEqual(graphical_refs(raw, "10.1021/test.1"), ["ga.png"])
+        self.assertEqual(graphical_refs(raw, "10.1021/test.2"), [])
+
+    def test_archive_backfill_and_status(self):
+        info = {}
+        with patch("fetch_toc.archive_graphics", return_value=[("https://europepmc.org/image.png", "xml")]), patch("fetch_toc.image_is_accessible", return_value=True):
+            self.assertEqual(extract_toc_for_paper({"doi": "10.1021/test.1"}, {}, {}, info, True),
+                             ("https://europepmc.org/image.png", "graphical abstract", "xml"))
+        self.assertEqual(info["toc_status"], "verified")
+        with patch("fetch_toc.article_pages", return_value=["https://pubs.acs.org/example"]), patch("fetch_toc.page_image_candidates", side_effect=Exception("HTTP Error 403")):
+            info = {}
+            self.assertEqual(extract_toc_for_paper({"doi": "10.1021/test.1"}, {}, {}, info), ("", "", ""))
+            self.assertEqual(info["toc_status"], "access_denied")
+
+    def test_backfill_rotation(self):
+        papers = [{"date": "2026-10-01", "toc_archive_checked": "2026-12-12"},
+                  {"date": "2026-11-01"}, {"date": "2026-10-01", "toc_url": "present"}]
+        self.assertEqual(backfill_batch(papers, 1), {1})
 
     def test_doi_version_preserved(self):
         self.assertEqual(canonical_doi("https://doi.org/10.26434/chemrxiv.123/v1"),
