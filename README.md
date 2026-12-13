@@ -75,7 +75,7 @@ Zotero submission requires a Zotero user library ID and an API key with write pe
 
 New papers discovered after this feature is deployed receive an added_at field representing the first date they entered this archive. Existing legacy records are intentionally left without a fabricated intake date; enable the option to include older records with unknown entry dates only when you want them included in an intake-date query.
 
-The trend chart, similar-paper ranking, recommendations, and weekly digest are transparent rule-based tools, not generative-AI analyses. AI-generated Chinese abstracts, novelty/significance analysis, and natural-language Q&A require a secure server-side AI endpoint and a server-held API key. Do not place an OpenAI API key in this public static site's JavaScript or papers.json.
+The trend chart, similar-paper ranking, personal recommendations, and weekly digest are transparent rule-based tools, not generative-AI analyses. An optional server-side pipeline in scripts/enrich_ai.py can generate Chinese summaries, cautious potential-contribution points, and research-significance notes. To enable it, add OPENAI_API_KEY as a GitHub Actions repository secret; the workflow processes at most five papers per run and stores results separately in ai_enrichment.json. OpenAI API usage is billable. The key is never placed in browser JavaScript or papers.json. Natural-language AI Q&A still requires a separately deployed secure server-side endpoint; a public static GitHub Pages site cannot safely hold an API key.
 
 ## Browser-side feature tests
 
