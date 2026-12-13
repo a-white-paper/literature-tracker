@@ -10,6 +10,8 @@ import json
 from pathlib import Path
 from datetime import date, timedelta, timezone, datetime
 import re
+import time
+from urllib.error import HTTPError, URLError
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 from html.parser import HTMLParser
@@ -45,7 +47,7 @@ WILEY_FEEDS = {
     "Chinese Journal of Chemistry": "16147065",
     "ChemElectroChem": "21960216",
     "Advanced Science": "21983844",
-    "Angewandte Chemie": "15216757",
+    "Angewandte Chemie": "15213757",
     "ChemSusChem": "1864564X",
     "ChemBioChem": "14397633",
     "ChemistrySelect": "23656549",
@@ -76,7 +78,7 @@ FEEDS.update({
 # They are for backfill, not new-paper discovery, because issue dates can differ
 # from online publication dates. The live probe reports unsupported endpoints.
 ISSUE_FEEDS = {
-    name + " (current issue)": ("acs", url.replace("/asap.xml", "/current.xml"))
+    name + " (current issue)": ("acs", url.replace("/asap.xml", "/currentIssue.xml"))
     for name, (family, url) in FEEDS.items() if family == "acs"
 }
 
@@ -96,6 +98,17 @@ FEED_ALTERNATIVES.update({
         "ACS Catalysis": "accacs", "JOC": "joceah",
     }.items()
 })
+
+# Journal-specific publisher feeds may carry richer descriptions than the
+# generic Wiley hostname. These alternatives use public, documented feed paths.
+FEED_ALTERNATIVES.update({
+    name: f"https://chemistry-europe.onlinelibrary.wiley.com/feed/{WILEY_FEEDS[name].lower()}/most-recent"
+    for name in ("European Journal of Organic Chemistry", "ChemElectroChem",
+                 "ChemSusChem", "ChemBioChem", "The Chemical Record")
+})
+FEED_ALTERNATIVES["Advanced Synthesis & Catalysis"] = (
+    "https://advanced.onlinelibrary.wiley.com/feed/16154169/most-recent"
+)
 
 # The public ACS ASAP pages expose native graphical abstracts in article cards.
 # These are a useful secondary source when the feed carries only text.
@@ -472,23 +485,48 @@ def load_feed_index():
     return index
 
 
+def image_access_status(image_url):
+    """Return an actionable result; retry only transient network failures.
+
+    Never retry a forbidden response or modify a publisher's signed URL.
+    Validate the actual response bytes rather than trusting the filename.
+    """
+    for attempt in range(2):
+        try:
+            request = Request(image_url, headers={"User-Agent": UA, "Accept": "image/*"})
+            with urlopen(request, timeout=12) as response:
+                mime = response.headers.get("Content-Type", "").split(";")[0].strip().lower()
+                prefix = response.read(8192)
+            valid = (prefix.startswith(b"\x89PNG\r\n\x1a\n") or
+                     prefix.startswith(b"\xff\xd8\xff") or
+                     prefix.startswith((b"GIF87a", b"GIF89a")) or
+                     (mime == "image/svg+xml" and b"<svg" in prefix.lower()) or
+                     (prefix.startswith(b"RIFF") and prefix[8:12] == b"WEBP"))
+            return "verified" if mime.startswith("image/") and valid else "invalid_image_response"
+        except HTTPError as exc:
+            if exc.code not in {429, 500, 502, 503, 504} or attempt:
+                return f"http_{exc.code}"
+            # Respect short Retry-After values; defer longer waits to next run.
+            wait = exc.headers.get("Retry-After", "2") if exc.headers else "2"
+            try:
+                delay = float(wait)
+            except ValueError:
+                return f"http_{exc.code}"
+            if not 0 <= delay <= 10:
+                return f"http_{exc.code}"
+            time.sleep(max(1, delay))
+        except (TimeoutError, URLError):
+            if attempt:
+                return "network_error"
+            time.sleep(2)
+        except Exception:
+            return "request_error"
+    return "request_error"
+
+
 def image_is_accessible(image_url):
-    """Check a public image response without downloading or storing the graphic."""
-    try:
-        request = Request(image_url, headers={"User-Agent": UA, "Accept": "image/*"})
-        with urlopen(request, timeout=10) as response:
-            mime = response.headers.get("Content-Type", "").split(";")[0].lower()
-            prefix = response.read(2048)
-        # Reject HTML error pages even if the server uses HTTP 200.
-        return mime.startswith("image/") and (
-            prefix.startswith(b"\x89PNG\r\n\x1a\n") or
-            prefix.startswith(b"\xff\xd8\xff") or
-            prefix.startswith((b"GIF87a", b"GIF89a")) or
-            (mime == "image/svg+xml" and b"<svg" in prefix.lower()) or
-            (prefix.startswith(b"RIFF") and prefix[8:12] == b"WEBP")
-        )
-    except Exception:
-        return False
+    """Compatibility wrapper for callers needing a boolean result."""
+    return image_access_status(image_url) == "verified"
 
 
 def retain_recent_feed_links(index, path, today=None):
