@@ -6,6 +6,7 @@ and authors must come from the feed, not guesses. A feed description is labelled
 as a publisher summary, not silently represented as a full abstract.
 """
 import html
+from collections import Counter
 import json
 import re
 import xml.etree.ElementTree as ET
@@ -25,19 +26,23 @@ SKIP_TITLE = re.compile(r"^(?:correction|corrigendum|erratum|retraction|editoria
 class TextExtractor(HTMLParser):
     """Extract visible text, without HTML, scripts, or style declarations."""
     def __init__(self):
+        """Initialize the parser and its per-document state."""
         super().__init__(convert_charrefs=True)
         self.parts = []
         self.hidden = 0
 
     def handle_starttag(self, tag, attrs):
+        """Process an opening HTML tag and its attributes, updating parser state."""
         if tag in {"script", "style"}:
             self.hidden += 1
 
     def handle_endtag(self, tag):
+        """Close the given HTML tag and discard its local context."""
         if tag in {"script", "style"}:
             self.hidden = max(0, self.hidden - 1)
 
     def handle_data(self, data):
+        """Collect relevant text from the current HTML context."""
         if not self.hidden:
             self.parts.append(data)
 
@@ -180,13 +185,17 @@ def main(preview=False):
             candidates.extend(rows)
             images.update(links)
     papers, added = merge_candidates(payload["papers"], candidates)
-    from publisher_toc import image_is_accessible
+    from publisher_toc import image_access_status
     matched = [p for p in added if canonical_doi(p["doi"]) in images]
     accessible = []
     if preview:
         with ThreadPoolExecutor(max_workers=4) as pool:
-            results = pool.map(image_is_accessible, [images[canonical_doi(p["doi"])][0] for p in matched])
-            accessible = [p for p, ok in zip(matched, results) if ok]
+            results = list(pool.map(image_access_status, [images[canonical_doi(p["doi"])][0] for p in matched]))
+            accessible = [p for p, status in zip(matched, results) if status == "verified"]
+            print("New paper image diagnostics: " + json.dumps(Counter(results), sort_keys=True))
+            for paper, status in zip(matched, results):
+                if status != "verified":
+                    print(f"New paper image: {paper['doi']} {status}")
         for p in accessible:
             print(f"Verified new relevant article graphic: {p['doi']} — {p['title']}")
     print(f"Publisher discovery: {len(candidates)} candidates; {len(added)} new relevant papers; {len(matched)} have image links")

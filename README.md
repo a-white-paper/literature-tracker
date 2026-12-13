@@ -1,0 +1,50 @@
+# Literature Tracker
+
+[在线文献库](https://a-white-paper.github.io/literature-tracker/) 按主题追踪有机合成及相关论文，支持中文检索、日期筛选、通讯作者和图文摘要。
+
+## 数据流程
+
+1. `scripts/fetch_papers.py` 读取历史库，按研究主题筛选 OpenAlex 结果。`scripts/discover_publisher_papers.py` 只追加符合条件的新记录，保留 RSS 摘要的来源。同名但 DOI 不同的冲突条目留待核对。
+2. `validate_publication_dates.py` 依据来源校正未来期次日期。`enrich_bilingual_metadata.py`、`institution_names.py` 和 `normalize_affiliation_display.py` 处理通讯作者、中文标题和单位。
+3. `publisher_toc.py` 解析期刊订阅和 ACS 当期条目。`fetch_toc.py` 以精确 DOI 关联图片，优先保留仍可用的历史地址，文章页须提供匹配 DOI。链接和来源保存在 `papers.json`，无需托管图片文件。
+4. `archive_toc.py` 和 `pmc_open.py` 处理开放获取补录。每轮最多 60 篇，优先未查记录。使用 [PMC ID Converter](https://pmc.ncbi.nlm.nih.gov/tools/id-converter-api/) 每批最多 40 条，核对 [PMC 开放存储](https://pmc.ncbi.nlm.nih.gov/tools/pmcaws/) 当前版本的 DOI、开放状态、撤稿状态、JATS 标记和媒体清单。Europe PMC 附件须与清单校验和一致。服务故障时可退回 Europe PMC 的十条 DOI 批量查询与开放 XML。
+5. `validate_toc.py` 检查类型和链接，`validate_papers.py` 检查数据结构、日期和重复项，`check_archive.py` 对比更新前后的 DOI、图片和关键字段。校验失败会阻止自动提交。
+6. 根目录的 `index.html`、`app.js`、`style.css` 直接读取 JSON。缺图状态来自 `toc_status`，具体访问原因保存在 `toc_reason`。浏览器加载失败时仍保留论文入口。
+
+## 如何判断 TOC
+
+- 仅接收明确图文摘要标签或已验证的出版商专用位置。跳过封面、普通正文插图、社交图片、标识符冲突和多图歧义。ACS 的订阅卡片须满足官方来源与 CDN 路径 DOI 规则。
+- Wiley 的 adsc、ejoc、celc 使用期刊目录中研究或综述条目的首图及短摘要，随后为独立论文摘要。要求来源、期刊域名、ISSN、文章编号和完整结构吻合。单独出现 `blkfxd` 不构成证据。新增期刊请先保存删去正文的真实 XML 结构样例，核对正例和封面等反例，再更新 `FEEDS`、域名和精确匹配规则并运行网络测试。
+- 验证完整响应的 MIME 和格式特征，限制为 8 MB。拒绝登录页和类型错配。403 记录拒绝或挑战提示，只有可证实过期时才记为过期。保留签名 URL，不尝试绕过访问控制。
+- `toc_feed_cache.json` 保存 60 天候选。已验证地址独立存于文献库，每 7 天复查。拒绝访问的同一链接通常等待 3 天，新签名或轮到开放补录时可提前检查。历史未命中缓存 14 天，网络错误按 1、2、4、7 天退避。最多两个并发历史任务。完整参数见上述三个抓取模块。
+
+## 运行与部署
+
+使用 Python 3.12 标准库、Git 和 Node.js，在仓库根目录运行以下命令。
+
+```sh
+python -m unittest discover -s scripts -v
+node --check app.js
+python scripts/validate_papers.py
+python scripts/check_archive.py
+python scripts/probe_toc_backfill.py
+python scripts/discover_publisher_papers.py --preview
+python -m http.server 8000 --bind 127.0.0.1
+```
+
+最后两个 Python 网络探测脚本只读。访问 [本机预览](http://127.0.0.1:8000/) 检查筛选、图片和不同屏宽。生产脚本会修改 JSON，应在独立分支运行并检查差异。
+
+GitHub Actions 中选择 **Update literature → Run workflow → main** 可手动刷新。计划触发时间为北京时间 08:00、20:00，实际启动可能延迟。`literature-update` 并发组串行写入。Pages 源设为 GitHub Actions，`pages.yml` 在 main 推送或更新成功后部署。核对部署日志，并比较线上 `papers.json` 与最新 main。
+
+## 2026-12-13 接管验证
+
+| 阶段 | 结果 |
+| --- | --- |
+| main 与 PR #7 | 382 篇，29 个图片地址，226 条缓存。原测试 18 项通过 |
+| [原 Actions 探测](https://github.com/a-white-paper/literature-tracker/actions/runs/49091109123) | 已有缺图 9/17，新发现 0/24，分别统计 |
+| 本地 Wiley 目录 | adsc 22/27，ejoc 74/77，celc 4/5。这里统计解析结果 |
+| 本地历史补录 | 订阅源 26 张，开放存储清单核对 34 张，重叠 0 张。写入后 89/382 |
+| 本地新增预览 | 40 篇中 38 张通过请求验证，未计入历史补录 |
+| 本地图片复查 | Python 87/89，Beilstein 两张 TLS 验证失败。Chrome 解码 89/89。1440 与 390 像素宽度均通过检索和日期测试 |
+
+以上是一次快照。网络可访问性随运行环境变化，历史命中数和浏览器可见数须分别记录。

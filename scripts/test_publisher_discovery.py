@@ -7,6 +7,7 @@ from discover_publisher_papers import parse_candidates, merge_candidates
 
 class DiscoveryTests(unittest.TestCase):
     def test_recent_relevant_and_duplicate(self):
+        """Check recent relevant and duplicate."""
         raw = b"""<rss><channel>
         <item><title>Photoredox radical coupling for organic synthesis</title>
         <guid>10.1021/acs.orglett.6c00001</guid><pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
@@ -30,6 +31,7 @@ class DiscoveryTests(unittest.TestCase):
         self.assertFalse(added)
 
     def test_missing_date_and_conflicting_publisher(self):
+        """Check missing date and conflicting publisher."""
         raw = b"""<rss><channel><item><title>Photoredox coupling</title>
         <guid>10.1021/test.1</guid></item><item><title>Photoredox coupling</title>
         <guid>10.1002/test.2</guid><pubDate>2026-12-11</pubDate></item></channel></rss>"""

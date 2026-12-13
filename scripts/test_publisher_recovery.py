@@ -1,0 +1,163 @@
+"""Regression tests for exact linking, OA evidence, HTTP status and retention."""
+
+import hashlib
+import json
+import unittest
+from datetime import date
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from unittest.mock import patch
+from urllib.error import HTTPError
+
+from archive_toc import get_bytes, graphical_refs
+from check_archive import check_archive
+from fetch_toc import backfill_batch, enrich_one, page_image_candidates
+from pmc_open import current_versions, open_graphics
+from publisher_toc import http_status, image_matches_type, parse_feed, retain_recent_feed_links
+
+DOI = "10.1002/ejoc.70884"
+FEED = "https://onlinelibrary.wiley.com/feed/10990690/most-recent"
+IMAGE = ("https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/"
+         "097009c2-cac2-4951-bf19-09d5a58bd5f2/ejoc70884-blkfxd-0001-m.png")
+# Structural excerpt of the 2026-12-13 publisher feed. Prose omitted.
+ITEM = f"""<item><guid>{DOI}</guid><category>Research Article</category>
+<source>Wiley: European Journal of Organic Chemistry: Table of Contents</source>
+<content:encoded><![CDATA[<img src="{IMAGE}" alt="Title"/>
+<p>Summary</p><br/><p>Full abstract</p>]]></content:encoded></item>"""
+
+
+def parse_items(items):
+    """Return the graphic index for a string of Wiley item elements."""
+    return parse_feed(('<rss xmlns:content="urn:content">' + items + '</rss>').encode(), FEED, "wiley")
+
+
+class RecoveryTests(unittest.TestCase):
+    """Exercise evidence boundaries and scheduled-update failure handling."""
+
+    def test_wiley_toc_slot(self):
+        """Only accept an exact-DOI research or review slot on an audited feed."""
+        self.assertEqual(parse_items(ITEM), {DOI: IMAGE})
+        for before, after in [("Research Article", "Cover"), ("Research Article", "Guest Editorial"),
+                              ("ejoc70884", "ejoc70885"), ("blkfxd", "fig"),
+                              ("<br/>", ""), ("Table of Contents", "Other"),
+                              ("<img ", '<img src="other.png"/><img ')]:
+            with self.subTest(after=after):
+                self.assertEqual(parse_items(ITEM.replace(before, after)), {})
+
+    def test_conflicts(self):
+        """Reject mixed identifiers and distinct images for a duplicate DOI."""
+        self.assertFalse(parse_items(ITEM.replace("<guid>", "<doi>10.1002/x</doi><guid>")))
+        self.assertFalse(parse_items(ITEM + ITEM.replace("097009c2", "087009c2")))
+
+    def test_cross_doi_page(self):
+        """A valid graphic label on a different article must not transfer."""
+        with patch("fetch_toc.urlopen") as fetch:
+            response = fetch.return_value.__enter__.return_value
+            response.geturl.return_value = "https://example.org/"
+            response.headers = {"Content-Type": "text/html"}
+            response.read.return_value = (b'<meta name="citation_doi" content="10.1002/other">'
+                                          b'<img alt="Graphical abstract" src="/toc.png">')
+            self.assertEqual(page_image_candidates(FEED, "wiley", DOI), [])
+
+    def test_expiration_and_access(self):
+        """Keep denial, challenge, authentication, expiry and redirects separate."""
+        for code, headers, expected in [(403, {}, "http_403"), (401, {}, "authentication_required"),
+                                        (403, {"cf-mitigated": "challenge"}, "http_403_challenge"),
+                                        (302, {}, "redirect_error")]:
+            self.assertEqual(http_status(HTTPError(IMAGE, code, "", headers, None)), expected)
+        self.assertEqual(http_status(HTTPError(IMAGE + "?Expires=1", 403, "", {}, None)), "expired_url")
+
+    def test_type_and_signature(self):
+        """Reject mismatched, truncated and HTML-wrapped images."""
+        self.assertFalse(image_matches_type("image/png", b"\xff\xd8\xff\xff\xd9"))
+        self.assertFalse(image_matches_type("image/png", b"\x89PNG\r\n\x1a\n"))
+        self.assertFalse(image_matches_type("image/svg+xml", b"<html><svg/></html>"))
+        self.assertTrue(image_matches_type("image/svg+xml", b'<svg xmlns="http://www.w3.org/2000/svg"/>'))
+
+    def test_403_survives_enrichment(self):
+        """Retain a once-valid URL and its failure even if the feed is identical."""
+        paper = {"doi": DOI, "toc_url": IMAGE, "toc_kind": "graphical abstract", "toc_source": FEED}
+        with patch("fetch_toc.image_access_status", return_value="http_403") as check:
+            _, result = enrich_one(0, paper, {}, {DOI: (IMAGE, FEED)})
+            check.assert_called_once()
+            self.assertEqual(result["toc_url"], IMAGE)
+            self.assertEqual(result["toc_reason"], "http_403")
+            self.assertEqual(result["toc_status"], "previously_verified")
+            _, result = enrich_one(0, {"doi": DOI}, {}, {DOI: (IMAGE, FEED)})
+            self.assertEqual(result["toc_status"], "access_denied")
+            check.reset_mock()
+            enrich_one(0, result, {}, {DOI: (IMAGE, FEED)})
+            check.assert_not_called()
+            enrich_one(0, result, {}, {DOI: (IMAGE + "?new", FEED)})
+            check.assert_called_once()
+
+    def test_retry_schedule(self):
+        """Cache misses longer than network failures and rotate through untouched DOIs."""
+        with patch("fetch_toc.article_pages", return_value=[]):
+            _, failed = enrich_one(0, {"doi": DOI}, {}, {}, True, [], "TimeoutError")
+            _, miss = enrich_one(0, {"doi": DOI}, {}, {}, True, [])
+        self.assertLess(failed["toc_archive_retry"], miss["toc_archive_retry"])
+        self.assertEqual(backfill_batch([failed, miss, {"doi": "10.1021/test"}]), {2})
+        self.assertEqual(failed["toc_status"], "request_failed")
+        self.assertEqual(miss["toc_archive_result"], "no_archive_match")
+
+    def test_retry_delays(self):
+        """Retry transient archive failures twice and never retry 403."""
+        with patch("archive_toc.time.sleep") as sleep, patch("archive_toc.urlopen", side_effect=TimeoutError):
+            with self.assertRaises(TimeoutError):
+                get_bytes(FEED, 100)
+            self.assertEqual([c.args[0] for c in sleep.call_args_list], [1, 2])
+        with patch("archive_toc.urlopen", side_effect=HTTPError(FEED, 403, "", {}, None)) as request:
+            with self.assertRaises(HTTPError):
+                get_bytes(FEED, 100)
+            request.assert_called_once()
+
+    def test_pmc_version(self):
+        """Reject incomplete batches and select only the current version of the same DOI."""
+        records = [{"requested-id": DOI, "doi": DOI, "pmcid": "PMC42", "versions": [
+            {"pmcid": "PMC42.1", "doi": DOI, "current": False},
+            {"pmcid": "PMC42.2", "doi": DOI, "current": True}]}]
+        read = lambda url, limit: json.dumps({"records": records})
+        self.assertEqual(current_versions([DOI], read), {DOI: "PMC42.2"})
+        with self.assertRaises(ValueError):
+            current_versions([DOI, "10.1021/test"], read)
+
+    def test_manifest(self):
+        """Verify XML provenance, permission, version and checksum before linking."""
+        xml = f"""<article><front><article-meta><article-id pub-id-type="doi">{DOI}</article-id>
+        <abstract abstract-type="graphical"><graphic href="summary.webp"/></abstract>
+        </article-meta></front></article>""".encode()
+        digest = hashlib.md5(b"sample", usedforsecurity=False).hexdigest()
+        meta = {"pmcid": "PMC42", "version": 2, "doi": DOI, "is_pmc_openaccess": True,
+                "is_retracted": False, "media_urls": ["s3://pmc-oa-opendata/PMC42.2/summary.webp?md5=" + digest]}
+
+        def read(url, limit):
+            """Return a bounded mock response for the requested metadata, XML or image URL."""
+            if url.endswith(".json"):
+                return json.dumps(meta).encode()[:limit]
+            return xml if url.endswith(".xml") else b"sample"
+
+        result = open_graphics(DOI, "PMC42.2", read, graphical_refs)
+        self.assertIn("version=2", result[0][0])
+        meta["is_retracted"] = True
+        self.assertFalse(open_graphics(DOI, "PMC42.2", read, graphical_refs))
+        meta["is_retracted"] = False
+        meta["media_urls"][0] += "0"
+        with self.assertRaises(ValueError):
+            open_graphics(DOI, "PMC42.2", read, graphical_refs)
+
+    def test_cache_and_integrity(self):
+        """Expire only feed candidates, while rejecting paper or verified-image loss."""
+        with TemporaryDirectory() as folder:
+            path = Path(folder) / "cache.json"
+            retain_recent_feed_links({DOI: (IMAGE, FEED)}, path, date(2026, 1, 1))
+            self.assertIn(DOI, retain_recent_feed_links({}, path, date(2026, 1, 20)))
+            self.assertFalse(retain_recent_feed_links({}, path, date(2026, 4, 1)))
+        paper = {"doi": DOI, "toc_url": IMAGE, "toc_kind": "graphical abstract"}
+        for updated in [[], [dict(paper, toc_url="")], [paper, paper], [dict(paper, doi="10.1002/different")]]:
+            with self.assertRaises(ValueError):
+                check_archive([paper], updated, {})
+
+
+if __name__ == "__main__":
+    unittest.main()

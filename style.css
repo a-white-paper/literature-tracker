@@ -426,7 +426,10 @@ body {
 }
 
 .toc-figure.toc-load-error::before {
-  content: "TOC image could not be loaded";
+  content: attr(data-error);
+  padding: 12px;
+  text-align: center;
+  pointer-events: none;
   position: absolute;
   inset: 0;
   display: grid;
@@ -457,7 +460,10 @@ body {
 }
 
 .toc-unavailable small {
-  font-size: 11px;
+  color: #52647a;
+  text-align: center;
+  padding: 0 12px;
+  font-size: 12px;
 }
 
 .abstract {

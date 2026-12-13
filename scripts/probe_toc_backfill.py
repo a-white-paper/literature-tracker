@@ -13,6 +13,8 @@ def probe_archive(paper, rows, errors):
     try:
         if doi in errors:
             return doi, errors[doi]
+        if not rows.get(doi):
+            return doi, "no_archive_match"
         candidates = archive_graphics(doi, rows.get(doi, []))
         if not candidates:
             return doi, "no_explicit_graphic"
@@ -28,6 +30,9 @@ def main():
     missing = [p for p in papers if not p.get("toc_url")]
     matches = [p for p in missing if canonical_doi(p.get("doi")) in index]
     with ThreadPoolExecutor(max_workers=4) as pool:
+        retained = [p for p in papers if p.get("toc_url")]
+        previous = list(pool.map(image_access_status, [p["toc_url"] for p in retained]))
+        print("Published image diagnostics: " + json.dumps(Counter(previous), sort_keys=True))
         statuses = list(pool.map(image_access_status, [index[canonical_doi(p["doi"])][0] for p in matches]))
         verified = [status == "verified" for status in statuses]
         print("Image response diagnostics: " + json.dumps(Counter(statuses), sort_keys=True))

@@ -479,7 +479,9 @@ def enrich_paper(paper, translation_cache):
     names, affiliations, source = corresponding_metadata(work)
     # If the article has not reached OpenAlex, keep known archive metadata.
     # Do not infer a corresponding author from an unverified feed author list.
-    if not names:
+    if not names or (paper.get("corresponding_authors") and (
+            "fallback" in str(source).lower() or
+            (paper.get("corresponding_affiliations") and not affiliations))):
         names = paper.get("corresponding_authors") or []
         affiliations = paper.get("corresponding_affiliations") or []
         source = paper.get("corresponding_source") or ""
@@ -487,9 +489,11 @@ def enrich_paper(paper, translation_cache):
     enriched["corresponding_authors"] = names
     enriched["corresponding_affiliations"] = affiliations
     enriched["corresponding_source"] = source
-    enriched["title_zh"] = translate_to_chinese(paper.get("title") or "", translation_cache)
+    enriched["title_zh"] = paper.get("title_zh") or translate_to_chinese(paper.get("title") or "", translation_cache)
+    previous = dict(zip(paper.get("corresponding_affiliations") or [],
+                        paper.get("corresponding_affiliations_zh") or []))
     enriched["corresponding_affiliations_zh"] = [
-        translate_affiliation_to_chinese(affiliation, translation_cache)
+        previous.get(affiliation) or translate_affiliation_to_chinese(affiliation, translation_cache)
         for affiliation in affiliations
     ]
     enriched["translation_version"] = TRANSLATION_VERSION
