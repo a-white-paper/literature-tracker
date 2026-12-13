@@ -43,11 +43,15 @@ const paperB = {
 
 assert.match(library.paperKey({ title: "有机光催化研究" }), /^title:/);
 const keyA = library.paperKey(paperA);
+assert.equal(library.recommendationScore(paperA, [paperA, paperB]), 0);
 assert.equal(keyA, "doi:10.1021/example.1");
 assert.equal(library.toggleFavorite(keyA), true);
 assert.equal(library.isFavorite(keyA), true);
 assert.equal(library.toggleRead(keyA), true);
 assert.equal(library.isRead(keyA), true);
+assert.ok(library.recommendationScore(paperB, [paperA, paperB]) > 0);
+assert.equal(library.matchesView(paperA, "recommended", "", [paperA, paperB]), false);
+assert.equal(library.matchesView(paperB, "recommended", "", [paperA, paperB]), true);
 
 library.setNote(keyA, "Compare the radical pathway with the iron-mediated pathway.");
 assert.match(library.getNote(keyA), /radical pathway/);
