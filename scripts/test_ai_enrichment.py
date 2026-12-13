@@ -6,10 +6,20 @@ import json
 from unittest.mock import patch
 
 from enrich_ai import extract_output_text, source_fingerprint, validate_analysis, request_local
+from enrich_ai import validate_terminology
 
 
 class AIEnrichmentTests(unittest.TestCase):
     """Check response parsing and reject incomplete AI-generated records."""
+
+    def test_known_terminology_errors_and_priority_claims(self):
+        """Check incorrect translations and unsupported priority claims are rejected."""
+        for source, bad in (("Naphthalimides", "萘并吡啶"), ("imide", "咪唑"),
+                            ("cobaloxime", "钴氧化物"), ("cross-electrophile", "电亲核"),
+                            ("New research", "首次提出")):
+            with self.assertRaises(ValueError):
+                validate_terminology({"abstract": source}, {"summary_zh": bad})
+        validate_terminology({"title": "Naphthalimides"}, {"summary_zh": "萘二甲酰亚胺"})
 
     def test_extract_output_text_from_responses_payload(self):
         payload = {

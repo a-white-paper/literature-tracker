@@ -60,7 +60,10 @@ def analysis_messages(paper):
         "若 abstract_source 表明内容来自 publisher feed summary，应将其视为简短出版商简介，"
         "不得据此推断摘要未提供的实验细节。"
         "摘要未提供的信息必须明确写为无法从摘要判断。"
-        "不要把作者声称的贡献直接断言为整个领域的首次发现。"
+        "不要使用首次、首例、首创等优先权断言。综述请说明归纳的内容。"
+        "专业术语没有把握时保留英文，绝对不能猜测化合物结构或催化剂类别。"
+        "naphthalimide 是萘二甲酰亚胺，imide 是酰亚胺，cobaloxime 是钴肟配合物，"
+        "cross-electrophile coupling 是交叉亲电偶联。仅在原文包含相关术语时使用。"
         "novelty_points 应表述为摘要中体现的潜在方法学贡献或区别点，"
         "并明确这不是经过系统文献检索验证的绝对新颖性结论。"
         "请用简体中文输出 JSON，字段为 summary_zh、novelty_points、"
@@ -176,6 +179,25 @@ def validate_analysis(result):
         raise ValueError("Unexpected language or markup in AI note")
 
 
+def validate_terminology(paper, analysis):
+    """Reject known mismatches in a note for the supplied source. Raise ValueError on conflict."""
+    source = (paper.get("title", "") + " " + (paper.get("abstract") or "")).lower()
+    text = json.dumps(analysis, ensure_ascii=False)
+    # A paper can actually discuss both species. Only flag unsupported substitutions.
+    conflicts = (
+        ("naphthalimide", "naphthopyridine", "萘并吡啶"),
+        ("imide", "imidazole", "咪唑"),
+        ("cobaloxime", "cobalt oxide", "钴氧化物"),
+        ("cobaloxime", "cobalt oxide", "氧化钴"),
+        ("cross-electrophile", "nucleophile", "电亲核"),
+    )
+    if any(word in source and alternative not in source and wrong in text
+           for word, alternative, wrong in conflicts):
+        raise ValueError("Possible chemistry terminology mismatch")
+    if any(word in text for word in ("首次", "首例", "首创", "世界第一")):
+        raise ValueError("Unverified priority claim")
+
+
 def load_store():
     """Load the separate AI analysis store, creating an empty schema if needed."""
     if not OUTPUT_FILE.exists():
@@ -228,6 +250,7 @@ def main(limit=10, force=False, local=False):
     for paper, doi, fingerprint in batch:
         try:
             analysis = request_local(paper) if local else request_analysis(paper, api_key, model)
+            validate_terminology(paper, analysis)
             existing[doi] = {
                 **analysis,
                 "title": paper.get("title", ""),

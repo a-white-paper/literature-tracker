@@ -309,16 +309,15 @@ Photocatalytic decarboxylation of carboxylic acids has become a well-established
 
 **AI-assisted Chinese summary**
 
-本文报道了一种合成多种结构的6-氨基-2,3-萘并吡啶的通用方法，能够方便地对咪唑和6-氨基基团进行功能化。通过显微镜实验展示了其作为生物相关成像荧光探针的潜力。研究发现，一种6-哌嗪基-2,3-萘并吡啶衍生物表现出pH响应的荧光行为，通过光诱导电子转移实现。该研究为开发新型荧光探针提供了方法学支持。
+作者以 6-溴-2,3-萘二甲酸酐为关键中间体，经酰亚胺化及 Buchwald–Hartwig 偶联制备多种 6-氨基-2,3-萘二甲酰亚胺，研究其溶剂化变色性质，并在 A549 细胞中考察荧光成像潜力。
 
 **Potential contributions (verify against the full paper)**
-- 开发了一种通用合成方法，可获得结构多样的6-氨基-2,3-萘并吡啶衍生物
-- 通过Buchwald–Hartwig交叉偶联方法实现咪唑和6-氨基基团的高效功能化
-- 发现特定衍生物具有pH响应的荧光行为，拓展了荧光探针的应用范围
+- 这一路线可以分别改变酰亚胺部分和 6 位氨基的取代基。
+- 一种 6-哌嗪基衍生物表现出 pH 响应荧光，作者将其归因于光诱导电子转移。
 
 **Research significance**
 
-本研究为开发新型荧光探针提供了新的合成策略，通过结构多样性探索揭示了萘并吡啶类化合物在生物成像中的潜在应用。特别是发现的pH响应荧光行为，为荧光探针在生物环境中的应用提供了新的可能性，有助于推动荧光成像技术在生物医学领域的进一步发展。
+该合成路线有助于比较不同取代基对荧光行为的影响，为筛选环境响应型成像探针提供结构基础。
 
 ### 20. An Artificial Photoredox Enzyme Based on a Fluorescein‐Binding Lipocalin
 

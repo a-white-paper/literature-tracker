@@ -129,7 +129,12 @@ jobs:
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
         run: |
-          if [[ -n "$OPENAI_API_KEY" ]]; then
+          # A code push still refreshes the archive and weekly report. Run
+          # inference only on schedules and manual refreshes to avoid billing
+          # twice for a release or superseding a just-reviewed batch.
+          if [[ "$GITHUB_EVENT_NAME" == "push" ]]; then
+            echo "name=skip" >> "$GITHUB_OUTPUT"
+          elif [[ -n "$OPENAI_API_KEY" ]]; then
             echo "name=openai" >> "$GITHUB_OUTPUT"
           else
             echo "name=local" >> "$GITHUB_OUTPUT"
