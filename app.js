@@ -518,6 +518,7 @@ function render() {
   }
 
   renderStats();
+  if (window.LiteratureTools) window.LiteratureTools.updateSelectionControls();
 }
 
 el("searchInput").addEventListener("input", render);
