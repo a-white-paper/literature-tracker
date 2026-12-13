@@ -12,6 +12,21 @@
   const byId = id => document.getElementById(id);
   let activeNoteKey = "";
 
+  // AI analysis is generated in GitHub Actions and served as a separate static data file.
+  window.LiteratureAI = {};
+  fetch("ai_enrichment.json", { cache: "no-store" })
+    .then(response => {
+      if (!response.ok) throw new Error("AI enrichment data is not available.");
+      return response.json();
+    })
+    .then(data => {
+      window.LiteratureAI = data && data.papers && typeof data.papers === "object" ? data.papers : {};
+      if (window.render) window.render();
+    })
+    .catch(error => {
+      console.info("Optional AI paper analysis is not available yet.", error);
+    });
+
   /** Escape untrusted paper metadata before inserting it into dialog HTML. */
   function escapeText(value) {
     return String(value ?? "").replace(/[&<>'"]/g, character => ({
