@@ -891,3 +891,36 @@ footer {
     padding: 6px 7px;
   }
 }
+
+
+.ai-analysis {
+  margin-top: 13px;
+  padding: 11px 13px;
+  border: 1px solid #d8e5f3;
+  border-radius: 10px;
+  background: #f4f8fd;
+  color: #46566d;
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.ai-analysis summary {
+  color: #245b91;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ai-analysis p {
+  margin: 9px 0;
+}
+
+.ai-analysis ul {
+  margin: 5px 0 10px;
+  padding-left: 20px;
+}
+
+.ai-analysis small {
+  display: block;
+  margin-top: 10px;
+  color: #7a8798;
+}
