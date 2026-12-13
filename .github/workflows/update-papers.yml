@@ -41,7 +41,6 @@ on:
       - "scripts/test_archive_entry_dates.py"
       - "scripts/test_ai_enrichment.py"
       - "scripts/enrich_ai.py"
-      - "scripts/test_ai_enrichment.py"
       - "ai_enrichment.json"
       - "app.js"
       - "index.html"
@@ -121,7 +120,6 @@ jobs:
       # Optional AI notes run only when the repository owner adds OPENAI_API_KEY
       # as a GitHub Actions secret. AI failures do not block literature ingestion.
       - name: Generate optional AI paper analyses
-        if: ${{ secrets.OPENAI_API_KEY != '' }}
         continue-on-error: true
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
