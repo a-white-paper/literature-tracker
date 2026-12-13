@@ -3,7 +3,7 @@
 import unittest
 from unittest.mock import patch
 
-from publisher_toc import canonical_doi, parse_feed, GraphicHTMLParser
+from publisher_toc import canonical_doi, parse_feed, GraphicHTMLParser, ACSListingParser
 from fetch_toc import extract_toc_for_paper
 
 
@@ -64,6 +64,27 @@ class PublisherTOCTests(unittest.TestCase):
     def test_doi_version_preserved(self):
         self.assertEqual(canonical_doi("https://doi.org/10.26434/chemrxiv.123/v1"),
                          "10.26434/chemrxiv.123/v1")
+
+    def test_acs_native_listing_matches_within_card(self):
+        parser = ACSListingParser("https://pubs.acs.org/jacsat/latest-articles")
+        parser.feed("""
+        <img src="/cover.jpg">
+        <div class="al-article-box">
+          <a href="https://doi.org/10.1021/jacs.6c00001">Paper one</a>
+          <div class="featured-img-wrapper"><img data-src="/article1.jpg"></div>
+        </div>
+        <div class="al-article-box">
+          <a href="https://doi.org/10.1021/jacs.6c00002">Paper two</a>
+          <a href="https://doi.org/10.1021/jacs.6c00003">Related paper</a>
+          <div class="featured-img-wrapper"><img src="/ambiguous.jpg"></div>
+        </div>
+        <div class="al-article-box">
+          <a href="https://doi.org/10.1021/jacs.6c00004">Paper four</a>
+          <img src="/ordinary.jpg">
+        </div>
+        """)
+        self.assertEqual(parser.index,
+                         {"10.1021/jacs.6c00001": "https://pubs.acs.org/article1.jpg"})
 
     def test_invalid_feed(self):
         for raw in (b"<html/>", b"<!DOCTYPE rss><rss/>"):
