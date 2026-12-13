@@ -168,7 +168,7 @@ def fetch_datacite_date(doi):
 def normalized_doi(paper):
     """Return a bare DOI string from a literature record."""
     doi = str(paper.get("doi") or "").strip()
-    return doi.removeprefix("https://doi.org/").removeprefix("http://doi.org/")
+    return doi.removeprefix("https://doi.org/").removeprefix("http://doi.org/").lower()
 
 
 def resolve_paper_date(paper, today):
