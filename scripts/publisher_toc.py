@@ -63,15 +63,15 @@ DOI_PATTERN = re.compile(r"10\.\d{4,9}/[^\s<>\"?#]+", re.I)
 # The URL suffix is evidence only for the corresponding publisher family.
 PUBLISHER_GRAPHIC_PATTERNS = {
     "rsc": re.compile(r"[-_]ga\.(?:jpg|jpeg|png|gif|webp)$", re.I),
-    "wiley": re.compile(r"[-_](?:toc|gabs)(?:[-_]\d+)?\.(?:jpg|jpeg|png|gif|webp)$", re.I),
+    "wiley": re.compile(r"[-_](?:toc|gabs|gra)(?:[-_]\d+)?(?:[-_][a-z])?\.(?:jpg|jpeg|png|gif|webp|svg)$", re.I),
     "acs": re.compile(r"(?:[-_/]toc(?:[-_/]|\.)|[-_]ga\.)", re.I),
     "elsevier": re.compile(r"[-_]ga\d*\.(?:jpg|jpeg|png|gif|webp)$", re.I),
 }
 # A filename alone is evidence only on the corresponding publisher domain.
 PUBLISHER_DOMAINS = {
-    "rsc": ("rsc.org",),
+    "rsc": ("rsc.org", "rscj.silverchair-cdn.com"),
     "wiley": ("wiley.com", "wiley-vch.de"),
-    "acs": ("acs.org",),
+    "acs": ("acs.org", "acs.silverchair-cdn.com"),
     "elsevier": ("sciencedirect.com", "elsevier.com", "elseviercontent.com", "cell.com", "els-cdn.com"),
 }
 EXPLICIT_LABEL = re.compile(
@@ -151,6 +151,7 @@ class GraphicHTMLParser(HTMLParser):
         self.base = base
         self.family = family
         self.images = []
+        self.raw_images = []
         self.stack = []
 
     def handle_starttag(self, tag, attrs):
@@ -165,6 +166,8 @@ class GraphicHTMLParser(HTMLParser):
         if tag == "img":
             for key in ("data-src", "data-original", "src"):
                 url = public_image_url(attrs.get(key), self.base)
+                if url:
+                    self.raw_images.append(url)
                 if url and explicit_graphic(label + " " + parent_label, url, self.family):
                     self.images.append(url)
                     break
@@ -206,9 +209,25 @@ def entry_doi(entry):
     return ""
 
 
+def is_acs_feed_graphic(url, doi):
+    """Recognize the designated ACS RSS description graphic for this exact DOI."""
+    parsed = urlparse(url)
+    if parsed.hostname != "acs.silverchair-cdn.com" or not doi.startswith("10.1021/"):
+        return False
+    path = unquote(parsed.path).lower()
+    # ACS publishes signed CDN URLs in the feed. Keep the complete supplied
+    # URL intact; never generate a signature or guess a figure number.
+    return ("/acs/content_public/journal/" in path
+            and "/" + doi.replace("/", "_") + "/" in path
+            and bool(re.search(r"\.(?:png|jpe?g|gif|webp|svg)$", path))
+            and not REJECT.search(url))
+
+
 def entry_graphics(entry, base, family):
     """Extract only explicitly identified graphical abstracts from one item."""
     found = []
+    acs_feed_images = []
+    doi = entry_doi(entry)
     for node in entry:
         name = local_name(node.tag)
         if name in {"description", "summary", "content", "encoded"}:
@@ -221,6 +240,12 @@ def entry_graphics(entry, base, family):
             parser = GraphicHTMLParser(base, family)
             parser.feed(fragment)
             found.extend(parser.images)
+            if family == "acs" and urlparse(base).hostname == "pubs.acs.org" and name == "description":
+                # ACS ASAP RSS supplies the article card graphic as a single
+                # image in the description. Its CDN path embeds the exact DOI.
+                # Do not extend this convention to ordinary article pages.
+                acs_feed_images.extend(url for url in parser.raw_images
+                                       if is_acs_feed_graphic(url, doi))
         # Structured image elements are accepted only with an explicit label,
         # not merely because a media:thumbnail or enclosure is present.
         if name in {"thumbnail", "content", "enclosure", "image", "graphic", "graphical-abstract", "graphical_abstract", "toc-graphic"}:
@@ -229,6 +254,8 @@ def entry_graphics(entry, base, family):
             url = public_image_url(candidate, base)
             if url and explicit_graphic(label, url, family):
                 found.append(url)
+    if not found and len(set(acs_feed_images)) == 1:
+        found.extend(acs_feed_images)
     return list(dict.fromkeys(found))
 
 
@@ -341,11 +368,6 @@ def fetch_feed(item):
             root = ET.fromstring(raw)
             entries = [node for node in root.iter() if local_name(node.tag) in {"item", "entry"}]
             identifiers = sum(bool(entry_doi(entry)) for entry in entries)
-            if entries and not images:
-                # Inspect the shape of one feed record without logging abstracts.
-                first = ET.tostring(entries[0], encoding='unicode')
-                urls = re.findall(r'(?:https?://)[^\s<>"\']+', html.unescape(first))
-                print(f'Feed image diagnostic {name}: {[(local_name(n.tag), list(n.attrib)) for n in entries[0]]}; URLs: {urls[:12]}')
             print(f"Publisher feed {name} ({url}): {len(entries)} entries, {identifiers} DOI identifiers, {len(images)} explicitly identified graphical abstracts")
             if images:
                 # The RSC directory has historically advertised HTTP feeds.
