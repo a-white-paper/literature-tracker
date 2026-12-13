@@ -326,6 +326,13 @@ function paperCard(paper) {
   const abstract = paper.abstract || "Abstract not available from the current metadata source.";
   // Feed descriptions can be shorter than a full paper abstract.
   const summaryLabel = paper.abstract && paper.abstract_source === "publisher feed summary" ? "Publisher summary: " : "";
+  const paperKey = window.LiteraturePersonal.paperKey(paper);
+  const personalCategories = window.LiteraturePersonal.getPaperCategories(paperKey)
+    .map(name => '<span class="personal-category-tag">' + escapeHTML(name) + '</span>').join("");
+  const savedNote = window.LiteraturePersonal.getNote(paperKey);
+  const personalNote = savedNote
+    ? '<div class="personal-note-preview">' + escapeHTML(savedNote) + '</div>' : "";
+  const personalActions = window.LiteraturePersonal.renderActions(paper);
 
   return `
     <article class="paper-card">
@@ -343,6 +350,9 @@ function paperCard(paper) {
       <div class="tags">
         ${(paper.tags || []).map(tag => `<span class="tag">${escapeHTML(tag)}</span>`).join("")}
       </div>
+      <div class="personal-category-tags">${personalCategories}</div>
+      ${personalNote}
+      ${personalActions}
       <div class="paper-footer">
         <span class="relevance ${relevanceClass}">${label} · ${paper.relevance || 0}</span>
         <a class="doi-link" href="${escapeHTML(doiUrl)}" target="_blank" rel="noopener">${paper.doi ? "DOI ↗" : "Paper ↗"}</a>
