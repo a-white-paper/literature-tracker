@@ -8,6 +8,7 @@ are linked, not downloaded or republished in the repository.
 import html
 import json
 from pathlib import Path
+from datetime import date, timedelta, timezone, datetime
 import re
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
@@ -426,31 +427,76 @@ def load_feed_index():
     return index
 
 
+def image_is_accessible(image_url):
+    """Check a public image response without downloading or storing the graphic."""
+    try:
+        request = Request(image_url, headers={"User-Agent": UA, "Accept": "image/*"})
+        with urlopen(request, timeout=10) as response:
+            mime = response.headers.get("Content-Type", "").split(";")[0].lower()
+            prefix = response.read(2048)
+        # Reject HTML error pages even if the server uses HTTP 200.
+        return mime.startswith("image/") and (
+            prefix.startswith(b"\x89PNG\r\n\x1a\n") or
+            prefix.startswith(b"\xff\xd8\xff") or
+            prefix.startswith((b"GIF87a", b"GIF89a")) or
+            (mime == "image/svg+xml" and b"<svg" in prefix.lower()) or
+            (prefix.startswith(b"RIFF") and prefix[8:12] == b"WEBP")
+        )
+    except Exception:
+        return False
+
+
+def retain_recent_feed_links(index, path, today=None):
+    """Keep public feed URLs for 60 days while OpenAlex catches up with feeds.
+
+    No image files are stored. Only entries with canonical DOI keys, a usable
+    HTTPS image URL and a feed source from this run or a previous run are kept.
+    """
+    today = today or datetime.now(timezone.utc).date()
+    cutoff = today - timedelta(days=60)
+    try:
+        previous = json.loads(path.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        previous = {}
+    if not isinstance(previous, dict):
+        raise ValueError("TOC feed cache must contain a JSON object")
+
+    retained = {}
+    for doi, record in previous.items():
+        if not isinstance(record, dict):
+            continue
+        try:
+            seen = date.fromisoformat(record.get("seen", ""))
+        except (ValueError, TypeError):
+            continue
+        if (cutoff <= seen <= today and canonical_doi(doi) == doi
+                and public_image_url(record.get("image"), "")
+                and record.get("source")):
+            retained[doi] = record
+    for doi, (image, source) in index.items():
+        retained[doi] = {"image": image, "source": source, "seen": today.isoformat()}
+    path.write_text(json.dumps(retained, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+    return {doi: (r["image"], r["source"]) for doi, r in retained.items()}
+
+
 if __name__ == "__main__":
-    # Read-only smoke check: no paper data or repository files are changed.
+    # Read-only smoke check: verify every matching archive image independently.
     index = load_feed_index()
     archive = Path(__file__).resolve().parents[1] / "papers.json"
     papers = json.loads(archive.read_text(encoding="utf-8")).get("papers", [])
     matches = [p for p in papers if canonical_doi(p.get("doi")) in index]
     print(f"Existing archive matched: {len(matches)}/{len(papers)} records")
-    # Check a few actual public images, preferring matches to existing papers.
-    # Do not save image bytes or expose signed URL query strings in logs.
-    sample = {}
-    for doi in [canonical_doi(p.get("doi")) for p in matches] + list(index):
+    verified = 0
+    for paper in matches:
+        doi = canonical_doi(paper.get("doi"))
+        accessible = image_is_accessible(index[doi][0])
+        verified += int(accessible)
+        print(f"Live archive graphic {publisher_family(doi)} {doi}: accessible={accessible}")
+    print(f"Existing archive accessible images: {verified}/{len(matches)}")
+    # Probe at least one image in any family not represented in the archive.
+    tested = {publisher_family(canonical_doi(p.get("doi"))) for p in matches}
+    for doi, (image, _) in index.items():
         family = publisher_family(doi)
-        if doi in index and family not in sample:
-            sample[family] = (doi, index[doi][0])
-    for family, (doi, image_url) in sample.items():
-        try:
-            request = Request(image_url, headers={"User-Agent": UA, "Accept": "image/*"})
-            with urlopen(request, timeout=15) as response:
-                mime = response.headers.get("Content-Type", "").split(";")[0]
-                prefix = response.read(1024)
-            is_image = (prefix.startswith(b"\x89PNG\r\n\x1a\n") or
-                        prefix.startswith(b"\xff\xd8\xff") or
-                        prefix.startswith((b"GIF87a", b"GIF89a")) or
-                        b"<svg" in prefix.lower() or
-                        (prefix.startswith(b"RIFF") and prefix[8:12] == b"WEBP"))
-            print(f"Live graphic {family} {doi}: MIME={mime}, image_signature={is_image}")
-        except Exception as exc:
-            print(f"Live graphic {family} {doi}: {type(exc).__name__}: {getattr(exc, 'code', '')}")
+        if family not in tested:
+            tested.add(family)
+            print(f"Live feed graphic {family} {doi}: accessible={image_is_accessible(image)}")
