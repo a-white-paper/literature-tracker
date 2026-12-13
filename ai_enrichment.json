@@ -235,6 +235,111 @@
       "source_fingerprint": "0f0d77907326868cd31588d0d99d4f724e54d389c77b6a276841cecafc32ec09",
       "model": "Qwen3-4B-Q4_K_M · Codex 校订",
       "updated_at": "2026-12-13T13:11:13.992565+00:00"
+    },
+    "10.1002/ejoc.70976": {
+      "summary_zh": "本文综述了近年来电化学催化在有机合成中的应用进展，重点介绍了3d金属催化的电化学合成方法。随着传统过渡金属资源的枯竭，研究者转向使用地球丰富、毒性低、成本低的3d金属进行电化学合成。该方法在过去的十年中迅速发展，产生了大量电化学3d金属催化协议。文章总结了3d金属的氧化还原行为、其氧化还原态的可调性以及在不同反应中的催化路径，为开发新型电化学合成方法提供了理论支持。",
+      "novelty_points": [
+        "系统梳理了3d金属在电化学合成中的氧化还原行为和可调性",
+        "总结了多种3d金属在不同反应中的催化路径和机制",
+        "强调了电化学合成在可持续发展中的重要性"
+      ],
+      "significance_zh": "本文为电化学催化在有机合成中的应用提供了全面的综述，揭示了3d金属在可持续合成中的潜力。通过分析氧化还原行为和催化路径，为开发更高效、环保的合成方法提供了理论基础。同时，该研究强调了电化学合成在资源节约和环境友好方面的优势，推动了绿色化学的发展。",
+      "caveats_zh": [
+        "摘要未提供具体反应条件和催化剂结构细节",
+        "未明确说明不同3d金属在催化性能上的差异",
+        "未涉及电化学合成方法的工业化应用和经济性评估"
+      ],
+      "title": "Recent Advances in 3d‐Metal Catalysis in Electro‐Organic Synthesis",
+      "journal": "European Journal of Organic Chemistry",
+      "date": "2026-12-11",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "5ad0b1e889a340f400c98d1487dca19c78ab5c5917a0809f844ce7c2848eecc8",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-13T13:50:14.486346+00:00"
+    },
+    "10.1002/anie.2462540": {
+      "summary_zh": "该研究报道了一种基于荧光素结合脂质的合成光还原酶，用于可见光驱动的催化反应。通过计算稳定化，重组蛋白产量提高了七倍，优化后的蛋白仍能保持对荧光素的强结合。晶体结构显示，优化后的脂质结合荧光素复合物具有明确的色团口袋。该复合物在水溶液中可催化亚胺的光还原反应，且通过突变色团结合口袋附近的区域可提高反应速率。H86D变体将反应速率提高了四倍，H127变体对醛亚胺底物同样有效。",
+      "novelty_points": [
+        "开发了一种基于荧光素结合脂质的合成光还原酶，用于可见光驱动的催化反应。",
+        "通过计算稳定化显著提高了重组蛋白的产量，并保持了荧光素的强结合能力。",
+        "晶体结构揭示了色团口袋的明确定义，为光还原催化提供了结构基础。"
+      ],
+      "significance_zh": "该研究为有机光还原催化提供了一种结构明确、可遗传调控的蛋白质微环境，通过突变色团结合口袋附近的区域可显著提高催化效率。这种基于荧光素结合脂质的合成光还原酶为可见光驱动的催化反应提供了新的方法学工具，具有潜在的广泛应用价值。",
+      "caveats_zh": [
+        "实验中使用的荧光素结合脂质的催化机制仍需进一步验证。",
+        "突变对不同底物的催化效率影响可能存在差异，需进一步测试。",
+        "蛋白结构与催化活性之间的关系仍需通过更多实验数据支持。"
+      ],
+      "title": "An Artificial Photoredox Enzyme Based on a Fluorescein‐Binding Lipocalin",
+      "journal": "Angewandte Chemie International Edition",
+      "date": "2026-12-11",
+      "abstract_source": "OpenAlex",
+      "source_fingerprint": "65f828ce0f5ff80d182b3a8b1e363ee915198930e1117223e56efe5c6ac3a7af",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-13T13:51:01.326164+00:00"
+    },
+    "10.1021/jacs.6c18639": {
+      "summary_zh": "该论文提出了一种膜电极组装（MEA）系统，用于在低温下高效合成1,4-丁醇（BDO）。该系统通过阴极将2-溴乙醇转化为BDO，同时在阳极将乙烯氧化为2-溴乙醇。通过优化电极材料和电解质条件，该系统实现了较高的BDO法拉第效率和电流密度，为BDO的可持续生产提供了新思路。",
+      "novelty_points": [
+        "开发了一种膜电极组装系统，解决阴极2-溴乙醇到BDO转化的效率瓶颈。",
+        "利用溴离子作为电荷载体和媒介，避免了对高离子导电性的依赖。",
+        "采用改性氧化铜作为催化剂，实现了高电流密度和法拉第效率的平衡。"
+      ],
+      "significance_zh": "该研究为BDO的电合成提供了新的可持续方法，通过优化电极结构和催化剂，显著提高了法拉第效率和电流密度，为工业应用提供了可行的路径。该方法在低能耗和高选择性方面具有潜在优势，可能推动绿色化工领域的技术进步。",
+      "caveats_zh": [
+        "实验中使用的催化剂改性方法和膜材料的具体性能未详细说明，需进一步验证其稳定性和可扩展性。",
+        "BDO的法拉第效率和电流密度在不同操作条件下的变化情况未明确，可能影响实际应用效果。",
+        "阴极反应的中间体转化机制和副反应控制策略需通过更全面的实验数据确认。"
+      ],
+      "title": "Membrane Electrode Assembly for High-Current-Density 1,4-Butanediol Electrosynthesis from Ethylene and Water",
+      "journal": "Journal of the American Chemical Society",
+      "date": "2026-12-11",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "d2696bd9c901a991b8a608f18c2a583c62e463fb3431ed351dd365759f5825d0",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-13T13:51:49.678298+00:00"
+    },
+    "10.1021/acs.joc.6c02000": {
+      "summary_zh": "本文报道了一种光诱导的C3位烷基化方法，用于2取代吲哚与α-溴乙酰化合物的直接反应。通过EDA活化，α-溴乙酰酯在甲醇中无需外加光催化剂即可高效偶联，生成α-吲哚基乙酰酯，产率27-93%。而α-溴乙酰酮则需光催化剂才能生成结构多样的C3位烷基化吲哚，产率43-88%。该方法具有操作简便、条件温和、官能团兼容性好和可放大应用的优点。",
+      "novelty_points": [
+        "开发了一种光诱导的C3位烷基化策略，结合EDA活化与光催化体系实现不同底物的高效转化",
+        "α-溴乙酰酯可在无外加光催化剂条件下高效偶联，而α-溴乙酰酮则需光催化条件",
+        "通过EDA活化与光催化单电子转移机制实现对不同官能团的兼容性"
+      ],
+      "significance_zh": "该研究提出了一种新型的光催化策略，能够高效实现吲哚C3位的烷基化反应，适用于多种α-溴乙酰化合物。通过EDA活化与光催化体系的协同作用，实现了对不同底物的高效转化，为官能团兼容性良好的催化体系提供了新思路，具有广泛的应用前景。",
+      "caveats_zh": [
+        "不同底物对反应条件的依赖性尚需进一步验证",
+        "光催化剂的回收与再生效率未在摘要中明确说明",
+        "反应的底物范围和官能团耐受性需通过完整实验数据确认"
+      ],
+      "title": "Dual-Mode Photoinduced C3-Alkylation of Indoles with α-Bromocarbonyl Compounds via EDA Activation and Photoredox Catalysis",
+      "journal": "The Journal of Organic Chemistry",
+      "date": "2026-12-11",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "db4337499e0f4a37ee3e4a49d647e73ccdaac31729482d01562f8a43176ace59",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-13T13:52:37.174051+00:00"
+    },
+    "10.1021/acs.orglett.6c04971": {
+      "summary_zh": "本文报道了一种可见光诱导的溴自由基介导的还原偶联策略，用于高效合成立体阻碍的α-三级仲胺，通过酮亚胺对原生C(sp³)–H键的直接功能化。该方法可高效合成多取代的4,5-二氢氧唑。反应中溴化物同时作为氢原子转移试剂和电子供体，实现C(sp³)–H键活化和酮亚胺的单电子还原。反应无需外加碱，条件温和，操作简便，原子经济性达100%。异芳香腈底物在反应条件下表现出良好的兼容性，为提出的自由基交叉偶联路径提供了有力的机理证据。",
+      "novelty_points": [
+        "可见光诱导的自由基交叉偶联策略实现对立体阻碍α-三级仲胺的高效合成",
+        "溴化物同时作为氢原子转移试剂和电子供体，实现C(sp³)–H键活化",
+        "无需外加碱，反应条件温和，具有高原子经济性"
+      ],
+      "significance_zh": "该研究开发了一种可见光诱导的自由基交叉偶联方法，能够高效合成立体阻碍的α-三级仲胺，同时可合成多取代的4,5-二氢氧唑。该方法具有操作简便、条件温和、原子经济性高等优势，且异芳香腈底物表现出良好的兼容性，为自由基交叉偶联反应提供了新的机理支持。",
+      "caveats_zh": [
+        "反应中溴化物的双重作用机制需要进一步通过实验验证",
+        "酮亚胺的底物范围可能受立体阻碍效应影响",
+        "反应条件的温和性及原子经济性是否适用于其他类型底物尚需进一步确认"
+      ],
+      "title": "Visible-Light-Induced Bromine Radical-Mediated Reductive Coupling of Hydrocarbons with Imines and (Hetero)aryl Nitriles",
+      "journal": "Organic Letters",
+      "date": "2026-12-11",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "a5cba73921a3c3079118ad0a8fc54cab207b10db32b18242ede0ce2350a20c40",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-13T13:53:26.053169+00:00"
     }
   }
 }

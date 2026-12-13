@@ -109,7 +109,7 @@ The first general protocol for the meta -selective C─H monofluoroalkylation of
 - **Relevance score:** 78
 - **Research tags:** Photocatalysis
 - **DOI:** https://doi.org/10.1002/anie.3165931
-- **TOC graphic:** https://onlinelibrary.wiley.com/cms/asset/8de7417d-bb61-4ab3-81c2-a8a6a2ed35a3/anie74763-gra-0001-m.png
+- **TOC graphic:** https://europepmc.org/api/fulltextRepo?pmcId=PMC13842826&type=FILE&fileName=ANIE-65-e3165931-g003.webp&mimeType=image%2Fwebp&version=1
 
 **Publisher / indexed abstract excerpt**
 
@@ -256,9 +256,18 @@ Although boronic acid derivatives serve as versatile radical precursors, radical
 - **DOI:** https://doi.org/10.1002/ejoc.70976
 - **TOC graphic:** https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/1d67034b-ddf2-4be1-9a6f-43d860693eaa/ejoc70976-blkfxd-0001-m.png
 
-**Publisher / indexed abstract excerpt**
+**AI-assisted Chinese summary**
 
-In recent years, electrochemical transition‐metal catalysis has emerged as one of the most effective tools for achieving important chemical transformations. To address the irreversible depletion of scarce 2nd‐ and 3rd‐row transition metals, researchers have developed electrochemical synthesis methods using earth‐abundant, less toxic, readily extractable, inexpensive 3d metals. This approach has surged, yielding hundreds of electrochemical 3d‐metal‐catalysis protocols over the recent decade. This review provides a concise overview of research outcomes, comprising nearly a hundred publications on 3d‐metal‐catalyzed electrosynthesis, mostly undocumented or scattered, gathered since 2020 from available sources. The review covers crucial aspects like the redox behavior of the 3d‐metals, possible reagent‐ or electrode‐mediated tunability of their redox states, and common as well as reaction‐sp
+本文综述了近年来电化学催化在有机合成中的应用进展，重点介绍了3d金属催化的电化学合成方法。随着传统过渡金属资源的枯竭，研究者转向使用地球丰富、毒性低、成本低的3d金属进行电化学合成。该方法在过去的十年中迅速发展，产生了大量电化学3d金属催化协议。文章总结了3d金属的氧化还原行为、其氧化还原态的可调性以及在不同反应中的催化路径，为开发新型电化学合成方法提供了理论支持。
+
+**Potential contributions (verify against the full paper)**
+- 系统梳理了3d金属在电化学合成中的氧化还原行为和可调性
+- 总结了多种3d金属在不同反应中的催化路径和机制
+- 强调了电化学合成在可持续发展中的重要性
+
+**Research significance**
+
+本文为电化学催化在有机合成中的应用提供了全面的综述，揭示了3d金属在可持续合成中的潜力。通过分析氧化还原行为和催化路径，为开发更高效、环保的合成方法提供了理论基础。同时，该研究强调了电化学合成在资源节约和环境友好方面的优势，推动了绿色化学的发展。
 
 ### 16. Derivatization of indoles with CO 2: benchmark and showcase of CO 2 fixation reactions
 
@@ -305,7 +314,7 @@ Photocatalytic decarboxylation of carboxylic acids has become a well-established
 - **Relevance score:** 66
 - **Research tags:** Photocatalysis
 - **DOI:** https://doi.org/10.1002/chem.71892
-- **TOC graphic:** https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/8c916386-ea51-4a66-9bd3-2dae0c2e4993/chem71892-gra-0001-m.png
+- **TOC graphic:** https://europepmc.org/api/fulltextRepo?pmcId=PMC13863333&type=FILE&fileName=CHEM-32-e71892-g012.webp&mimeType=image%2Fwebp&version=1
 
 **AI-assisted Chinese summary**
 
@@ -328,9 +337,18 @@ Photocatalytic decarboxylation of carboxylic acids has become a well-established
 - **DOI:** https://doi.org/10.1002/anie.2462540
 - **TOC graphic:** https://onlinelibrary.wiley.com/cms/asset/b21643a4-b1f4-4ce7-b6f0-575fe9c6caad/anie76188-gra-0001-m.png
 
-**Publisher / indexed abstract excerpt**
+**AI-assisted Chinese summary**
 
-Although organic dyes offer tuneable excited-state properties for visible-light-driven catalysis, incorporation of such dyes into structurally defined protein environments remains challenging. Here we report an artificial photoredox enzyme based on a fluorescein-binding lipocalin. Computational stabilization increased the recombinant protein yield approximately sevenfold, and the optimized protein retained tight fluorescein binding (Kd = 55 nM). A 1.6 Å resolution crystal structure of the optimized lipocalin-fluorescein complex revealed a well-defined chromophore pocket. The complex catalyzes visible-light-driven imine reduction in an aqueous solution, and its turnover number is enhanced by mutations within and surrounding the dye-binding pocket. The H86D variant increases the turnover number from 7.6 to 32.3 and increases the initial rate of product formation. For an aldimine substrate,
+该研究报道了一种基于荧光素结合脂质的合成光还原酶，用于可见光驱动的催化反应。通过计算稳定化，重组蛋白产量提高了七倍，优化后的蛋白仍能保持对荧光素的强结合。晶体结构显示，优化后的脂质结合荧光素复合物具有明确的色团口袋。该复合物在水溶液中可催化亚胺的光还原反应，且通过突变色团结合口袋附近的区域可提高反应速率。H86D变体将反应速率提高了四倍，H127变体对醛亚胺底物同样有效。
+
+**Potential contributions (verify against the full paper)**
+- 开发了一种基于荧光素结合脂质的合成光还原酶，用于可见光驱动的催化反应。
+- 通过计算稳定化显著提高了重组蛋白的产量，并保持了荧光素的强结合能力。
+- 晶体结构揭示了色团口袋的明确定义，为光还原催化提供了结构基础。
+
+**Research significance**
+
+该研究为有机光还原催化提供了一种结构明确、可遗传调控的蛋白质微环境，通过突变色团结合口袋附近的区域可显著提高催化效率。这种基于荧光素结合脂质的合成光还原酶为可见光驱动的催化反应提供了新的方法学工具，具有潜在的广泛应用价值。
 
 ### 21. Membrane Electrode Assembly for High-Current-Density 1,4-Butanediol Electrosynthesis from Ethylene and Water
 
@@ -341,9 +359,18 @@ Although organic dyes offer tuneable excited-state properties for visible-light-
 - **DOI:** https://doi.org/10.1021/jacs.6c18639
 - **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c18639/1/ja6c18639_0006.png?Expires=2147483647&Signature=jjPhNZFZO5cNt9fQ9iUm8K8WVMve990R0DPJk0LCy2Qscoo-5QivyYg5196A6SH~bvPVPkI~YTrr2SUTqJdTofV7ec1QAyYda-AtKDjx9G9ItzRc5qajD1gn~j2foX6-FFZpQwvAwU0z6TR6TTKUST4cflJeDsXbxahtgO32qRl6890BpBJV1aWHStozYWy5yS9OUpyXZfj2kljh7yAPtEJQziqVM85IoxKbHlwL-VtWR3pB7QsJm-Kweda2EP~TOVgwrBtLaXTFLqTbnIhJIkzlBfZKqYCurURyTg2wXe~pYLVTIhgQfNauAjZnXCye-QZYhwy94Q8RCw~RIyBJUg__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
 
-**Publisher / indexed abstract excerpt**
+**AI-assisted Chinese summary**
 
-Abstract 1,4-Butanediol (BDO) is a valuable chemical produced by energy-intensive thermochemical routes. A sustainable low-temperature alternative is paired electrolysis that couples the bromide-mediated oxidation of ethylene (C 2 H 4 ) to 2-bromoethanol (2-BE) at the anode with reductive C–C coupling of 2-BE to BDO at the cathode. The cathodic 2-BE-to-BDO conversion remains the bottleneck, typically exhibiting a low BDO Faradaic efficiency ( < 48%) and a low partial current density ( < 29 mA cm –2 ), because of the trade-off in the H-cell between high 2-BE concentration for selectivity and low concentration for electrolyte conductivity. Here we report a membrane electrode assembly (MEA) design to resolve this limitation. In the MEA system, 2-BE in pure water is delivered to the cathode, while C 2 H 4 -saturated NaBr solution is fed to the anode. Br – released at the cathode serves as bo
+该论文提出了一种膜电极组装（MEA）系统，用于在低温下高效合成1,4-丁醇（BDO）。该系统通过阴极将2-溴乙醇转化为BDO，同时在阳极将乙烯氧化为2-溴乙醇。通过优化电极材料和电解质条件，该系统实现了较高的BDO法拉第效率和电流密度，为BDO的可持续生产提供了新思路。
+
+**Potential contributions (verify against the full paper)**
+- 开发了一种膜电极组装系统，解决阴极2-溴乙醇到BDO转化的效率瓶颈。
+- 利用溴离子作为电荷载体和媒介，避免了对高离子导电性的依赖。
+- 采用改性氧化铜作为催化剂，实现了高电流密度和法拉第效率的平衡。
+
+**Research significance**
+
+该研究为BDO的电合成提供了新的可持续方法，通过优化电极结构和催化剂，显著提高了法拉第效率和电流密度，为工业应用提供了可行的路径。该方法在低能耗和高选择性方面具有潜在优势，可能推动绿色化工领域的技术进步。
 
 ### 22. Dual-Mode Photoinduced C3-Alkylation of Indoles with α-Bromocarbonyl Compounds via EDA Activation and Photoredox Catalysis
 
@@ -354,9 +381,18 @@ Abstract 1,4-Butanediol (BDO) is a valuable chemical produced by energy-intensiv
 - **DOI:** https://doi.org/10.1021/acs.joc.6c02000
 - **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/joceah/pap/10.1021_acs.joc.6c02000/1/jo-2026-020009_0009.png?Expires=2147483647&Signature=UtxlDOLqI6WNSElcjCrOh2KT-~aqQLnWxKfmd4OHYvsLhrstpPSX~5wS2JaEBRYSCRIDk3rB~fvRXh3YLW8iaHQJ252zLrfO8bVR6pjoW3LPkXdZNQ7QMp6Fa5OCkghzcBpywnE76U1hIbNKzp6drRYzJ4YocC9VpvMDuBi~vziTFSmyKCEVEwscnZ4ZeOPny7e~jLD~tXON7zq2Hz6xv66RseUhzdW9VwKFsqVE2EYEadWw5rcOsOf6F2~exzhacLTBlyUvBc~SpeZ7EJMg88de8M0hFaAgq3BtWI21uwQQrQhKr3EDUUj7zMFeTqK011~XfyYY2fioTimDXD0wfA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
 
-**Publisher / indexed abstract excerpt**
+**AI-assisted Chinese summary**
 
-Abstract A photoinduced protocol has been developed for the direct C3−H alkylation of 2-substituted indoles with α-bromocarbonyl compounds. α-Bromocarbonyl esters undergo efficient coupling in methanol through electron donor−acceptor (EDA) activation without an exogenous photocatalyst, affording α-indolyl carbonyl esters in 27−93% yields. In contrast, α-bromoketones require photocatalytic conditions to furnish structurally diverse C3-alkylated indoles in 43−88% yields. This strategy combines operational simplicity, mild reaction conditions, good functional-group compatibility, and gram-scale applicability. Mechanistic studies reveal that the transformation proceeds through alkyl radical intermediates, which are generated via an EDA complex for esters or photocatalytic single-electron transfer for ketones.
+本文报道了一种光诱导的C3位烷基化方法，用于2取代吲哚与α-溴乙酰化合物的直接反应。通过EDA活化，α-溴乙酰酯在甲醇中无需外加光催化剂即可高效偶联，生成α-吲哚基乙酰酯，产率27-93%。而α-溴乙酰酮则需光催化剂才能生成结构多样的C3位烷基化吲哚，产率43-88%。该方法具有操作简便、条件温和、官能团兼容性好和可放大应用的优点。
+
+**Potential contributions (verify against the full paper)**
+- 开发了一种光诱导的C3位烷基化策略，结合EDA活化与光催化体系实现不同底物的高效转化
+- α-溴乙酰酯可在无外加光催化剂条件下高效偶联，而α-溴乙酰酮则需光催化条件
+- 通过EDA活化与光催化单电子转移机制实现对不同官能团的兼容性
+
+**Research significance**
+
+该研究提出了一种新型的光催化策略，能够高效实现吲哚C3位的烷基化反应，适用于多种α-溴乙酰化合物。通过EDA活化与光催化体系的协同作用，实现了对不同底物的高效转化，为官能团兼容性良好的催化体系提供了新思路，具有广泛的应用前景。
 
 ### 23. An Iridium Photoredox Cycle Fueled by a Rhodium H2–Splitting Cycle
 
