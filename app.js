@@ -34,6 +34,7 @@ let papers = [];
 // The currently selected topic filter. "All" disables topic filtering.
 let activeTopic = "All";
 let selectedResearchTags = new Set();
+window.selectedResearchTags = selectedResearchTags;
 let activeNoteKey = "";
 
 /**
