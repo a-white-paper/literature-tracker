@@ -13,6 +13,8 @@ on:
       - "style.css"
       - "ai_enrichment.json"
       - "scripts/test_personal_library.cjs"
+      - "scripts/test_literature_assistant.cjs"
+      - "literature-assistant.js"
       - "papers.json"
       - ".github/workflows/update-papers.yml"
       - ".github/workflows/test-toc.yml"
@@ -40,6 +42,7 @@ jobs:
           node --check personal-library.js
           node --check research-tools.js
           node scripts/test_personal_library.cjs
+          node scripts/test_literature_assistant.cjs
           python -m py_compile scripts/enrich_ai.py
           python scripts/validate_papers.py
           python scripts/check_archive.py ${{ github.event.pull_request.base.sha || github.sha }}

@@ -566,9 +566,13 @@ footer {
   }
 
   .stats {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 7px;
     margin-top: -30px;
   }
+  .stat-card { padding: 13px 9px; border-radius: 12px; }
+  .stat-label { display: flex; align-items: end; min-height: 28px; font-size: 11px; }
+  .stat-card strong { font-size: 23px; }
 
   .toolbar {
     flex-direction: column;
@@ -929,4 +933,70 @@ footer {
 .added-date {
   color: #7a8798;
   font-size: 11px;
+}
+
+/* The assistant keeps references in the normal document flow, including on phones. */
+.assistant {
+  padding: 20px;
+  margin-top: 22px;
+  background: linear-gradient(110deg, #fff, #f0f7ff);
+  border: 1px solid #d6e3f2;
+  border-radius: 16px;
+  color: #243c59;
+}
+.assistant-heading, .suggestions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.assistant-heading { justify-content: space-between; }
+.assistant h2 { margin: 0; font-size: 18px; }
+.assistant h2 span, .assistant small, #analysisCount {
+  color: #506883;
+  font-size: 12px;
+  font-weight: 500;
+}
+.assistant h2 span { margin-left: 6px; }
+#askForm {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 10px;
+  margin: 14px 0 12px;
+}
+.assistant button, #askForm input, #askForm select {
+  border: 1px solid #cbdbea;
+  background: white;
+  min-width: 0;
+  color: #24486d;
+  border-radius: 9px;
+  font: inherit;
+  font-size: 14px;
+  padding: 10px 12px;
+}
+.assistant button { cursor: pointer; font-size: 12px; padding: 7px 10px; }
+.assistant button:hover { background: #e5effa; }
+#askButton { background: #234e7d; color: white; padding: 10px 26px; font-size: 14px; }
+#askButton:hover { background: #163758; }
+#askButton:disabled { opacity: 0.6; cursor: wait; }
+.suggestions small { margin-left: auto; }
+#answerPanel {
+  margin-top: 16px;
+  border-top: 1px solid #d6e3f2;
+  line-height: 1.7;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+#answer { font-weight: 600; }
+#closeAnswer { float: right; margin: 10px 0 6px 12px; }
+#sources { padding-left: 22px; }
+#sources a { color: #205d92; font-weight: 600; text-underline-offset: 3px; }
+#sources small { display: block; margin: 4px 0; }
+#sources p { color: #425773; margin: 0 0 14px; }
+.match-reason { font-size: 13px; color: #146554; overflow-wrap: anywhere; }
+@media (max-width: 700px) {
+  .assistant { padding: 14px; }
+  #askForm { grid-template-columns: minmax(0, 1fr) auto; }
+  #question { grid-column: 1 / -1; grid-row: 1; font-size: 16px !important; }
+  .suggestions small { margin: 4px 0 0; }
 }

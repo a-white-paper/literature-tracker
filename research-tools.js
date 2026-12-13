@@ -24,6 +24,7 @@
       if (window.render) window.render();
     })
     .catch(error => {
+      byId("analysisCount").textContent = "中文解读暂不可用，可检索原始摘要";
       console.info("Optional AI paper analysis is not available yet.", error);
     });
 
@@ -245,7 +246,6 @@
       const templateResponse = await fetch(base + "/items/new?itemType=journalArticle", { headers });
       if (!templateResponse.ok) throw new Error("Could not retrieve Zotero journal-article template.");
       const template = await templateResponse.json();
-      const sentKeys = [];
       let sentCount = 0;
 
       for (let offset = 0; offset < unsynced.length; offset += 50) {
@@ -275,11 +275,14 @@
         if (!response.ok) throw new Error("Zotero write failed: HTTP " + response.status);
         const result = await response.json();
         const successful = Object.entries(result.successful || {});
+        const sentKeys = [];
         successful.forEach(([index]) => {
           const paper = unsynced[offset + Number(index)];
           if (paper) sentKeys.push(personal.paperKey(paper));
         });
         sentCount += successful.length;
+        // Persist each confirmed batch before another request can fail.
+        personal.markZoteroSynced(sentKeys);
 
         const refreshed = await fetch(base + "/users/" + userId + "/items?limit=1", { headers });
         if (refreshed.ok) {
@@ -287,8 +290,9 @@
         }
       }
 
-      personal.markZoteroSynced(sentKeys);
-      status.textContent = "Zotero accepted " + sentCount + " item(s). The API key was not saved.";
+      status.textContent = "Zotero accepted " + sentCount + " of " + unsynced.length +
+        " item(s). The API key was not saved." +
+        (sentCount < unsynced.length ? " Retry the remaining records or export RIS." : "");
     } catch (error) {
       console.error(error);
       status.textContent = error.message +
@@ -429,7 +433,7 @@
 
     // Re-render whenever an advanced filter changes.
     [
-      "personalView", "categoryFilter", "onlyTocFilter", "addedStartDate",
+      "personalView", "categoryFilter", "onlyTocFilter", "onlyAiFilter", "addedStartDate",
       "addedEndDate", "includeUnknownAddedDate", "tagMatchMode"
     ].forEach(id => byId(id).addEventListener("change", () => {
       if (window.render) window.render();
@@ -442,6 +446,7 @@
         byId(id).value = "";
       });
       byId("onlyTocFilter").checked = false;
+      byId("onlyAiFilter").checked = false;
       byId("includeUnknownAddedDate").checked = false;
       byId("tagMatchMode").value = "any";
       if (window.renderTagFilters) window.renderTagFilters();

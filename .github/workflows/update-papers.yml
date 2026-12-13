@@ -38,6 +38,8 @@ on:
       - "personal-library.js"
       - "research-tools.js"
       - "scripts/test_personal_library.cjs"
+      - "scripts/test_literature_assistant.cjs"
+      - "literature-assistant.js"
       - "scripts/test_archive_entry_dates.py"
       - "scripts/test_ai_enrichment.py"
       - "scripts/generate_weekly_report.py"
@@ -89,6 +91,7 @@ jobs:
           node --check personal-library.js
           node --check research-tools.js
           node scripts/test_personal_library.cjs
+          node scripts/test_literature_assistant.cjs
           python scripts/validate_papers.py
           python scripts/check_archive.py
 

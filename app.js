@@ -30,6 +30,8 @@ const TOPICS = [
 
 // In-memory copy of the literature dataset loaded from papers.json.
 let papers = [];
+let recommendations = null;
+const assistant = window.LiteratureAssistant;
 
 // The currently selected topic filter. "All" disables topic filtering.
 let activeTopic = "All";
@@ -66,6 +68,7 @@ async function loadPapers() {
     papers = Array.isArray(data.papers) ? data.papers : [];
     // Expose the read-only archive to the personal-library helper for recommendations.
     window.literaturePapers = papers;
+    el("askButton").disabled = !papers.length;
     el("lastUpdated").textContent = `Updated ${data.updated || "recently"}`;
   } catch (error) {
     console.error(error);
@@ -117,6 +120,12 @@ function filteredPapers() {
   const personalView = el("personalView").value;
   const category = el("categoryFilter").value;
   const onlyWithToc = el("onlyTocFilter").checked;
+  const onlyWithAnalysis = el("onlyAiFilter").checked;
+  // Fit once per render, not once for each card. The model uses the entire
+  // archive so date or subject filters cannot erase the reader's preferences.
+  recommendations = personalView === "recommended"
+    ? assistant.recommend(papers, window.LiteraturePersonal) : null;
+  el("sortSelect").disabled = Boolean(recommendations);
   const includeUnknownAddedDate = el("includeUnknownAddedDate").checked;
   const matchMode = el("tagMatchMode").value;
 
@@ -149,8 +158,10 @@ function filteredPapers() {
       (!addedDate && includeUnknownAddedDate);
 
     const tocMatch = !onlyWithToc || Boolean(paper.toc_url);
+    if (onlyWithAnalysis && !assistant.note(paper)) return false;
+    if (recommendations && !recommendations.has(paper)) return false;
     const personalMatch = window.LiteraturePersonal.matchesView(
-      paper, personalView, category, papers
+      paper, recommendations ? "all" : personalView, category, papers
     );
 
     const haystack = [
@@ -167,7 +178,10 @@ function filteredPapers() {
       tocMatch && personalMatch && (!query || haystack.includes(query));
   });
 
-  if (sort === "relevance-desc") {
+  if (recommendations) {
+    result.sort((a, b) => recommendations.get(b).score - recommendations.get(a).score ||
+      (b.date || "").localeCompare(a.date || ""));
+  } else if (sort === "relevance-desc") {
     result.sort((a, b) =>
       (b.relevance || 0) - (a.relevance || 0) ||
       new Date(b.date) - new Date(a.date)
@@ -336,8 +350,10 @@ function paperCard(paper) {
   const personalActions = window.LiteraturePersonal.renderActions(paper);
   const addedDateMarkup = paper.added_at
     ? '<span class="added-date">Added to archive: ' + escapeHTML(paper.added_at) + '</span>' : "";
-  const aiDoi = String(paper.doi || "").replace(/^https?:\/\/doi\.org\//i, "").toLowerCase();
-  const aiRecord = (window.LiteratureAI || {})[aiDoi];
+  const aiRecord = assistant.note(paper);
+  const match = recommendations?.get(paper);
+  const explanation = match ? '<p class="match-reason">与你收藏或读过的论文相似 · ' +
+    escapeHTML(match.reasons.join(" · ")) + '</p>' : "";
   const aiBlock = aiRecord ? [
     '<details class="ai-analysis"><summary>AI-assisted paper analysis · AI辅助解读</summary>',
     '<p><strong>中文摘要：</strong>' + escapeHTML(aiRecord.summary_zh) + '</p>',
@@ -345,7 +361,7 @@ function paperCard(paper) {
       (aiRecord.novelty_points || []).map(point => '<li>' + escapeHTML(point) + '</li>').join("") + '</ul>',
     '<p><strong>研究意义：</strong>' + escapeHTML(aiRecord.significance_zh) + '</p>',
     '<p><strong>需要核实：</strong>' + escapeHTML((aiRecord.caveats_zh || []).join("；")) + '</p>',
-    '<small>Generated from title and abstract only · 仅依据标题和摘要生成，不替代阅读全文与文献检索</small>',
+    '<small>' + escapeHTML(aiRecord.model || "AI") + ' · 仅依据标题和摘要生成，不替代阅读全文与文献检索</small>',
     '</details>'
   ].join("") : "";
 
@@ -359,6 +375,7 @@ function paperCard(paper) {
         <a href="${escapeHTML(titleUrl)}" target="_blank" rel="noopener">${escapeHTML(paper.title || "Untitled")}</a>
       </h3>
       ${bilingualMetadataBlock(paper)}
+      ${explanation}
       <div class="authors">${escapeHTML((paper.authors || []).join(", "))}</div>
       ${tocBlock(paper, titleUrl)}
       <p class="abstract">${escapeHTML(summaryLabel + (abstract.length > 320 ? abstract.slice(0, 320) + "…" : abstract))}</p>
@@ -498,6 +515,7 @@ function render() {
   const invalidPublicationRange = Boolean(startDate && endDate && startDate > endDate);
   const invalidAddedRange = Boolean(addedStart && addedEnd && addedStart > addedEnd);
   const result = filteredPapers();
+  el("analysisCount").textContent = papers.filter(assistant.note).length + " 篇有 AI 中文解读";
   const archiveDates = papers
     .map(paper => paper.date || "")
     .filter(date => /^\d{4}-\d{2}-\d{2}$/.test(date))
@@ -527,6 +545,9 @@ function render() {
     }
 
     let emptyMessage = "No matching papers found for the current filters.";
+    if (recommendations && !recommendations.size) {
+      emptyMessage = "请先收藏或标记读过的论文，再查看与其内容相似的未读文献。";
+    }
     const outsideArchive = archiveDates.length > 0 && (
       (startDate && startDate > archiveDates[archiveDates.length - 1]) ||
       (endDate && endDate < archiveDates[0])
@@ -558,4 +579,48 @@ document.querySelectorAll(".date-preset").forEach(button => {
   button.addEventListener("click", () => setDatePreset(button.dataset.range));
 });
 
+/** Answer from the current snapshot, linking only to canonical DOI destinations. */
+function askLibrary(event) {
+  event.preventDefault();
+  const question = el("question").value.trim();
+  if (!question || !papers.length) return;
+  const scope = el("askScope").value;
+  const pool = scope === "current" ? filteredPapers() : scope === "selected"
+    ? window.LiteraturePersonal.getSelectedPapers(papers) : papers;
+  const result = assistant.ask(question, pool, window.LiteraturePersonal);
+  el("answerPanel").hidden = false;
+  el("answer").textContent = !pool.length && scope === "selected"
+    ? "请先在文献卡片上勾选要分析的论文。" : result.answer;
+  const list = el("sources");
+  list.replaceChildren();
+  for (const {paper, text, reasons} of result.sources) {
+    const li = document.createElement("li");
+    const link = document.createElement("a");
+    const id = assistant.doi(paper);
+    link.textContent = paper.title_zh || paper.title;
+    if (id) {
+      link.href = "https://doi.org/" + encodeURI(id).replace(/#/g, "%23").replace(/\?/g, "%3F");
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+    }
+    const meta = document.createElement("small");
+    meta.textContent = [paper.journal, paper.date, id, reasons?.join(" · ")].filter(Boolean).join(" · ");
+    const excerpt = document.createElement("p");
+    excerpt.textContent = text;
+    li.append(link, meta, excerpt);
+    list.append(li);
+  }
+}
+el("askForm").addEventListener("submit", askLibrary);
+document.querySelectorAll(".suggestions button").forEach(button => {
+  button.addEventListener("click", () => {
+    el("question").value = button.textContent;
+    el("askForm").requestSubmit();
+  });
+});
+el("closeAnswer").addEventListener("click", () => {
+  el("answerPanel").hidden = true;
+  el("question").focus();
+});
+el("askScope").addEventListener("change", () => { el("answerPanel").hidden = true; });
 loadPapers();

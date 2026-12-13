@@ -213,8 +213,10 @@ def main(limit=10, force=False, local=False):
             continue
         candidates.append((paper, doi, fingerprint))
 
+    today = datetime.now(timezone.utc).date().isoformat()
     candidates.sort(
-        key=lambda row: (row[0].get("added_at") or row[0].get("date") or "",
+        key=lambda row: ((row[0].get("date") or "") <= today,
+                         row[0].get("added_at") or row[0].get("date") or "",
                          row[0].get("relevance") or 0),
         reverse=True,
     )
