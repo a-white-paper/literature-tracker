@@ -25,7 +25,7 @@ from urllib.request import Request, urlopen
 from publisher_toc import (
     GraphicHTMLParser, canonical_doi, load_feed_index, publisher_family,
     image_access_status, retain_recent_feed_links, http_status, matches_image_doi,
-    verified_feed_links, springer_abstract_images,
+    verified_feed_links, springer_abstract_images, elsevier_graphic,
 )
 from validate_toc import is_verified_toc
 from archive_toc import archive_graphics, prepare_archive_rows
@@ -147,8 +147,12 @@ def datacite_article_page(doi):
         return ""
 
 
-def crossref_article_pages(doi):
-    """Resolve publisher URLs exposed by Crossref metadata."""
+def crossref_article_pages(doi, graphics=None):
+    """Return registered landing pages and optionally collect DOI-bound GA candidates.
+
+    Share the metadata request with the standard page lookup. A failed Crossref
+    request leaves other sources available for the caller.
+    """
     if not doi:
         return []
 
@@ -162,6 +166,11 @@ def crossref_article_pages(doi):
     try:
         with urlopen(request, timeout=REQUEST_TIMEOUT) as response:
             message = (json.load(response).get("message") or {})
+
+        if graphics is not None:
+            image = elsevier_graphic(doi.lower(), message)
+            if image:
+                graphics.append((image, api_url))
 
         resource = message.get("resource") or {}
         primary = resource.get("primary") or {}
@@ -216,8 +225,8 @@ def openalex_article_pages(doi):
     return urls
 
 
-def article_pages(paper):
-    """Build an ordered set of publisher/article pages for one paper."""
+def article_pages(paper, graphics=None):
+    """Build ordered article links for paper and optionally collect graphic pairs."""
     urls = []
     doi = normalized_doi(paper)
 
@@ -227,7 +236,7 @@ def article_pages(paper):
 
         add_unique_url(urls, datacite_article_page(doi))
 
-        for value in crossref_article_pages(doi):
+        for value in crossref_article_pages(doi, graphics):
             add_unique_url(urls, value)
 
         for value in openalex_article_pages(doi):
@@ -341,7 +350,12 @@ def extract_toc_for_paper(paper, cache, feed_index, diagnostics=None, backfill=F
     errors = []
     # Do not hammer publisher pages between rotations or repeat an image denial.
     inspect_page = not checked and (backfill or (not paper.get("toc_status") and "toc_url" not in paper))
-    for page_url in article_pages(paper) if inspect_page else []:
+    graphics = []
+    pages = article_pages(paper, graphics) if inspect_page else []
+    for image, source in graphics:
+        if result := verified(image, source):
+            return result
+    for page_url in pages:
         try:
             candidates = page_image_candidates(page_url, family, doi)
         except Exception as exc:

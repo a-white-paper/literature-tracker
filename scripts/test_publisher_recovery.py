@@ -9,11 +9,12 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 from urllib.error import HTTPError
 
-from archive_toc import get_bytes, graphical_refs
+from archive_toc import archive_graphics, get_bytes, graphical_refs
 from check_archive import check_archive
-from fetch_toc import backfill_batch, enrich_one, page_image_candidates
+from fetch_toc import backfill_batch, crossref_article_pages, enrich_one, page_image_candidates
 from pmc_open import current_versions, open_graphics
-from publisher_toc import (http_status, image_matches_type, parse_feed, retain_recent_feed_links,
+from publisher_toc import (elsevier_graphic, http_status, image_matches_type, matches_image_doi,
+                           parse_feed, retain_recent_feed_links,
                            springer_abstract_images, verified_feed_links)
 
 DOI = "10.1002/ejoc.70884"
@@ -34,6 +35,61 @@ def parse_items(items):
 
 class RecoveryTests(unittest.TestCase):
     """Exercise evidence boundaries and scheduled-update failure handling."""
+
+    def test_dedicated_acs_toc(self):
+        """Prefer the exact TOC slot in PMC13822787.1, independent of order."""
+        doi = "10.1021/acs.orglett.6c04382"
+        toc = '<abstract abstract-type="toc-graphic"><graphic xlink:href="ol6c04382_0008.webp"/></abstract>'
+        ga = '<abstract abstract-type="graphical"><graphic xlink:href="ol6c04382_0009.webp"/></abstract>'
+
+        def extract(slots, requested=doi):
+            """Run the JATS reader on slots with an unrelated figure outside the abstract."""
+            xml = (f'<article xmlns:xlink="http://www.w3.org/1999/xlink"><front><article-meta>'
+                   f'<article-id pub-id-type="doi">{doi}</article-id>{slots}</article-meta></front>'
+                   '<body><fig><graphic xlink:href="fig1.jpg"/></fig></body></article>')
+            return graphical_refs(xml.encode(), requested)
+
+        for slots in (ga + toc, toc + ga):
+            self.assertEqual(extract(slots), ["ol6c04382_0008.webp"])
+        self.assertEqual(extract(ga + toc, doi + "/v2"), [])
+        self.assertFalse(extract(toc + toc.replace("0008", "0007")))
+        self.assertFalse(extract(toc.replace("</abstract>", '<graphic xlink:href="extra.jpg"/></abstract>')))
+        self.assertFalse(extract(toc.replace("toc-graphic", "ordinary")))
+
+    def test_tcr_slot(self):
+        """Match the journal, article, source, image path and summary structure together."""
+        feed = "https://onlinelibrary.wiley.com/feed/15280691/most-recent"
+        doi = "10.1002/tcr.70274"
+        image = ("https://onlinelibrary.wiley.com/cms/asset/"
+                 "32f128de-1f13-4b4f-b2d9-3ca7ed5c2ce0/tcr70274-blkfxd-0001-m.png")
+        item = (ITEM.replace(DOI, doi).replace(IMAGE, image).replace("Research Article", "Review")
+                .replace("European Journal of Organic Chemistry", "The Chemical Record"))
+        xml = ('<rss xmlns:content="urn:content">' + item + '</rss>').encode()
+        self.assertEqual(parse_feed(xml, feed, "wiley"), {doi: image})
+        self.assertFalse(parse_feed(xml, FEED, "wiley"))
+        for token in (b"Review", b"tcr70274", b"The Chemical Record", b"<br/>"):
+            self.assertFalse(parse_feed(xml.replace(token, b"Cover"), feed, "wiley"))
+
+    def test_elsevier_registered_graphic(self):
+        """Crossref DOI and both PII fields must agree before looking for ga1."""
+        doi = "10.1016/j.chempr.2026.103347"
+        pii = "S2451929426004134"
+        page = "https://linkinghub.elsevier.com/retrieve/pii/" + pii
+        work = {"DOI": doi, "alternative-id": [pii], "resource": {"primary": {"URL": page}}}
+        url = "https://ars.els-cdn.com/content/image/1-s2.0-" + pii + "-ga1.jpg"
+        self.assertEqual(elsevier_graphic(doi, work), url)
+        self.assertFalse(elsevier_graphic(doi + "/v1", work))
+        for ids in ([], [pii, pii], ["S2451929426004110"], ["../bad"]):
+            self.assertFalse(elsevier_graphic(doi, {**work, "alternative-id": ids}))
+        self.assertFalse(elsevier_graphic(doi, {**work, "resource": {}}))
+        self.assertFalse(matches_image_doi(url.replace("-ga1", "-gr1"), doi))
+        self.assertFalse(matches_image_doi(url, DOI))
+        graphics = []
+        with patch("fetch_toc.urlopen") as fetch:
+            response = fetch.return_value.__enter__.return_value
+            response.read.return_value = json.dumps({"message": work}).encode()
+            self.assertIn(page, crossref_article_pages(doi, graphics))
+        self.assertEqual(graphics, [(url, "https://api.crossref.org/works/10.1016%2Fj.chempr.2026.103347")])
 
     def test_springer_subheading(self):
         """Require the article subheading, immediate figure and matching encoded DOI."""
@@ -175,6 +231,15 @@ class RecoveryTests(unittest.TestCase):
         meta["media_urls"][0] += "0"
         with self.assertRaises(ValueError):
             open_graphics(DOI, "PMC42.2", read, graphical_refs)
+
+    def test_bad_manifest_never_downgrades(self):
+        """A checksum failure cannot fall back to a less strict media source."""
+        rows = [{"doi": DOI, "version": "PMC42.2"}]
+        with patch("archive_toc.open_graphics", side_effect=ValueError("checksum mismatch")), \
+                patch("archive_toc.europe_graphics") as fallback:
+            with self.assertRaises(ValueError):
+                archive_graphics(DOI, rows)
+            fallback.assert_not_called()
 
     def test_cache_and_integrity(self):
         """Expire only feed candidates, while rejecting paper or verified-image loss."""

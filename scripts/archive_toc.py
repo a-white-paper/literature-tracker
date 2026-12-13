@@ -111,7 +111,12 @@ def prepare_archive_rows(dois):
 
 
 def graphical_refs(raw, doi):
-    """Return graphics explicitly associated with the article's graphical abstract."""
+    """Return explicit abstract references from JATS bytes for the exact DOI.
+
+    A dedicated TOC abstract outranks a separate graphical abstract. Preserve
+    ambiguity within the same role so callers reject multiple competing images.
+    Malformed XML raises ParseError and is retried rather than cached as absent.
+    """
     # Public JATS may contain a standard external DTD. ElementTree does not
     # fetch external DTDs; reject entity declarations to avoid expansion.
     if re.search(br"<!\s*ENTITY\b", raw, re.I):
@@ -126,6 +131,18 @@ def graphical_refs(raw, doi):
     if meta is None or {canonical_doi(n.text) for n in meta
                         if local_name(n.tag) == "article-id" and n.get("pub-id-type") == "doi"} != {doi}:
         return []
+    # ACS often supplies different renditions in two sibling abstract elements.
+    # Trust only the semantic role, never the relative order or file numbers.
+    toc_slots = [n for n in meta if local_name(n.tag) == "abstract" and
+                 n.get("abstract-type", "").strip().lower() == "toc-graphic"]
+    if toc_slots:
+        if len(toc_slots) != 1:
+            return []
+        graphics = [n for n in toc_slots[0] if local_name(n.tag) == "graphic"]
+        if len(graphics) != 1:
+            return []
+        return [value for key, value in graphics[0].attrib.items()
+                if local_name(key) == "href" and value.strip()]
     refs = set()
     # Nested sub-articles and cited works must never contribute graphics.
     for node in meta.iter():
@@ -152,7 +169,9 @@ def archive_graphics(doi, rows=None):
         if rows and rows[0].get("version") and rows[0].get("doi") == doi:
             try:
                 return open_graphics(doi, rows[0]["version"], get_bytes, graphical_refs)
-            except (OSError, ValueError, KeyError, ET.ParseError) as exc:
+            # A transport outage permits a second OA service. A mismatched
+            # version, missing manifest entry or bad checksum must fail closed.
+            except OSError as exc:
                 print(f"PMC manifest lookup failed for {doi}: {type(exc).__name__}")
                 fallback = europe_graphics(doi)
                 if not fallback:
