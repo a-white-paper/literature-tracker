@@ -35,6 +35,11 @@ on:
       - "scripts/test_publisher_toc.py"
       - "scripts/validate_toc.py"
       - "scripts/validate_papers.py"
+      - "personal-library.js"
+      - "research-tools.js"
+      - "app.js"
+      - "index.html"
+      - "style.css"
       - ".github/workflows/update-papers.yml"
 
   # Also allow the workflow to be started manually from the Actions tab.
@@ -72,6 +77,8 @@ jobs:
         run: |
           python -m unittest discover -s scripts -v
           node --check app.js
+          node --check personal-library.js
+          node --check research-tools.js
           python scripts/validate_papers.py
           python scripts/check_archive.py
 
