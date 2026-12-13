@@ -22,6 +22,8 @@ on:
     branches: ["main"]
     paths:
       - "scripts/fetch_papers.py"
+      - "scripts/discover_publisher_papers.py"
+      - "scripts/test_publisher_discovery.py"
       - "scripts/validate_publication_dates.py"
       - "scripts/institution_names.py"
       - "scripts/enrich_bilingual_metadata.py"
@@ -58,12 +60,16 @@ jobs:
 
       # Check TOC parsing before the scheduled job makes external requests.
       - name: Test graphical abstract extraction
-        run: python -m unittest discover -s scripts -p test_publisher_toc.py -v
+        run: python -m unittest discover -s scripts -p "test_publisher*.py" -v
 
       # Stage 1: query OpenAlex, apply the synthetic-organic admission and
       # materials-exclusion rules, normalize accepted papers, and deduplicate.
       - name: Fetch and filter recent papers
         run: python scripts/fetch_papers.py
+
+      # Supplement OpenAlex with official publisher feeds before enrichment.
+      - name: Discover papers in publisher feeds
+        run: python scripts/discover_publisher_papers.py
 
       # Stage 2: replace suspicious future dates only when Crossref or DataCite
       # supplies a more specific full publication date. Unverified dates are

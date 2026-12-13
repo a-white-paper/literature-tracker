@@ -477,6 +477,12 @@ def enrich_paper(paper, translation_cache):
     enriched = dict(paper)
     work = fetch_openalex_work(normalized_doi(paper))
     names, affiliations, source = corresponding_metadata(work)
+    # If the article has not reached OpenAlex, keep known archive metadata.
+    # Do not infer a corresponding author from an unverified feed author list.
+    if not names:
+        names = paper.get("corresponding_authors") or []
+        affiliations = paper.get("corresponding_affiliations") or []
+        source = paper.get("corresponding_source") or ""
 
     enriched["corresponding_authors"] = names
     enriched["corresponding_affiliations"] = affiliations
