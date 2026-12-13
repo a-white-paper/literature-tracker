@@ -397,8 +397,11 @@
       byId("zoteroDialog").showModal();
     });
     byId("zoteroCancelBtn").addEventListener("click", () => {
-      byId("zoteroApiKey").value = "";
       byId("zoteroDialog").close();
+    });
+    byId("zoteroDialog").addEventListener("close", () => {
+      // Clear credentials on every close path, including Escape.
+      byId("zoteroApiKey").value = "";
     });
     byId("zoteroForm").addEventListener("submit", sendSelectedToZotero);
     byId("backupPersonalBtn").addEventListener("click", downloadPersonalBackup);
