@@ -6,6 +6,7 @@ and authors must come from the feed, not guesses. A feed description is labelled
 as a publisher summary, not silently represented as a full abstract.
 """
 import html
+from collections import Counter
 import json
 import re
 import xml.etree.ElementTree as ET
@@ -25,19 +26,23 @@ SKIP_TITLE = re.compile(r"^(?:correction|corrigendum|erratum|retraction|editoria
 class TextExtractor(HTMLParser):
     """Extract visible text, without HTML, scripts, or style declarations."""
     def __init__(self):
+        """Initialize the parser and its per-document state."""
         super().__init__(convert_charrefs=True)
         self.parts = []
         self.hidden = 0
 
     def handle_starttag(self, tag, attrs):
+        """Process an opening HTML tag and its attributes, updating parser state."""
         if tag in {"script", "style"}:
             self.hidden += 1
 
     def handle_endtag(self, tag):
+        """Close the given HTML tag and discard its local context."""
         if tag in {"script", "style"}:
             self.hidden = max(0, self.hidden - 1)
 
     def handle_data(self, data):
+        """Collect relevant text from the current HTML context."""
         if not self.hidden:
             self.parts.append(data)
 
@@ -171,8 +176,12 @@ def merge_candidates(papers, candidates):
     return result, added
 
 
-def main(preview=False):
-    """Fetch feeds, report incremental coverage, and update only on normal runs."""
+def main(preview=False, cache_verified=False):
+    """Preview without writes, save verified links only, or run normal discovery.
+
+    The cache-only mode checks new candidates without changing papers.json.
+    File and validation errors propagate to prevent publishing partial results.
+    """
     payload = json.loads(OUTPUT.read_text(encoding="utf-8"))
     candidates, images = [], {}
     with ThreadPoolExecutor(max_workers=4) as pool:
@@ -180,18 +189,29 @@ def main(preview=False):
             candidates.extend(rows)
             images.update(links)
     papers, added = merge_candidates(payload["papers"], candidates)
-    from publisher_toc import image_is_accessible
+    from publisher_toc import image_access_status, verified_feed_links
     matched = [p for p in added if canonical_doi(p["doi"]) in images]
     accessible = []
-    if preview:
+    if preview or cache_verified:
         with ThreadPoolExecutor(max_workers=4) as pool:
-            results = pool.map(image_is_accessible, [images[canonical_doi(p["doi"])][0] for p in matched])
-            accessible = [p for p, ok in zip(matched, results) if ok]
+            results = list(pool.map(image_access_status, [images[canonical_doi(p["doi"])][0] for p in matched]))
+            accessible = [p for p, status in zip(matched, results) if status == "verified"]
+            print("New paper image diagnostics: " + json.dumps(Counter(results), sort_keys=True))
+            proofs = verified_feed_links(OUTPUT.parent / "toc_feed_cache.json")
+            retained = sum(proofs.get("doi:" + doi, (None,))[0] == images[doi][0]
+                           for doi in (canonical_doi(p["doi"]) for p in matched))
+            print(f"Independently verified new candidate URLs: {retained}/{len(matched)}")
+            for paper, status in zip(matched, results):
+                if status != "verified":
+                    print(f"New paper image: {paper['doi']} {status}")
         for p in accessible:
             print(f"Verified new relevant article graphic: {p['doi']} — {p['title']}")
     print(f"Publisher discovery: {len(candidates)} candidates; {len(added)} new relevant papers; {len(matched)} have image links")
-    if preview:
+    if preview or cache_verified:
         print(f"New relevant papers with accessible images: {len(accessible)}/{len(matched)}")
+        if cache_verified:
+            checked = {canonical_doi(p["doi"]): images[canonical_doi(p["doi"])] for p in accessible}
+            retain_recent_feed_links({}, OUTPUT.parent / "toc_feed_cache.json", verified=checked)
         return
     payload["papers"] = papers
     OUTPUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -199,5 +219,9 @@ def main(preview=False):
 
 
 if __name__ == "__main__":
-    import sys
-    main(preview="--preview" in sys.argv)
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--preview", action="store_true")
+    mode.add_argument("--cache-verified", action="store_true")
+    main(**vars(parser.parse_args()))

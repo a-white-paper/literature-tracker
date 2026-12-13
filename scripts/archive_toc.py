@@ -1,6 +1,6 @@
 """Find explicitly labelled graphical abstracts in open-access historical articles.
 
-Use Europe PMC's public search and full-text XML service. Match exact DOI and
+Use current PMC versions and Europe PMC's public services. Match exact DOI and
 accept only graphical-abstract elements, never a regular Figure 1. Image URLs
 are verified by the caller; no article or image files are republished.
 """
@@ -11,36 +11,44 @@ import xml.etree.ElementTree as ET
 from urllib.parse import urlencode, urlparse
 from urllib.request import Request, urlopen
 import json
+from threading import BoundedSemaphore
+
+from pmc_open import BATCH, current_versions, open_graphics
 
 from publisher_toc import UA, canonical_doi, local_name, EXPLICIT_LABEL, public_image_url
 
 BASE = "https://www.ebi.ac.uk/europepmc/webservices/rest"
+ARCHIVE_SLOTS = BoundedSemaphore(2)
+ATTEMPTS = 3
+ARCHIVE_TIMEOUT = 18
+MAX_RETRY_WAIT = 10
 
 
 def get_bytes(url, limit):
-    """Read bounded public metadata; retry transient failures once."""
-    for attempt in range(2):
+    """Return at most limit bytes from url, raising on oversize or exhausted retries."""
+    for attempt in range(ATTEMPTS):
+        delay = 2 ** attempt
         try:
-            with urlopen(Request(url, headers={"User-Agent": UA}), timeout=15) as response:
+            with urlopen(Request(url, headers={"User-Agent": UA}), timeout=ARCHIVE_TIMEOUT) as response:
                 raw = response.read(limit + 1)
             if len(raw) > limit:
                 raise ValueError("Response exceeds size limit")
             return raw
         except HTTPError as exc:
-            if attempt or exc.code not in {429, 500, 502, 503, 504}:
+            if attempt == ATTEMPTS - 1 or exc.code not in {429, 500, 502, 503, 504}:
                 raise
-            retry = exc.headers.get("Retry-After", "2") if exc.headers else "2"
+            retry = (exc.headers or {}).get("Retry-After", delay)
             try:
                 delay = float(retry)
             except ValueError:
                 raise exc
-            if not 0 <= delay <= 10:
+            if not 0 <= delay <= MAX_RETRY_WAIT:
                 raise
-            time.sleep(max(1, delay))
+            time.sleep(max(2 ** attempt, delay))
         except (TimeoutError, URLError):
-            if attempt:
+            if attempt == ATTEMPTS - 1:
                 raise
-            time.sleep(2)
+            time.sleep(delay)
 
 
 def search_archive_batch(dois):
@@ -62,8 +70,8 @@ def search_archive_batch(dois):
     return rows
 
 
-def prepare_archive_rows(dois):
-    """Run bounded serial batch searches and retain failures as explicit states."""
+def europe_rows(dois):
+    """Return (records, errors) by DOI using serial Europe PMC search batches."""
     rows, errors = {}, {}
     keys = list(dict.fromkeys(d for d in dois if d))
     for start in range(0, len(keys), 10):
@@ -74,6 +82,31 @@ def prepare_archive_rows(dois):
             errors.update({doi: type(exc).__name__ for doi in batch})
         if start + 10 < len(keys):
             time.sleep(0.5)
+    return rows, errors
+
+
+def prepare_archive_rows(dois):
+    """Return (rows, errors) keyed by DOI, falling back on service failures.
+
+    The ID converter resolves current versions in one request per 40 DOIs.
+    An explicit identifier miss is cached separately from a failed request.
+    """
+    keys = list(dict.fromkeys(d for d in dois if d and canonical_doi(d) == d))
+    rows, errors = {}, {}
+    for start in range(0, len(keys), BATCH):
+        batch = keys[start:start + BATCH]
+        try:
+            versions = current_versions(batch, get_bytes)
+        except (OSError, ValueError, KeyError, TypeError) as exc:
+            print(f"PMC converter unavailable ({type(exc).__name__}), using Europe PMC")
+            fallback, failures = europe_rows(batch)
+            rows.update(fallback)
+            errors.update(failures)
+        else:
+            for doi in batch:
+                rows[doi] = [{"doi": doi, "version": versions[doi]}] if doi in versions else []
+        if start + BATCH < len(keys):
+            time.sleep(1)
     return rows, errors
 
 
@@ -88,21 +121,21 @@ def graphical_refs(raw, doi):
         (n for n in root if local_name(n.tag) == "article"), None)
     if article is None:
         return []
-    meta = next((n for n in article.iter() if local_name(n.tag) == "article-meta"), None)
-    if meta is None or not any(
-        local_name(n.tag) == "article-id" and n.get("pub-id-type") == "doi"
-        and canonical_doi(n.text) == doi for n in meta
-    ):
+    meta = next((n for front in article if local_name(front.tag) == "front"
+                 for n in front if local_name(n.tag) == "article-meta"), None)
+    if meta is None or {canonical_doi(n.text) for n in meta
+                        if local_name(n.tag) == "article-id" and n.get("pub-id-type") == "doi"} != {doi}:
         return []
     refs = set()
-    for node in article.iter():
+    # Nested sub-articles and cited works must never contribute graphics.
+    for node in meta.iter():
         name = local_name(node.tag)
-        if name not in {"abstract", "fig", "sec", "boxed-text"}:
+        if name not in {"abstract", "fig", "boxed-text"}:
             continue
         label = " ".join(str(node.get(k) or "") for k in ("abstract-type", "fig-type", "sec-type", "content-type"))
         label += " " + " ".join("".join(n.itertext()) for n in node
                                if local_name(n.tag) in {"title", "label"})
-        if label.strip().lower() not in {"graphical", "graphical abstract", "toc"} and not EXPLICIT_LABEL.search(label):
+        if label.strip().lower() not in {"graphical", "graphical abstract", "toc"} and not EXPLICIT_LABEL.fullmatch(label.strip()):
             continue
         for n in node.iter():
             if local_name(n.tag) != "graphic":
@@ -114,7 +147,22 @@ def graphical_refs(raw, doi):
 
 
 def archive_graphics(doi, rows=None):
-    """Resolve explicit public OA graphical-abstract image references by exact DOI."""
+    """Return exact-DOI OA links, propagating lookup errors for retry scheduling."""
+    with ARCHIVE_SLOTS:
+        if rows and rows[0].get("version") and rows[0].get("doi") == doi:
+            try:
+                return open_graphics(doi, rows[0]["version"], get_bytes, graphical_refs)
+            except (OSError, ValueError, KeyError, ET.ParseError) as exc:
+                print(f"PMC manifest lookup failed for {doi}: {type(exc).__name__}")
+                fallback = europe_graphics(doi)
+                if not fallback:
+                    raise
+                return fallback
+        return europe_graphics(doi, rows)
+
+
+def europe_graphics(doi, rows=None):
+    """Return explicit graphics from Europe PMC OA rows or propagate network errors."""
     if not doi:
         return []
     if rows is None:
@@ -127,6 +175,8 @@ def archive_graphics(doi, rows=None):
             continue
         source = BASE + "/" + pmc + "/fullTextXML"
         refs = graphical_refs(get_bytes(source, 8_000_000), doi)
+        if len(refs) != 1:
+            continue
         candidates = []
         for ref in refs:
             if ref.startswith("https://"):

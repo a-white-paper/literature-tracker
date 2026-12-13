@@ -11,16 +11,22 @@ images, logos and other non-TOC graphics. No third-party packages are required.
 """
 
 import json
+import hashlib
 import re
 import subprocess
 from collections import Counter
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
+from urllib.error import HTTPError
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 from urllib.parse import quote, urlparse
 from urllib.request import Request, urlopen
 
-from publisher_toc import GraphicHTMLParser, canonical_doi, load_feed_index, publisher_family, image_is_accessible, retain_recent_feed_links
+from publisher_toc import (
+    GraphicHTMLParser, canonical_doi, load_feed_index, publisher_family,
+    image_access_status, retain_recent_feed_links, http_status, matches_image_doi,
+    verified_feed_links, springer_abstract_images,
+)
 from validate_toc import is_verified_toc
 from archive_toc import archive_graphics, prepare_archive_rows
 
@@ -30,6 +36,11 @@ PAPERS_FILE = ROOT / "papers.json"
 
 MAX_WORKERS = 4
 REQUEST_TIMEOUT = 15
+BACKFILL_LIMIT = 60
+MISS_DAYS = 14
+RECHECK_DAYS = 7
+MAX_FAILURE_DAYS = 7
+DENIAL_RETRY_DAYS = 3
 
 USER_AGENT = (
     "Mozilla/5.0 (compatible; LiteratureTracker/1.0; "
@@ -60,7 +71,7 @@ def load_previous_image_cache():
     try:
         raw = subprocess.check_output(
             ["git", "show", "HEAD:papers.json"],
-            cwd=ROOT, text=True, stderr=subprocess.DEVNULL,
+            cwd=ROOT, encoding="utf-8", stderr=subprocess.DEVNULL,
         )
         previous = json.loads(raw)
     except Exception:
@@ -98,6 +109,9 @@ def publisher_url_candidates(doi):
 
     if doi_lower.startswith("10.1038/") and suffix:
         add_unique_url(urls, f"https://www.nature.com/articles/{suffix}")
+
+    if doi_lower.startswith("10.1007/") and suffix:
+        add_unique_url(urls, f"https://link.springer.com/article/{doi}")
 
     if doi_lower.startswith("10.1021/"):
         add_unique_url(urls, f"https://pubs.acs.org/doi/{doi}")
@@ -235,8 +249,8 @@ def article_pages(paper):
     return urls
 
 
-def page_image_candidates(page_url, family):
-    """Read explicit graphical abstracts from the resolved article page."""
+def page_image_candidates(page_url, family, doi):
+    """Return explicit images only for an exact article DOI. Propagate HTTP errors."""
     request = Request(page_url, headers={
         "User-Agent": USER_AGENT,
         "Accept": "text/html,application/xhtml+xml",
@@ -249,12 +263,42 @@ def page_image_candidates(page_url, family):
 
     parser = GraphicHTMLParser(final_url, family)
     parser.feed(html)
-    return list(dict.fromkeys(parser.images))
+    if not doi or parser.article_dois != {doi}:
+        return []
+    if family == "springer":
+        return springer_abstract_images(html, final_url, doi)
+    return [url for url in dict.fromkeys(parser.images) if matches_image_doi(url, doi)]
 
 
 def valid_candidate(url):
     """Apply the same conservative URL and type policy as final validation."""
     return is_verified_toc({"toc_url": url, "toc_kind": "graphical abstract"})
+
+
+def display_status(reason):
+    """Map the precise reason code to the corresponding website message key."""
+    if reason.endswith(("http_403", "http_403_challenge", "authentication_required")):
+        return "access_denied"
+    if reason in {"expired_url", "http_404", "http_410", "invalid_url", "invalid_image_response"}:
+        return "image_unreachable"
+    return "request_failed"
+
+
+def archive_lookup(doi, rows, error, info):
+    """Return OA candidates and record a cacheable outcome or a retryable error in info."""
+    info["toc_archive_checked"] = datetime.now(timezone.utc).isoformat()
+    try:
+        candidates = [] if error else archive_graphics(doi, rows)
+    except Exception as exc:
+        error = http_status(exc) if isinstance(exc, HTTPError) else type(exc).__name__
+        candidates = []
+    if error:
+        info.update(toc_archive_error=error, toc_archive_result="failed")
+    elif candidates:
+        info["toc_archive_result"] = "matched"
+    else:
+        info["toc_archive_result"] = "no_explicit_graphic" if rows else "no_archive_match"
+    return candidates
 
 
 def extract_toc_for_paper(paper, cache, feed_index, diagnostics=None, backfill=False, archive_rows=None, archive_error=None):
@@ -263,82 +307,105 @@ def extract_toc_for_paper(paper, cache, feed_index, diagnostics=None, backfill=F
     doi = canonical_doi(paper.get("doi"))
     match = feed_index.get(doi)
     previous = next((cache[key] for key in paper_cache_keys(paper) if key in cache), None)
-    failed_image = False
-    if match and valid_candidate(match[0]):
-        if image_is_accessible(match[0]):
-            info["toc_status"] = "verified"
-            return match[0], "graphical abstract", match[1]
-        failed_image = True
+    if is_verified_toc(paper):
+        previous = (paper["toc_url"], paper["toc_kind"], paper.get("toc_source", ""))
+    checked = {}
 
-    # Recheck old links, but preserve them if a transient server error occurs.
-    # A failed check is exposed separately from a successful image verification.
-    if previous and (not match or previous[0] != match[0]):
-        if image_is_accessible(previous[0]):
+    def verified(image, source, kind="graphical abstract"):
+        """Return a validated tuple or None, making only one check per distinct URL."""
+        if image in checked:
+            return None
+        if not valid_candidate(image) or not matches_image_doi(image, doi):
+            checked[image] = "invalid_url"
+            return None
+        checked[image] = image_access_status(image)
+        if checked[image] == "verified":
             info["toc_status"] = "verified"
-            return previous
-        failed_image = True
+            return image, kind, source
+        return None
+
+    # Keep a working archive URL even when a fresh feed issues a new signature.
+    if previous and (result := verified(previous[0], previous[2], previous[1])):
+        return result
+    if match and (result := verified(*match)):
+        return result
 
     if backfill:
-        info["toc_archive_checked"] = datetime.now(timezone.utc).isoformat()
-        try:
-            if archive_error:
-                info["toc_archive_error"] = archive_error
-                candidates = []
-            else:
-                candidates = archive_graphics(doi, archive_rows)
-            for image, source in candidates:
-                if valid_candidate(image) and image_is_accessible(image):
-                    info["toc_status"] = "verified"
-                    return image, "graphical abstract", source
-                failed_image = True
-        except Exception as exc:
-            info["toc_archive_error"] = type(exc).__name__
+        for image, source in archive_lookup(doi, archive_rows, archive_error, info):
+            if result := verified(image, source):
+                return result
+            info["toc_archive_error"] = checked[image]
 
     # A generic social preview is never a graphical abstract.
     family = publisher_family(doi)
     errors = []
-    for page_url in article_pages(paper):
+    # Do not hammer publisher pages between rotations or repeat an image denial.
+    inspect_page = not checked and (backfill or (not paper.get("toc_status") and "toc_url" not in paper))
+    for page_url in article_pages(paper) if inspect_page else []:
         try:
-            candidates = [url for url in page_image_candidates(page_url, family) if valid_candidate(url)]
+            candidates = page_image_candidates(page_url, family, doi)
         except Exception as exc:
-            errors.append(f"{urlparse(page_url).netloc}: {exc}")
+            errors.append(http_status(exc) if isinstance(exc, HTTPError) else type(exc).__name__)
             continue
-        if len(candidates) == 1:
-            if image_is_accessible(candidates[0]):
-                info["toc_status"] = "verified"
-                return candidates[0], "graphical abstract", page_url
-            failed_image = True
+        if len(candidates) == 1 and (result := verified(candidates[0], page_url)):
+            return result
 
-    if errors:
-        print(f"TOC unavailable: {paper.get('title', 'Untitled')} — " + " | ".join(errors[:4]))
-    if previous:
-        info["toc_status"] = "previously_verified"
-        return previous
-    if failed_image:
-        info["toc_status"] = "image_unreachable"
-    elif any("403" in error or "401" in error for error in errors):
-        info["toc_status"] = "access_denied"
-    elif errors:
-        info["toc_status"] = "request_failed"
+    reason = next(iter(checked.values()), None) or info.get("toc_archive_error") or next(iter(errors), None)
+    if reason:
+        info["toc_reason"] = reason
+        info["toc_status"] = "previously_verified" if previous else display_status(reason)
+    elif not inspect_page and not backfill:
+        info["toc_status"] = paper.get("toc_status") or "pending"
     else:
-        info["toc_status"] = "not_found"
-    return "", "", ""
+        info["toc_status"] = "not_found" if backfill else "pending"
+    return previous or ("", "", "")
 
 
 def enrich_one(index, paper, cache, feed_index, backfill=False, archive_rows=None, archive_error=None):
-    """Return updated graphics and diagnostic fields without changing bibliography."""
-    info = {}
+    """Return (index, paper) with TOC fields only, preserving prior successes on failure.
+
+    The DOI-keyed cache and feed index are read-only. A due archive batch may
+    supply rows or a search error. New signatures bypass a previous denial delay.
+    """
+    now = datetime.now(timezone.utc)
+    if (is_verified_toc(paper) and paper.get("toc_status") == "verified"
+            and paper.get("toc_checked", "") > (now - timedelta(days=RECHECK_DAYS)).isoformat()):
+        return index, paper
+    match = feed_index.get(canonical_doi(paper.get("doi")))
+    fingerprint = hashlib.sha256(match[0].encode()).hexdigest() if match else ""
+    if not backfill:
+        if (not paper.get("toc_url") and paper.get("toc_status") and not match
+                and not any(key in cache for key in paper_cache_keys(paper))):
+            return index, paper
+        if (display_status(paper.get("toc_reason", "")) == "access_denied"
+                and paper.get("toc_denied_link", "") == fingerprint
+                and paper.get("toc_checked", "") > (now - timedelta(days=DENIAL_RETRY_DAYS)).isoformat()):
+            return index, paper
+    info = {"toc_checked": now.isoformat()}
     toc_url, toc_kind, toc_source = extract_toc_for_paper(paper, cache, feed_index, info, backfill, archive_rows, archive_error)
     enriched = dict(paper)
-    if backfill:
+    enriched.pop("toc_reason", None)
+    enriched.pop("toc_denied_link", None)
+    if fingerprint and display_status(info.get("toc_reason", "")) == "access_denied":
+        info["toc_denied_link"] = fingerprint
+    if "toc_archive_checked" in info:
         enriched.pop("toc_archive_error", None)
+        failures = paper.get("toc_archive_failures", 0) + 1 if info.get("toc_archive_error") else 0
+        info["toc_archive_failures"] = failures
+        days = min(MAX_FAILURE_DAYS, 2 ** min(failures - 1, 3)) if failures else MISS_DAYS
+        info["toc_archive_retry"] = (now + timedelta(days=days)).isoformat()
+    if paper.get("toc_status") != info["toc_status"]:
+        print(f"TOC {paper.get('doi')}: {paper.get('toc_status')} -> {info['toc_status']} ({info.get('toc_reason', toc_source)})")
     enriched.update(toc_url=toc_url, toc_kind=toc_kind, toc_source=toc_source, **info)
     return index, enriched
 
 
-def backfill_batch(papers, limit=60):
+def backfill_batch(papers, limit=BACKFILL_LIMIT):
     """Rotate a bounded historical search through previously unresolved papers."""
-    pending = [i for i, paper in enumerate(papers) if not paper.get("toc_url") or paper.get("toc_status") == "previously_verified"]
+    now = datetime.now(timezone.utc).isoformat()
+    pending = [i for i, paper in enumerate(papers)
+               if (not paper.get("toc_url") or paper.get("toc_status") == "previously_verified")
+               and (paper.get("toc_archive_retry") or "") <= now]
     pending.sort(key=lambda i: (papers[i].get("toc_archive_checked") or "", papers[i].get("date") or ""))
     return set(pending[:limit])
 
@@ -347,8 +414,10 @@ def main():
     """Load papers.json, enrich its records concurrently, and save it back."""
     payload = json.loads(PAPERS_FILE.read_text(encoding="utf-8"))
     papers = payload.get("papers") or []
-    cache = load_previous_image_cache()
-    feed_index = retain_recent_feed_links(load_feed_index(), ROOT / 'toc_feed_cache.json')
+    cache_path = ROOT / "toc_feed_cache.json"
+    cache = verified_feed_links(cache_path)
+    cache.update(load_previous_image_cache())
+    feed_index = retain_recent_feed_links(load_feed_index(), cache_path)
 
     backfill = backfill_batch(papers)
     print(f"Open-access archive backfill batch: {len(backfill)} records")

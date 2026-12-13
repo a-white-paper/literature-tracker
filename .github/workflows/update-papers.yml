@@ -29,6 +29,8 @@ on:
       - "scripts/normalize_affiliation_display.py"
       - "scripts/fetch_toc.py"
       - "scripts/archive_toc.py"
+      - "scripts/pmc_open.py"
+      - "scripts/check_archive.py"
       - "scripts/publisher_toc.py"
       - "scripts/test_publisher_toc.py"
       - "scripts/validate_toc.py"
@@ -49,12 +51,15 @@ concurrency:
 
 jobs:
   update:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
 
     steps:
       # Download the current repository contents into the workflow runner.
       - name: Check out repository
         uses: actions/checkout@v7
+        with:
+          ref: main
 
       # Use a fixed Python version so scheduled runs are reproducible.
       - name: Set up Python
@@ -64,7 +69,11 @@ jobs:
 
       # Check TOC parsing before the scheduled job makes external requests.
       - name: Test graphical abstract extraction
-        run: python -m unittest discover -s scripts -p "test_publisher*.py" -v
+        run: |
+          python -m unittest discover -s scripts -v
+          node --check app.js
+          python scripts/validate_papers.py
+          python scripts/check_archive.py
 
       # Stage 1: query OpenAlex, apply the synthetic-organic admission and
       # materials-exclusion rules, normalize accepted papers, and deduplicate.
@@ -110,7 +119,9 @@ jobs:
       # dates, duplicate records, mismatched affiliation arrays, or HTML/ID
       # artifacts in the bilingual fields. Legitimate future issue dates warn.
       - name: Validate literature dataset
-        run: python scripts/validate_papers.py
+        run: |
+          python scripts/validate_papers.py
+          python scripts/check_archive.py
 
       # Avoid creating empty daily commits when the generated dataset is
       # identical to the current papers.json file.

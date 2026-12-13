@@ -321,6 +321,8 @@ def main():
 
             if existing_id is not None:
                 prior = accepted_by_id[existing_id]
+                if doi_key != (prior.get("doi") or "").strip().lower():
+                    raise ValueError("Conflicting archived identifiers for the same title")
                 merged = {**prior, **previous_paper}
                 merged["relevance"] = max(
                     prior.get("relevance") or 0,
@@ -379,6 +381,11 @@ def main():
 
                 if existing_id is not None:
                     existing = accepted_by_id[existing_id]
+                    # A preprint and a journal article can have identical titles.
+                    # Defer the conflict instead of changing the published DOI.
+                    if doi_key != (existing.get("doi") or "").strip().lower():
+                        print(f"Skipped conflicting title match for {doi_key}")
+                        continue
 
                     # Refresh bibliographic fields while retaining enrichment
                     # fields (Chinese title, affiliations, TOC metadata) already
@@ -391,18 +398,12 @@ def main():
                         merged["abstract_source"] = "OpenAlex"
                     elif existing.get("abstract"):
                         merged["abstract"] = existing["abstract"]
-                    # Do not let a missing OpenAlex author list erase feed authors.
-                    if not paper.get("authors") and existing.get("authors"):
+                    if existing.get("authors") and len(existing["authors"]) >= len(paper.get("authors") or []):
                         merged["authors"] = existing["authors"]
-                    # Date provenance must describe the currently stored date.
-                    if paper.get("date") != existing.get("date"):
-                        merged["publication_date_source"] = "OpenAlex"
-                    # Title deduplication can connect different publication versions.
-                    # A graphic belongs to the exact DOI, not the title alone.
-                    old_doi = (existing.get("doi") or "").strip().lower()
-                    if old_doi != doi_key:
-                        for key in ("toc_url", "toc_kind", "toc_source"):
-                            merged.pop(key, None)
+                    # Leave date correction to validate_publication_dates.py.
+                    for field in ("date", "title", "doi"):
+                        if existing.get(field):
+                            merged[field] = existing[field]
                     merged["relevance"] = max(
                         existing.get("relevance") or 0,
                         paper.get("relevance") or 0,
