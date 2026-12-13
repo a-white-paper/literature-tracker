@@ -40,6 +40,7 @@ on:
       - "scripts/test_personal_library.cjs"
       - "scripts/test_archive_entry_dates.py"
       - "scripts/enrich_ai.py"
+      - "scripts/test_ai_enrichment.py"
       - "ai_enrichment.json"
       - "app.js"
       - "index.html"
@@ -80,6 +81,7 @@ jobs:
       - name: Test graphical abstract extraction
         run: |
           python -m unittest discover -s scripts -v
+          python -m py_compile scripts/enrich_ai.py
           node --check app.js
           node --check personal-library.js
           node --check research-tools.js
@@ -123,7 +125,7 @@ jobs:
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
-        run: python scripts/enrich_ai.py --limit 10
+        run: python scripts/enrich_ai.py --limit 5
 
       # Stage 5: read publisher feeds first, then inspect article pages for
       # missing graphical abstracts. Candidate links are validated separately.
