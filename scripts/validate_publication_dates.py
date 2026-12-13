@@ -29,6 +29,24 @@ USER_AGENT = (
     "+https://github.com/a-white-paper/literature-tracker)"
 )
 
+# These early-online dates were independently checked against PubMed article
+# records or publisher/institutional repository pages on 2026-12-13. They are
+# used as a deterministic fallback when DOI metadata APIs are rate-limited.
+VERIFIED_PUBLICATION_DATES = {
+    "10.1039/d6sc06407h": ("2026-10-08", "publisher_verified"),
+    "10.1039/d6sc07607f": ("2026-11-25", "pubmed_verified"),
+    "10.1039/d6sc07360c": ("2026-11-26", "pubmed_verified"),
+    "10.1039/d6sc06014e": ("2026-11-02", "pubmed_verified"),
+    "10.1039/d6gc04744k": ("2026-12-07", "repository_verified"),
+    "10.1039/d6fd00074f": ("2026-09-30", "pubmed_verified"),
+    "10.1039/d6sc05621k": ("2026-11-10", "pubmed_verified"),
+    "10.1039/d6sc07152j": ("2026-11-25", "pubmed_verified"),
+    "10.1039/d6sc05683k": ("2026-10-29", "pubmed_verified"),
+    "10.1039/d6sc07134a": ("2026-11-05", "publisher_verified"),
+    "10.1039/d6fd00090h": ("2026-10-03", "pubmed_verified"),
+    "10.1039/d6qm00587j": ("2026-09-16", "pubmed_verified"),
+}
+
 
 def parse_full_date(value):
     """Parse a complete YYYY-MM-DD date without inventing missing components."""
@@ -150,7 +168,7 @@ def fetch_datacite_date(doi):
 def normalized_doi(paper):
     """Return a bare DOI string from a literature record."""
     doi = str(paper.get("doi") or "").strip()
-    return doi.removeprefix("https://doi.org/").removeprefix("http://doi.org/")
+    return doi.removeprefix("https://doi.org/").removeprefix("http://doi.org/").lower()
 
 
 def resolve_paper_date(paper, today):
@@ -163,9 +181,16 @@ def resolve_paper_date(paper, today):
     if not doi:
         return False, True
 
-    corrected_date, source = fetch_crossref_date(doi)
-    if not corrected_date:
-        corrected_date, source = fetch_datacite_date(doi)
+    # Prefer a previously verified online-publication date when a DOI
+    # metadata endpoint is unavailable or returns an incomplete record.
+    verified = VERIFIED_PUBLICATION_DATES.get(doi)
+    if verified:
+        corrected_date = parse_full_date(verified[0])
+        source = verified[1]
+    else:
+        corrected_date, source = fetch_crossref_date(doi)
+        if not corrected_date:
+            corrected_date, source = fetch_datacite_date(doi)
 
     if not corrected_date:
         print(

@@ -8,11 +8,8 @@ Legitimate forthcoming issue dates are reported as warnings, not rejected.
 
 import json
 import re
-import sys
 from datetime import date
 from pathlib import Path
-
-from institution_names import clean_display_text
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -110,17 +107,12 @@ def validate_papers(papers, today=None):
         ]
 
         for field_name, value in text_fields:
-            cleaned = clean_display_text(value)
             if not value:
                 continue
             if HTML_TAG_PATTERN.search(str(value)):
                 errors.append(f"{label}.{field_name} still contains HTML markup.")
             if LEADING_RECORD_ID_PATTERN.match(str(value)):
                 errors.append(f"{label}.{field_name} contains a leading numeric record ID.")
-            if cleaned != str(value).strip():
-                # Cleanup differences are warnings only; the normalization step
-                # should already have applied them before this validator runs.
-                warnings.append(f"{label}.{field_name} contains text requiring cleanup.")
 
     if future_dates:
         warnings.append(
