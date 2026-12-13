@@ -106,7 +106,8 @@ jobs:
       # identical to the current papers.json file.
       - name: Commit updated dataset
         run: |
-          if git diff --quiet papers.json; then
+          git add papers.json toc_feed_cache.json
+          if git diff --cached --quiet; then
             echo "No literature changes to commit."
             exit 0
           fi
@@ -115,6 +116,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add papers.json
           git commit -m "Update literature dataset"
           git push
