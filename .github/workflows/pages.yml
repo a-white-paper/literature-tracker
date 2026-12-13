@@ -22,6 +22,7 @@ on:
 
 # Minimum permissions required by the official GitHub Pages deployment actions.
 permissions:
+  actions: read
   contents: read
   pages: write
   id-token: write
@@ -38,6 +39,9 @@ jobs:
     # Normal pushes and manual runs continue to deploy as before.
     if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
+    env:
+      # Re-runs share a run ID and can retain artifacts from earlier attempts.
+      PAGES_ARTIFACT: github-pages-${{ github.run_attempt }}
 
     # The github-pages environment records the published site URL and provides
     # GitHub's standard deployment status in the repository interface.
@@ -59,10 +63,30 @@ jobs:
       - name: Upload static site
         uses: actions/upload-pages-artifact@v5
         with:
+          name: ${{ env.PAGES_ARTIFACT }}
           path: "."
+
+      # Pages lists artifacts immediately after upload. Wait for the same
+      # list API to expose this attempt's artifact before starting deployment.
+      - name: Wait for Pages artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          endpoint="repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?name=$PAGES_ARTIFACT"
+          for attempt in {1..12}; do
+            if count=$(gh api "$endpoint" --jq '.total_count') && [[ "$count" == 1 ]]; then
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "::error::Expected one visible $PAGES_ARTIFACT artifact after upload."
+          exit 1
 
       # Publish the uploaded artifact and expose its final URL through the
       # deployment step output used by the environment above.
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+        with:
+          artifact_name: ${{ env.PAGES_ARTIFACT }}
+
