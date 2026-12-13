@@ -38,6 +38,9 @@ on:
       - "personal-library.js"
       - "research-tools.js"
       - "scripts/test_personal_library.cjs"
+      - "scripts/test_archive_entry_dates.py"
+      - "scripts/enrich_ai.py"
+      - "ai_enrichment.json"
       - "app.js"
       - "index.html"
       - "style.css"
@@ -112,6 +115,16 @@ jobs:
       - name: Normalize affiliation display
         run: python scripts/normalize_affiliation_display.py
 
+      # Optional AI notes run only when the repository owner adds OPENAI_API_KEY
+      # as a GitHub Actions secret. AI failures do not block literature ingestion.
+      - name: Generate optional AI paper analyses
+        if: ${{ secrets.OPENAI_API_KEY != '' }}
+        continue-on-error: true
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
+        run: python scripts/enrich_ai.py --limit 10
+
       # Stage 5: read publisher feeds first, then inspect article pages for
       # missing graphical abstracts. Candidate links are validated separately.
       - name: Enrich papers with TOC metadata
@@ -136,7 +149,7 @@ jobs:
       # identical to the current papers.json file.
       - name: Commit updated dataset
         run: |
-          git add papers.json toc_feed_cache.json
+          git add papers.json toc_feed_cache.json ai_enrichment.json
           if git diff --cached --quiet; then
             echo "No literature changes to commit."
             exit 0
