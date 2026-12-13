@@ -2,477 +2,6 @@
   "updated": "2026-12-13",
   "papers": [
     {
-      "title": "Harnessing carbyne reactivity from stabilized phosphorus ylides: the skeletal editing of indenes via single-carbon insertion",
-      "authors": [
-        "Jia Song",
-        "Weiwei Cheng",
-        "Xian‐Rong Song",
-        "Yong Qin He",
-        "Wan‐Fa Tian",
-        "Qiang Xiao"
-      ],
-      "journal": "Chemical Science",
-      "date": "2027-01-01",
-      "doi": "10.1039/d6sc06407h",
-      "url": "https://doi.org/10.1039/d6sc06407h",
-      "abstract": "Herein, we report that stabilized phosphorus ylides can serve as formal carbyne precursors for selective one-carbon insertion into indenes, affording naphthalenes under photoredox/cobalt dual catalysis. Compared with commonly employed α-iodonium diazo carbyne precursors, phosphorus ylides represent a safe and practical alternative. This protocol exhibits excellent functional-group tolerance, furnishing a diverse array of naphthalenes incorporating trifluoromethyl, cyano, iodo, and olefin moieties, as well as various heterocycles (e.g., furan, thiophene, thiazole, and benzothiophene). The good compatibility of the protocol is also demonstrated via the late-stage modification of drug-like molecules. Finally, a mechanism involving a cyclopropane radical intermediate and a hydrogen atom transfer (HAT)-induced aromatization process was proposed.",
-      "tags": [
-        "Photocatalysis",
-        "Skeletal Editing"
-      ],
-      "relevance": 82,
-      "corresponding_authors": [
-        "Yong Qin He",
-        "Wan‐Fa Tian",
-        "Qiang Xiao"
-      ],
-      "corresponding_affiliations": [
-        "Nanchang University, China",
-        "Jiangxi Science and Technology Normal University, China",
-        "Jiangxi Normal University, China"
-      ],
-      "corresponding_source": "openalex_explicit",
-      "title_zh": "利用稳定的磷叶立德的碳炔反应性:通过单碳插入对茚进行骨架编辑",
-      "corresponding_affiliations_zh": [
-        "南昌大学，中国",
-        "江西科技师范大学，中国",
-        "江西师范大学，中国"
-      ],
-      "translation_version": 3,
-      "toc_url": "",
-      "toc_kind": ""
-    },
-    {
-      "title": "Construction of contiguous stereocentres on allene skeletons by copper-catalysed enantioselective trifunctionalisation",
-      "authors": [
-        "Zhenghua Li",
-        "Mengyang Li",
-        "Yaoyu Liang",
-        "Harekrishna Sahoo",
-        "Zhou Sun",
-        "Zhaomin Hou",
-        "Liang Zhang"
-      ],
-      "journal": "Chemical Science",
-      "date": "2027-01-01",
-      "doi": "10.1039/d6sc07607f",
-      "url": "https://doi.org/10.1039/d6sc07607f",
-      "abstract": "Controlling multiple bond-forming events on a single unsaturated scaffold to install adjacent stereogenic centres is a central goal in asymmetric synthesis. While enantioselective difunctionalisation of alkenes has enabled the rapid construction of contiguous stereocentres with high step economy, analogous enantioselective transformations on allenes remain essentially undeveloped. Here we report a copper-catalysed enantioselective 1,2,3-trifunctionalisation of terminal allenes that forges three new bonds and two contiguous stereogenic centres in a single operation via a sequential one-pot cyanoborylation-hydroboration process. A sterically congested chiral N-heterocyclic carbene (NHC) ligand allows one copper catalyst to control both steps of the sequence, converting simple allenes and readily available reagents into 2-alkyl-3,4-diborylbutanenitriles with broad substrate scope and moderate to good chemo-, regio-, and stereoselectivity. These products combine an enantioenriched nitrile with two boryl groups as versatile synthetic handles, providing a practical entry to multifunctional chiral building blocks. Density functional theory calculations reveal how ligand-controlled electronic bias and steric effects govern the sequence of bond-forming events. This work establishes enantioselective allene trifunctionalisation as a general strategy for accessing multifunctional chiral molecules and provides design principles for multi-site functionalisation of related π-systems.",
-      "tags": [
-        "Cu Catalysis",
-        "Boron Chemistry"
-      ],
-      "relevance": 78,
-      "corresponding_authors": [
-        "Mengyang Li",
-        "Yaoyu Liang",
-        "Liang Zhang"
-      ],
-      "corresponding_affiliations": [
-        "Xidian University, China",
-        "RIKEN Center for Sustainable Resource Science, Japan",
-        "RIKEN, Japan",
-        "RIKEN Pioneering Research Institute, Japan"
-      ],
-      "corresponding_source": "openalex_explicit",
-      "title_zh": "通过铜催化的对映选择性三官能化在丙二烯骨架上构建邻近立体中心",
-      "corresponding_affiliations_zh": [
-        "西安电子科技大学，中国",
-        "理研可持续资源科学中心，日本",
-        "理化学研究所，日本",
-        "理研先导研究机构，日本"
-      ],
-      "translation_version": 3,
-      "toc_url": "",
-      "toc_kind": ""
-    },
-    {
-      "title": "Ligand-enabled copper-catalyzed enantioselective intermolecular radical 1,2-alkylarylation of styrenes with consistently high enantioselectivities",
-      "authors": [
-        "Qiu Luo",
-        "Jia-Sheng Yao",
-        "Zeng Gao",
-        "Xin-Yuan Liu",
-        "Zhong‐Liang Li"
-      ],
-      "journal": "Chemical Science",
-      "date": "2027-01-01",
-      "doi": "10.1039/d6sc07360c",
-      "url": "https://doi.org/10.1039/d6sc07360c",
-      "abstract": "The enantioselective intermolecular radical 1,2-carboarylation of styrenes with bench-stable arylboron reagents provides a powerful platform for constructing pharmaceutically relevant enantioenriched 1,1-diarylalkane scaffolds. However, the well-established copper/chiral bisoxazoline catalysts have only realized excellent enantiocontrol of naphthyl-type styrenes, whereas phenyl-type styrenes generally afford no more than 90% ee. The challenge arises from the intrinsic difficulty in achieving the enantiocontrol of phenyl-type benzyl radicals with the copper/bisoxazoline catalyst. We describe herein a copper/N,N,N-ligand-catalyzed enantioselective radical 1,2-alkylarylation of styrenes with α-halo esters/amides and arylboronic esters that delivers consistently high enantioselectivities under mild conditions. Enabled by an imino-type chiral N,N,N-ligand, it accommodates a wide array of styrenes with broad functionality tolerance, affording the corresponding 1,1-diarylalkanes with >90% ee for most substrates. The synthetic utility of this strategy is demonstrated through the synthesis of (S)-sertraline tetralone-a key intermediate for Zoloft-and its analogue.",
-      "tags": [
-        "Cu Catalysis",
-        "Boron Chemistry"
-      ],
-      "relevance": 78,
-      "corresponding_authors": [
-        "Zeng Gao",
-        "Xin-Yuan Liu",
-        "Zhong‐Liang Li"
-      ],
-      "corresponding_affiliations": [
-        "Great Bay University, China",
-        "Southern University of Science and Technology, China"
-      ],
-      "corresponding_source": "openalex_explicit",
-      "title_zh": "具有一致高对映选择性的苯乙烯配体辅助铜催化对映选择性分子间自由基1,2-烷基芳基化反应",
-      "corresponding_affiliations_zh": [
-        "大湾区大学，中国",
-        "南方科技大学，中国"
-      ],
-      "translation_version": 3,
-      "toc_url": "",
-      "toc_kind": ""
-    },
-    {
-      "title": "Photocatalytic polarity-reversed Corey–Chaykovsky cyclopropanation",
-      "authors": [
-        "Arsala Kamal",
-        "Juan S. Dato-Santiago",
-        "Vittoria Martini",
-        "Olga García Mancheño"
-      ],
-      "journal": "Chemical Science",
-      "date": "2027-01-01",
-      "doi": "10.1039/d6sc06014e",
-      "url": "https://doi.org/10.1039/d6sc06014e",
-      "abstract": "Cyclopropanes are ubiquitous structural motifs in biologically active molecules and functional materials, yet their synthesis remains largely either dependent on carbene-based approaches or limited to activated electron deficient π-systems. Herein, we report a photocatalytic polarity-reversed Corey-Chaykovsky cyclopropanation that exploits the single electron oxidative activation of sulfoxonium ylides to generate electrophilic carbon-centered radicals to access cyclopropanes from electron rich alkenes following a radical-polar crossover process. This strategy enables the efficient, mild and selective synthesis of functionalized cyclopropanes from non-activated alkenes, while avoiding the use of hazardous diazo reagents. Beyond expanding the synthetic utility of sulfoxonium ylides in cyclopropane synthesis, this work establishes photocatalytic oxidative activation of sulfur ylides as a powerful platform for polarity-reversed C-C bond construction.",
-      "tags": [
-        "Photocatalysis"
-      ],
-      "relevance": 70,
-      "corresponding_authors": [
-        "Olga García Mancheño"
-      ],
-      "corresponding_affiliations": [
-        "Leibniz Institute for Catalysis, Germany"
-      ],
-      "corresponding_source": "openalex_explicit",
-      "title_zh": "光催化极性反转科里-柴可夫斯基环丙烷化",
-      "corresponding_affiliations_zh": [
-        "莱布尼茨催化研究所，德国"
-      ],
-      "translation_version": 3,
-      "toc_url": "",
-      "toc_kind": ""
-    },
-    {
-      "title": "Replacing precious metal catalysts in photocatalytic decarboxylation chemistry",
-      "authors": [
-        "Emily G. Allen",
-        "Alexander C. Hendrich",
-        "Benedetta Marchegiani",
-        "Vinsents Sivacovs",
-        "Matthew Southern",
-        "Michael C. Willis"
-      ],
-      "journal": "Green Chemistry",
-      "date": "2027-01-01",
-      "doi": "10.1039/d6gc04744k",
-      "url": "https://doi.org/10.1039/d6gc04744k",
-      "abstract": "Photocatalytic decarboxylation of carboxylic acids has become a well-established strategy for the generation of C-centred radicals. While carboxylic acids are widely considered to be sustainable feedstocks due to their high abundance, low cost, and availability from renewable sources, historically the most explored synthetic methods of performing photocatalytic decarboxylation rely on precious metals such as Ir and Ru. This review summarises recent efforts to reduce reliance on precious metal photocatalysts in decarboxylative chemistry, with emphasis on the sustainability implications of the catalysts, solvents, and reaction conditions employed. Approaches using organic photocatalysts and non-precious metal catalysis, including those based on Fe, Cu, Ce, and Ti are discussed, with a focus on the environmental impact of each. A range of reaction types including Giese reactions and other C-C bond forming processes, together with C-N, C-O, C-S, and C-halogen bond formations are explored, and enabling technologies are also considered.",
-      "tags": [
-        "Photocatalysis",
-        "Decarboxylative Coupling"
-      ],
-      "relevance": 68,
-      "corresponding_authors": [
-        "Michael C. Willis"
-      ],
-      "corresponding_affiliations": [
-        "University of Oxford, United Kingdom"
-      ],
-      "corresponding_source": "openalex_explicit",
-      "title_zh": "在光催化脱羧化学中替代贵金属催化剂",
-      "corresponding_affiliations_zh": [
-        "牛津大学，英国"
-      ],
-      "translation_version": 3,
-      "toc_url": "",
-      "toc_kind": ""
-    },
-    {
-      "title": "Supporting-electrolyte-free electrosynthesis of hydroquinone in solid polymer electrolyte electrolyzers",
-      "authors": [
-        "Kou Kikuchi",
-        "Mahito Atobe",
-        "Naoki Shida"
-      ],
-      "journal": "Faraday Discussions",
-      "date": "2027-01-01",
-      "doi": "10.1039/d6fd00074f",
-      "url": "https://doi.org/10.1039/d6fd00074f",
-      "abstract": "The electrification of chemical manufacturing requires electrochemical processes that are not only selective, but also simple in composition, energy-efficient, and scalable. In organic electrosynthesis, however, the use of supporting electrolytes often complicates product isolation and reduces process practicality. Herein, we demonstrate the supporting-electrolyte-free electrochemical synthesis of hydroquinone (HQ) from benzoquinone (BQ) in solid polymer electrolyte (SPE) electrolyzers coupled with water oxidation. In a proton exchange membrane (PEM) electrolyzer, BQ was efficiently reduced to HQ without any added supporting electrolyte, and Ketjenblack outperformed carbon-supported metal catalysts as the cathode material. This result indicates that outer-sphere electron transfer at the carbon surface is sufficient for quinone reduction, whereas supported metals instead may promote competing hydrogen evolution. The PEM electrolyzer also enabled substantially lower-voltage electrolysis than a conventional batch-type divided cell, and gram-scale synthesis of HQ was achieved in 97% gravimetric yield with >99% purity by simply removing solvent after the electrolysis. In addition, the operating current density could be tuned according to the desired balance between productivity and energy efficiency. By contrast, an anion exchange membrane (AEM) electrolyzer showed markedly different behaviour: less hindered benzoquinones underwent side reactions under the basic interfacial environment, causing membrane fouling and cell-voltage increase, whereas a sterically protected quinone was reduced smoothly. These results demonstrate that SPE electrolyzers provide a practical platform for supporting-electrolyte-free organic electrosynthesis and, more importantly, that the membrane-defined reaction environment is a decisive factor governing substrate compatibility.",
-      "tags": [
-        "Electrochemistry"
-      ],
-      "relevance": 64,
-      "corresponding_authors": [
-        "Mahito Atobe",
-        "Naoki Shida"
-      ],
-      "corresponding_affiliations": [
-        "Yokohama National University, Japan",
-        "Japan Science and Technology Agency, Japan"
-      ],
-      "corresponding_source": "openalex_explicit",
-      "title_zh": "在固体聚合物电解质电解槽中进行对苯二酚的无支撑电解质电合成",
-      "corresponding_affiliations_zh": [
-        "横滨国立大学，日本",
-        "科学技术署，日本"
-      ],
-      "translation_version": 3,
-      "toc_url": "",
-      "toc_kind": ""
-    },
-    {
-      "title": "Dearomative cyclopropanation and aziridination reactions of unactivated quinolines using sulfones as carbene equivalents",
-      "authors": [
-        "Charles Reece Teeples",
-        "Ellia H. Osofsky",
-        "Larry Murphy",
-        "Sidney M. Wilkerson‐Hill"
-      ],
-      "journal": "Chemical Science",
-      "date": "2027-01-01",
-      "doi": "10.1039/d6sc05621k",
-      "url": "https://doi.org/10.1039/d6sc05621k",
-      "abstract": "The Büchner ring expansion is a powerful transformation that converts 2-dimensional aromatic feedstocks to cycloheptatrienes via 3-dimensional cyclopropane products. When using metallocarbenes, this reaction is mainly limited to electron-rich aromatics such as benzenes, naphthalenes, indoles, and pyrroles. Herein, we report a tandem cyclopropanation-aziridination sequence of quinolines and isoquinolines using magnesiated sulfone reagents to afford benzannulated cyclopropylaziridines (18 examples 36-94%, 1H NMR), which in some cases are isolable. The resulting aziridines readily undergo solvolysis reactions or nucleophilic additions to afford ring-opened products (16 examples, 34-75% yield over 2 steps). Quinolines with substituents on the 2- and 3-positions undergo cyclopropanation without tandem aziridination, leaving imine functionality intact (4 examples, 47-60% yield). The rates of deprotonation of different (tert-butyl)(alkyl)sulfones and (aryl)(alkyl)sulfones were measured using deuterium labeling, which revealed important structural effects that correlate to the efficiency of the tandem cyclopropanation-aziridination reaction.",
-      "tags": [
-        "Skeletal Editing"
-      ],
-      "relevance": 58,
-      "corresponding_authors": [
-        "Sidney M. Wilkerson‐Hill"
-      ],
-      "corresponding_affiliations": [
-        "University of North Carolina at Chapel Hill, United States"
-      ],
-      "corresponding_source": "openalex_explicit",
-      "title_zh": "使用砜作为卡宾等价物的未活化喹啉的脱芳香环丙烷化和氮丙啶化反应",
-      "corresponding_affiliations_zh": [
-        "北卡罗来纳大学教堂山分校，美国"
-      ],
-      "translation_version": 3,
-      "toc_url": "",
-      "toc_kind": ""
-    },
-    {
-      "title": "Biosynthesis of the octadrides viburspiran and botryoanhydride and the novel heptadride viburnadride – rings within rings",
-      "authors": [
-        "Claudio Greco",
-        "Kate M. J. de Mattos-Shipley",
-        "Daniel E. O’Flynn",
-        "A. Shah",
-        "Maowei Zhu",
-        "Nicholas P. Mulholland",
-        "Jason L Vincent",
-        "Zhongshu Song"
-      ],
-      "journal": "Chemical Science",
-      "date": "2027-01-01",
-      "doi": "10.1039/d6sc07152j",
-      "url": "https://doi.org/10.1039/d6sc07152j",
-      "abstract": "Biosynthetic investigations into the polyketide-derived maleidride viburspiran are described using isotopic labelling studies and gene disruption experiments, combined with isolation and characterisation of pathway-derived metabolites. Two novel compounds were isolated and fully characterised: dehydroviburspiran, the apparent immediate biosynthetic precursor to viburspiran, and the novel product viburnadride, assembled on an unusual bicyclo[3.2.2]nonane skeleton. Genome analysis led to the discovery of two maleidride biosynthetic gene clusters (BGCs): the viburspiran BGC (vib) was confirmed by knockout experiments; and the structurally related botryoanhydride (bot) BGC was identified by homology. These results are in accord with a novel biosynthetic pathway to the octadride viburspiran involving formation of a heptadride intermediate followed by oxidative ring expansion.",
-      "tags": [
-        "Skeletal Editing"
-      ],
-      "relevance": 58,
-      "corresponding_authors": [
-        "Claudio Greco",
-        "Russell Cox",
-        "Katherine Williams"
-      ],
-      "corresponding_affiliations": [
-        "University of Bristol, United Kingdom",
-        "Swansea University, United Kingdom",
-        "Leibniz University Hannover, Germany",
-        "University of the West of England, United Kingdom"
-      ],
-      "corresponding_source": "openalex_explicit",
-      "title_zh": "八环素 viburspiran 和葡萄酸酐以及新型七环素 viburnadride 的生物合成——环中环",
-      "corresponding_affiliations_zh": [
-        "布里斯托大学，英国",
-        "斯旺西大学，英国",
-        "汉诺威莱布尼茨大学，德国",
-        "西英格兰大学，英国"
-      ],
-      "translation_version": 3,
-      "toc_url": "",
-      "toc_kind": ""
-    },
-    {
-      "title": "Grafting of polymeric N-heterocyclic carbenes onto gold surfaces",
-      "authors": [
-        "Monika Monika Snowdon",
-        "Ravinder Singh",
-        "Ahmadreza Nezamzadeh",
-        "Antoine Juneau",
-        "Thilini Malsha Suduwella",
-        "Ahmad Diraki",
-        "Souhaila Bendahmane",
-        "Chase Radford"
-      ],
-      "journal": "Chemical Science",
-      "date": "2027-01-01",
-      "doi": "10.1039/d6sc05683k",
-      "url": "https://doi.org/10.1039/d6sc05683k",
-      "abstract": "Adhesion of protective polymer coatings on metals often depends on weak interactions, resulting in poor stability and delamination under mechanical or chemical stress. Here, we exploit the ability of N-heterocyclic carbenes (NHCs) to form covalent bonds to metal surfaces to generate solution-processable polymeric coatings. Synthesized via free-radical copolymerization, these pre-synthesized poly(NHC-co-styrene) macromolecules act as multivalent anchors, adhering to gold surfaces and reducing the ferricyanide/ferrocyanide anodic peak current by >99% ± 1% compared to bare Au. A statistical analysis of three distinct deposition methods: aerosol spray, immersion, and cathodic electrodeposition shows that all three produce highly blocking films with electrochemical blocking efficiencies within experimental error, providing equivalent barrier properties. Notably, because the copolymer is a polyelectrolyte, it can be electrodeposited without any added supporting electrolyte. NHC polymers also outperformed a thiol-functionalized co-styrene analogue under identical electrochemical stability conditions. Spectroscopic ellipsometry confirms the formation of a sub-7.0 nm macromolecular barrier, while X-ray photoelectron spectroscopy reveals a 0.9 eV N 1s binding-energy shift, consistent with covalent Au-C(NHC) anchoring. Studies show exceptional resistance to aggressive KI/I2 etchants, with NHC-polymer films preserving gold under conditions that dissolve unprotected Au in seconds. A life-cycle assessment identifies polymer synthesis as the environmental bottleneck, whereas spray deposition generates only 0.05 kg CO2-eq per 25 cm2 of coated metal. Together, these results establish poly-NHC coatings as a scalable, chemically resilient solution for future macroscopic metal surface protection.",
-      "tags": [
-        "Electrochemistry"
-      ],
-      "relevance": 58,
-      "corresponding_authors": [
-        "Paul J. Ragogna",
-        "Joe Gilroy",
-        "Annie Levasseur",
-        "Janine Mauzeroll",
-        "Steven Holdcroft",
-        "Cathleen M. Crudden"
-      ],
-      "corresponding_affiliations": [
-        "Western University, Canada",
-        "Queen's University, Canada",
-        "École de Technologie Supérieure, Canada",
-        "McGill University, Canada",
-        "Simon Fraser University, Canada"
-      ],
-      "corresponding_source": "openalex_explicit",
-      "title_zh": "聚合物N-杂环卡宾接枝到金表面上",
-      "corresponding_affiliations_zh": [
-        "西安大略大学，加拿大",
-        "皇后大学，加拿大",
-        "高等技术学院，加拿大",
-        "麦吉尔大学，加拿大",
-        "西蒙·弗雷泽大学，加拿大"
-      ],
-      "translation_version": 3,
-      "toc_url": "",
-      "toc_kind": ""
-    },
-    {
-      "title": "Catalytic borylation of the high-global-warming-potential refrigerant HFC-143a",
-      "authors": [
-        "Luc A. Mauro",
-        "Anthony T. Paolo",
-        "Cristabella R. Fortna",
-        "Josie B. Rojo",
-        "Agustin P. Bravo",
-        "Eric Sanchez Josa",
-        "Elizabeth R. Young",
-        "Lisa A. Fredin"
-      ],
-      "journal": "Chemical Science",
-      "date": "2027-01-01",
-      "doi": "10.1039/d6sc07134a",
-      "url": "https://doi.org/10.1039/d6sc07134a",
-      "abstract": "Transition-metal complexes were identified that could catalyze the C-H borylations of the high global warming refrigerant HFC-143a. Reactions of gaseous HFC-143a with diboronic esters in the presence of select catalysts afforded the non-volatile C-H functionalized products [CF3CH2(B(OR)2)] and [CF3CH(B(OR)2)2]. Amongst the most commonly used C2 refrigerants, HFC-143a was unique in its tolerance to the borylation conditions. The commercial refrigerant blend R-507A, which is composed of HFC-143a and HFC-125, undergoes selective borylation of HFC-143a. The degree of monoborylation vs. diborylation depended on catalyst structure and nature of the boronic ester. DFT calculations provide insights into the thermodynamics associated with borylating agents and product distributions.",
-      "tags": [
-        "Boron Chemistry"
-      ],
-      "relevance": 58,
-      "corresponding_authors": [
-        "Elizabeth R. Young",
-        "Lisa A. Fredin",
-        "David A. Vicic"
-      ],
-      "corresponding_affiliations": [
-        "Lehigh University, United States"
-      ],
-      "corresponding_source": "openalex_explicit",
-      "title_zh": "高全球变暖潜能值制冷剂HFC-143a的催化硼化",
-      "corresponding_affiliations_zh": [
-        "利哈伊大学，美国"
-      ],
-      "translation_version": 3,
-      "toc_url": "",
-      "toc_kind": ""
-    },
-    {
-      "title": "Electrolyte and gas flow rate balance in flow cells for lithium-mediated ammonia electrosynthesis",
-      "authors": [
-        "Anna Mangini",
-        "Giulia Zagatti",
-        "Julia Amici",
-        "Sara García-Ballesteros",
-        "Federico Bella"
-      ],
-      "journal": "Faraday Discussions",
-      "date": "2027-01-01",
-      "doi": "10.1039/d6fd00090h",
-      "url": "https://doi.org/10.1039/d6fd00090h",
-      "abstract": "The electrochemical lithium-mediated nitrogen reduction reaction (Li-NRR) has emerged as a leading approach for ammonia electrosynthesis under mild conditions, particularly in continuous flow-cell configurations. Despite the rapid progress of this strategy, as well as the remarkable efforts in electrolyte composition engineering and solid-electrolyte-interphase layer understanding, the impact of architecture-level parameters remains unclear and is often entangled with the intrinsic process reactivity and selectivity. Here, we systematically investigate the influence of electrolyte and nitrogen-gas flow rates on Li-NRR performance in a flow cell, attempting to decouple the effect of device-level parameters from reaction chemistry in determining activity, selectivity, and stability of the system. By balancing liquid and gas flows, we demonstrate stable device operation even at high electrolyte flow rates (18 mL min-1), allowing for a complete exchange of the electrolyte in the liquid chamber twice per minute. This electrolyte flow rate results in a simultaneous improvement of Faradaic efficiency, productivity, and ammonia recovery in the gas phase. Overall, our results highlight the critical influence of cell-architecture-related parameters on Li-NRR and emphasize the need to disentangle device engineering from electrolyte tailoring and electrochemical performance optimisation to enable a rational understanding of the mechanism understanding towards the translation of Li-NRR to a scalable process.",
-      "tags": [
-        "Electrochemistry"
-      ],
-      "relevance": 56,
-      "corresponding_authors": [
-        "Sara García-Ballesteros",
-        "Federico Bella"
-      ],
-      "corresponding_affiliations": [
-        "Politecnico di Torino, Italy"
-      ],
-      "corresponding_source": "openalex_explicit",
-      "title_zh": "锂介导的氨电合成用流式电池中的电解质和气体流量平衡",
-      "corresponding_affiliations_zh": [
-        "都灵理工大学，意大利"
-      ],
-      "translation_version": 3,
-      "toc_url": "",
-      "toc_kind": ""
-    },
-    {
-      "title": "Unexpected photochemical synthesis of unsubstituted azabenzannulated perylenediimides and bisazacoronene diimides and their optoelectronic properties",
-      "authors": [
-        "Tapasi Chand",
-        "Benjamin Mourot",
-        "Samiha Fatema Chatoo",
-        "May Ourabi",
-        "Elarbi Chatir",
-        "Sahar Khalil",
-        "Olivier Alévêque",
-        "Clara Pasgrimaud"
-      ],
-      "journal": "Materials Chemistry Frontiers",
-      "date": "2027-01-01",
-      "doi": "10.1039/d6qm00587j",
-      "url": "https://doi.org/10.1039/d6qm00587j",
-      "abstract": "Unsubstituted nitrogen-doped coronene diimides (CDIs), named bisazacoronene diimides (uBACDs), were unexpectedly obtained by exposing perylene diimides (PDIs) linked to a pyrrole or furan derivative via an imine bond in their bay region. This cleavage depends on the presence of molecular oxygen: performing the same transformation in an oxygen-free environment yields the non-cleaved, functionalized azabenzannulated product. Theoretical calculations hint at possible singlet oxygen generation from the imine in the excited state, resulting in the decomposition of the pyrrole or furan substituents. Compared to CDIs, uBACDs show lower LUMO energy and the ability to form weak intermolecular anionic mixed-valence complexes upon electrochemical reduction. Their ease of synthesis and preliminary measurements in organic thin-film transistors position this new scaffold as a valuable building block for the development of new n-type organic semiconductors.",
-      "tags": [
-        "Electrochemistry",
-        "Photocatalysis"
-      ],
-      "relevance": 51,
-      "corresponding_authors": [
-        "Eric Levillain",
-        "Laura Le Bras",
-        "Benoît H. Lessard",
-        "Antoine Goujon"
-      ],
-      "corresponding_affiliations": [
-        "Centre National de la Recherche Scientifique, France",
-        "Institut des Sciences et Technologies Moléculaires d'Angers, France",
-        "Université d'Angers, France",
-        "Laboratoire Chrono-Environnement, France",
-        "Université Marie et Louis Pasteur, France",
-        "University of Ottawa, Canada"
-      ],
-      "corresponding_source": "openalex_explicit",
-      "title_zh": "未取代的氮杂苯并稠环�鈥撔i亚胺和双氮杂冠烯二亚胺的意外光化学合成及其光电性质",
-      "corresponding_affiliations_zh": [
-        "国家科学研究中心，法国",
-        "昂热分子科学与技术研究所，法国",
-        "昂热大学，法国",
-        "环境年代学实验室，法国",
-        "玛丽和路易·巴斯德大学，法国",
-        "渥太华大学，加拿大"
-      ],
-      "translation_version": 3,
-      "toc_url": "",
-      "toc_kind": ""
-    },
-    {
       "title": "SYNTHESIS, SPECTROSCOPIC CHARACTERIZATION, SOLVENT-DEPENDENT KETO–ENOL TAUTOMERISM, AND ELECTROCHEMICAL BEHAVIOR OF OXADIAZOLE- AND TRIAZOLE-LINKED β-KETO ESTERS",
       "authors": [
         "Khalid Kamil Shaker",
@@ -1051,6 +580,42 @@
       "translation_version": 3,
       "toc_url": "",
       "toc_kind": ""
+    },
+    {
+      "title": "Replacing precious metal catalysts in photocatalytic decarboxylation chemistry",
+      "authors": [
+        "Emily G. Allen",
+        "Alexander C. Hendrich",
+        "Benedetta Marchegiani",
+        "Vinsents Sivacovs",
+        "Matthew Southern",
+        "Michael C. Willis"
+      ],
+      "journal": "Green Chemistry",
+      "date": "2026-12-07",
+      "doi": "10.1039/d6gc04744k",
+      "url": "https://doi.org/10.1039/d6gc04744k",
+      "abstract": "Photocatalytic decarboxylation of carboxylic acids has become a well-established strategy for the generation of C-centred radicals. While carboxylic acids are widely considered to be sustainable feedstocks due to their high abundance, low cost, and availability from renewable sources, historically the most explored synthetic methods of performing photocatalytic decarboxylation rely on precious metals such as Ir and Ru. This review summarises recent efforts to reduce reliance on precious metal photocatalysts in decarboxylative chemistry, with emphasis on the sustainability implications of the catalysts, solvents, and reaction conditions employed. Approaches using organic photocatalysts and non-precious metal catalysis, including those based on Fe, Cu, Ce, and Ti are discussed, with a focus on the environmental impact of each. A range of reaction types including Giese reactions and other C-C bond forming processes, together with C-N, C-O, C-S, and C-halogen bond formations are explored, and enabling technologies are also considered.",
+      "tags": [
+        "Photocatalysis",
+        "Decarboxylative Coupling"
+      ],
+      "relevance": 68,
+      "corresponding_authors": [
+        "Michael C. Willis"
+      ],
+      "corresponding_affiliations": [
+        "University of Oxford, United Kingdom"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "在光催化脱羧化学中替代贵金属催化剂",
+      "corresponding_affiliations_zh": [
+        "牛津大学，英国"
+      ],
+      "translation_version": 3,
+      "toc_url": "",
+      "toc_kind": "",
+      "publication_date_source": "repository_verified"
     },
     {
       "title": "Oxidovanadium(IV) Sulfate-Catalyzed Visible-Light Acylation of N -Heterocycles",
@@ -2449,6 +2014,45 @@
       "toc_kind": ""
     },
     {
+      "title": "Ligand-enabled copper-catalyzed enantioselective intermolecular radical 1,2-alkylarylation of styrenes with consistently high enantioselectivities",
+      "authors": [
+        "Qiu Luo",
+        "Jia-Sheng Yao",
+        "Zeng Gao",
+        "Xin-Yuan Liu",
+        "Zhong‐Liang Li"
+      ],
+      "journal": "Chemical Science",
+      "date": "2026-11-26",
+      "doi": "10.1039/d6sc07360c",
+      "url": "https://doi.org/10.1039/d6sc07360c",
+      "abstract": "The enantioselective intermolecular radical 1,2-carboarylation of styrenes with bench-stable arylboron reagents provides a powerful platform for constructing pharmaceutically relevant enantioenriched 1,1-diarylalkane scaffolds. However, the well-established copper/chiral bisoxazoline catalysts have only realized excellent enantiocontrol of naphthyl-type styrenes, whereas phenyl-type styrenes generally afford no more than 90% ee. The challenge arises from the intrinsic difficulty in achieving the enantiocontrol of phenyl-type benzyl radicals with the copper/bisoxazoline catalyst. We describe herein a copper/N,N,N-ligand-catalyzed enantioselective radical 1,2-alkylarylation of styrenes with α-halo esters/amides and arylboronic esters that delivers consistently high enantioselectivities under mild conditions. Enabled by an imino-type chiral N,N,N-ligand, it accommodates a wide array of styrenes with broad functionality tolerance, affording the corresponding 1,1-diarylalkanes with >90% ee for most substrates. The synthetic utility of this strategy is demonstrated through the synthesis of (S)-sertraline tetralone-a key intermediate for Zoloft-and its analogue.",
+      "tags": [
+        "Cu Catalysis",
+        "Boron Chemistry"
+      ],
+      "relevance": 78,
+      "corresponding_authors": [
+        "Zeng Gao",
+        "Xin-Yuan Liu",
+        "Zhong‐Liang Li"
+      ],
+      "corresponding_affiliations": [
+        "Great Bay University, China",
+        "Southern University of Science and Technology, China"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "具有一致高对映选择性的苯乙烯配体辅助铜催化对映选择性分子间自由基1,2-烷基芳基化反应",
+      "corresponding_affiliations_zh": [
+        "大湾区大学，中国",
+        "南方科技大学，中国"
+      ],
+      "translation_version": 3,
+      "toc_url": "",
+      "toc_kind": "",
+      "publication_date_source": "pubmed_verified"
+    },
+    {
       "title": "The Same Ketyl Radical Shows Different Spin Densities in Different Enzymes",
       "authors": [
         "inquantio"
@@ -2580,6 +2184,51 @@
       "toc_kind": ""
     },
     {
+      "title": "Construction of contiguous stereocentres on allene skeletons by copper-catalysed enantioselective trifunctionalisation",
+      "authors": [
+        "Zhenghua Li",
+        "Mengyang Li",
+        "Yaoyu Liang",
+        "Harekrishna Sahoo",
+        "Zhou Sun",
+        "Zhaomin Hou",
+        "Liang Zhang"
+      ],
+      "journal": "Chemical Science",
+      "date": "2026-11-25",
+      "doi": "10.1039/d6sc07607f",
+      "url": "https://doi.org/10.1039/d6sc07607f",
+      "abstract": "Controlling multiple bond-forming events on a single unsaturated scaffold to install adjacent stereogenic centres is a central goal in asymmetric synthesis. While enantioselective difunctionalisation of alkenes has enabled the rapid construction of contiguous stereocentres with high step economy, analogous enantioselective transformations on allenes remain essentially undeveloped. Here we report a copper-catalysed enantioselective 1,2,3-trifunctionalisation of terminal allenes that forges three new bonds and two contiguous stereogenic centres in a single operation via a sequential one-pot cyanoborylation-hydroboration process. A sterically congested chiral N-heterocyclic carbene (NHC) ligand allows one copper catalyst to control both steps of the sequence, converting simple allenes and readily available reagents into 2-alkyl-3,4-diborylbutanenitriles with broad substrate scope and moderate to good chemo-, regio-, and stereoselectivity. These products combine an enantioenriched nitrile with two boryl groups as versatile synthetic handles, providing a practical entry to multifunctional chiral building blocks. Density functional theory calculations reveal how ligand-controlled electronic bias and steric effects govern the sequence of bond-forming events. This work establishes enantioselective allene trifunctionalisation as a general strategy for accessing multifunctional chiral molecules and provides design principles for multi-site functionalisation of related π-systems.",
+      "tags": [
+        "Cu Catalysis",
+        "Boron Chemistry"
+      ],
+      "relevance": 78,
+      "corresponding_authors": [
+        "Mengyang Li",
+        "Yaoyu Liang",
+        "Liang Zhang"
+      ],
+      "corresponding_affiliations": [
+        "Xidian University, China",
+        "RIKEN Center for Sustainable Resource Science, Japan",
+        "RIKEN, Japan",
+        "RIKEN Pioneering Research Institute, Japan"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "通过铜催化的对映选择性三官能化在丙二烯骨架上构建邻近立体中心",
+      "corresponding_affiliations_zh": [
+        "西安电子科技大学，中国",
+        "理研可持续资源科学中心，日本",
+        "理化学研究所，日本",
+        "理研先导研究机构，日本"
+      ],
+      "translation_version": 3,
+      "toc_url": "",
+      "toc_kind": "",
+      "publication_date_source": "pubmed_verified"
+    },
+    {
       "title": "Programmable Skeletal Editing of Pyridines Into Regiodefined N ‐Alkyl Pyrazoles",
       "authors": [
         "Xiangzhang Tao",
@@ -2653,6 +2302,51 @@
       "translation_version": 3,
       "toc_url": "",
       "toc_kind": ""
+    },
+    {
+      "title": "Biosynthesis of the octadrides viburspiran and botryoanhydride and the novel heptadride viburnadride – rings within rings",
+      "authors": [
+        "Claudio Greco",
+        "Kate M. J. de Mattos-Shipley",
+        "Daniel E. O’Flynn",
+        "A. Shah",
+        "Maowei Zhu",
+        "Nicholas P. Mulholland",
+        "Jason L Vincent",
+        "Zhongshu Song"
+      ],
+      "journal": "Chemical Science",
+      "date": "2026-11-25",
+      "doi": "10.1039/d6sc07152j",
+      "url": "https://doi.org/10.1039/d6sc07152j",
+      "abstract": "Biosynthetic investigations into the polyketide-derived maleidride viburspiran are described using isotopic labelling studies and gene disruption experiments, combined with isolation and characterisation of pathway-derived metabolites. Two novel compounds were isolated and fully characterised: dehydroviburspiran, the apparent immediate biosynthetic precursor to viburspiran, and the novel product viburnadride, assembled on an unusual bicyclo[3.2.2]nonane skeleton. Genome analysis led to the discovery of two maleidride biosynthetic gene clusters (BGCs): the viburspiran BGC (vib) was confirmed by knockout experiments; and the structurally related botryoanhydride (bot) BGC was identified by homology. These results are in accord with a novel biosynthetic pathway to the octadride viburspiran involving formation of a heptadride intermediate followed by oxidative ring expansion.",
+      "tags": [
+        "Skeletal Editing"
+      ],
+      "relevance": 58,
+      "corresponding_authors": [
+        "Claudio Greco",
+        "Russell Cox",
+        "Katherine Williams"
+      ],
+      "corresponding_affiliations": [
+        "University of Bristol, United Kingdom",
+        "Swansea University, United Kingdom",
+        "Leibniz University Hannover, Germany",
+        "University of the West of England, United Kingdom"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "八环素 viburspiran 和葡萄酸酐以及新型七环素 viburnadride 的生物合成——环中环",
+      "corresponding_affiliations_zh": [
+        "布里斯托大学，英国",
+        "斯旺西大学，英国",
+        "汉诺威莱布尼茨大学，德国",
+        "西英格兰大学，英国"
+      ],
+      "translation_version": 3,
+      "toc_url": "",
+      "toc_kind": "",
+      "publication_date_source": "pubmed_verified"
     },
     {
       "title": "Recent advances of 4CzIPN in visible-light-mediated ring-formation reactions towards N -heterocycles",
@@ -5915,6 +5609,39 @@
       "toc_kind": ""
     },
     {
+      "title": "Dearomative cyclopropanation and aziridination reactions of unactivated quinolines using sulfones as carbene equivalents",
+      "authors": [
+        "Charles Reece Teeples",
+        "Ellia H. Osofsky",
+        "Larry Murphy",
+        "Sidney M. Wilkerson‐Hill"
+      ],
+      "journal": "Chemical Science",
+      "date": "2026-11-10",
+      "doi": "10.1039/d6sc05621k",
+      "url": "https://doi.org/10.1039/d6sc05621k",
+      "abstract": "The Büchner ring expansion is a powerful transformation that converts 2-dimensional aromatic feedstocks to cycloheptatrienes via 3-dimensional cyclopropane products. When using metallocarbenes, this reaction is mainly limited to electron-rich aromatics such as benzenes, naphthalenes, indoles, and pyrroles. Herein, we report a tandem cyclopropanation-aziridination sequence of quinolines and isoquinolines using magnesiated sulfone reagents to afford benzannulated cyclopropylaziridines (18 examples 36-94%, 1H NMR), which in some cases are isolable. The resulting aziridines readily undergo solvolysis reactions or nucleophilic additions to afford ring-opened products (16 examples, 34-75% yield over 2 steps). Quinolines with substituents on the 2- and 3-positions undergo cyclopropanation without tandem aziridination, leaving imine functionality intact (4 examples, 47-60% yield). The rates of deprotonation of different (tert-butyl)(alkyl)sulfones and (aryl)(alkyl)sulfones were measured using deuterium labeling, which revealed important structural effects that correlate to the efficiency of the tandem cyclopropanation-aziridination reaction.",
+      "tags": [
+        "Skeletal Editing"
+      ],
+      "relevance": 58,
+      "corresponding_authors": [
+        "Sidney M. Wilkerson‐Hill"
+      ],
+      "corresponding_affiliations": [
+        "University of North Carolina at Chapel Hill, United States"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "使用砜作为卡宾等价物的未活化喹啉的脱芳香环丙烷化和氮丙啶化反应",
+      "corresponding_affiliations_zh": [
+        "北卡罗来纳大学教堂山分校，美国"
+      ],
+      "translation_version": 3,
+      "toc_url": "",
+      "toc_kind": "",
+      "publication_date_source": "pubmed_verified"
+    },
+    {
       "title": "Mechanistic Insights into CO2 Photoreduction to HCOOH on BH- and NH-Modified g-C3N4-Based Photocatalysts",
       "authors": [
         "Leticia C.S. Faria",
@@ -7171,6 +6898,45 @@
       "toc_kind": ""
     },
     {
+      "title": "Catalytic borylation of the high-global-warming-potential refrigerant HFC-143a",
+      "authors": [
+        "Luc A. Mauro",
+        "Anthony T. Paolo",
+        "Cristabella R. Fortna",
+        "Josie B. Rojo",
+        "Agustin P. Bravo",
+        "Eric Sanchez Josa",
+        "Elizabeth R. Young",
+        "Lisa A. Fredin"
+      ],
+      "journal": "Chemical Science",
+      "date": "2026-11-05",
+      "doi": "10.1039/d6sc07134a",
+      "url": "https://doi.org/10.1039/d6sc07134a",
+      "abstract": "Transition-metal complexes were identified that could catalyze the C-H borylations of the high global warming refrigerant HFC-143a. Reactions of gaseous HFC-143a with diboronic esters in the presence of select catalysts afforded the non-volatile C-H functionalized products [CF3CH2(B(OR)2)] and [CF3CH(B(OR)2)2]. Amongst the most commonly used C2 refrigerants, HFC-143a was unique in its tolerance to the borylation conditions. The commercial refrigerant blend R-507A, which is composed of HFC-143a and HFC-125, undergoes selective borylation of HFC-143a. The degree of monoborylation vs. diborylation depended on catalyst structure and nature of the boronic ester. DFT calculations provide insights into the thermodynamics associated with borylating agents and product distributions.",
+      "tags": [
+        "Boron Chemistry"
+      ],
+      "relevance": 58,
+      "corresponding_authors": [
+        "Elizabeth R. Young",
+        "Lisa A. Fredin",
+        "David A. Vicic"
+      ],
+      "corresponding_affiliations": [
+        "Lehigh University, United States"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "高全球变暖潜能值制冷剂HFC-143a的催化硼化",
+      "corresponding_affiliations_zh": [
+        "利哈伊大学，美国"
+      ],
+      "translation_version": 3,
+      "toc_url": "",
+      "toc_kind": "",
+      "publication_date_source": "publisher_verified"
+    },
+    {
       "title": "Quantum Dot Visible‐Light Photocatalysis Programs CO 2 for Hydrocarboxylation and Carbonylation Reactions",
       "authors": [
         "Yao Wang",
@@ -7905,6 +7671,39 @@
       "translation_version": 3,
       "toc_url": "",
       "toc_kind": ""
+    },
+    {
+      "title": "Photocatalytic polarity-reversed Corey–Chaykovsky cyclopropanation",
+      "authors": [
+        "Arsala Kamal",
+        "Juan S. Dato-Santiago",
+        "Vittoria Martini",
+        "Olga García Mancheño"
+      ],
+      "journal": "Chemical Science",
+      "date": "2026-11-02",
+      "doi": "10.1039/d6sc06014e",
+      "url": "https://doi.org/10.1039/d6sc06014e",
+      "abstract": "Cyclopropanes are ubiquitous structural motifs in biologically active molecules and functional materials, yet their synthesis remains largely either dependent on carbene-based approaches or limited to activated electron deficient π-systems. Herein, we report a photocatalytic polarity-reversed Corey-Chaykovsky cyclopropanation that exploits the single electron oxidative activation of sulfoxonium ylides to generate electrophilic carbon-centered radicals to access cyclopropanes from electron rich alkenes following a radical-polar crossover process. This strategy enables the efficient, mild and selective synthesis of functionalized cyclopropanes from non-activated alkenes, while avoiding the use of hazardous diazo reagents. Beyond expanding the synthetic utility of sulfoxonium ylides in cyclopropane synthesis, this work establishes photocatalytic oxidative activation of sulfur ylides as a powerful platform for polarity-reversed C-C bond construction.",
+      "tags": [
+        "Photocatalysis"
+      ],
+      "relevance": 70,
+      "corresponding_authors": [
+        "Olga García Mancheño"
+      ],
+      "corresponding_affiliations": [
+        "Leibniz Institute for Catalysis, Germany"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "光催化极性反转科里-柴可夫斯基环丙烷化",
+      "corresponding_affiliations_zh": [
+        "莱布尼茨催化研究所，德国"
+      ],
+      "translation_version": 3,
+      "toc_url": "",
+      "toc_kind": "",
+      "publication_date_source": "pubmed_verified"
     },
     {
       "title": "Sustainable dual cobalt/photoredox catalysis for the selective synthesis of highly functionalized isoquinolones",
@@ -8930,6 +8729,56 @@
       "translation_version": 3,
       "toc_url": "",
       "toc_kind": ""
+    },
+    {
+      "title": "Grafting of polymeric N-heterocyclic carbenes onto gold surfaces",
+      "authors": [
+        "Monika Monika Snowdon",
+        "Ravinder Singh",
+        "Ahmadreza Nezamzadeh",
+        "Antoine Juneau",
+        "Thilini Malsha Suduwella",
+        "Ahmad Diraki",
+        "Souhaila Bendahmane",
+        "Chase Radford"
+      ],
+      "journal": "Chemical Science",
+      "date": "2026-10-29",
+      "doi": "10.1039/d6sc05683k",
+      "url": "https://doi.org/10.1039/d6sc05683k",
+      "abstract": "Adhesion of protective polymer coatings on metals often depends on weak interactions, resulting in poor stability and delamination under mechanical or chemical stress. Here, we exploit the ability of N-heterocyclic carbenes (NHCs) to form covalent bonds to metal surfaces to generate solution-processable polymeric coatings. Synthesized via free-radical copolymerization, these pre-synthesized poly(NHC-co-styrene) macromolecules act as multivalent anchors, adhering to gold surfaces and reducing the ferricyanide/ferrocyanide anodic peak current by >99% ± 1% compared to bare Au. A statistical analysis of three distinct deposition methods: aerosol spray, immersion, and cathodic electrodeposition shows that all three produce highly blocking films with electrochemical blocking efficiencies within experimental error, providing equivalent barrier properties. Notably, because the copolymer is a polyelectrolyte, it can be electrodeposited without any added supporting electrolyte. NHC polymers also outperformed a thiol-functionalized co-styrene analogue under identical electrochemical stability conditions. Spectroscopic ellipsometry confirms the formation of a sub-7.0 nm macromolecular barrier, while X-ray photoelectron spectroscopy reveals a 0.9 eV N 1s binding-energy shift, consistent with covalent Au-C(NHC) anchoring. Studies show exceptional resistance to aggressive KI/I2 etchants, with NHC-polymer films preserving gold under conditions that dissolve unprotected Au in seconds. A life-cycle assessment identifies polymer synthesis as the environmental bottleneck, whereas spray deposition generates only 0.05 kg CO2-eq per 25 cm2 of coated metal. Together, these results establish poly-NHC coatings as a scalable, chemically resilient solution for future macroscopic metal surface protection.",
+      "tags": [
+        "Electrochemistry"
+      ],
+      "relevance": 58,
+      "corresponding_authors": [
+        "Paul J. Ragogna",
+        "Joe Gilroy",
+        "Annie Levasseur",
+        "Janine Mauzeroll",
+        "Steven Holdcroft",
+        "Cathleen M. Crudden"
+      ],
+      "corresponding_affiliations": [
+        "Western University, Canada",
+        "Queen's University, Canada",
+        "École de Technologie Supérieure, Canada",
+        "McGill University, Canada",
+        "Simon Fraser University, Canada"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "聚合物N-杂环卡宾接枝到金表面上",
+      "corresponding_affiliations_zh": [
+        "西安大略大学，加拿大",
+        "皇后大学，加拿大",
+        "高等技术学院，加拿大",
+        "麦吉尔大学，加拿大",
+        "西蒙·弗雷泽大学，加拿大"
+      ],
+      "translation_version": 3,
+      "toc_url": "",
+      "toc_kind": "",
+      "publication_date_source": "pubmed_verified"
     },
     {
       "title": "Anionic Photocatalyst as Excited-State Super-Reductants in Organic Synthesis",
@@ -12290,6 +12139,48 @@
       "toc_kind": ""
     },
     {
+      "title": "Harnessing carbyne reactivity from stabilized phosphorus ylides: the skeletal editing of indenes via single-carbon insertion",
+      "authors": [
+        "Jia Song",
+        "Weiwei Cheng",
+        "Xian‐Rong Song",
+        "Yong Qin He",
+        "Wan‐Fa Tian",
+        "Qiang Xiao"
+      ],
+      "journal": "Chemical Science",
+      "date": "2026-10-08",
+      "doi": "10.1039/d6sc06407h",
+      "url": "https://doi.org/10.1039/d6sc06407h",
+      "abstract": "Herein, we report that stabilized phosphorus ylides can serve as formal carbyne precursors for selective one-carbon insertion into indenes, affording naphthalenes under photoredox/cobalt dual catalysis. Compared with commonly employed α-iodonium diazo carbyne precursors, phosphorus ylides represent a safe and practical alternative. This protocol exhibits excellent functional-group tolerance, furnishing a diverse array of naphthalenes incorporating trifluoromethyl, cyano, iodo, and olefin moieties, as well as various heterocycles (e.g., furan, thiophene, thiazole, and benzothiophene). The good compatibility of the protocol is also demonstrated via the late-stage modification of drug-like molecules. Finally, a mechanism involving a cyclopropane radical intermediate and a hydrogen atom transfer (HAT)-induced aromatization process was proposed.",
+      "tags": [
+        "Photocatalysis",
+        "Skeletal Editing"
+      ],
+      "relevance": 82,
+      "corresponding_authors": [
+        "Yong Qin He",
+        "Wan‐Fa Tian",
+        "Qiang Xiao"
+      ],
+      "corresponding_affiliations": [
+        "Nanchang University, China",
+        "Jiangxi Science and Technology Normal University, China",
+        "Jiangxi Normal University, China"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "利用稳定的磷叶立德的碳炔反应性:通过单碳插入对茚进行骨架编辑",
+      "corresponding_affiliations_zh": [
+        "南昌大学，中国",
+        "江西科技师范大学，中国",
+        "江西师范大学，中国"
+      ],
+      "translation_version": 3,
+      "toc_url": "",
+      "toc_kind": "",
+      "publication_date_source": "publisher_verified"
+    },
+    {
       "title": "μ-Oxo-Bridged Iodine(III) Reagents Enable Catalyst- and Light-Free Fluoro(halo)methyl Radical Generation",
       "authors": [
         "Anupam Das",
@@ -12355,6 +12246,41 @@
       "translation_version": 3,
       "toc_url": "",
       "toc_kind": ""
+    },
+    {
+      "title": "Electrolyte and gas flow rate balance in flow cells for lithium-mediated ammonia electrosynthesis",
+      "authors": [
+        "Anna Mangini",
+        "Giulia Zagatti",
+        "Julia Amici",
+        "Sara García-Ballesteros",
+        "Federico Bella"
+      ],
+      "journal": "Faraday Discussions",
+      "date": "2026-10-03",
+      "doi": "10.1039/d6fd00090h",
+      "url": "https://doi.org/10.1039/d6fd00090h",
+      "abstract": "The electrochemical lithium-mediated nitrogen reduction reaction (Li-NRR) has emerged as a leading approach for ammonia electrosynthesis under mild conditions, particularly in continuous flow-cell configurations. Despite the rapid progress of this strategy, as well as the remarkable efforts in electrolyte composition engineering and solid-electrolyte-interphase layer understanding, the impact of architecture-level parameters remains unclear and is often entangled with the intrinsic process reactivity and selectivity. Here, we systematically investigate the influence of electrolyte and nitrogen-gas flow rates on Li-NRR performance in a flow cell, attempting to decouple the effect of device-level parameters from reaction chemistry in determining activity, selectivity, and stability of the system. By balancing liquid and gas flows, we demonstrate stable device operation even at high electrolyte flow rates (18 mL min-1), allowing for a complete exchange of the electrolyte in the liquid chamber twice per minute. This electrolyte flow rate results in a simultaneous improvement of Faradaic efficiency, productivity, and ammonia recovery in the gas phase. Overall, our results highlight the critical influence of cell-architecture-related parameters on Li-NRR and emphasize the need to disentangle device engineering from electrolyte tailoring and electrochemical performance optimisation to enable a rational understanding of the mechanism understanding towards the translation of Li-NRR to a scalable process.",
+      "tags": [
+        "Electrochemistry"
+      ],
+      "relevance": 56,
+      "corresponding_authors": [
+        "Sara García-Ballesteros",
+        "Federico Bella"
+      ],
+      "corresponding_affiliations": [
+        "Politecnico di Torino, Italy"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "锂介导的氨电合成用流式电池中的电解质和气体流量平衡",
+      "corresponding_affiliations_zh": [
+        "都灵理工大学，意大利"
+      ],
+      "translation_version": 3,
+      "toc_url": "",
+      "toc_kind": "",
+      "publication_date_source": "pubmed_verified"
     },
     {
       "title": "Wireless Bipolar Electrochemistry for Organic Electrosynthesis: Principles, Mechanistic Insights, and Emerging Autonomous Systems",
@@ -12463,6 +12389,41 @@
       "toc_kind": ""
     },
     {
+      "title": "Supporting-electrolyte-free electrosynthesis of hydroquinone in solid polymer electrolyte electrolyzers",
+      "authors": [
+        "Kou Kikuchi",
+        "Mahito Atobe",
+        "Naoki Shida"
+      ],
+      "journal": "Faraday Discussions",
+      "date": "2026-09-30",
+      "doi": "10.1039/d6fd00074f",
+      "url": "https://doi.org/10.1039/d6fd00074f",
+      "abstract": "The electrification of chemical manufacturing requires electrochemical processes that are not only selective, but also simple in composition, energy-efficient, and scalable. In organic electrosynthesis, however, the use of supporting electrolytes often complicates product isolation and reduces process practicality. Herein, we demonstrate the supporting-electrolyte-free electrochemical synthesis of hydroquinone (HQ) from benzoquinone (BQ) in solid polymer electrolyte (SPE) electrolyzers coupled with water oxidation. In a proton exchange membrane (PEM) electrolyzer, BQ was efficiently reduced to HQ without any added supporting electrolyte, and Ketjenblack outperformed carbon-supported metal catalysts as the cathode material. This result indicates that outer-sphere electron transfer at the carbon surface is sufficient for quinone reduction, whereas supported metals instead may promote competing hydrogen evolution. The PEM electrolyzer also enabled substantially lower-voltage electrolysis than a conventional batch-type divided cell, and gram-scale synthesis of HQ was achieved in 97% gravimetric yield with >99% purity by simply removing solvent after the electrolysis. In addition, the operating current density could be tuned according to the desired balance between productivity and energy efficiency. By contrast, an anion exchange membrane (AEM) electrolyzer showed markedly different behaviour: less hindered benzoquinones underwent side reactions under the basic interfacial environment, causing membrane fouling and cell-voltage increase, whereas a sterically protected quinone was reduced smoothly. These results demonstrate that SPE electrolyzers provide a practical platform for supporting-electrolyte-free organic electrosynthesis and, more importantly, that the membrane-defined reaction environment is a decisive factor governing substrate compatibility.",
+      "tags": [
+        "Electrochemistry"
+      ],
+      "relevance": 64,
+      "corresponding_authors": [
+        "Mahito Atobe",
+        "Naoki Shida"
+      ],
+      "corresponding_affiliations": [
+        "Yokohama National University, Japan",
+        "Japan Science and Technology Agency, Japan"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "在固体聚合物电解质电解槽中进行对苯二酚的无支撑电解质电合成",
+      "corresponding_affiliations_zh": [
+        "横滨国立大学，日本",
+        "科学技术署，日本"
+      ],
+      "translation_version": 3,
+      "toc_url": "",
+      "toc_kind": "",
+      "publication_date_source": "pubmed_verified"
+    },
+    {
       "title": "Electrochemically Induced Regio‐ and Stereoselective ( E )‐β‐C(sp 2 )─H Alkoxycarbonylation of Enamides With Carbazates",
       "authors": [
         "Guisheng Chen",
@@ -12568,6 +12529,57 @@
       "translation_version": 3,
       "toc_url": "",
       "toc_kind": ""
+    },
+    {
+      "title": "Unexpected photochemical synthesis of unsubstituted azabenzannulated perylenediimides and bisazacoronene diimides and their optoelectronic properties",
+      "authors": [
+        "Tapasi Chand",
+        "Benjamin Mourot",
+        "Samiha Fatema Chatoo",
+        "May Ourabi",
+        "Elarbi Chatir",
+        "Sahar Khalil",
+        "Olivier Alévêque",
+        "Clara Pasgrimaud"
+      ],
+      "journal": "Materials Chemistry Frontiers",
+      "date": "2026-09-16",
+      "doi": "10.1039/d6qm00587j",
+      "url": "https://doi.org/10.1039/d6qm00587j",
+      "abstract": "Unsubstituted nitrogen-doped coronene diimides (CDIs), named bisazacoronene diimides (uBACDs), were unexpectedly obtained by exposing perylene diimides (PDIs) linked to a pyrrole or furan derivative via an imine bond in their bay region. This cleavage depends on the presence of molecular oxygen: performing the same transformation in an oxygen-free environment yields the non-cleaved, functionalized azabenzannulated product. Theoretical calculations hint at possible singlet oxygen generation from the imine in the excited state, resulting in the decomposition of the pyrrole or furan substituents. Compared to CDIs, uBACDs show lower LUMO energy and the ability to form weak intermolecular anionic mixed-valence complexes upon electrochemical reduction. Their ease of synthesis and preliminary measurements in organic thin-film transistors position this new scaffold as a valuable building block for the development of new n-type organic semiconductors.",
+      "tags": [
+        "Electrochemistry",
+        "Photocatalysis"
+      ],
+      "relevance": 51,
+      "corresponding_authors": [
+        "Eric Levillain",
+        "Laura Le Bras",
+        "Benoît H. Lessard",
+        "Antoine Goujon"
+      ],
+      "corresponding_affiliations": [
+        "Centre National de la Recherche Scientifique, France",
+        "Institut des Sciences et Technologies Moléculaires d'Angers, France",
+        "Université d'Angers, France",
+        "Laboratoire Chrono-Environnement, France",
+        "Université Marie et Louis Pasteur, France",
+        "University of Ottawa, Canada"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "未取代的氮杂苯并稠环�鈥撔i亚胺和双氮杂冠烯二亚胺的意外光化学合成及其光电性质",
+      "corresponding_affiliations_zh": [
+        "国家科学研究中心，法国",
+        "昂热分子科学与技术研究所，法国",
+        "昂热大学，法国",
+        "环境年代学实验室，法国",
+        "玛丽和路易·巴斯德大学，法国",
+        "渥太华大学，加拿大"
+      ],
+      "translation_version": 3,
+      "toc_url": "",
+      "toc_kind": "",
+      "publication_date_source": "pubmed_verified"
     }
   ]
 }
