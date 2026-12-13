@@ -393,10 +393,18 @@
     byId("restorePersonalBtn").addEventListener("click", () => byId("personalBackupFile").click());
     byId("personalBackupFile").addEventListener("change", event => importPersonalBackup(event.target.files[0]));
     byId("manageCategoriesBtn").addEventListener("click", managePersonalCategories);
-    byId("weeklyReportBtn").addEventListener("click", () => {
-      const archive = window.literaturePapers || [];
-      downloadText("literature-tracker-weekly-digest.md",
-        personal.makeWeeklyReport(archive), "text/markdown");
+    byId("weeklyReportBtn").addEventListener("click", async () => {
+      try {
+        const response = await fetch("weekly_report.md", { cache: "no-store" });
+        if (!response.ok) throw new Error("The scheduled report is not available yet.");
+        downloadText("literature-tracker-weekly-report.md", await response.text(), "text/markdown");
+      } catch (error) {
+        // Keep an on-demand local digest available if the scheduled report has not deployed.
+        const archive = window.literaturePapers || [];
+        downloadText("literature-tracker-weekly-digest.md",
+          personal.makeWeeklyReport(archive), "text/markdown");
+        console.info("Used local fallback for the weekly report.", error);
+      }
     });
     byId("trendToggleBtn").addEventListener("click", () => {
       const panel = byId("trendPanel");
