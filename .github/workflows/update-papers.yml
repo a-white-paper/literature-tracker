@@ -40,6 +40,8 @@ on:
       - "scripts/test_personal_library.cjs"
       - "scripts/test_archive_entry_dates.py"
       - "scripts/test_ai_enrichment.py"
+      - "scripts/generate_weekly_report.py"
+      - "scripts/test_weekly_report.py"
       - "scripts/enrich_ai.py"
       - "ai_enrichment.json"
       - "app.js"
@@ -146,11 +148,16 @@ jobs:
           python scripts/validate_papers.py
           python scripts/check_archive.py
 
+      # Produce a refreshed Monday-to-Sunday report from the validated archive.
+      # AI notes are included only when the optional enrichment secret is configured.
+      - name: Generate weekly literature report
+        run: python scripts/generate_weekly_report.py
+
       # Avoid creating empty daily commits when the generated dataset is
       # identical to the current papers.json file.
       - name: Commit updated dataset
         run: |
-          git add papers.json toc_feed_cache.json ai_enrichment.json
+          git add papers.json toc_feed_cache.json ai_enrichment.json weekly_report.md
           if git diff --cached --quiet; then
             echo "No literature changes to commit."
             exit 0
