@@ -86,6 +86,21 @@ class PublisherTOCTests(unittest.TestCase):
         self.assertEqual(parser.index,
                          {"10.1021/jacs.6c00001": "https://pubs.acs.org/article1.jpg"})
 
+    def test_actual_publisher_feed_patterns(self):
+        acs = b"""<rss><channel><item><guid>10.1021/acs.orglett.6c04578</guid>
+        <description><![CDATA[<img src="https://acs.silverchair-cdn.com/acs/content_public/journal/orlef7/pap/10.1021_acs.orglett.6c04578/1/ol6c04578_0005.svg?Expires=2147483647&amp;Signature=example">]]></description></item>
+        <item><guid>10.1021/acs.orglett.6c04579</guid>
+        <description><![CDATA[<img src="https://acs.silverchair-cdn.com/acs/content_public/journal/orlef7/pap/10.1021_acs.orglett.6c04578/1/ol6c04578_0005.svg">]]></description></item></channel></rss>"""
+        images = parse_feed(acs, "https://pubs.acs.org/rss/orlef7/asap.xml", "acs")
+        self.assertEqual(list(images), ["10.1021/acs.orglett.6c04578"])
+        self.assertIn("&Signature=example", images["10.1021/acs.orglett.6c04578"])
+        rsc = b"""<rss><channel><item><guid>10.1039/d6sc07851f</guid>
+        <description><![CDATA[<img src="https://rscj.silverchair-cdn.com/rscj/content_public/journal/sc/pap/10.1039_d6sc07851f/1/m_d6sc07851f-ga.png">]]></description></item></channel></rss>"""
+        self.assertEqual(len(parse_feed(rsc, "http://feeds.rsc.org/rss/SC", "rsc")), 1)
+        wiley = b"""<rss><channel><item><guid>10.1002/anie.202623913</guid>
+        <description><![CDATA[<img src="https://onlinelibrary.wiley.com/cms/asset/example/anie76019-gra-0001-m.png">]]></description></item></channel></rss>"""
+        self.assertEqual(len(parse_feed(wiley, "https://onlinelibrary.wiley.com/feed/15213773/most-recent", "wiley")), 1)
+
     def test_invalid_feed(self):
         for raw in (b"<html/>", b"<!DOCTYPE rss><rss/>"):
             with self.assertRaises(ValueError):
