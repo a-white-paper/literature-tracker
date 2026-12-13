@@ -393,6 +393,11 @@ def main():
                     # fields (Chinese title, affiliations, TOC metadata) already
                     # present in the archived record.
                     merged = {**existing, **paper}
+                    # Re-fetching an old record must never reset its first-seen date.
+                    if existing.get("added_at"):
+                        merged["added_at"] = existing["added_at"]
+                    else:
+                        merged.pop("added_at", None)
                     # When OpenAlex catches up with a feed-discovered record,
                     # use its full abstract if present. Otherwise keep the
                     # publisher summary and its explicit provenance label.
