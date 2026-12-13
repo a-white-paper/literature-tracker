@@ -6,6 +6,12 @@ on:
     paths:
       - "scripts/*.py"
       - "app.js"
+      - "personal-library.js"
+      - "research-tools.js"
+      - "index.html"
+      - "style.css"
+      - "ai_enrichment.json"
+      - "scripts/test_personal_library.cjs"
       - "papers.json"
       - ".github/workflows/update-papers.yml"
       - ".github/workflows/test-toc.yml"
@@ -30,8 +36,13 @@ jobs:
         run: |
           python -m unittest discover -s scripts -v
           node --check app.js
+          node --check personal-library.js
+          node --check research-tools.js
+          node scripts/test_personal_library.cjs
+          python -m py_compile scripts/enrich_ai.py
           python scripts/validate_papers.py
           python scripts/check_archive.py ${{ github.event.pull_request.base.sha || github.sha }}
+          python scripts/generate_weekly_report.py
       # Network availability is diagnostic, not a deterministic unit test.
       # The smoke check prints per-feed counts and any access errors.
       - name: Probe incremental historical graphics

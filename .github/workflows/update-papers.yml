@@ -35,6 +35,18 @@ on:
       - "scripts/test_publisher_toc.py"
       - "scripts/validate_toc.py"
       - "scripts/validate_papers.py"
+      - "personal-library.js"
+      - "research-tools.js"
+      - "scripts/test_personal_library.cjs"
+      - "scripts/test_archive_entry_dates.py"
+      - "scripts/test_ai_enrichment.py"
+      - "scripts/generate_weekly_report.py"
+      - "scripts/test_weekly_report.py"
+      - "scripts/enrich_ai.py"
+      - "ai_enrichment.json"
+      - "app.js"
+      - "index.html"
+      - "style.css"
       - ".github/workflows/update-papers.yml"
 
   # Also allow the workflow to be started manually from the Actions tab.
@@ -71,7 +83,11 @@ jobs:
       - name: Test graphical abstract extraction
         run: |
           python -m unittest discover -s scripts -v
+          python -m py_compile scripts/enrich_ai.py
           node --check app.js
+          node --check personal-library.js
+          node --check research-tools.js
+          node scripts/test_personal_library.cjs
           python scripts/validate_papers.py
           python scripts/check_archive.py
 
@@ -103,6 +119,15 @@ jobs:
       - name: Normalize affiliation display
         run: python scripts/normalize_affiliation_display.py
 
+      # Optional AI notes run only when the repository owner adds OPENAI_API_KEY
+      # as a GitHub Actions secret. AI failures do not block literature ingestion.
+      - name: Generate optional AI paper analyses
+        continue-on-error: true
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
+        run: python scripts/enrich_ai.py --limit 5
+
       # Stage 5: read publisher feeds first, then inspect article pages for
       # missing graphical abstracts. Candidate links are validated separately.
       - name: Enrich papers with TOC metadata
@@ -123,11 +148,16 @@ jobs:
           python scripts/validate_papers.py
           python scripts/check_archive.py
 
+      # Produce a refreshed Monday-to-Sunday report from the validated archive.
+      # AI notes are included only when the optional enrichment secret is configured.
+      - name: Generate weekly literature report
+        run: python scripts/generate_weekly_report.py
+
       # Avoid creating empty daily commits when the generated dataset is
       # identical to the current papers.json file.
       - name: Commit updated dataset
         run: |
-          git add papers.json toc_feed_cache.json
+          git add papers.json toc_feed_cache.json ai_enrichment.json weekly_report.md
           if git diff --cached --quiet; then
             echo "No literature changes to commit."
             exit 0

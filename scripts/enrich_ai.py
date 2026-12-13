@@ -1,0 +1,218 @@
+"""Generate cautious Chinese research notes for newly tracked papers.
+
+The script is optional and runs only when OPENAI_API_KEY is configured as a
+GitHub Actions secret. It writes to ai_enrichment.json, keeping AI-generated
+interpretations separate from publisher-supplied bibliographic metadata.
+"""
+import argparse
+import hashlib
+import json
+import os
+import time
+from datetime import datetime, timezone
+from pathlib import Path
+from urllib.error import HTTPError, URLError
+from urllib.request import Request, urlopen
+
+
+ROOT = Path(__file__).resolve().parents[1]
+PAPERS_FILE = ROOT / "papers.json"
+OUTPUT_FILE = ROOT / "ai_enrichment.json"
+API_URL = "https://api.openai.com/v1/responses"
+DEFAULT_MODEL = "gpt-6-luna"
+MAX_ABSTRACT_CHARS = 10_000
+REQUEST_TIMEOUT = 75
+
+
+def canonical_doi(value):
+    """Return a normalized DOI key or an empty string."""
+    return str(value or "").strip().lower().replace("https://doi.org/", "").replace(
+        "http://doi.org/", ""
+    )
+
+
+def source_fingerprint(paper):
+    """Hash the source title and abstract to detect substantive metadata changes."""
+    source = (paper.get("title") or "") + "\n" + (paper.get("abstract") or "")
+    return hashlib.sha256(source.encode("utf-8")).hexdigest()
+
+
+def extract_output_text(payload):
+    """Collect assistant output text from a Responses API payload."""
+    if isinstance(payload.get("output_text"), str):
+        return payload["output_text"]
+    parts = []
+    for item in payload.get("output", []):
+        if item.get("type") != "message":
+            continue
+        for block in item.get("content", []):
+            if block.get("type") == "output_text":
+                parts.append(block.get("text", ""))
+    return "\n".join(parts).strip()
+
+
+def request_analysis(paper, api_key, model):
+    """Request structured Chinese analysis while constraining unsupported claims."""
+    system_prompt = (
+        "你是一名严谨的化学文献分析助手。只能依据用户提供的论文标题和摘要作答。"
+        "不得虚构实验、机理、底物范围、性能数据或文献比较。"
+        "若 abstract_source 表明内容来自 publisher feed summary，应将其视为简短出版商简介，"
+        "不得据此推断摘要未提供的实验细节。"
+        "摘要未提供的信息必须明确写为无法从摘要判断。"
+        "不要把作者声称的贡献直接断言为整个领域的首次发现。"
+        "novelty_points 应表述为摘要中体现的潜在方法学贡献或区别点，"
+        "并明确这不是经过系统文献检索验证的绝对新颖性结论。"
+        "请用简体中文输出 JSON，字段为 summary_zh、novelty_points、"
+        "significance_zh、caveats_zh。summary_zh 为约100至180字；"
+        "novelty_points 为2至4条简洁要点；significance_zh 为约80至150字；"
+        "caveats_zh 为1至3条需要阅读全文确认的事项。"
+    )
+    source = {
+        "title": paper.get("title", ""),
+        "journal": paper.get("journal", ""),
+        "publication_date": paper.get("date", ""),
+        "abstract": (paper.get("abstract") or "")[:MAX_ABSTRACT_CHARS],
+        "abstract_source": paper.get("abstract_source", "unspecified"),
+        "research_tags": paper.get("tags", []),
+    }
+    body = {
+        "model": model,
+        "input": [
+            {"role": "system", "content": [{"type": "input_text", "text": system_prompt}]},
+            {"role": "user", "content": [{"type": "input_text",
+                                         "text": json.dumps(source, ensure_ascii=False)}]},
+        ],
+        "text": {"format": {"type": "json_object"}},
+    }
+    request = Request(
+        API_URL,
+        data=json.dumps(body, ensure_ascii=False).encode("utf-8"),
+        headers={
+            "Authorization": "Bearer " + api_key,
+            "Content-Type": "application/json",
+        },
+        method="POST",
+    )
+
+    for attempt in range(4):
+        try:
+            with urlopen(request, timeout=REQUEST_TIMEOUT) as response:
+                payload = json.loads(response.read().decode("utf-8"))
+            text = extract_output_text(payload)
+            result = json.loads(text)
+            validate_analysis(result)
+            return result
+        except HTTPError as exc:
+            if exc.code not in {429, 500, 502, 503, 504} or attempt == 3:
+                raise
+            retry_after = exc.headers.get("Retry-After", "") if exc.headers else ""
+            try:
+                delay = min(30, max(1, float(retry_after))) if retry_after else 2 ** attempt
+            except ValueError:
+                delay = 2 ** attempt
+            time.sleep(delay)
+        except (TimeoutError, URLError, json.JSONDecodeError):
+            if attempt == 3:
+                raise
+            time.sleep(2 ** attempt)
+    raise RuntimeError("AI request exhausted its retry attempts")
+
+
+def validate_analysis(result):
+    """Reject malformed model output before it is added to the public data file."""
+    required = ("summary_zh", "novelty_points", "significance_zh", "caveats_zh")
+    if not isinstance(result, dict) or any(key not in result for key in required):
+        raise ValueError("AI response is missing required fields")
+    for key in ("summary_zh", "significance_zh"):
+        if not isinstance(result[key], str) or not result[key].strip():
+            raise ValueError("AI response field is empty: " + key)
+    for key in ("novelty_points", "caveats_zh"):
+        if not isinstance(result[key], list) or not result[key]:
+            raise ValueError("AI response field must be a nonempty array: " + key)
+        if any(not isinstance(item, str) or not item.strip() for item in result[key]):
+            raise ValueError("AI response array contains an invalid item: " + key)
+
+
+def load_store():
+    """Load the separate AI analysis store, creating an empty schema if needed."""
+    if not OUTPUT_FILE.exists():
+        return {"updated": None, "model": None, "papers": {}}
+    payload = json.loads(OUTPUT_FILE.read_text(encoding="utf-8"))
+    if not isinstance(payload.get("papers"), dict):
+        raise ValueError("ai_enrichment.json must contain a papers object")
+    return payload
+
+
+def main(limit=10, force=False):
+    """Enrich a bounded batch of papers without changing papers.json."""
+    api_key = os.environ.get("OPENAI_API_KEY", "").strip()
+    if not api_key:
+        print("OPENAI_API_KEY is not configured; skipping optional AI enrichment.")
+        return
+
+    model = os.environ.get("OPENAI_MODEL", DEFAULT_MODEL).strip() or DEFAULT_MODEL
+    archive = json.loads(PAPERS_FILE.read_text(encoding="utf-8"))
+    store = load_store()
+    existing = store["papers"]
+    candidates = []
+
+    for paper in archive.get("papers", []):
+        doi = canonical_doi(paper.get("doi"))
+        abstract = str(paper.get("abstract") or "").strip()
+        if not doi or len(abstract) < 80:
+            continue
+        fingerprint = source_fingerprint(paper)
+        previous = existing.get(doi)
+        if not force and previous and previous.get("source_fingerprint") == fingerprint:
+            continue
+        candidates.append((paper, doi, fingerprint))
+
+    candidates.sort(
+        key=lambda row: (row[0].get("date") or "", row[0].get("relevance") or 0),
+        reverse=True,
+    )
+    batch = candidates[:max(1, limit)]
+    print("AI enrichment candidates: " + str(len(candidates)) +
+          "; processing this run: " + str(len(batch)))
+
+    completed = 0
+    for paper, doi, fingerprint in batch:
+        try:
+            analysis = request_analysis(paper, api_key, model)
+            existing[doi] = {
+                **analysis,
+                "title": paper.get("title", ""),
+                "journal": paper.get("journal", ""),
+                "date": paper.get("date", ""),
+                "abstract_source": paper.get("abstract_source", "unspecified"),
+                "source_fingerprint": fingerprint,
+                "model": model,
+                "updated_at": datetime.now(timezone.utc).isoformat(),
+            }
+            completed += 1
+            print("AI analysis generated: " + doi)
+        except Exception as exc:
+            # Keep the literature update alive; this paper can be retried next run.
+            print("AI analysis failed for " + doi + ": " + type(exc).__name__)
+        time.sleep(0.5)
+
+    if completed:
+        store["updated"] = datetime.now(timezone.utc).date().isoformat()
+        store["model"] = model
+        temporary = OUTPUT_FILE.with_suffix(".json.tmp")
+        temporary.write_text(json.dumps(store, ensure_ascii=False, indent=2) + "\n",
+                             encoding="utf-8")
+        temporary.replace(OUTPUT_FILE)
+
+    print("AI enrichment complete: " + str(completed) + "/" + str(len(batch)) +
+          " records generated; " + str(len(existing)) + " analyses stored.")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--limit", type=int, default=10,
+                        help="Maximum number of papers to analyze in this run.")
+    parser.add_argument("--force", action="store_true",
+                        help="Regenerate analyses even when source text is unchanged.")
+    arguments = parser.parse_args()
+    main(limit=arguments.limit, force=arguments.force)

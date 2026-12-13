@@ -168,6 +168,8 @@ def merge_candidates(papers, candidates):
         admitted = apply_admission(row)
         if admitted is None:
             continue
+        # Record the first time this paper enters the archive, not its publication date.
+        admitted.setdefault("added_at", datetime.now(timezone.utc).date().isoformat())
         result.append(admitted)
         added.append(admitted)
         doi_keys.add(doi)

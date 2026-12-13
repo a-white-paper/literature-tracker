@@ -77,6 +77,15 @@ def validate_papers(papers, today=None):
                     f"{title or 'Untitled'}"
                 )
 
+        added_at = str(paper.get("added_at") or "").strip()
+        if added_at:
+            try:
+                parsed_added_at = date.fromisoformat(added_at)
+                if parsed_added_at.isoformat() != added_at:
+                    raise ValueError("date is not canonical YYYY-MM-DD")
+            except ValueError:
+                errors.append(f"{label} has an invalid archive entry date {added_at!r}: {title or 'Untitled'}")
+
         doi = normalized_doi(paper.get("doi"))
         if doi:
             if doi in seen_dois:

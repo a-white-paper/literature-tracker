@@ -58,6 +58,18 @@
         <option value="relevance-desc">Relevance</option>
         <option value="journal">Journal</option>
       </select>
+      <div class="export-controls">
+        <select id="exportFormat" aria-label="Export format">
+          <option value="ris">RIS</option>
+          <option value="bibtex">BibTeX</option>
+          <option value="csv">CSV</option>
+          <option value="json">JSON</option>
+        </select>
+        <button type="button" id="exportSelectedBtn" disabled>Export selected (0)</button>
+        <button type="button" id="selectVisibleBtn">Select visible</button>
+        <button type="button" id="clearSelectionBtn">Clear selection</button>
+        <button type="button" id="zoteroOpenBtn">Send to Zotero</button>
+      </div>
     </section>
 
     <!-- Date controls let visitors browse papers by a specific day or a publication-date range. -->
@@ -90,6 +102,50 @@
       <p id="archiveCoverage" class="archive-coverage">Loading archive coverage…</p>
     </section>
 
+    <!-- Personal and advanced filters are stored locally in this browser. -->
+    <section class="advanced-filters" aria-label="Personal library and advanced filters">
+      <div class="advanced-filter-row">
+        <label class="control-label" for="personalView">My library</label>
+        <select id="personalView">
+          <option value="all">All papers</option>
+          <option value="favorites">Favorites</option>
+          <option value="unread">Unread</option>
+          <option value="read">Read</option>
+          <option value="recommended">Recommended for me</option>
+        </select>
+        <label class="control-label" for="categoryFilter">My categories</label>
+        <select id="categoryFilter"><option value="">All my categories</option></select>
+        <label class="toggle-control"><input id="onlyTocFilter" type="checkbox"> Only papers with TOC</label>
+      </div>
+
+      <div class="advanced-filter-row">
+        <span class="control-label">Added to archive</span>
+        <label class="date-input-wrap" for="addedStartDate"><span>From</span><input id="addedStartDate" type="date"></label>
+        <label class="date-input-wrap" for="addedEndDate"><span>To</span><input id="addedEndDate" type="date"></label>
+        <label class="toggle-control"><input id="includeUnknownAddedDate" type="checkbox"> Include older records with unknown entry date</label>
+      </div>
+
+      <div class="tag-filter-heading">
+        <span class="control-label">Research tags</span>
+        <select id="tagMatchMode" aria-label="Research tag matching">
+          <option value="any">Match any selected tag</option>
+          <option value="all">Match all selected tags</option>
+        </select>
+        <button type="button" id="clearAdvancedFiltersBtn" class="secondary-btn">Clear advanced filters</button>
+      </div>
+      <div id="tagFilters" class="tag-filter-list" aria-label="Select multiple research tags"></div>
+      <p class="privacy-note">Favorites, reading status, notes and personal categories are saved only in this browser. Use the backup button to transfer them to another device.</p>
+      <div class="personal-tools">
+        <button type="button" id="backupPersonalBtn" class="secondary-btn">Export personal backup</button>
+        <button type="button" id="restorePersonalBtn" class="secondary-btn">Import personal backup</button>
+        <input type="file" id="personalBackupFile" accept="application/json,.json" hidden>
+        <button type="button" id="manageCategoriesBtn" class="secondary-btn">Manage categories</button>
+        <button type="button" id="weeklyReportBtn" class="secondary-btn">Download weekly report</button>
+        <button type="button" id="trendToggleBtn" class="secondary-btn">Research trends</button>
+      </div>
+      <section id="trendPanel" class="trend-panel" hidden aria-label="Research trends"></section>
+    </section>
+
     <!-- Topic buttons are generated dynamically from TOPICS in app.js. -->
     <section class="filters" id="filters" aria-label="Topic filters"></section>
 
@@ -106,11 +162,48 @@
     <div id="emptyState" class="empty-state" hidden>No matching papers found.</div>
   </main>
 
+  <dialog id="noteDialog" class="app-dialog">
+    <form method="dialog">
+      <h2 id="noteDialogTitle">Reading note</h2>
+      <p class="dialog-help">Notes are private to this browser and are not uploaded to the public literature archive.</p>
+      <textarea id="noteEditor" rows="8" placeholder="Write your reading notes…"></textarea>
+      <div class="dialog-actions">
+        <button type="submit" value="cancel" class="secondary-btn">Cancel</button>
+        <button type="button" id="saveNoteBtn">Save note</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="similarDialog" class="app-dialog wide-dialog">
+    <form method="dialog">
+      <h2 id="similarDialogTitle">Similar papers</h2>
+      <div id="similarDialogContent"></div>
+      <div class="dialog-actions"><button type="submit" class="secondary-btn">Close</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="zoteroDialog" class="app-dialog">
+    <form id="zoteroForm">
+      <h2>Send selected papers to Zotero</h2>
+      <p class="dialog-help">Requires a Zotero user library ID and an API key with write access. The key is used only for this browser session and is not saved by this website.</p>
+      <label class="dialog-field">Zotero user ID<input id="zoteroUserId" inputmode="numeric" required autocomplete="off"></label>
+      <label class="dialog-field">Zotero API key<input id="zoteroApiKey" type="password" required autocomplete="off"></label>
+      <p class="dialog-help"><a href="https://www.zotero.org/settings/keys" target="_blank" rel="noopener">Create or manage a Zotero API key</a>. Grant write access only to the library you want to use.</p>
+      <div id="zoteroStatus" class="dialog-status" role="status" aria-live="polite"></div>
+      <div class="dialog-actions">
+        <button type="button" id="zoteroCancelBtn" class="secondary-btn">Cancel</button>
+        <button type="submit" id="zoteroSyncBtn">Send selected papers</button>
+      </div>
+    </form>
+  </dialog>
+
   <footer>
     <p>Built with GitHub Pages · Data can be refreshed automatically with GitHub Actions.</p>
   </footer>
 
-  <!-- Load application logic after the page structure is available in the DOM. -->
+  <!-- Personal data stays client-side; the public literature archive remains read-only. -->
+  <script src="personal-library.js"></script>
   <script src="app.js"></script>
+  <script src="research-tools.js"></script>
 </body>
 </html>

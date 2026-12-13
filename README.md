@@ -53,3 +53,39 @@ GitHub Actions 中选择 **Update literature → Run workflow → main** 可手�
 | 第二轮 | 4 篇 Springer 中 2 篇正文通过校验，历史库达到 91/382。另存 38 条本地已验证的新候选，缓存共 264 条 |
 
 以上是一次快照。网络可访问性随运行环境变化，历史命中数和浏览器可见数须分别记录。
+
+## Personal library and research tools
+
+The static site now supports browser-local research management:
+
+- Favorites and read/unread status.
+- Private reading notes and user-defined categories.
+- Multiple research-tag filters with any/all matching.
+- Filters for records with TOC graphics and archive-entry date.
+- Batch selection and RIS, BibTeX, CSV, or JSON export.
+- Optional one-way submission of selected records to a Zotero user library.
+- Similar-paper suggestions based on shared tags and title terms.
+- Personal recommendations based on saved/read topic preferences.
+- Monthly archive trends and an automatically refreshed Monday-to-Sunday weekly report.
+- JSON backup and restore for personal annotations.
+
+Personal data is stored in the current browser's localStorage; it is not uploaded to the public literature archive and is not automatically shared across browsers or devices. Use the personal backup/export and import controls to transfer it. Clearing browser site data can remove this information, so keep a backup.
+
+Zotero submission requires a Zotero user library ID and an API key with write permission. The key is held in page memory for the current operation and is not saved by the site. If the browser blocks direct Zotero API access, export RIS and import it into Zotero manually. This is a one-way selected-item push, not bidirectional library synchronization. See the official Zotero Web API v3 documentation: https://www.zotero.org/support/dev/web_api/v3/start
+
+New papers discovered after this feature is deployed receive an added_at field representing the first date they entered this archive. Existing legacy records are intentionally left without a fabricated intake date; enable the option to include older records with unknown entry dates only when you want them included in an intake-date query.
+
+The trend chart, similar-paper ranking, and personal recommendations are transparent rule-based tools, not generative-AI analyses. The automatically generated weekly report summarizes papers in the current Monday-to-Sunday window and includes AI notes when they are available. An optional server-side pipeline in scripts/enrich_ai.py can generate Chinese summaries, cautious potential-contribution points, and research-significance notes. To enable it, add OPENAI_API_KEY as a GitHub Actions repository secret; the workflow processes at most five papers per run and stores results separately in ai_enrichment.json. OpenAI API usage is billable. The key is never placed in browser JavaScript or papers.json. Natural-language AI Q&A still requires a separately deployed secure server-side endpoint; a public static GitHub Pages site cannot safely hold an API key.
+
+## Browser-side feature tests
+
+Run the following commands from the repository root:
+
+    node --check app.js
+    node --check personal-library.js
+    node --check research-tools.js
+    node scripts/test_personal_library.cjs
+    python -m unittest discover -s scripts -v
+    python scripts/validate_papers.py
+    python scripts/check_archive.py
+

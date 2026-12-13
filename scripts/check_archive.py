@@ -38,7 +38,7 @@ def check_archive(previous, current, cache):
             raise ValueError(f"Lost paper: {key}")
         fresh = records[key]
         for field in ("title_zh", "abstract", "corresponding_authors",
-                      "corresponding_affiliations_zh", "date", "toc_url"):
+                      "corresponding_affiliations_zh", "date", "added_at", "toc_url"):
             if old.get(field) and not fresh.get(field):
                 raise ValueError(f"Lost {field} for {key}")
         if len(old.get("authors", [])) > len(fresh.get("authors", [])):
