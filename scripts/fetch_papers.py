@@ -384,6 +384,25 @@ def main():
                     # fields (Chinese title, affiliations, TOC metadata) already
                     # present in the archived record.
                     merged = {**existing, **paper}
+                    # When OpenAlex catches up with a feed-discovered record,
+                    # use its full abstract if present. Otherwise keep the
+                    # publisher summary and its explicit provenance label.
+                    if paper.get("abstract"):
+                        merged["abstract_source"] = "OpenAlex"
+                    elif existing.get("abstract"):
+                        merged["abstract"] = existing["abstract"]
+                    # Do not let a missing OpenAlex author list erase feed authors.
+                    if not paper.get("authors") and existing.get("authors"):
+                        merged["authors"] = existing["authors"]
+                    # Date provenance must describe the currently stored date.
+                    if paper.get("date") != existing.get("date"):
+                        merged["publication_date_source"] = "OpenAlex"
+                    # Title deduplication can connect different publication versions.
+                    # A graphic belongs to the exact DOI, not the title alone.
+                    old_doi = (existing.get("doi") or "").strip().lower()
+                    if old_doi != doi_key:
+                        for key in ("toc_url", "toc_kind", "toc_source"):
+                            merged.pop(key, None)
                     merged["relevance"] = max(
                         existing.get("relevance") or 0,
                         paper.get("relevance") or 0,
