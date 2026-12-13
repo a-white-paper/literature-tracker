@@ -11,6 +11,7 @@ on:
       - "index.html"
       - "style.css"
       - "ai_enrichment.json"
+      - "scripts/test_personal_library.cjs"
       - "papers.json"
       - ".github/workflows/update-papers.yml"
       - ".github/workflows/test-toc.yml"
