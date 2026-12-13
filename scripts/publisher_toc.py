@@ -32,6 +32,33 @@ FEEDS = {
     "ChemRxiv": ("chemrxiv", "https://chemrxiv.org/action/showFeed?type=latest&format=rss"),
 }
 
+# Alternative official publisher endpoints, used only when the primary feed
+# fails or does not expose any explicit graphical abstracts.
+FEED_ALTERNATIVES = {
+    name: f"https://pubs.rsc.org/en/journals/rss?journalcode={code}"
+    for name, code in {
+        "Chemical Science": "sc", "Chemical Communications": "cc",
+        "Green Chemistry": "gc", "Organic & Biomolecular Chemistry": "ob",
+    }.items()
+}
+FEED_ALTERNATIVES.update({
+    name: f"https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc={code}"
+    for name, code in {
+        "JACS": "jacsat", "Organic Letters": "orlef7",
+        "ACS Catalysis": "accacs", "JOC": "joceah",
+    }.items()
+})
+
+# The public ACS ASAP pages expose native graphical abstracts in article cards.
+# These are a useful secondary source when the feed carries only text.
+ACS_LISTINGS = {
+    name: f"https://pubs.acs.org/{code}/latest-articles"
+    for name, code in {
+        "JACS": "jacsat", "Organic Letters": "orlef7",
+        "ACS Catalysis": "accacs", "JOC": "joceah",
+    }.items()
+}
+
 DOI_PATTERN = re.compile(r"10\.\d{4,9}/[^\s<>\"?#]+", re.I)
 # The URL suffix is evidence only for the corresponding publisher family.
 PUBLISHER_GRAPHIC_PATTERNS = {
@@ -52,7 +79,7 @@ EXPLICIT_LABEL = re.compile(
     r"toc[\s_-]*(?:graphic|image|figure)|table[\s_-]*of[\s_-]*contents[\s_-]*(?:graphic|image)",
     re.I,
 )
-REJECT = re.compile(r"favicon|logo|placeholder|sprite|avatar|tracking|pixel|default[-_]image", re.I)
+REJECT = re.compile(r"favicon|logo|placeholder|sprite|avatar|tracking|pixel|preloader|default[-_]image", re.I)
 UA = "LiteratureTracker/1.0 (+https://github.com/a-white-paper/literature-tracker)"
 
 
@@ -215,31 +242,136 @@ def parse_feed(raw, base, family):
     return index
 
 
+class ACSListingParser(HTMLParser):
+    """Match native ACS ASAP graphics to the DOI inside the same article card.
+
+    A card with conflicting identifiers or images is ignored. Images outside
+    article cards, including banners and covers, are never candidates.
+    """
+
+    VOID_TAGS = {"img", "br", "hr", "input", "meta", "link", "source", "area", "base", "embed", "param", "wbr", "col"}
+
+    def __init__(self, base):
+        super().__init__(convert_charrefs=True)
+        self.base = base
+        self.stack = []
+        self.card_depth = None
+        self.dois = set()
+        self.images = set()
+        self.index = {}
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        classes = set((attrs.get("class") or "").split())
+        if self.card_depth is None and "al-article-box" in classes and tag not in self.VOID_TAGS:
+            self.card_depth = len(self.stack)
+            self.dois = set()
+            self.images = set()
+
+        if self.card_depth is not None:
+            # The DOI may appear as a link or a dedicated data attribute.
+            for key in ("href", "data-doi"):
+                doi = canonical_doi(attrs.get(key))
+                if publisher_family(doi) == "acs":
+                    self.dois.add(doi)
+            if tag == "img":
+                parent_classes = set().union(*(row[1] for row in self.stack[self.card_depth:]))
+                labels = " ".join([attrs.get("alt") or "", " ".join(classes | parent_classes)])
+                for key in ("data-src", "data-original", "src"):
+                    url = public_image_url(attrs.get(key), self.base)
+                    if url and ("featured-img-wrapper" in parent_classes or explicit_graphic(labels, url, "acs")):
+                        self.images.add(url)
+                        break
+
+        if tag not in self.VOID_TAGS:
+            self.stack.append((tag, classes))
+
+    def handle_data(self, data):
+        if self.card_depth is None:
+            return
+        value = data.strip()
+        if value.lower().startswith(("https://doi.org/10.1021/", "http://dx.doi.org/10.1021/", "10.1021/")):
+            doi = canonical_doi(value)
+            if publisher_family(doi) == "acs":
+                self.dois.add(doi)
+
+    def handle_endtag(self, tag):
+        for i in range(len(self.stack) - 1, -1, -1):
+            if self.stack[i][0] != tag:
+                continue
+            if self.card_depth is not None and i <= self.card_depth:
+                if len(self.dois) == 1 and len(self.images) == 1:
+                    self.index.setdefault(next(iter(self.dois)), next(iter(self.images)))
+                self.card_depth = None
+            del self.stack[i:]
+            break
+
+    def handle_startendtag(self, tag, attrs):
+        self.handle_starttag(tag, attrs)
+        if tag not in self.VOID_TAGS:
+            self.handle_endtag(tag)
+
+
 def fetch_feed(item):
-    """Fetch a public feed with a bounded timeout; failures do not stop updates."""
-    name, (family, url) = item
+    """Try configured public feed URLs with bounded timeouts."""
+    name, (family, primary) = item
+    for url in dict.fromkeys([primary, FEED_ALTERNATIVES.get(name)]):
+        if not url:
+            continue
+        try:
+            request = Request(url, headers={"User-Agent": UA, "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml"})
+            with urlopen(request, timeout=15) as response:
+                raw = response.read(4_000_001)
+                if len(raw) > 4_000_000:
+                    raise ValueError("Feed exceeds the size limit")
+                images = parse_feed(raw, response.geturl(), family)
+            # Diagnostic counts distinguish a feed without images from an
+            # inaccessible feed or one whose entries lack DOI identifiers.
+            root = ET.fromstring(raw)
+            entries = [node for node in root.iter() if local_name(node.tag) in {"item", "entry"}]
+            identifiers = sum(bool(entry_doi(entry)) for entry in entries)
+            print(f"Publisher feed {name} ({url}): {len(entries)} entries, {identifiers} DOI identifiers, {len(images)} explicitly identified graphical abstracts")
+            if images:
+                return {doi: (image, url) for doi, image in images.items()}
+        except Exception as exc:
+            print(f"Publisher feed unavailable {name} ({url}): {exc}")
+    return {}
+
+
+def fetch_acs_listing(item):
+    """Read native TOC images from a public ACS ASAP article listing."""
+    name, url = item
     try:
-        request = Request(url, headers={"User-Agent": UA, "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml"})
+        request = Request(url, headers={"User-Agent": UA, "Accept": "text/html"})
         with urlopen(request, timeout=15) as response:
-            raw = response.read(4_000_001)
-            if len(raw) > 4_000_000:
-                raise ValueError("Feed exceeds the size limit")
-            images = parse_feed(raw, response.geturl(), family)
-        print(f"Publisher feed {name}: {len(images)} explicitly identified graphical abstracts")
-        return {doi: (image, url) for doi, image in images.items()}
+            final = response.geturl()
+            host = urlparse(final).hostname or ""
+            if host != "pubs.acs.org":
+                raise ValueError("Unexpected ACS listing redirect")
+            raw = response.read(5_000_001)
+            if len(raw) > 5_000_000:
+                raise ValueError("Listing exceeds the size limit")
+        parser = ACSListingParser(final)
+        parser.feed(raw.decode("utf-8", errors="replace"))
+        print(f"ACS native listing {name}: {len(parser.index)} exact DOI graphics")
+        return {doi: (image, url) for doi, image in parser.index.items()}
     except Exception as exc:
-        print(f"Publisher feed unavailable {name}: {exc}")
+        print(f"ACS native listing unavailable {name}: {exc}")
         return {}
 
 
 def load_feed_index():
-    """Fetch configured feeds concurrently and combine exact DOI matches."""
+    """Index feeds first, then fill missing DOI links from native ACS listings."""
     index = {}
     with ThreadPoolExecutor(max_workers=4) as executor:
         for rows in executor.map(fetch_feed, FEEDS.items()):
             for doi, record in rows.items():
                 index.setdefault(doi, record)
-    print(f"Publisher feed index: {len(index)} distinct DOI matches")
+        feed_count = len(index)
+        for rows in executor.map(fetch_acs_listing, ACS_LISTINGS.items()):
+            for doi, record in rows.items():
+                index.setdefault(doi, record)
+    print(f"Publisher feed index: {feed_count} distinct feed DOI matches; {len(index) - feed_count} additional native-listing matches")
     return index
 
 
