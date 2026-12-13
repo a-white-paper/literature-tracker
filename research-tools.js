@@ -168,11 +168,23 @@
       return;
     }
     const max = Math.max(...data.map(item => item.total), 1);
+    const topicCounts = new Map();
+    data.forEach(item => Object.entries(item.tags).forEach(([tag, count]) => {
+      topicCounts.set(tag, (topicCounts.get(tag) || 0) + count);
+    }));
+    const topicRows = [...topicCounts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8);
     panel.innerHTML = "<h3>Monthly publication volume</h3>" + data.map(item =>
       '<div class="trend-row"><span>' + escapeText(item.month) + '</span>' +
       '<div class="trend-bar-track"><div class="trend-bar" style="width:' +
       (item.total / max * 100) + '%"></div></div><strong>' + item.total + '</strong></div>'
-    ).join("") + "<p class='dialog-help'>Counts reflect the current archive, not the entire literature of each field.</p>";
+    ).join("") + "<h3>Most frequent research tags</h3>" +
+      (topicRows.length ? topicRows.map(([tag, count]) =>
+        '<div class="trend-row"><span>' + escapeText(tag) + '</span>' +
+        '<div class="trend-bar-track"><div class="trend-bar" style="width:' +
+        (count / Math.max(...topicRows.map(row => row[1])) * 100) +
+        '%"></div></div><strong>' + count + '</strong></div>'
+      ).join("") : "<p>No research tags are available.</p>") +
+      "<p class='dialog-help'>Counts reflect the current archive, not the entire literature of each field.</p>";
   }
 
   /** Convert author display strings into Zotero creator records conservatively. */
