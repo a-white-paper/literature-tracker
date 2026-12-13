@@ -924,3 +924,9 @@ footer {
   margin-top: 10px;
   color: #7a8798;
 }
+
+
+.added-date {
+  color: #7a8798;
+  font-size: 11px;
+}
