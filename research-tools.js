@@ -403,6 +403,27 @@
       panel.hidden = !panel.hidden;
       if (!panel.hidden) renderTrendPanel();
     });
+
+    // Re-render whenever an advanced filter changes.
+    [
+      "personalView", "categoryFilter", "onlyTocFilter", "addedStartDate",
+      "addedEndDate", "includeUnknownAddedDate", "tagMatchMode"
+    ].forEach(id => byId(id).addEventListener("change", () => {
+      if (window.render) window.render();
+    }));
+
+    byId("clearAdvancedFiltersBtn").addEventListener("click", () => {
+      window.selectedResearchTags.clear();
+      ["personalView", "categoryFilter", "addedStartDate", "addedEndDate"].forEach(id => {
+        byId(id).value = "";
+      });
+      byId("onlyTocFilter").checked = false;
+      byId("includeUnknownAddedDate").checked = false;
+      byId("tagMatchMode").value = "any";
+      if (window.renderTagFilters) window.renderTagFilters();
+      if (window.render) window.render();
+    });
+
     updateSelectionControls();
   }
 
