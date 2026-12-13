@@ -46,11 +46,11 @@ jobs:
     steps:
       # Download the current repository contents into the workflow runner.
       - name: Check out repository
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
 
       # Use a fixed Python version so scheduled runs are reproducible.
       - name: Set up Python
-        uses: actions/setup-python@v6
+        uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
