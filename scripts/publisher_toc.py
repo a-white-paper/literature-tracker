@@ -53,6 +53,15 @@ WILEY_FEEDS = {
     "ChemistrySelect": "23656549",
     "The Chemical Record": "15280691",
 }
+# Collect additional TOC evidence without changing the paper admission pipeline.
+WILEY_RECOVERY = {
+    "Applied Organometallic Chemistry": "10990739",
+    "Carbon Energy": "26379368",
+    "Advanced Functional Materials": "16163028",
+    "Advanced Energy Materials": "16146840",
+    "Small": "16136829",
+    "Small Methods": "23669608",
+}
 ACS_FEEDS = {
     "ACS Omega": "acsodf", "JACS Au": "jaaucr",
     "Accounts of Chemical Research": "achre4",
@@ -314,12 +323,13 @@ def entry_doi(entry):
     return next(iter(identifiers)) if len(identifiers) == 1 else ""
 
 
-# These three Wiley feeds put the graphic and short TOC summary before a
+# These Wiley feeds put the graphic and short TOC summary before a
 # separate abstract. The same asset suffix also occurs on covers and editorials.
 WILEY_TOC_SLOTS = {
     "adsc": ("16154169", "advanced.onlinelibrary.wiley.com"),
     "ejoc": ("10990690", "chemistry-europe.onlinelibrary.wiley.com"),
     "celc": ("21960216", "chemistry-europe.onlinelibrary.wiley.com"),
+    "tcr": ("15280691", "onlinelibrary.wiley.com"),
 }
 NON_ARTICLE = re.compile(r"cover|frontispiece|editorial|retraction|correction|corrigendum|erratum", re.I)
 
@@ -330,11 +340,13 @@ def wiley_toc_slot(entry, base, fragment, images):
     Require matching RSS source, article category, DOI, journal, asset identifier
     and two distinct text blocks. A bare blkfxd filename has no semantic meaning.
     """
-    match = re.fullmatch(r"10\.1002/(adsc|ejoc|celc)\.(\d+)", entry_doi(entry))
-    if not match or len(images) != 1:
+    match = re.fullmatch(r"10\.1002/([a-z]+)\.(\d+)", entry_doi(entry))
+    if not match or match[1] not in WILEY_TOC_SLOTS or len(images) != 1:
         return ""
     journal, number = match.groups()
     issn, host = WILEY_TOC_SLOTS[journal]
+    if journal == "tcr" and entry.findtext("source") != "Wiley: The Chemical Record: Table of Contents":
+        return ""
     feed, image = urlparse(base), urlparse(images[0])
     if (feed.scheme != "https" or feed.hostname not in {host, "onlinelibrary.wiley.com"}
             or feed.path != f"/feed/{issn}/most-recent" or image.hostname != host
@@ -349,9 +361,35 @@ def wiley_toc_slot(entry, base, fragment, images):
     return images[0]
 
 
+def elsevier_graphic(doi, work):
+    """Return an Elsevier graphical-abstract candidate or an empty string.
+
+    Require the requested DOI, the Crossref alternative ID and Elsevier's
+    registered landing page to agree. The CDN's ga1 slot is explicitly reserved
+    for the graphical abstract. Never substitute a figure or cover if absent.
+    Callers must still check the response MIME type and file signature.
+    """
+    if not doi.startswith("10.1016/") or str(work.get("DOI", "")).lower() != doi:
+        return ""
+    ids = work.get("alternative-id")
+    if not isinstance(ids, list) or len(ids) != 1 or not isinstance(ids[0], str):
+        return ""
+    pii = ids[0]
+    if not re.fullmatch(r"S[0-9X]{16}", pii):
+        return ""
+    primary = (work.get("resource") or {}).get("primary") or {}
+    if primary.get("URL") != "https://linkinghub.elsevier.com/retrieve/pii/" + pii:
+        return ""
+    return f"https://ars.els-cdn.com/content/image/1-s2.0-{pii}-ga1.jpg"
+
+
 def matches_image_doi(url, doi):
     """Return false when a publisher CDN path embeds a different DOI."""
-    path = unquote(urlparse(url).path).lower()
+    parsed = urlparse(url)
+    path = unquote(parsed.path).lower()
+    if parsed.hostname == "ars.els-cdn.com":
+        return (doi.startswith("10.1016/") and
+                bool(re.fullmatch(r"/content/image/1-s2\.0-s[0-9x]{16}-ga\d+\.(?:jpg|jpeg|png)", path)))
     embedded = re.findall(r"/(10\.\d{4,9})_([^/]+)/", path)
     return all(prefix + "/" + suffix == doi for prefix, suffix in embedded)
 
@@ -575,8 +613,12 @@ def fetch_acs_listing(item):
 def load_feed_index():
     """Index feeds first, then fill missing DOI links from native ACS listings."""
     index = {}
+    supplemental = {
+        name: ("wiley", f"https://onlinelibrary.wiley.com/feed/{issn}/most-recent")
+        for name, issn in WILEY_RECOVERY.items()
+    }
     with ThreadPoolExecutor(max_workers=4) as executor:
-        for rows in executor.map(fetch_feed, {**FEEDS, **ISSUE_FEEDS}.items()):
+        for rows in executor.map(fetch_feed, {**FEEDS, **ISSUE_FEEDS, **supplemental}.items()):
             for doi, record in rows.items():
                 index.setdefault(doi, record)
         feed_count = len(index)
@@ -647,6 +689,8 @@ def image_access_status(image_url):
             with urlopen(request, timeout=12) as response:
                 mime = response.headers.get("Content-Type", "").split(";")[0].strip().lower()
                 final = response.geturl()
+                if urlparse(image_url).hostname == "ars.els-cdn.com" and final != image_url:
+                    return "redirect_error"
                 if final != image_url and (urlparse(final).scheme != "https" or not mime.startswith("image/")):
                     return "redirect_error"
                 data = response.read(IMAGE_LIMIT + 1)
