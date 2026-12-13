@@ -21,10 +21,10 @@ FEEDS = {
     "ACS Catalysis": ("acs", "https://pubs.acs.org/rss/accacs/asap.xml"),
     "JOC": ("acs", "https://pubs.acs.org/rss/joceah/asap.xml"),
     "Angewandte Chemie International Edition": ("wiley", "https://onlinelibrary.wiley.com/feed/15213773/most-recent"),
-    "Chemical Science": ("rsc", "https://feeds.rsc.org/rss/SC"),
-    "Chemical Communications": ("rsc", "https://feeds.rsc.org/rss/CC"),
-    "Green Chemistry": ("rsc", "https://feeds.rsc.org/rss/GC"),
-    "Organic & Biomolecular Chemistry": ("rsc", "https://feeds.rsc.org/rss/OB"),
+    "Chemical Science": ("rsc", "http://feeds.rsc.org/rss/SC"),
+    "Chemical Communications": ("rsc", "http://feeds.rsc.org/rss/CC"),
+    "Green Chemistry": ("rsc", "http://feeds.rsc.org/rss/GC"),
+    "Organic & Biomolecular Chemistry": ("rsc", "http://feeds.rsc.org/rss/OB"),
     "Nature Chemistry": ("nature", "https://www.nature.com/nchem.rss"),
     "Nature Catalysis": ("nature", "https://www.nature.com/natcatal.rss"),
     "Nature Synthesis": ("nature", "https://www.nature.com/natsynth.rss"),
@@ -332,7 +332,18 @@ def fetch_feed(item):
             identifiers = sum(bool(entry_doi(entry)) for entry in entries)
             print(f"Publisher feed {name} ({url}): {len(entries)} entries, {identifiers} DOI identifiers, {len(images)} explicitly identified graphical abstracts")
             if images:
-                return {doi: (image, url) for doi, image in images.items()}
+                # The RSC directory has historically advertised HTTP feeds.
+                # Do not trust arbitrary image hosts from an unencrypted feed.
+                if urlparse(url).scheme == "http":
+                    domains = PUBLISHER_DOMAINS.get(family, ())
+                    images = {
+                        doi: image for doi, image in images.items()
+                        if any((urlparse(image).hostname or "") == domain
+                               or (urlparse(image).hostname or "").endswith("." + domain)
+                               for domain in domains)
+                    }
+                if images:
+                    return {doi: (image, url) for doi, image in images.items()}
         except Exception as exc:
             print(f"Publisher feed unavailable {name} ({url}): {exc}")
     return {}
