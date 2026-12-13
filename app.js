@@ -205,17 +205,40 @@ function bilingualMetadataBlock(paper) {
 /**
  * Build the verified TOC / graphical-abstract region shown on each card.
  */
+function tocMessage(paper) {
+  const reason = paper.toc_reason || "";
+  if (reason === "expired_url") return "Link expired / 图片链接已过期";
+  if (reason === "authentication_required") return "Sign-in required / 需要访问凭据";
+  if (reason.includes("403")) return "Access denied / 出版商拒绝访问";
+  if (reason.startsWith("redirect")) return "Redirect failed / 图片重定向失败";
+  if (["http_404", "http_410", "invalid_image_response", "invalid_url"].includes(reason)) {
+    return "Invalid image link / 图片链接失效";
+  }
+  const messages = {
+    access_denied: "Access denied / 出版商拒绝访问",
+    image_unreachable: "Image unavailable / 图片链接失效",
+    request_failed: "Request failed / 网络请求失败",
+    not_found: "No graphical abstract found / 未找到图文摘要",
+    previously_verified: "Image request failed / 图片请求失败",
+    verified: "Image failed to load / 图片加载失败"
+  };
+  return messages[paper.toc_status] || (paper.toc_url
+    ? messages.verified : "Awaiting backfill / 等待历史补录");
+}
+
+/** Render the saved link even if the last automated check failed. */
 function tocBlock(paper, targetUrl) {
+  const reason = tocMessage(paper);
   if (!paper.toc_url) {
     return `
       <div class="toc-unavailable" aria-label="TOC graphic unavailable">
         <span>TOC</span>
-        <small>Verified TOC not available</small>
+        <small>${escapeHTML(reason)}</small>
       </div>`;
   }
 
   return `
-    <figure class="toc-figure">
+    <figure class="toc-figure" data-error="${escapeHTML(reason)}">
       <a href="${escapeHTML(targetUrl)}" target="_blank" rel="noopener">
         <img
           class="toc-image"
@@ -227,7 +250,7 @@ function tocBlock(paper, targetUrl) {
           onerror="this.closest('.toc-figure').classList.add('toc-load-error'); this.remove();"
         >
       </a>
-      <figcaption>TOC / graphical abstract</figcaption>
+      <figcaption>${paper.toc_status === "previously_verified" ? "TOC / last check failed · 最近检查失败" : "TOC / graphical abstract"}</figcaption>
     </figure>`;
 }
 
