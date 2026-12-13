@@ -23,9 +23,17 @@
 - **Research tags:** Electrochemistry, Photocatalysis, Skeletal Editing
 - **DOI:** https://doi.org/10.31635/ccschem.026.202608637
 
-**Publisher / indexed abstract excerpt**
+**AI-assisted Chinese summary**
 
-N -Fluorosulfonamides are versatile nitrogen synthons for skeletal editing. However, current preparations rely almost exclusively on prefunctionalized substrates, resulting in multistep synthesis and poor atom economy. The direct conversion of abundant hydrocarbons into N -fluorosulfonamides represents ideal synthesis but has remained elusive, because of the low reactivity of these feedstocks and the difficulty of selectively activating C–H or C–C bonds. Here we report an electrochemical method for synthesizing benzylic N -fluorosulfonamides that combines controlled anodic oxidation with in situ generation of an active N -fluorosulfonamide transfer reagent. The protocol enables direct N -fluorosulfonamidation of both benzylic C(sp 3 )–H and C(sp 3 )–C(sp 3 ) bonds across a broad range of alkylarenes, including late-stage modification of pharmaceuticals. Sequential electrochemical and pho
+研究通过受控阳极氧化和原位生成的氮氟磺酰胺转移试剂，将烷基芳烃直接转化为苄位 N-氟磺酰胺。研究覆盖苄位碳氢键和碳碳键，也展示了药物分子的后期修饰。
+
+**Potential contributions (verify against the full paper)**
+- 在两种苄位键上直接引入 N-氟磺酰胺基团，减少底物预官能团化。
+- 串联电化学与光化学过程，在一锅中修饰两个不相邻的碳氢键。
+
+**Research significance**
+
+从较易获得的烷基芳烃制备含氮合成子，有助于探索骨架编辑和药物类似物合成的新路线。
 
 ### 2. Dual Photochemical Activation Enables Fe/Ni-Catalyzed Dual-Decarboxylative Difluoromethylation of Alkyl NHPI Esters with Difluoroacetic Acid
 
@@ -35,9 +43,17 @@ N -Fluorosulfonamides are versatile nitrogen synthons for skeletal editing. Howe
 - **Research tags:** Photocatalysis, Fe Catalysis, Difluoromethylation, Decarboxylative Coupling
 - **DOI:** https://doi.org/10.26434/chemrxiv.15013795/v1
 
-**Publisher / indexed abstract excerpt**
+**AI-assisted Chinese summary**
 
-Difluoromethylated alkanes are valuable motifs in medicinal chemistry. Coupling alkyl carboxylic acid derivatives with difluoroacetic acid offers an attractive route to these compounds, but requires compatible activation of both precursors and selective C–C bond formation. Here we report a dual photochemical activation strategy integrating iron photochemistry and nickel catalysis to couple alkyl N-hydroxyphthalimide (NHPI) esters with difluoroacetic acid. The reaction operates under 365 nm irradiation without an additional photocatalyst and uses an inexpensive, readily available CF2H source. The method accommodates functionalized primary alkyl substrates, enables difluoromethylation at both termini of dicarboxylic acid derivatives, supports late-stage modification of substrates derived from pharmaceuticals and natural products, and is amenable to preparative-scale synthesis. Mechanistic 
+这篇预印本报道了烷基 NHPI 酯与二氟乙酸的双脱羧偶联。在 365 nm 光照下，铁光化学与镍催化协同形成碳与二氟甲基之间的键，无需额外光催化剂。研究展示了官能化伯烷基底物和复杂分子的后期修饰。
+
+**Potential contributions (verify against the full paper)**
+- 通过 NHPI 酯光活化与铁介导的电荷转移实现互补的前体活化。
+- 展示了二羧酸衍生物两端的二氟甲基化。
+
+**Research significance**
+
+这条路线使羧酸衍生物可以作为引入二氟甲基的起点，为含氟类似物合成和复杂结构的后期修饰提供了参考。
 
 ### 3. Chiral‐Hydrazide‐Ligand Promoted Copper‐Catalyzed Intramolecular Desymmetrization via C(sp2)‐C(sp3) Coupling of Cyclohexanones
 
@@ -74,9 +90,17 @@ The first general protocol for the meta -selective C─H monofluoroalkylation of
 - **DOI:** https://doi.org/10.1002/ejoc.70942
 - **TOC graphic:** https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/c17cf562-b35e-45fd-95c9-5567f527d554/ejoc70942-blkfxd-0001-m.png
 
-**Publisher / indexed abstract excerpt**
+**AI-assisted Chinese summary**
 
-Herein, we report a visible‐light photoredox/Ni dual‐catalytic decarboxylative coupling of air‐stable 3‐indolyl α‐keto acids with aryl iodides, delivering 3‐acylindoles under mild conditions with excellent functional‐group tolerance and enabling late‐stage acylation. Mechanistic studies support a radical pathway involving an indole‐3‐formyl radical and a Ni(I)/Ni(III) cycle, providing a robust platform for heterocyclic library synthesis and drug discovery. This study reports a visible‐light‐driven photoredox/nickel dual catalytic system for the decarboxylative coupling of 3‐indolyl‐α‐keto acids with aryl iodides, enabling the efficient synthesis of structurally diverse 3‐acylindoles. The reaction proceeds under mild conditions without preactivation of substrates, exhibits excellent functional group tolerance including halides and sensitive moieties, and is applicable to the late‐stage ac
+该研究以空气中稳定的吲哚基 α-酮酸和芳基碘化物为原料，在可见光氧化还原与镍双催化下进行脱羧偶联，制备 3-酰基吲哚。作者报告反应条件温和，并演示了后期酰化。
+
+**Potential contributions (verify against the full paper)**
+- 以脱羧生成的酰基自由基连接吲哚和不同芳基片段。
+- 机理研究支持光氧化还原过程与镍催化循环协同。
+
+**Research significance**
+
+通过替换芳基碘化物就能改变产物的芳基部分，便于围绕同一吲哚骨架设计系列化合物。
 
 ### 6. Cobalt‐Catalyzed C─N Bond Formation via Metal‐Hydride Hydrogen Atom Transfer (MHAT)
 
@@ -100,9 +124,17 @@ Cobalt‐catalyzed metal‐hydride hydrogen atom transfer (Co‐MHAT) converts s
 - **DOI:** https://doi.org/10.1021/acs.orglett.6c04745
 - **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/orlef7/pap/10.1021_acs.orglett.6c04745/1/ol6c04745_0006.svg?Expires=2147483647&Signature=YhNzd3VLZ6zbZVOQ5pUBprV86HsF0Zwn2a1-6FfCcdVG70UmJEK-UNV5SCB-ajWta2kp7DzaX5tVTPQZoiY0laHN4h-AaSjdeOOaromS6~v7IcJulS1tgMcWh9bLcyE3jtmzfw7CTKiHzr88kjEiOGyP2tifTMFKTKM3iCE4Xlb8TsyGxSl66iJiLgJSsu6i7PLMZQcoC26euwScWqZ8ZB2Rw0UO~e6M-EhJiSCvfBY2xaapt9AbQnv365ZwEKoWe3dNSfyi~GjFofsLqtQQ5Q5Wt4VE7wvXMuUebjsX9QsX4NZCOobQUyMXZfY4GVXEvqnNheuEHxL6redDqtiDOg__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
 
-**Publisher / indexed abstract excerpt**
+**AI-assisted Chinese summary**
 
-Electrochemical generation of α-aminoalkyl radicals provides a sustainable platform for the direct α-functionalization of tertiary amines; however, their application to cyclic imine acceptors remains largely unexplored. Herein, we report the first electrochemical α-aminoalkylation of cyclic sulfamidate imines via anodic oxidation of tertiary anilines. The transformation proceeds in an undivided cell under mild, metal-free, and oxidant-free conditions, enabling efficient C(sp3)-C bond formation and furnishing structurally diverse α-aminoalkylated cyclic sulfamidates in moderate to good yields. Mechanistic studies support the intermediacy of α-aminoalkyl radicals, while gram-scale synthesis and product derivatization demonstrate the protocol's practicality. More importantly, this work establishes cyclic sulfamidate imines as competent acceptors for electrochemical α-amino radical chemistry
+作者通过阳极氧化叔苯胺产生 α-氨基烷基自由基，并以环状氨基磺酸酯亚胺为受体构建碳碳键。反应使用不分隔电解池，无需金属和外加氧化剂。摘要报告中等至良好收率，并展示克级制备和产物衍生化。
+
+**Potential contributions (verify against the full paper)**
+- 将环状亚胺受体用于叔胺的电化学 α 位官能团化。
+- 展示复杂叔苯胺的适用性以及所得产物的进一步转化。
+
+**Research significance**
+
+该方法拓展了电生成氨基烷基自由基的受体类型，可供设计含氮环状分子的合成路线时参考。
 
 ### 8. Copper-Catalyzed Oxidative C(sp3)−H Difunctionalization of Xanthene Derivatives to Construct Triaryl Tertiary Alcohols
 
@@ -137,9 +169,17 @@ In recent years, organic electrosynthesis has emerged as a powerful, sustainable
 - **DOI:** https://doi.org/10.1002/anie.2190580
 - **TOC graphic:** https://onlinelibrary.wiley.com/cms/asset/fc772a0a-0225-422a-80fa-856a85af3173/anie76175-gra-0001-m.png
 
-**Publisher / indexed abstract excerpt**
+**AI-assisted Chinese summary**
 
-Cathodic reconstruction of CuBi 2 O 4 , selected with *NO binding as a descriptor, yields an amorphous BiCu catalyst proposed to contain Bi-rich surface sites modulated by subsurface Cu. It reaches 97.22% ± 0.2% Faradaic efficiency for nitrate-to-hydroxylamine electrosynthesis at an NH 2 OH partial current density of 106.24 ± 5.7 mA cm − 2 , and the recovered NH 2 OH is used to synthesize oximes. ABSTRACT Electrochemical nitrate reduction is a green alternative route to hydroxylamine (NH 2 OH), a key precursor to oximes. However, its electrosynthesis faces an activity–selectivity trade-off: fast hydrogenation of nitrate-derived intermediates is needed for high rates, but over-hydrogenation reduces NH 2 OH to NH 3 . DFT calculations on eight monometallic surfaces identify *NO binding as a common descriptor for *NO→*NHO hydrogenation (governing activity) and NH 2 OH desorption (governing s
+作者讨论硝酸盐电还原制羟胺时，如何兼顾生成速率并抑制羟胺继续还原为氨。研究选择铜铋氧化物作为前体，经过阴极重构得到铋铜催化剂，并将分离得到的羟胺盐用于肟的合成。
+
+**Potential contributions (verify against the full paper)**
+- 把一氧化氮中间体的结合强度与活性和选择性联系起来。
+- 通过重构表面与次表层的组成，尝试分别调控中间体加氢与羟胺脱附。
+
+**Research significance**
+
+工作将催化剂表面结构设计与实际的含氮产物合成联系起来，有助于评估电化学制羟胺能否衔接后续合成。
 
 ### 11. Pyridylphosphonium Salts as Versatile Platforms for Pyridine Functionalization: Reaction Pathways and Synthetic Applications
 
@@ -149,9 +189,17 @@ Cathodic reconstruction of CuBi 2 O 4 , selected with *NO binding as a descripto
 - **Research tags:** Electrochemistry, Photocatalysis
 - **DOI:** https://doi.org/10.3390/molecules31244564
 
-**Publisher / indexed abstract excerpt**
+**AI-assisted Chinese summary**
 
-Pyridines and related N-heterocycles are widely found in pharmaceuticals, agrochemicals, natural products, and functional materials, motivating the development of methods for their site-selective functionalization. Pyridylphosphonium salts have emerged as versatile intermediates because phosphonium groups can be installed at defined positions on pyridine rings and subsequently transformed into diverse carbon- and heteroatom-containing functionalities. Initially explored primarily through their preparation and nucleophilic substitution, these salts now support a broad range of synthetic transformations. Their reactivity encompasses ionic substitution, transition-metal-catalyzed cross-coupling, radical and nucleophilic pyridyl species generation, photochemical and electrochemical processes, and pentacoordinate phosphorus(V) ligand coupling. Together, these pathways provide complementary st
+这篇综述梳理吡啶基鏻盐的制备、位置选择性及其在吡啶官能团化中的应用，覆盖离子取代、过渡金属偶联、自由基反应、光化学、电化学和五配位磷介导的配体偶联。
+
+**Potential contributions (verify against the full paper)**
+- 按照鏻基作为离去基、活性中间体前体或偶联参与者等角色比较反应。
+- 将不同成键路径与复杂分子和药物后期修饰的实例联系起来。
+
+**Research significance**
+
+有助于围绕目标取代位置和需要构建的键型比较不同的吡啶衍生化路线，选择适合进一步查阅的实验先例。
 
 ### 12. Electrosynthesis of Bis-spirocycles via a Radical Strain-Release Dearomatization Cascade
 
@@ -162,9 +210,17 @@ Pyridines and related N-heterocycles are widely found in pharmaceuticals, agroch
 - **DOI:** https://doi.org/10.1021/acs.orglett.6c04080
 - **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/orlef7/pap/10.1021_acs.orglett.6c04080/1/ol6c04080_0007.svg?Expires=2147483647&Signature=zoRHRxEhK0JBKEqIKtvRXgtmsDaH-tqgs4I7onZtlGhP6dtU-kJNUXyEFMnT~oJjPws~aofRBYQwJ9IldHWz0BUjsz1gj28kw5b1qQFzO3jsH-bDxCZWQWKU1BadR17UZZpi0QZ95yPrjEkb-rT~jx~JOYgXkhKJiVHzHVL7sAUP7qNvZcCs5Z9ZHXtrO4HfefYCVHC9-iK3Ys2ZFzQVqAQZGQQOUNg7v0yetDWPUmABi-RbqMYu6Hyb~vi3-a8ieV~wkGuz0o258VfhWvRmNBRtc1ER76YJqb-n6rwbpTecEJ4x0mK975w4~yT1DWySez4GvmVW0OmmItv4pvzBZg__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
 
-**Publisher / indexed abstract excerpt**
+**AI-assisted Chinese summary**
 
-Abstract This report presents an electro-oxidative approach to synthesizing functionalized bis-spirocycles by combining the strain-release reactivity of bicyclo[1.1.0]butanes (BCBs) with arene dearomatization in a radical cascade. Various radical precursors can undergo this transformation under mild, oxidant- and mediator-free conditions, allowing the efficient production of complex, three-dimensional bis-spirocyclic structures with high functional-group tolerance. Mechanistic investigations indicate an anodically driven radical cascade, involving radical addition to the BCB, strain-release ring opening, and subsequent ipso -dearomatization.
+作者将双环[1.1.0]丁烷的应变释放与芳烃脱芳构化结合，通过阳极氧化引发自由基级联反应，构建三维双螺环骨架。摘要称多种自由基前体均可参与，反应无需外加氧化剂或介体。
+
+**Potential contributions (verify against the full paper)**
+- 把应变释放开环和芳环的 ipso 位脱芳构化串联起来。
+- 利用电化学直接产生自由基，减少对额外氧化试剂的依赖。
+
+**Research significance**
+
+这项研究给构建结构复杂的双螺环提供了路线选择。对于需要同时建立多个环系的目标分子，可以据此评估能否简化分步成环过程。
 
 ### 13. A Controlled B–C(sp2/sp3) Coupling of Boron Clusters via Copper Catalysis
 
@@ -251,9 +307,18 @@ Photocatalytic decarboxylation of carboxylic acids has become a well-established
 - **DOI:** https://doi.org/10.1002/chem.71892
 - **TOC graphic:** https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/8c916386-ea51-4a66-9bd3-2dae0c2e4993/chem71892-gra-0001-m.png
 
-**Publisher / indexed abstract excerpt**
+**AI-assisted Chinese summary**
 
-A general route to access structurally diverse fluorescent 6‐amino‐2,3‐naphthalimides has been developed, allowing for the facile functionalization of both the imide and 6‐amino moiety. Microscopy experiments highlight their potential as fluorescent probes for bio‐relevant imaging. ABSTRACT The burgeoning reliance on fluorescence techniques to detect analytes of interest and visualize cellular processes has heightened the need for synthetic approaches to readily access new and underrepresented fluorophore classes, including those based on the 2,3‐naphthalimide scaffold. To address the lack of robust synthetic methodology, a general route to access structurally diverse fluorescent 2,3‐naphthalimides has been developed. Following the synthesis of the key 6‐bromo‐2,3‐naphthalic anhydride building block, imide formation and subsequent amination via Buchwald–Hartwig cross‐coupling methodology
+本文报道了一种合成多种结构的6-氨基-2,3-萘并吡啶的通用方法，能够方便地对咪唑和6-氨基基团进行功能化。通过显微镜实验展示了其作为生物相关成像荧光探针的潜力。研究发现，一种6-哌嗪基-2,3-萘并吡啶衍生物表现出pH响应的荧光行为，通过光诱导电子转移实现。该研究为开发新型荧光探针提供了方法学支持。
+
+**Potential contributions (verify against the full paper)**
+- 开发了一种通用合成方法，可获得结构多样的6-氨基-2,3-萘并吡啶衍生物
+- 通过Buchwald–Hartwig交叉偶联方法实现咪唑和6-氨基基团的高效功能化
+- 发现特定衍生物具有pH响应的荧光行为，拓展了荧光探针的应用范围
+
+**Research significance**
+
+本研究为开发新型荧光探针提供了新的合成策略，通过结构多样性探索揭示了萘并吡啶类化合物在生物成像中的潜在应用。特别是发现的pH响应荧光行为，为荧光探针在生物环境中的应用提供了新的可能性，有助于推动荧光成像技术在生物医学领域的进一步发展。
 
 ### 20. An Artificial Photoredox Enzyme Based on a Fluorescein‐Binding Lipocalin
 
