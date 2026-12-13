@@ -256,6 +256,7 @@
     // Do not call relevance-only sorting a personal recommendation before a profile exists.
     if (!profile.size) return 0;
     const affinity = tags.reduce((sum, tag) => sum + (profile.get(tag) || 0), 0);
+    if (!affinity) return 0;
     const maxAffinity = [...profile.values()].reduce((sum, value) => sum + value, 0);
     return (affinity / Math.max(1, maxAffinity)) * 100 + Number(paper.relevance || 0) / 10;
   }
