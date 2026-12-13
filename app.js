@@ -334,6 +334,8 @@ function paperCard(paper) {
   const personalNote = savedNote
     ? '<div class="personal-note-preview">' + escapeHTML(savedNote) + '</div>' : "";
   const personalActions = window.LiteraturePersonal.renderActions(paper);
+  const addedDateMarkup = paper.added_at
+    ? '<span class="added-date">Added to archive: ' + escapeHTML(paper.added_at) + '</span>' : "";
   const aiDoi = String(paper.doi || "").replace(/^https?:\/\/doi\.org\//i, "").toLowerCase();
   const aiRecord = (window.LiteratureAI || {})[aiDoi];
   const aiBlock = aiRecord ? [
@@ -369,6 +371,7 @@ function paperCard(paper) {
       ${aiBlock}
       <div class="paper-footer">
         <span class="relevance ${relevanceClass}">${label} · ${paper.relevance || 0}</span>
+        ${addedDateMarkup}
         <a class="doi-link" href="${escapeHTML(doiUrl)}" target="_blank" rel="noopener">${paper.doi ? "DOI ↗" : "Paper ↗"}</a>
       </div>
     </article>`;
