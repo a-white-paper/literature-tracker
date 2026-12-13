@@ -29,6 +29,7 @@ FEEDS = {
     "Nature Catalysis": ("nature", "https://www.nature.com/natcatal.rss"),
     "Nature Synthesis": ("nature", "https://www.nature.com/natsynth.rss"),
     "Chem": ("elsevier", "https://www.cell.com/chem/inpress.rss"),
+    "ChemRxiv": ("chemrxiv", "https://chemrxiv.org/action/showFeed?type=latest&format=rss"),
 }
 
 DOI_PATTERN = re.compile(r"10\.\d{4,9}/[^\s<>\"?#]+", re.I)
@@ -101,6 +102,11 @@ class GraphicHTMLParser(HTMLParser):
         attrs = dict(attrs)
         label = " ".join(str(attrs.get(k) or "") for k in ("alt", "title", "class", "id", "aria-label"))
         parent_label = " ".join(row[1] for row in self.stack)
+        if tag == "meta":
+            key = attrs.get("name") or attrs.get("property") or attrs.get("itemprop") or ""
+            url = public_image_url(attrs.get("content"), self.base)
+            if url and EXPLICIT_LABEL.search(key):
+                self.images.append(url)
         if tag == "img":
             for key in ("data-src", "data-original", "src"):
                 url = public_image_url(attrs.get(key), self.base)
