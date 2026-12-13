@@ -6,6 +6,8 @@ are linked, not downloaded or republished in the repository.
 """
 
 import html
+import json
+from pathlib import Path
 import re
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
@@ -426,4 +428,29 @@ def load_feed_index():
 
 if __name__ == "__main__":
     # Read-only smoke check: no paper data or repository files are changed.
-    load_feed_index()
+    index = load_feed_index()
+    archive = Path(__file__).resolve().parents[1] / "papers.json"
+    papers = json.loads(archive.read_text(encoding="utf-8")).get("papers", [])
+    matches = [p for p in papers if canonical_doi(p.get("doi")) in index]
+    print(f"Existing archive matched: {len(matches)}/{len(papers)} records")
+    # Check a few actual public images, preferring matches to existing papers.
+    # Do not save image bytes or expose signed URL query strings in logs.
+    sample = {}
+    for doi in [canonical_doi(p.get("doi")) for p in matches] + list(index):
+        family = publisher_family(doi)
+        if doi in index and family not in sample:
+            sample[family] = (doi, index[doi][0])
+    for family, (doi, image_url) in sample.items():
+        try:
+            request = Request(image_url, headers={"User-Agent": UA, "Accept": "image/*"})
+            with urlopen(request, timeout=15) as response:
+                mime = response.headers.get("Content-Type", "").split(";")[0]
+                prefix = response.read(1024)
+            is_image = (prefix.startswith(b"\\x89PNG\\r\\n\\x1a\\n") or
+                        prefix.startswith(b"\\xff\\xd8\\xff") or
+                        prefix.startswith((b"GIF87a", b"GIF89a")) or
+                        b"<svg" in prefix.lower() or
+                        (prefix.startswith(b"RIFF") and prefix[8:12] == b"WEBP"))
+            print(f"Live graphic {family} {doi}: MIME={mime}, image_signature={is_image}")
+        except Exception as exc:
+            print(f"Live graphic {family} {doi}: {type(exc).__name__}: {getattr(exc, 'code', '')}")
