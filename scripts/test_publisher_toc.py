@@ -1,0 +1,75 @@
+"""Offline regression tests for strict publisher graphical-abstract extraction."""
+
+import unittest
+from unittest.mock import patch
+
+from publisher_toc import canonical_doi, parse_feed, GraphicHTMLParser
+from fetch_toc import extract_toc_for_paper
+
+
+class PublisherTOCTests(unittest.TestCase):
+    """Check exact matching, explicit evidence, and safe fallbacks."""
+
+    def test_rss_description(self):
+        raw = b"""<rss><channel>
+        <item><guid>https://doi.org/10.1039/D6SC00001A</guid>
+        <description><![CDATA[<img src="http://pubs.rsc.org/image/d6sc00001a-ga.jpg">]]></description>
+        </item><item><guid>https://doi.org/10.1039/d6sc00002a</guid>
+        <description><![CDATA[<img src="https://pubs.rsc.org/image/figure1.jpg">]]></description>
+        </item></channel></rss>"""
+        self.assertEqual(parse_feed(raw, "https://feeds.rsc.org/rss/SC", "rsc"),
+                         {"10.1039/d6sc00001a": "https://pubs.rsc.org/image/d6sc00001a-ga.jpg"})
+
+    def test_atom_explicit_label_and_lazy_image(self):
+        raw = b"""<feed xmlns="http://www.w3.org/2005/Atom">
+        <entry><id>https://doi.org/10.1002/anie.202600001</id>
+        <summary type="html">&lt;figure class="graphical-abstract"&gt;
+        &lt;img data-src="/images/article.jpg" src="/placeholder.png"&gt;&lt;/figure&gt;</summary></entry>
+        </feed>"""
+        self.assertEqual(parse_feed(raw, "https://onlinelibrary.wiley.com/feed/x", "wiley"),
+                         {"10.1002/anie.202600001": "https://onlinelibrary.wiley.com/images/article.jpg"})
+
+    def test_ambiguous_and_unrelated_images_rejected(self):
+        raw = b"""<rss><channel>
+        <item><guid>10.1021/acs.test.1</guid>
+        <description><![CDATA[<img alt="Graphical abstract" src="https://pubs.acs.org/a.jpg">
+        <img alt="Graphical abstract" src="https://pubs.acs.org/b.jpg">]]></description></item>
+        <item><guid>10.1021/acs.test.2</guid>
+        <description><![CDATA[<img src="https://example.org/figure-toc.jpg">]]></description></item>
+        <item><guid>10.1021/acs.test.3</guid>
+        <description><![CDATA[<img alt="Graphical abstract" src="https://pubs.acs.org/logo.png">]]></description></item>
+        <item><guid>10.1002/anie.123</guid>
+        <description><![CDATA[<img alt="Graphical abstract" src="https://pubs.acs.org/test.jpg">]]></description></item>
+        </channel></rss>"""
+        self.assertEqual(parse_feed(raw, "https://pubs.acs.org/rss/x", "acs"), {})
+
+    def test_page_metadata(self):
+        parser = GraphicHTMLParser("https://pubs.acs.org/article", "acs")
+        parser.feed('<meta property="og:image" content="/cover.jpg">'
+                    '<meta name="citation_graphical_abstract" content="/graphic.png">'
+                    '<img alt="Figure 1" src="/ordinary.png">')
+        self.assertEqual(parser.images, ["https://pubs.acs.org/graphic.png"])
+
+    def test_doi_matching_and_archive(self):
+        paper = {"doi": "10.1039/D6SC00001A", "title": "Example"}
+        feed = {"10.1039/d6sc00001a": ("https://pubs.rsc.org/new.png", "feed")}
+        cache = {"doi:10.1039/d6sc00001a": ("https://pubs.rsc.org/old.png", "graphical abstract", "archive")}
+        with patch("fetch_toc.article_pages") as pages:
+            self.assertEqual(extract_toc_for_paper(paper, cache, feed),
+                             ("https://pubs.rsc.org/new.png", "graphical abstract", "feed"))
+            self.assertEqual(extract_toc_for_paper(paper, cache, {}),
+                             ("https://pubs.rsc.org/old.png", "graphical abstract", "archive"))
+            pages.assert_not_called()
+
+    def test_doi_version_preserved(self):
+        self.assertEqual(canonical_doi("https://doi.org/10.26434/chemrxiv.123/v1"),
+                         "10.26434/chemrxiv.123/v1")
+
+    def test_invalid_feed(self):
+        for raw in (b"<html/>", b"<!DOCTYPE rss><rss/>"):
+            with self.assertRaises(ValueError):
+                parse_feed(raw, "https://feeds.rsc.org/rss/SC", "rsc")
+
+
+if __name__ == "__main__":
+    unittest.main()
