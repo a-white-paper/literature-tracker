@@ -46,6 +46,35 @@
       </article>
     </section>
 
+    <section class="assistant" aria-labelledby="assistantHeading">
+      <div class="assistant-heading">
+        <h2 id="assistantHeading">文献问答 <span>Ask the library</span></h2>
+        <span id="analysisCount">正在读取中文解读…</span>
+      </div>
+      <form id="askForm">
+        <select id="askScope" aria-label="问答范围">
+          <option value="all">全部文献</option>
+          <option value="current">当前筛选结果</option>
+          <option value="selected">勾选的论文</option>
+        </select>
+        <input id="question" type="search" aria-label="文献问题" required maxlength="300"
+               placeholder="输入中英文问题或 DOI，例如「二氟甲基化有哪些创新点？」">
+        <button id="askButton" disabled>提问</button>
+      </form>
+      <div class="suggestions">
+        <button type="button">本周有多少篇光催化论文？</button>
+        <button type="button">电化学有哪些新进展？</button>
+        <button type="button">推荐给我</button>
+        <small>本地检索 · 问题和阅读记录留在浏览器</small>
+      </div>
+      <div id="answerPanel" hidden>
+        <button type="button" id="closeAnswer">收起</button>
+        <p id="answer" role="status"></p>
+        <ol id="sources"></ol>
+        <small>最多列出 5 篇。AI 解读仅依据题名和摘要，引用时请核对原文。</small>
+      </div>
+    </section>
+
     <!-- Search and sort controls operate entirely in the browser. -->
     <section class="toolbar">
       <label class="search-wrap">
@@ -111,11 +140,12 @@
           <option value="favorites">Favorites</option>
           <option value="unread">Unread</option>
           <option value="read">Read</option>
-          <option value="recommended">Recommended for me</option>
+          <option value="recommended">Recommended for me · 个性推荐</option>
         </select>
         <label class="control-label" for="categoryFilter">My categories</label>
         <select id="categoryFilter"><option value="">All my categories</option></select>
         <label class="toggle-control"><input id="onlyTocFilter" type="checkbox"> Only papers with TOC</label>
+        <label class="toggle-control"><input id="onlyAiFilter" type="checkbox"> 仅看有 AI 中文解读的论文</label>
       </div>
 
       <div class="advanced-filter-row">
@@ -203,6 +233,7 @@
 
   <!-- Personal data stays client-side; the public literature archive remains read-only. -->
   <script src="personal-library.js"></script>
+  <script src="literature-assistant.js"></script>
   <script src="app.js"></script>
   <script src="research-tools.js"></script>
 </body>

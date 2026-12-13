@@ -5,6 +5,7 @@ on:
   pull_request:
     paths:
       - "scripts/*.py"
+      - "scripts/run_local_ai.sh"
       - "app.js"
       - "personal-library.js"
       - "research-tools.js"
@@ -12,6 +13,8 @@ on:
       - "style.css"
       - "ai_enrichment.json"
       - "scripts/test_personal_library.cjs"
+      - "scripts/test_literature_assistant.cjs"
+      - "literature-assistant.js"
       - "papers.json"
       - ".github/workflows/update-papers.yml"
       - ".github/workflows/test-toc.yml"
@@ -39,6 +42,7 @@ jobs:
           node --check personal-library.js
           node --check research-tools.js
           node scripts/test_personal_library.cjs
+          node scripts/test_literature_assistant.cjs
           python -m py_compile scripts/enrich_ai.py
           python scripts/validate_papers.py
           python scripts/check_archive.py ${{ github.event.pull_request.base.sha || github.sha }}
@@ -49,3 +53,10 @@ jobs:
         run: python scripts/probe_toc_backfill.py
       - name: Preview new relevant feed articles and verify images
         run: python scripts/discover_publisher_papers.py --preview
+      # Exercise the real CPU model only when its runner or adapter changes.
+      - name: Smoke test local analysis without publishing any data
+        timeout-minutes: 8
+        run: |
+          if ! git diff --quiet HEAD^1 HEAD -- scripts/run_local_ai.sh scripts/enrich_ai.py; then
+            bash scripts/run_local_ai.sh 1
+          fi

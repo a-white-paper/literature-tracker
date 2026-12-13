@@ -75,7 +75,22 @@ Zotero submission requires a Zotero user library ID and an API key with write pe
 
 New papers discovered after this feature is deployed receive an added_at field representing the first date they entered this archive. Existing legacy records are intentionally left without a fabricated intake date; enable the option to include older records with unknown entry dates only when you want them included in an intake-date query.
 
-The trend chart, similar-paper ranking, and personal recommendations are transparent rule-based tools, not generative-AI analyses. The automatically generated weekly report summarizes papers in the current Monday-to-Sunday window and includes AI notes when they are available. An optional server-side pipeline in scripts/enrich_ai.py can generate Chinese summaries, cautious potential-contribution points, and research-significance notes. To enable it, add OPENAI_API_KEY as a GitHub Actions repository secret; the workflow processes at most five papers per run and stores results separately in ai_enrichment.json. OpenAI API usage is billable. The key is never placed in browser JavaScript or papers.json. Natural-language AI Q&A still requires a separately deployed secure server-side endpoint; a public static GitHub Pages site cannot safely hold an API key.
+The weekly report covers Monday through Sunday and includes available AI notes. Trend and similar-paper tools continue to work without model downloads.
+
+## 文献问答与推荐
+
+- 在「文献问答」中选择全部、当前筛选结果或勾选的论文。可输入「本周有多少篇光催化论文？」「二氟甲基化有哪些创新点？」或完整 DOI 加「研究意义」。比较论文时请先勾选，再选择「勾选的论文」。
+- 检索在浏览器内完成。问答支持中英文主题、关键词、日期和数量，最多显示五篇来源。多个已知主题默认取交集，用「或」取并集。本周指本地周一至今天。入库日期统计排除日期未知的历史记录。
+- 这是基于文库的检索式问答。内容来自元数据、摘要摘录或明确标记的 AI 解读。未检索全文，不能凭此断言某项工作全球首创。
+- 收藏或标记已读后，在 My library 中选择「Recommended for me」。本地 TF-IDF 模型用题名、摘要和标签建立文献向量，以收藏权重 3、已读权重 1 学习个人偏好，按余弦相似度排列未读且未收藏的论文。推荐理由展示贡献最大的共同特征。问题、阅读历史和笔记不会上传给模型。
+
+## Chinese paper analyses
+
+The update workflow processes up to five source changes per run, using only public metadata with a DOI and at least 200 abstract characters. It stores validated summaries, potential contributions, significance and caveats separately in `ai_enrichment.json`. Notes marked Codex were prepared from the archived abstracts. A SHA-256 fingerprint of title and abstract prevents repeated inference on unchanged sources. Short publisher descriptions can remain without a note. Check original sources before citing interpretations.
+
+With no OpenAI secret, the Ubuntu x64 runner verifies pinned [Qwen3-4B GGUF](https://huggingface.co/Qwen/Qwen3-4B-GGUF) weights and [llama.cpp](https://github.com/ggml-org/llama.cpp/releases/tag/b13171) before local inference. The first download is about 2.5 GB. The workflow caches weights and bounds inference time. Failures leave earlier notes and archive ingestion intact. To reproduce on Ubuntu x64, run `bash scripts/run_local_ai.sh 1` from the root. This writes notes to the local checkout.
+
+If an owner configures the repository secret `OPENAI_API_KEY`, the workflow uses the billable OpenAI Responses API instead. The optional repository variable `OPENAI_MODEL` overrides the default `gpt-5-mini`. Never put credentials in site files. Neither provider receives personal library state.
 
 ## Browser-side feature tests
 
@@ -85,6 +100,7 @@ Run the following commands from the repository root:
     node --check personal-library.js
     node --check research-tools.js
     node scripts/test_personal_library.cjs
+    node scripts/test_literature_assistant.cjs
     python -m unittest discover -s scripts -v
     python scripts/validate_papers.py
     python scripts/check_archive.py

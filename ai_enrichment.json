@@ -1,5 +1,150 @@
 {
-  "updated": null,
-  "model": null,
-  "papers": {}
+  "updated": "2026-12-13",
+  "model": "Codex",
+  "papers": {
+    "10.1021/acs.orglett.6c04080": {
+      "summary_zh": "作者将双环[1.1.0]丁烷的应变释放与芳烃脱芳构化结合，通过阳极氧化引发自由基级联反应，构建三维双螺环骨架。摘要称多种自由基前体均可参与，反应无需外加氧化剂或介体。",
+      "novelty_points": [
+        "把应变释放开环和芳环的 ipso 位脱芳构化串联起来。",
+        "利用电化学直接产生自由基，减少对额外氧化试剂的依赖。"
+      ],
+      "significance_zh": "这项研究给构建结构复杂的双螺环提供了路线选择。对于需要同时建立多个环系的目标分子，可以据此评估能否简化分步成环过程。",
+      "caveats_zh": [
+        "不同底物的收率、选择性及机理证据需核对全文。"
+      ],
+      "model": "Codex",
+      "source_fingerprint": "701dcbd5a662053fdf6cfc325394519a31b88a6228c0992931307494c6cc8759",
+      "title": "Electrosynthesis of Bis-spirocycles via a Radical Strain-Release Dearomatization Cascade",
+      "date": "2026-12-12",
+      "journal": "Organic Letters",
+      "abstract_source": "publisher feed summary",
+      "updated_at": "2026-12-13"
+    },
+    "10.1002/ajoc.70620": {
+      "summary_zh": "这篇综述选取复杂天然产物全合成实例，讨论铜催化形成碳碳、碳氮和氮氮键的反应，并梳理氧化与还原偶联过程。重点是铜催化在复杂分子骨架构建中的作用。",
+      "novelty_points": [
+        "从关键成键步骤比较铜催化在不同全合成路线中的作用。",
+        "将氧化和还原偶联放在天然产物合成的具体情境中讨论。"
+      ],
+      "significance_zh": "读者可以按目标键型和氧化还原需求筛选合成先例，评估在特定路线中使用铜催化的可行性。",
+      "caveats_zh": [
+        "这是综述。铜的成本优势不等于整条路线一定更经济或更环保。"
+      ],
+      "model": "Codex",
+      "source_fingerprint": "a919dac56e94b31f1d3cfb15717a82dc185d01344733d9d04f3f7b6752b40820",
+      "title": "Copper‐Catalyzed Total Synthesis of Complex Natural Products",
+      "date": "2026-12-12",
+      "journal": "Asian Journal of Organic Chemistry",
+      "abstract_source": "publisher feed summary",
+      "updated_at": "2026-12-13"
+    },
+    "10.31635/ccschem.026.202608637": {
+      "summary_zh": "研究通过受控阳极氧化和原位生成的氮氟磺酰胺转移试剂，将烷基芳烃直接转化为苄位 N-氟磺酰胺。研究覆盖苄位碳氢键和碳碳键，也展示了药物分子的后期修饰。",
+      "novelty_points": [
+        "在两种苄位键上直接引入 N-氟磺酰胺基团，减少底物预官能团化。",
+        "串联电化学与光化学过程，在一锅中修饰两个不相邻的碳氢键。"
+      ],
+      "significance_zh": "从较易获得的烷基芳烃制备含氮合成子，有助于探索骨架编辑和药物类似物合成的新路线。",
+      "caveats_zh": [
+        "两类键活化的选择性边界和可放大性仍需查看全文。"
+      ],
+      "model": "Codex",
+      "source_fingerprint": "e605f7e0d351540e5ac4a272a5ca8d4bab0f78fde0152ca81e8a09eccb0021cd",
+      "title": "Direct Synthesis of N -Fluorosulfonamides via Electrochemical Benzylic C–H/C–C Bond Amination",
+      "date": "2026-12-11",
+      "journal": "CCS Chemistry",
+      "abstract_source": "OpenAlex",
+      "updated_at": "2026-12-13"
+    },
+    "10.26434/chemrxiv.15013795/v1": {
+      "summary_zh": "这篇预印本报道了烷基 NHPI 酯与二氟乙酸的双脱羧偶联。在 365 nm 光照下，铁光化学与镍催化协同形成碳与二氟甲基之间的键，无需额外光催化剂。研究展示了官能化伯烷基底物和复杂分子的后期修饰。",
+      "novelty_points": [
+        "通过 NHPI 酯光活化与铁介导的电荷转移实现互补的前体活化。",
+        "展示了二羧酸衍生物两端的二氟甲基化。"
+      ],
+      "significance_zh": "这条路线使羧酸衍生物可以作为引入二氟甲基的起点，为含氟类似物合成和复杂结构的后期修饰提供了参考。",
+      "caveats_zh": [
+        "来源为预印本 v1。自由基过程和镍的作用是机理研究支持的解释，仍需核对完整证据。"
+      ],
+      "model": "Codex",
+      "source_fingerprint": "5c185dcd032c697553bedd16c7e095ac09de0772a7e7b38581ce4cdbe21b9b5f",
+      "title": "Dual Photochemical Activation Enables Fe/Ni-Catalyzed Dual-Decarboxylative Difluoromethylation of Alkyl NHPI Esters with Difluoroacetic Acid",
+      "date": "2026-12-11",
+      "journal": "ChemRxiv",
+      "abstract_source": "OpenAlex",
+      "updated_at": "2026-12-13"
+    },
+    "10.1002/ejoc.70942": {
+      "summary_zh": "该研究以空气中稳定的吲哚基 α-酮酸和芳基碘化物为原料，在可见光氧化还原与镍双催化下进行脱羧偶联，制备 3-酰基吲哚。作者报告反应条件温和，并演示了后期酰化。",
+      "novelty_points": [
+        "以脱羧生成的酰基自由基连接吲哚和不同芳基片段。",
+        "机理研究支持光氧化还原过程与镍催化循环协同。"
+      ],
+      "significance_zh": "通过替换芳基碘化物就能改变产物的芳基部分，便于围绕同一吲哚骨架设计系列化合物。",
+      "caveats_zh": [
+        "需要检查不同取代基的适用范围和镍中间体的实验证据。"
+      ],
+      "model": "Codex",
+      "source_fingerprint": "ce5ac1b8e960909f5b90aafbca85805173d73a1f3a679c29e9a24e9138a732d9",
+      "title": "Photoredox/Nickel Dual‑Catalyzed Decarboxylative Cross‑Coupling: Modular Synthesis of 3‑Acylindoles",
+      "date": "2026-12-11",
+      "journal": "European Journal of Organic Chemistry",
+      "abstract_source": "publisher feed summary",
+      "updated_at": "2026-12-13"
+    },
+    "10.1021/acs.orglett.6c04745": {
+      "summary_zh": "作者通过阳极氧化叔苯胺产生 α-氨基烷基自由基，并以环状氨基磺酸酯亚胺为受体构建碳碳键。反应使用不分隔电解池，无需金属和外加氧化剂。摘要报告中等至良好收率，并展示克级制备和产物衍生化。",
+      "novelty_points": [
+        "将环状亚胺受体用于叔胺的电化学 α 位官能团化。",
+        "展示复杂叔苯胺的适用性以及所得产物的进一步转化。"
+      ],
+      "significance_zh": "该方法拓展了电生成氨基烷基自由基的受体类型，可供设计含氮环状分子的合成路线时参考。",
+      "caveats_zh": [
+        "克级实验不代表所有底物都适合放大，需核对逐例数据。"
+      ],
+      "model": "Codex",
+      "source_fingerprint": "21bb7df16e4759e02a3f84f2e9dc7f0ba9fed2ecafa2fe41cfabaccccdee7b36",
+      "title": "Electrochemical α-Aminoalkylation of Cyclic Sulfamidate Imines with Tertiary Anilines",
+      "date": "2026-12-11",
+      "journal": "Organic Letters",
+      "abstract_source": "OpenAlex",
+      "updated_at": "2026-12-13"
+    },
+    "10.1002/anie.2190580": {
+      "summary_zh": "作者讨论硝酸盐电还原制羟胺时，如何兼顾生成速率并抑制羟胺继续还原为氨。研究选择铜铋氧化物作为前体，经过阴极重构得到铋铜催化剂，并将分离得到的羟胺盐用于肟的合成。",
+      "novelty_points": [
+        "把一氧化氮中间体的结合强度与活性和选择性联系起来。",
+        "通过重构表面与次表层的组成，尝试分别调控中间体加氢与羟胺脱附。"
+      ],
+      "significance_zh": "工作将催化剂表面结构设计与实际的含氮产物合成联系起来，有助于评估电化学制羟胺能否衔接后续合成。",
+      "caveats_zh": [
+        "摘要中的理想化结构模型需与真实工作状态下的表征证据对照。"
+      ],
+      "model": "Codex",
+      "source_fingerprint": "9e47c04fd65b98dbaf109b8f81ea16cf1d46790aef4278142494fa4ea76f0eb4",
+      "title": "Overcoming the Activity–Selectivity Trade‐Off Enables Highly Efficient Nitrate‐to‐Hydroxylamine Electrosynthesis for Oxime Production",
+      "date": "2026-12-11",
+      "journal": "Angewandte Chemie International Edition",
+      "abstract_source": "publisher feed summary",
+      "updated_at": "2026-12-13"
+    },
+    "10.3390/molecules31244564": {
+      "summary_zh": "这篇综述梳理吡啶基鏻盐的制备、位置选择性及其在吡啶官能团化中的应用，覆盖离子取代、过渡金属偶联、自由基反应、光化学、电化学和五配位磷介导的配体偶联。",
+      "novelty_points": [
+        "按照鏻基作为离去基、活性中间体前体或偶联参与者等角色比较反应。",
+        "将不同成键路径与复杂分子和药物后期修饰的实例联系起来。"
+      ],
+      "significance_zh": "有助于围绕目标取代位置和需要构建的键型比较不同的吡啶衍生化路线，选择适合进一步查阅的实验先例。",
+      "caveats_zh": [
+        "具体底物限制和反应条件需回到综述引用的原始论文核查。"
+      ],
+      "model": "Codex",
+      "source_fingerprint": "e75b339ab45679ba5847338a8cff3a60073c8adba0ce2b40e51829e752ba24a0",
+      "title": "Pyridylphosphonium Salts as Versatile Platforms for Pyridine Functionalization: Reaction Pathways and Synthetic Applications",
+      "date": "2026-12-11",
+      "journal": "Molecules",
+      "abstract_source": "OpenAlex",
+      "updated_at": "2026-12-13"
+    }
+  }
 }
