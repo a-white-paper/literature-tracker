@@ -41,15 +41,15 @@
 
   /** Escape BibTeX-sensitive characters. */
   function bibtexEscape(value) {
-    return String(value || "").replace(/([&%$#_{}])/g, "\\\\$1")
-      .replace(/~/g, "\\\\textasciitilde{}").replace(/\\^/g, "\\\\textasciicircum{}");
+    return String(value || "").replace(/([&%$#_{}])/g, "\\$1")
+      .replace(/~/g, "\\textasciitilde{}").replace(/\^/g, "\\textasciicircum{}");
   }
 
   /** Build a stable citation key from author, year and title. */
   function citationKey(paper, index) {
-    const firstAuthor = (paper.authors || ["paper"])[0].split(/\\s+/).pop();
+    const firstAuthor = (paper.authors || ["paper"])[0].split(/\s+/).pop();
     const year = (paper.date || "").slice(0, 4) || "nd";
-    const firstWord = (paper.title || "paper").split(/\\s+/)[0].replace(/[^A-Za-z0-9]/g, "");
+    const firstWord = (paper.title || "paper").split(/\s+/)[0].replace(/[^A-Za-z0-9]/g, "");
     return (firstAuthor + year + firstWord + index).replace(/[^A-Za-z0-9]/g, "");
   }
 
@@ -59,7 +59,7 @@
     if (format === "csv") {
       const columns = ["title", "title_zh", "authors", "journal", "date", "doi", "url", "abstract", "tags"];
       const quote = value => '"' + String(value ?? "").replace(/"/g, '""') + '"';
-      return "\\uFEFF" + [columns.join(","), ...selected.map(paper =>
+      return "\uFEFF" + [columns.join(","), ...selected.map(paper =>
         columns.map(column => quote(Array.isArray(paper[column]) ? paper[column].join("; ") : paper[column])).join(",")
       )].join("\\r\\n");
     }
@@ -71,7 +71,7 @@
           journal: paper.journal,
           year: (paper.date || "").slice(0, 4),
           date: paper.date,
-          doi: String(paper.doi || "").replace(/^https?:\\/\\/doi\\.org\\//i, ""),
+          doi: String(paper.doi || "").replace(/^https?:\/\/doi\.org\//i, ""),
           url: paper.url,
           abstract: paper.abstract
         };
@@ -87,9 +87,9 @@
       (paper.authors || []).forEach(author => lines.push("AU  - " + author));
       if (paper.journal) lines.push("JO  - " + paper.journal);
       if (paper.date) lines.push("PY  - " + paper.date.slice(0, 4), "DA  - " + paper.date);
-      if (paper.doi) lines.push("DO  - " + String(paper.doi).replace(/^https?:\\/\\/doi\\.org\\//i, ""));
+      if (paper.doi) lines.push("DO  - " + String(paper.doi).replace(/^https?:\/\/doi\.org\//i, ""));
       if (paper.url) lines.push("UR  - " + paper.url);
-      if (paper.abstract) lines.push("AB  - " + paper.abstract.replace(/\\s+/g, " "));
+      if (paper.abstract) lines.push("AB  - " + paper.abstract.replace(/\s+/g, " "));
       (paper.tags || []).forEach(tag => lines.push("KW  - " + tag));
       lines.push("ER  - ", "");
       return lines.join("\\r\\n");
@@ -135,7 +135,7 @@
     byId("similarDialogTitle").textContent = "Papers related to: " + target.title;
     byId("similarDialogContent").innerHTML = similar.length ? similar.map(item =>
       '<div class="similar-paper-row"><a href="' + escapeText(item.paper.url ||
-        ("https://doi.org/" + String(item.paper.doi || "").replace(/^https?:\\/\\/doi\\.org\\//i, ""))) +
+        ("https://doi.org/" + String(item.paper.doi || "").replace(/^https?:\/\/doi\.org\//i, ""))) +
         '" target="_blank" rel="noopener">' + escapeText(item.paper.title) + '</a>' +
         '<div class="similar-paper-meta">' + escapeText(item.paper.journal || "") + " · " +
         escapeText(item.paper.date || "") + " · Similarity " + Math.round(item.score * 100) + "%</div></div>"
@@ -169,7 +169,7 @@
         const parts = value.split(",");
         return { creatorType: "author", lastName: parts[0].trim(), firstName: parts.slice(1).join(",").trim() };
       }
-      const parts = value.split(/\\s+/);
+      const parts = value.split(/\s+/);
       return { creatorType: "author", firstName: parts.slice(0, -1).join(" "), lastName: parts[parts.length - 1] };
     }).filter(Boolean);
   }
@@ -190,7 +190,7 @@
     const status = byId("zoteroStatus");
     const submit = byId("zoteroSyncBtn");
 
-    if (!/^\\d+$/.test(userId) || !apiKey || !unsynced.length) {
+    if (!/^\d+$/.test(userId) || !apiKey || !unsynced.length) {
       status.textContent = !unsynced.length
         ? "No unsynced selected papers. Previously sent items are skipped in this browser."
         : "Enter a valid numeric Zotero user ID and a write-enabled API key.";
@@ -228,7 +228,7 @@
           creators: zoteroCreators(paper.authors),
           publicationTitle: paper.journal || "",
           date: paper.date || "",
-          DOI: String(paper.doi || "").replace(/^https?:\\/\\/doi\\.org\\//i, ""),
+          DOI: String(paper.doi || "").replace(/^https?:\/\/doi\.org\//i, ""),
           url: paper.url || (paper.doi ? "https://doi.org/" + paper.doi : ""),
           abstractNote: paper.abstract || "",
           tags: (paper.tags || []).map(tag => ({ tag })),
