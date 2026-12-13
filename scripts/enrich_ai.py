@@ -19,7 +19,7 @@ ROOT = Path(__file__).resolve().parents[1]
 PAPERS_FILE = ROOT / "papers.json"
 OUTPUT_FILE = ROOT / "ai_enrichment.json"
 API_URL = "https://api.openai.com/v1/responses"
-DEFAULT_MODEL = "gpt-4.1-mini"
+DEFAULT_MODEL = "gpt-6-luna"
 MAX_ABSTRACT_CHARS = 10_000
 REQUEST_TIMEOUT = 75
 
