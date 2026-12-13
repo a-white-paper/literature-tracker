@@ -41,6 +41,7 @@ const paperB = {
   relevance: 75
 };
 
+assert.match(library.paperKey({ title: "有机光催化研究" }), /^title:/);
 const keyA = library.paperKey(paperA);
 assert.equal(keyA, "doi:10.1021/example.1");
 assert.equal(library.toggleFavorite(keyA), true);
