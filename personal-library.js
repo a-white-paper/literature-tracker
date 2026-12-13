@@ -27,8 +27,8 @@
     const doi = String(paper.doi || "").trim()
       .replace(/^https?:\/\/doi\.org\//i, "").toLowerCase();
     if (doi) return "doi:" + doi;
-    const title = String(paper.title || "").toLowerCase().replace(/[^a-z0-9]+/g, "");
-    return "title:" + title;
+    const title = String(paper.title || "").trim().toLowerCase();
+    return "title:" + encodeURIComponent(title);
   }
 
   /** Escape metadata before placing it into generated HTML. */
