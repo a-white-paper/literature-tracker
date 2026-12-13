@@ -334,6 +334,18 @@ function paperCard(paper) {
   const personalNote = savedNote
     ? '<div class="personal-note-preview">' + escapeHTML(savedNote) + '</div>' : "";
   const personalActions = window.LiteraturePersonal.renderActions(paper);
+  const aiDoi = String(paper.doi || "").replace(/^https?:\/\/doi\.org\//i, "").toLowerCase();
+  const aiRecord = (window.LiteratureAI || {})[aiDoi];
+  const aiBlock = aiRecord ? [
+    '<details class="ai-analysis"><summary>AI-assisted paper analysis · AI辅助解读</summary>',
+    '<p><strong>中文摘要：</strong>' + escapeHTML(aiRecord.summary_zh) + '</p>',
+    '<p><strong>潜在贡献点（需阅读全文核实）：</strong></p><ul>' +
+      (aiRecord.novelty_points || []).map(point => '<li>' + escapeHTML(point) + '</li>').join("") + '</ul>',
+    '<p><strong>研究意义：</strong>' + escapeHTML(aiRecord.significance_zh) + '</p>',
+    '<p><strong>需要核实：</strong>' + escapeHTML((aiRecord.caveats_zh || []).join("；")) + '</p>',
+    '<small>Generated from title and abstract only · 仅依据标题和摘要生成，不替代阅读全文与文献检索</small>',
+    '</details>'
+  ].join("") : "";
 
   return `
     <article class="paper-card">
@@ -354,6 +366,7 @@ function paperCard(paper) {
       <div class="personal-category-tags">${personalCategories}</div>
       ${personalNote}
       ${personalActions}
+      ${aiBlock}
       <div class="paper-footer">
         <span class="relevance ${relevanceClass}">${label} · ${paper.relevance || 0}</span>
         <a class="doi-link" href="${escapeHTML(doiUrl)}" target="_blank" rel="noopener">${paper.doi ? "DOI ↗" : "Paper ↗"}</a>
