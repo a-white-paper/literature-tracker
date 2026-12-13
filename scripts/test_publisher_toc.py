@@ -1,11 +1,14 @@
 """Offline regression tests for strict publisher graphical-abstract extraction."""
 
 import unittest
-from unittest.mock import patch
+from unittest.mock import patch, MagicMock
+from urllib.error import HTTPError
+import json
 
 from publisher_toc import canonical_doi, parse_feed, GraphicHTMLParser, ACSListingParser
 from fetch_toc import extract_toc_for_paper, backfill_batch
-from archive_toc import graphical_refs
+from archive_toc import graphical_refs, search_archive_batch, prepare_archive_rows
+from publisher_toc import image_access_status, ISSUE_FEEDS
 
 
 class PublisherTOCTests(unittest.TestCase):
@@ -93,6 +96,39 @@ class PublisherTOCTests(unittest.TestCase):
         papers = [{"date": "2026-10-01", "toc_archive_checked": "2026-12-12"},
                   {"date": "2026-11-01"}, {"date": "2026-10-01", "toc_url": "present"}]
         self.assertEqual(backfill_batch(papers, 1), {1})
+
+    def test_current_issue_feed_path(self):
+        self.assertTrue(all(url.endswith("/currentIssue.xml") for _, url in ISSUE_FEEDS.values()))
+
+    def test_archive_batch_exact_doi(self):
+        raw = json.dumps({"resultList": {"result": [
+            {"doi": "10.1021/test.1", "pmcid": "PMC1"},
+            {"doi": "10.1021/test.3", "pmcid": "PMC3"}]}}).encode()
+        with patch("archive_toc.get_bytes", return_value=raw) as request:
+            rows = search_archive_batch(["10.1021/test.1", "10.1021/test.2"])
+        self.assertEqual(len(rows["10.1021/test.1"]), 1)
+        self.assertEqual(rows["10.1021/test.2"], [])
+        self.assertNotIn("10.1021/test.3", rows)
+        request.assert_called_once()
+        with patch("archive_toc.search_archive_batch", side_effect=TimeoutError):
+            rows, errors = prepare_archive_rows(["10.1021/test.1"])
+        self.assertEqual(rows, {})
+        self.assertEqual(errors, {"10.1021/test.1": "TimeoutError"})
+
+    def test_image_response_diagnostics(self):
+        with patch("publisher_toc.urlopen", side_effect=HTTPError("https://example.org/a.png", 403, "Forbidden", {}, None)) as request:
+            self.assertEqual(image_access_status("https://example.org/a.png"), "http_403")
+            request.assert_called_once()
+        response = MagicMock()
+        response.__enter__.return_value = response
+        response.headers = {"Content-Type": "text/html"}
+        response.read.return_value = b"<html>error</html>"
+        with patch("publisher_toc.urlopen", return_value=response):
+            self.assertEqual(image_access_status("https://example.org/a.png"), "invalid_image_response")
+        response.headers = {"Content-Type": "image/png"}
+        response.read.return_value = bytes.fromhex("89504e470d0a1a0a")
+        with patch("publisher_toc.urlopen", return_value=response):
+            self.assertEqual(image_access_status("https://example.org/a.png"), "verified")
 
     def test_doi_version_preserved(self):
         self.assertEqual(canonical_doi("https://doi.org/10.26434/chemrxiv.123/v1"),
