@@ -35,6 +35,51 @@ FEEDS = {
     "ChemRxiv": ("chemrxiv", "https://chemrxiv.org/action/showFeed?type=latest&format=rss"),
 }
 
+# Additional chemistry journals represented in the existing archive.
+# Wiley uses the journal's electronic ISSN; ACS uses its journal code.
+WILEY_FEEDS = {
+    "Advanced Synthesis & Catalysis": "16154169",
+    "European Journal of Organic Chemistry": "10990690",
+    "Asian Journal of Organic Chemistry": "21935815",
+    "Chemistry - A European Journal": "15213765",
+    "Chinese Journal of Chemistry": "16147065",
+    "ChemElectroChem": "21960216",
+    "Advanced Science": "21983844",
+    "Angewandte Chemie": "15216757",
+    "ChemSusChem": "1864564X",
+    "ChemBioChem": "14397633",
+    "ChemistrySelect": "23656549",
+    "The Chemical Record": "15280691",
+}
+ACS_FEEDS = {
+    "ACS Omega": "acsodf", "JACS Au": "jaaucr",
+    "Accounts of Chemical Research": "achre4",
+    "ACS Central Science": "acscii",
+    "Organic Process Research & Development": "oprdfk",
+    "Inorganic Chemistry": "inocaj",
+    "Organometallics": "orgnd7",
+}
+FEEDS.update({name: ("wiley", f"https://onlinelibrary.wiley.com/feed/{issn}/most-recent")
+              for name, issn in WILEY_FEEDS.items()})
+FEEDS.update({name: ("acs", f"https://pubs.acs.org/rss/{code}/asap.xml")
+              for name, code in ACS_FEEDS.items()})
+FEEDS.update({
+    "RSC Advances": ("rsc", "http://feeds.rsc.org/rss/RA"),
+    "Chemical Society Reviews": ("rsc", "http://feeds.rsc.org/rss/CS"),
+    "Faraday Discussions": ("rsc", "http://feeds.rsc.org/rss/FD"),
+    "RSC Medicinal Chemistry": ("rsc", "http://feeds.rsc.org/rss/MD"),
+    "Materials Chemistry Frontiers": ("rsc", "http://feeds.rsc.org/rss/QM"),
+    "Nature Communications": ("nature", "https://www.nature.com/ncomms.rss"),
+})
+
+# Current-issue feeds complement the short ASAP (advance publication) feeds.
+# They are for backfill, not new-paper discovery, because issue dates can differ
+# from online publication dates. The live probe reports unsupported endpoints.
+ISSUE_FEEDS = {
+    name + " (current issue)": ("acs", url.replace("/asap.xml", "/current.xml"))
+    for name, (family, url) in FEEDS.items() if family == "acs"
+}
+
 # Alternative official publisher endpoints, used only when the primary feed
 # fails or does not expose any explicit graphical abstracts.
 FEED_ALTERNATIVES = {
@@ -416,7 +461,7 @@ def load_feed_index():
     """Index feeds first, then fill missing DOI links from native ACS listings."""
     index = {}
     with ThreadPoolExecutor(max_workers=4) as executor:
-        for rows in executor.map(fetch_feed, FEEDS.items()):
+        for rows in executor.map(fetch_feed, {**FEEDS, **ISSUE_FEEDS}.items()):
             for doi, record in rows.items():
                 index.setdefault(doi, record)
         feed_count = len(index)
