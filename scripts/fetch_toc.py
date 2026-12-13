@@ -18,7 +18,7 @@ from pathlib import Path
 from urllib.parse import quote, urlparse
 from urllib.request import Request, urlopen
 
-from publisher_toc import GraphicHTMLParser, canonical_doi, load_feed_index, publisher_family
+from publisher_toc import GraphicHTMLParser, canonical_doi, load_feed_index, publisher_family, image_is_accessible, retain_recent_feed_links
 from validate_toc import is_verified_toc
 
 
@@ -258,7 +258,7 @@ def extract_toc_for_paper(paper, cache, feed_index):
     """Return (image URL, kind, source); retry unresolved papers on future runs."""
     doi = canonical_doi(paper.get("doi"))
     match = feed_index.get(doi)
-    if match and valid_candidate(match[0]):
+    if match and valid_candidate(match[0]) and image_is_accessible(match[0]):
         return match[0], "graphical abstract", match[1]
 
     # Preserve verified historical results if a paper has left the recent feed.
@@ -278,7 +278,7 @@ def extract_toc_for_paper(paper, cache, feed_index):
             continue
         # Multiple distinct candidates are ambiguous; prefer leaving the card
         # empty instead of choosing an arbitrary article figure.
-        if len(candidates) == 1:
+        if len(candidates) == 1 and image_is_accessible(candidates[0]):
             return candidates[0], "graphical abstract", page_url
 
     if errors:
@@ -299,7 +299,7 @@ def main():
     payload = json.loads(PAPERS_FILE.read_text(encoding="utf-8"))
     papers = payload.get("papers") or []
     cache = load_previous_image_cache()
-    feed_index = load_feed_index()
+    feed_index = retain_recent_feed_links(load_feed_index(), ROOT / 'toc_feed_cache.json')
 
     enriched = [None] * len(papers)
     found_count = 0
