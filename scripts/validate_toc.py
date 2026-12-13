@@ -81,6 +81,7 @@ def main():
 
         if paper.get("toc_url") or paper.get("toc_kind"):
             removed += 1
+            paper["toc_status"] = "not_found"
             print(
                 "Rejected unverified TOC: "
                 f"{paper.get('title', 'Untitled')} — "
