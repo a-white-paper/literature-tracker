@@ -10,7 +10,7 @@ import re
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 from html.parser import HTMLParser
-from urllib.parse import unquote, urljoin, urlparse
+from urllib.parse import unquote, urljoin, urlparse, urlunparse
 from urllib.request import Request, urlopen
 
 # Official feed URLs and documented publisher feed patterns. Each feed is fetched
@@ -39,6 +39,13 @@ PUBLISHER_GRAPHIC_PATTERNS = {
     "wiley": re.compile(r"[-_](?:toc|gabs)(?:[-_]\d+)?\.(?:jpg|jpeg|png|gif|webp)$", re.I),
     "acs": re.compile(r"(?:[-_/]toc(?:[-_/]|\.)|[-_]ga\.)", re.I),
     "elsevier": re.compile(r"[-_]ga\d*\.(?:jpg|jpeg|png|gif|webp)$", re.I),
+}
+# A filename alone is evidence only on the corresponding publisher domain.
+PUBLISHER_DOMAINS = {
+    "rsc": ("rsc.org",),
+    "wiley": ("wiley.com", "wiley-vch.de"),
+    "acs": ("acs.org",),
+    "elsevier": ("sciencedirect.com", "elsevier.com", "elseviercontent.com", "cell.com", "els-cdn.com"),
 }
 EXPLICIT_LABEL = re.compile(
     r"graphical[\s_-]*abstract|graphic[\s_-]*abstract|abstract[\s_-]*graphic|"
@@ -74,13 +81,23 @@ def explicit_graphic(label, url, family=""):
     if EXPLICIT_LABEL.search(label):
         return True
     pattern = PUBLISHER_GRAPHIC_PATTERNS.get(family)
-    return bool(pattern and pattern.search(path))
+    host = urlparse(url).hostname or ""
+    domains = PUBLISHER_DOMAINS.get(family, ())
+    owned_host = any(host == d or host.endswith("." + d) for d in domains)
+    return bool(owned_host and pattern and pattern.search(path))
 
 
 def public_image_url(value, base):
     """Resolve a publisher image link without guessing or inventing a URL."""
     url = urljoin(base, html.unescape(str(value or "")).strip())
     p = urlparse(url)
+    # Older RSS feeds sometimes use HTTP for a publisher's image URL. Only
+    # upgrade known publisher hosts; other insecure URLs are rejected.
+    known_hosts = {d for domains in PUBLISHER_DOMAINS.values() for d in domains}
+    host = p.hostname or ""
+    if p.scheme == "http" and any(host == d or host.endswith("." + d) for d in known_hosts):
+        p = p._replace(scheme="https")
+        url = urlunparse(p)
     if p.scheme != "https" or not p.hostname or p.username or p.password:
         return ""
     if not value or REJECT.search(url):
@@ -183,6 +200,8 @@ def parse_feed(raw, base, family):
     if re.search(br"<!\s*(?:DOCTYPE|ENTITY)\b", raw, re.I):
         raise ValueError("Feed contains a prohibited DTD/entity declaration")
     root = ET.fromstring(raw)
+    if local_name(root.tag) not in {"rss", "rdf", "feed"}:
+        raise ValueError("Response is not an RSS or Atom document")
     index = {}
     for entry in root.iter():
         if local_name(entry.tag) not in {"item", "entry"}:
