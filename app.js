@@ -361,11 +361,19 @@ function updateResultsHeading(startDate, endDate, invalidRange) {
  * Update summary counters shown above the search controls.
  */
 function renderStats() {
-  const now = new Date();
-  const oneWeekAgo = new Date(now.getTime() - 7 * 24 * 60 * 60 * 1000);
+  const today = new Date();
+  const todayString = localDateString(today);
+  const weekStart = new Date(today);
+  weekStart.setDate(weekStart.getDate() - 6);
+  const weekStartString = localDateString(weekStart);
 
   el("totalCount").textContent = papers.length;
-  el("weekCount").textContent = papers.filter(p => new Date(p.date) >= oneWeekAgo).length;
+  el("weekCount").textContent = papers.filter(p => {
+    const publicationDate = p.date || "";
+    return /^\d{4}-\d{2}-\d{2}$/.test(publicationDate) &&
+      publicationDate >= weekStartString &&
+      publicationDate <= todayString;
+  }).length;
   el("highCount").textContent = papers.filter(p => (p.relevance || 0) >= 80).length;
 }
 

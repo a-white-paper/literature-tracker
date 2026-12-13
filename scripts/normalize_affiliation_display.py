@@ -1,22 +1,20 @@
-"""Normalize Chinese affiliation display to the project-wide institution-country format.
+"""Normalize bilingual affiliation cards and repair known translation artifacts.
 
-This script is a final formatting guard for bilingual card metadata. The upstream
-enrichment step already stores structured English affiliations as
-``Institution, Country`` whenever OpenAlex supplies a country code. Historical
-translation-cache entries, however, may contain Chinese strings such as
-``中国宁波大学`` or ``美国莱斯大学``.
-
-To keep every card consistent, this script uses the English country suffix as
-the source of truth, removes any existing occurrence of that country name from
-the Chinese institution text, and then appends the country exactly once at the
-end as ``机构，国家``.
-
-The script deliberately changes display formatting only. It does not alter the
-identified corresponding author or the underlying English affiliation metadata.
+This final formatting stage runs after metadata enrichment. It applies curated
+Chinese institution names, removes HTML/record-ID contamination, and enforces
+the display convention "机构，国家". It never changes the selected author or
+the underlying English affiliation source.
 """
 
 import json
 from pathlib import Path
+
+from institution_names import (
+    clean_chinese_institution,
+    clean_display_text,
+    has_chinese,
+    institution_name_zh,
+)
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -65,8 +63,8 @@ COUNTRY_NAMES_ZH = {
 
 
 def split_structured_affiliation(affiliation):
-    """Return ``(institution, country_en)`` for a recognized country suffix."""
-    affiliation = " ".join(str(affiliation or "").split()).strip()
+    """Return institution and country when the English value has a known suffix."""
+    affiliation = clean_display_text(affiliation)
     for country_en in sorted(COUNTRY_NAMES_ZH, key=len, reverse=True):
         suffix = f", {country_en}"
         if affiliation.endswith(suffix):
@@ -74,39 +72,38 @@ def split_structured_affiliation(affiliation):
     return affiliation, ""
 
 
-def clean_chinese_institution(text, country_zh):
-    """Remove an already translated country from Chinese institution text."""
-    text = " ".join(str(text or "").split()).strip(" ，,")
-    if not text or not country_zh:
-        return text
-
-    # Old translation providers sometimes placed the country before the school
-    # (e.g. ``美国莱斯大学``), after it without punctuation, or even inside a
-    # longer institutional phrase. Remove it before applying the canonical
-    # ``机构，国家`` layout below.
-    text = text.replace(country_zh, "")
-    return " ".join(text.split()).strip(" ，,")
-
-
 def normalize_affiliation_pair(affiliation_en, affiliation_zh):
-    """Return Chinese text in canonical ``机构，国家`` order when possible."""
+    """Return one clean Chinese affiliation in canonical institution-country order."""
     institution_en, country_en = split_structured_affiliation(affiliation_en)
-    if not country_en:
-        return str(affiliation_zh or "").strip()
+    translated = clean_display_text(affiliation_zh)
 
-    country_zh = COUNTRY_NAMES_ZH[country_en]
-    institution_zh = clean_chinese_institution(affiliation_zh, country_zh)
+    if country_en:
+        country_zh = COUNTRY_NAMES_ZH[country_en]
 
-    # If the upstream translator unexpectedly returned nothing, keep the English
-    # institution name rather than showing a misleading country-only value.
-    if not institution_zh:
-        institution_zh = institution_en
+        # The curated dictionary always wins over cached machine translations.
+        curated = institution_name_zh(institution_en)
+        if curated:
+            return f"{curated}，{country_zh}"
 
-    return f"{institution_zh}，{country_zh}"
+        institution_zh = clean_chinese_institution(translated, country_zh)
+        if not has_chinese(institution_zh):
+            # Keep the source institution name instead of publishing a bad
+            # machine translation or a country-only affiliation.
+            institution_zh = institution_en
+
+        return f"{institution_zh}，{country_zh}"
+
+    curated = institution_name_zh(institution_en)
+    if curated:
+        return curated
+
+    # Raw affiliation strings may not contain a structured country suffix.
+    # Keep a usable Chinese translation, otherwise retain the original source.
+    return translated if has_chinese(translated) else institution_en
 
 
 def normalize_paper(paper):
-    """Normalize all corresponding-author affiliation translations on one card."""
+    """Normalize every corresponding-author affiliation on one paper card."""
     affiliations_en = paper.get("corresponding_affiliations") or []
     affiliations_zh = paper.get("corresponding_affiliations_zh") or []
 
@@ -121,7 +118,7 @@ def normalize_paper(paper):
 
 
 def main():
-    """Normalize all paper cards and write the corrected dataset back to disk."""
+    """Normalize the complete dataset and write the corrected JSON file."""
     payload = json.loads(PAPERS_FILE.read_text(encoding="utf-8"))
     papers = payload.get("papers") or []
     payload["papers"] = [normalize_paper(paper) for paper in papers]
