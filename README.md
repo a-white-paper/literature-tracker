@@ -66,7 +66,7 @@ The static site now supports browser-local research management:
 - Optional one-way submission of selected records to a Zotero user library.
 - Similar-paper suggestions based on shared tags and title terms.
 - Personal recommendations based on saved/read topic preferences.
-- Monthly archive trends and a downloadable rule-based weekly digest.
+- Monthly archive trends and an automatically refreshed Monday-to-Sunday weekly report.
 - JSON backup and restore for personal annotations.
 
 Personal data is stored in the current browser's localStorage; it is not uploaded to the public literature archive and is not automatically shared across browsers or devices. Use the personal backup/export and import controls to transfer it. Clearing browser site data can remove this information, so keep a backup.
@@ -75,7 +75,7 @@ Zotero submission requires a Zotero user library ID and an API key with write pe
 
 New papers discovered after this feature is deployed receive an added_at field representing the first date they entered this archive. Existing legacy records are intentionally left without a fabricated intake date; enable the option to include older records with unknown entry dates only when you want them included in an intake-date query.
 
-The trend chart, similar-paper ranking, personal recommendations, and weekly digest are transparent rule-based tools, not generative-AI analyses. An optional server-side pipeline in scripts/enrich_ai.py can generate Chinese summaries, cautious potential-contribution points, and research-significance notes. To enable it, add OPENAI_API_KEY as a GitHub Actions repository secret; the workflow processes at most five papers per run and stores results separately in ai_enrichment.json. OpenAI API usage is billable. The key is never placed in browser JavaScript or papers.json. Natural-language AI Q&A still requires a separately deployed secure server-side endpoint; a public static GitHub Pages site cannot safely hold an API key.
+The trend chart, similar-paper ranking, and personal recommendations are transparent rule-based tools, not generative-AI analyses. The automatically generated weekly report summarizes papers in the current Monday-to-Sunday window and includes AI notes when they are available. An optional server-side pipeline in scripts/enrich_ai.py can generate Chinese summaries, cautious potential-contribution points, and research-significance notes. To enable it, add OPENAI_API_KEY as a GitHub Actions repository secret; the workflow processes at most five papers per run and stores results separately in ai_enrichment.json. OpenAI API usage is billable. The key is never placed in browser JavaScript or papers.json. Natural-language AI Q&A still requires a separately deployed secure server-side endpoint; a public static GitHub Pages site cannot safely hold an API key.
 
 ## Browser-side feature tests
 
