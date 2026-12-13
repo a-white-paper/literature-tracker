@@ -243,6 +243,8 @@ function paperCard(paper) {
 
   const titleUrl = paper.url || doiUrl;
   const abstract = paper.abstract || "Abstract not available from the current metadata source.";
+  // Feed descriptions can be shorter than a full paper abstract.
+  const summaryLabel = paper.abstract && paper.abstract_source === "publisher feed summary" ? "Publisher summary: " : "";
 
   return `
     <article class="paper-card">
@@ -256,7 +258,7 @@ function paperCard(paper) {
       ${bilingualMetadataBlock(paper)}
       <div class="authors">${escapeHTML((paper.authors || []).join(", "))}</div>
       ${tocBlock(paper, titleUrl)}
-      <p class="abstract">${escapeHTML(abstract.length > 320 ? abstract.slice(0, 320) + "…" : abstract)}</p>
+      <p class="abstract">${escapeHTML(summaryLabel + (abstract.length > 320 ? abstract.slice(0, 320) + "…" : abstract))}</p>
       <div class="tags">
         ${(paper.tags || []).map(tag => `<span class="tag">${escapeHTML(tag)}</span>`).join("")}
       </div>
