@@ -5,6 +5,8 @@ accept only graphical-abstract elements, never a regular Figure 1. Image URLs
 are verified by the caller; no article or image files are republished.
 """
 import re
+import time
+from urllib.error import HTTPError, URLError
 import xml.etree.ElementTree as ET
 from urllib.parse import urlencode, urlparse
 from urllib.request import Request, urlopen
@@ -16,12 +18,63 @@ BASE = "https://www.ebi.ac.uk/europepmc/webservices/rest"
 
 
 def get_bytes(url, limit):
-    """Read bounded public metadata with a timeout."""
-    with urlopen(Request(url, headers={"User-Agent": UA}), timeout=12) as response:
-        raw = response.read(limit + 1)
-    if len(raw) > limit:
-        raise ValueError("Response exceeds size limit")
-    return raw
+    """Read bounded public metadata; retry transient failures once."""
+    for attempt in range(2):
+        try:
+            with urlopen(Request(url, headers={"User-Agent": UA}), timeout=15) as response:
+                raw = response.read(limit + 1)
+            if len(raw) > limit:
+                raise ValueError("Response exceeds size limit")
+            return raw
+        except HTTPError as exc:
+            if attempt or exc.code not in {429, 500, 502, 503, 504}:
+                raise
+            retry = exc.headers.get("Retry-After", "2") if exc.headers else "2"
+            try:
+                delay = float(retry)
+            except ValueError:
+                raise exc
+            if not 0 <= delay <= 10:
+                raise
+            time.sleep(max(1, delay))
+        except (TimeoutError, URLError):
+            if attempt:
+                raise
+            time.sleep(2)
+
+
+def search_archive_batch(dois):
+    """Look up up to ten exact DOIs together, avoiding one search per paper."""
+    keys = list(dict.fromkeys(d for d in dois if canonical_doi(d) == d and d))
+    if not keys:
+        return {}
+    if len(keys) > 10:
+        raise ValueError("Archive search batches are limited to ten DOIs")
+    clauses = " OR ".join('DOI:"' + d + '"' for d in keys)
+    query = urlencode({"query": "(" + clauses + ") AND OPEN_ACCESS:Y",
+                       "format": "json", "pageSize": 100})
+    payload = json.loads(get_bytes(BASE + "/search?" + query, 2_000_000))
+    rows = {doi: [] for doi in keys}
+    for row in payload.get("resultList", {}).get("result", []):
+        doi = canonical_doi(row.get("doi"))
+        if doi in rows:
+            rows[doi].append(row)
+    return rows
+
+
+def prepare_archive_rows(dois):
+    """Run bounded serial batch searches and retain failures as explicit states."""
+    rows, errors = {}, {}
+    keys = list(dict.fromkeys(d for d in dois if d))
+    for start in range(0, len(keys), 10):
+        batch = keys[start:start + 10]
+        try:
+            rows.update(search_archive_batch(batch))
+        except Exception as exc:
+            errors.update({doi: type(exc).__name__ for doi in batch})
+        if start + 10 < len(keys):
+            time.sleep(0.5)
+    return rows, errors
 
 
 def graphical_refs(raw, doi):
@@ -60,13 +113,12 @@ def graphical_refs(raw, doi):
     return sorted(refs)
 
 
-def archive_graphics(doi):
+def archive_graphics(doi, rows=None):
     """Resolve explicit public OA graphical-abstract image references by exact DOI."""
     if not doi:
         return []
-    query = urlencode({"query": 'DOI:"' + doi + '" AND OPEN_ACCESS:Y', "format": "json", "pageSize": 10})
-    payload = json.loads(get_bytes(BASE + "/search?" + query, 1_000_000))
-    rows = payload.get("resultList", {}).get("result", [])
+    if rows is None:
+        rows = search_archive_batch([doi]).get(doi, [])
     for row in rows:
         pmc = row.get("pmcid", "")
         if canonical_doi(row.get("doi")) != doi or not re.fullmatch(r"PMC\d+", pmc):
