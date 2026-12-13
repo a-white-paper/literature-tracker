@@ -477,20 +477,25 @@ function renderStats() {
 function render() {
   const startDate = el("startDate").value;
   const endDate = el("endDate").value;
-  const invalidRange = Boolean(startDate && endDate && startDate > endDate);
+  const addedStart = el("addedStartDate").value;
+  const addedEnd = el("addedEndDate").value;
+  const invalidPublicationRange = Boolean(startDate && endDate && startDate > endDate);
+  const invalidAddedRange = Boolean(addedStart && addedEnd && addedStart > addedEnd);
   const result = filteredPapers();
   const archiveDates = papers
     .map(paper => paper.date || "")
     .filter(date => /^\d{4}-\d{2}-\d{2}$/.test(date))
     .sort();
 
-  updateResultsHeading(startDate, endDate, invalidRange);
+  updateResultsHeading(startDate, endDate, invalidPublicationRange);
   el("resultCount").textContent = `${result.length} paper${result.length === 1 ? "" : "s"}`;
   el("paperGrid").innerHTML = result.map(paperCard).join("");
   el("emptyState").hidden = result.length > 0;
 
-  if (invalidRange) {
-    el("dateFilterStatus").textContent = "Start date must be on or before end date.";
+  if (invalidPublicationRange || invalidAddedRange) {
+    el("dateFilterStatus").textContent = invalidPublicationRange
+      ? "Publication start date must be on or before end date."
+      : "Archive-entry start date must be on or before end date.";
     el("emptyState").textContent = "Please choose a valid date range.";
   } else {
     if (startDate && endDate) {
