@@ -10,7 +10,7 @@ import re
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 from html.parser import HTMLParser
-from urllib.parse import unquote, urljoin, urlparse, urlunparse
+from urllib.parse import unquote, urljoin, urlparse, urlunparse, parse_qs
 from urllib.request import Request, urlopen
 
 # Official feed URLs and documented publisher feed patterns. Each feed is fetched
@@ -111,6 +111,17 @@ def explicit_graphic(label, url, family=""):
     host = urlparse(url).hostname or ""
     domains = PUBLISHER_DOMAINS.get(family, ())
     owned_host = any(host == d or host.endswith("." + d) for d in domains)
+    if family == "rsc" and owned_host:
+        # RSC publishes GA images through an explicit image-service route,
+        # including older RSS links and the new Image/Get endpoint.
+        parsed = urlparse(url)
+        query = {key.lower(): values for key, values in parse_qs(parsed.query).items()}
+        if path.lower().endswith("/imageservice/image/ga"):
+            return True
+        if path.lower().endswith("/image/get") and any(
+            value.upper() == "GA" for value in query.get("imageinfo.imagetype", [])
+        ):
+            return True
     return bool(owned_host and pattern and pattern.search(path))
 
 
@@ -330,6 +341,11 @@ def fetch_feed(item):
             root = ET.fromstring(raw)
             entries = [node for node in root.iter() if local_name(node.tag) in {"item", "entry"}]
             identifiers = sum(bool(entry_doi(entry)) for entry in entries)
+            if entries and not images:
+                # Inspect the shape of one feed record without logging abstracts.
+                first = ET.tostring(entries[0], encoding='unicode')
+                urls = re.findall(r'(?:https?://)[^\s<>"\']+', html.unescape(first))
+                print(f'Feed image diagnostic {name}: {[(local_name(n.tag), list(n.attrib)) for n in entries[0]]}; URLs: {urls[:12]}')
             print(f"Publisher feed {name} ({url}): {len(entries)} entries, {identifiers} DOI identifiers, {len(images)} explicitly identified graphical abstracts")
             if images:
                 # The RSC directory has historically advertised HTTP feeds.
