@@ -370,6 +370,8 @@ def main():
                     continue
 
                 paper = normalize(work, metadata, relevance)
+                # Record the first archive-ingestion date only for genuinely new records.
+                paper.setdefault("added_at", datetime.now(timezone.utc).date().isoformat())
                 doi_key = paper["doi"].strip().lower()
                 title_key = normalize_title(paper["title"])
 
