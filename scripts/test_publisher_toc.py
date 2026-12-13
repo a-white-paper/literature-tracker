@@ -54,12 +54,19 @@ class PublisherTOCTests(unittest.TestCase):
         paper = {"doi": "10.1039/D6SC00001A", "title": "Example"}
         feed = {"10.1039/d6sc00001a": ("https://pubs.rsc.org/new.png", "feed")}
         cache = {"doi:10.1039/d6sc00001a": ("https://pubs.rsc.org/old.png", "graphical abstract", "archive")}
-        with patch("fetch_toc.article_pages") as pages:
+        with patch("fetch_toc.article_pages") as pages, patch("fetch_toc.image_is_accessible", return_value=True):
             self.assertEqual(extract_toc_for_paper(paper, cache, feed),
                              ("https://pubs.rsc.org/new.png", "graphical abstract", "feed"))
             self.assertEqual(extract_toc_for_paper(paper, cache, {}),
                              ("https://pubs.rsc.org/old.png", "graphical abstract", "archive"))
             pages.assert_not_called()
+
+    def test_failed_feed_image_preserves_archive(self):
+        paper = {"doi": "10.1039/d6sc00001a"}
+        feed = {"10.1039/d6sc00001a": ("https://pubs.rsc.org/new.png", "feed")}
+        cache = {"doi:10.1039/d6sc00001a": ("https://pubs.rsc.org/old.png", "graphical abstract", "archive")}
+        with patch("fetch_toc.image_is_accessible", return_value=False):
+            self.assertEqual(extract_toc_for_paper(paper, cache, feed), cache["doi:10.1039/d6sc00001a"])
 
     def test_doi_version_preserved(self):
         self.assertEqual(canonical_doi("https://doi.org/10.26434/chemrxiv.123/v1"),
