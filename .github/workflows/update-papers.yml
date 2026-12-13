@@ -39,6 +39,7 @@ on:
       - "research-tools.js"
       - "scripts/test_personal_library.cjs"
       - "scripts/test_archive_entry_dates.py"
+      - "scripts/test_ai_enrichment.py"
       - "scripts/enrich_ai.py"
       - "scripts/test_ai_enrichment.py"
       - "ai_enrichment.json"
