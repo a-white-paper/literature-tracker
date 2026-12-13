@@ -10,10 +10,9 @@
 name: Update literature
 
 on:
-  # GitHub Actions cron schedules use UTC. 00:00 UTC corresponds to 08:00 in
-  # China Standard Time (UTC+8).
+  # Refresh twice daily: 08:00 and 20:00 in UTC+8.
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "0 0,12 * * *"
 
   # Re-run immediately whenever any data-pipeline script changes. This makes
   # code refinements visible on the website without waiting for the next daily
@@ -29,6 +28,7 @@ on:
       - "scripts/enrich_bilingual_metadata.py"
       - "scripts/normalize_affiliation_display.py"
       - "scripts/fetch_toc.py"
+      - "scripts/archive_toc.py"
       - "scripts/publisher_toc.py"
       - "scripts/test_publisher_toc.py"
       - "scripts/validate_toc.py"
@@ -42,6 +42,10 @@ on:
 # back to the main branch.
 permissions:
   contents: write
+
+concurrency:
+  group: literature-update
+  cancel-in-progress: false
 
 jobs:
   update:
