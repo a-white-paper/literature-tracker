@@ -167,8 +167,8 @@ def stream_query(feed, wanted, now):
     """Choose one public sample per feed near the densest recent missing dates.
 
     Feedly limits newerThan to 31 days. Use at most 30 to allow clock skew.
-    No continuation, credential or pagination is used. Alternate a dated
-    sample and the latest results across the two scheduled runs.
+    No continuation, credential or pagination is used. Alternate date clusters
+    across scheduled runs. Fall back to latest items without usable dates.
     """
     params = {"streamId": "feed/" + feed, "count": MAX_ITEMS, "unreadOnly": "false"}
     floor = now - timedelta(days=30)
@@ -180,14 +180,16 @@ def stream_query(feed, wanted, now):
             continue
         if floor.date() <= day <= now.date() - timedelta(days=2):
             days.append(day)
-    if days and now.hour < 12:
-        target = max(sorted(set(days)), key=days.count)
+    if days:
+        # Morning UTC focuses on the densest cluster. Evening UTC targets
+        # the most recent gap, without paging through the same result set.
+        target = max(sorted(set(days)), key=days.count) if now.hour < 12 else max(days)
         start = datetime.combine(target - timedelta(days=1), datetime.min.time(), timezone.utc)
         params.update(ranked="oldest", newerThan=int(max(start, floor).timestamp() * 1000))
     return urlencode(params)
 
 
-def history_index(papers, direct):
+def history_index(papers, direct, now=None):
     """Resolve missing papers only, preserving direct hits and stopping on rate limits."""
     groups = {}
     for paper in papers:
@@ -198,7 +200,7 @@ def history_index(papers, direct):
     for index, (feed, wanted) in enumerate(groups.items()):
         if index:
             time.sleep(1)
-        query = stream_query(feed, wanted, datetime.now(timezone.utc))
+        query = stream_query(feed, wanted, now or datetime.now(timezone.utc))
         try:
             req = Request(STREAM_API + query, headers={"User-Agent": UA, "Accept": "application/json"})
             with urlopen(req, timeout=8) as response:
@@ -207,20 +209,7 @@ def history_index(papers, direct):
                 raise ValueError("Oversized feed history")
             items = json.loads(data)["items"]
             if isinstance(items, list):
-                hits = stream_matches(items, feed, wanted)
-                results.update(hits)
-                exact = [item for item in items if item.get("originId", "") in wanted]
-                print(f"Sample {feed} has {len(items)} entries, {len(exact)} Wiley DOI matches, {len(hits)} accepted")
-                for row in exact[:2]:
-                    d = row.get("originId")
-                    if d not in hits:
-                        body = row.get("content", {}).get("content", "")
-                        parser = GraphicHTMLParser(feed, "wiley")
-                        parser.feed(body)
-                        label = ImageTitle()
-                        label.feed(body)
-                        expected = title_key(wanted[d].get("title"))
-                        print("Unmatched Wiley slot", d, row.get("keywords"), [urlparse(x).path.split("/")[-1][:48] for x in parser.raw_images[:2]], title_key(row.get("title")) == expected, title_key(getattr(label, "alt", "")) == expected)
+                results.update(stream_matches(items, feed, wanted))
         except (OSError, ValueError, TypeError, KeyError) as exc:
             print(f"RSS history unavailable for {feed}: {type(exc).__name__} {getattr(exc, 'code', '')}")
             if isinstance(exc, HTTPError) and exc.code in {401, 403, 429}:

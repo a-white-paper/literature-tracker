@@ -31,11 +31,20 @@ def main():
     proofs = verified_feed_links(Path(__file__).resolve().parents[1] / "toc_feed_cache.json")
     print(f"Independently verified feed cache: {len(proofs)} DOI links")
     missing = [p for p in papers if not p.get("toc_url")]
-    history = history_index(missing, index)
+    from datetime import datetime, timezone, timedelta
+    now = datetime.now(timezone.utc)
+    history = history_index(missing, index, now.replace(hour=1))
+    recent = history_index([p for p in missing if p["doi"] not in history and
+                            p.get("date","") >= (now - timedelta(days=30)).date().isoformat()],
+                           index, now.replace(hour=13))
+    history.update(recent)
+    for doi, (image, source) in history.items():
+        if image.startswith(("https://acs.silverchair-cdn.com/acs/content_public/journal/",
+                             "https://onlinelibrary.wiley.com/cms/asset/",
+                             "https://advanced.onlinelibrary.wiley.com/cms/asset/",
+                             "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/")):
+            print("Public TOC candidate " + json.dumps([doi, image, source]))
     print(f"TOC history matches: {len(history)}")
-    for doi, record in history.items():
-        if doi.startswith("10.1002/"):
-            print("Wiley candidate " + json.dumps([doi, *record]))
     index.update(history)
     matches = [p for p in missing if canonical_doi(p.get("doi")) in index]
     with ThreadPoolExecutor(max_workers=4) as pool:
