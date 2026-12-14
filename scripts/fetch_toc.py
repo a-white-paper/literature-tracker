@@ -28,6 +28,7 @@ from publisher_toc import (
     verified_feed_links, springer_abstract_images, elsevier_graphic,
 )
 from validate_toc import is_verified_toc
+from feed_history import history_index
 from archive_toc import archive_graphics, prepare_archive_rows
 
 
@@ -262,6 +263,10 @@ def article_pages(paper, graphics=None):
     return urls
 
 
+class PublisherChallenge(Exception):
+    """A publisher returned an explicit access challenge with HTTP 200."""
+
+
 def page_image_candidates(page_url, family, doi):
     """Return explicit images only for an exact article DOI. Propagate HTTP errors."""
     request = Request(page_url, headers={
@@ -274,6 +279,11 @@ def page_image_candidates(page_url, family, doi):
             return []
         html = response.read(3_500_000).decode("utf-8", errors="replace")
 
+    # Thieme returns a waiting page with a successful HTTP status instead of
+    # article HTML. Record the block and leave it alone until normal backoff.
+    if (urlparse(final_url).hostname in {"www.thieme-connect.com", "www.thieme-connect.de"}
+            and "This process is protecting Thieme-Connect" in html):
+        raise PublisherChallenge()
     parser = GraphicHTMLParser(final_url, family)
     parser.feed(html)
     if not doi or parser.article_dois != {doi}:
@@ -290,7 +300,7 @@ def valid_candidate(url):
 
 def display_status(reason):
     """Map the precise reason code to the corresponding website message key."""
-    if reason.endswith(("http_403", "http_403_challenge", "authentication_required")):
+    if reason == "PublisherChallenge" or reason.endswith(("http_403", "http_403_challenge", "authentication_required")):
         return "access_denied"
     if reason in {"expired_url", "http_404", "http_410", "invalid_url", "invalid_image_response"}:
         return "image_unreachable"
@@ -476,6 +486,9 @@ def main():
     cache = verified_feed_links(cache_path)
     cache.update(load_previous_image_cache())
     feed_index = retain_recent_feed_links(load_feed_index(), cache_path)
+    # Never replace primary feed matches or refresh their 60-day retention
+    # from a third-party copy. The normal image verifier handles all candidates.
+    feed_index.update(history_index(papers, feed_index))
 
     backfill = backfill_batch(papers)
     page_retries = page_retry_batch(papers, backfill, feed_index)

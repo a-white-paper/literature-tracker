@@ -271,6 +271,34 @@ class GraphicHTMLParser(HTMLParser):
         self.handle_endtag(tag)
 
 
+def nml_abstract_image(markup, base, doi):
+    """Return the unique unnumbered abstract illustration for Nano-Micro Letters.
+
+    Require the exact article and journal as well as the audited Abstract
+    section layout. A social preview, Highlights image or Fig1 is insufficient.
+    The caller checks citation_doi and verifies the actual image response.
+    """
+    article = re.fullmatch(r"10\.1007/s40820-(\d{3})-(\d{5})-[\dx]", doi)
+    if not article or urlparse(base).path.lower() != "/article/" + doi:
+        return []
+    sections = re.findall(r'<section\b[^>]*\bdata-title="Abstract"[^>]*>(.*?)</section>', markup, re.S)
+    if len(sections) != 1 or sections[0].count("<figure") != 1:
+        return []
+    section = sections[0]
+    if not re.search(r'<h2\b[^>]*>Abstract</h2>.*</p>\s*<div\b[^>]*data-test="figure"[^>]*>'
+                     r'\s*<figure>[^<]*(?:(?!</figure>).)*</figure>\s*(?:</div>\s*)+$', section, re.S):
+        return []
+    parser = GraphicHTMLParser(base, "springer")
+    parser.feed(section)
+    if len(parser.raw_images) != 1:
+        return []
+    image = parser.raw_images[0]
+    parsed = urlparse(image)
+    stem = f"40820_2{article[1]}_{int(article[2])}_Figa_HTML.png"
+    expected = f"/lw685/springer-static/image/art:{doi}/MediaObjects/{stem}"
+    return [image] if parsed.netloc == "media.springernature.com" and unquote(parsed.path) == expected else []
+
+
 def springer_abstract_images(markup, base, doi):
     """Return images from the Springer abstract subheading for the requested DOI.
 
@@ -284,6 +312,8 @@ def springer_abstract_images(markup, base, doi):
         r'\s*<div\b[^>]*\bdata-test="figure"[^>]*>\s*<figure>(.*?)</figure>',
         markup, re.I | re.S,
     )
+    if not blocks:
+        return nml_abstract_image(markup, base, doi)
     if len(blocks) != 1:
         return []
     parser = GraphicHTMLParser(base, "springer")

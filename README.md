@@ -14,7 +14,9 @@
 ## 如何判断 TOC
 
 - 仅接收明确图文摘要标签或已验证的出版商专用位置。跳过封面、普通正文插图、社交图片、标识符冲突和多图歧义。ACS 的订阅卡片须满足官方来源与 CDN 路径 DOI 规则。
-- Springer 正文需要匹配的 citation_doi、摘要区内明确的 Graphical Abstract 小标题、紧邻的单张图以及图片路径中的相同 DOI。页面头部的社交预览图不能作为证据。
+- `feed_history.py` 通过 [Feedly 公开订阅接口](https://docs.feedly.com/reference/streams-api) 查询已从 ACS 和 Wiley 当前目录滚出的文章。只发送期刊订阅地址，每个来源最多读取 50 条，不翻页。要求原始订阅地址、文章标识、原文链接与唯一图片路径都和目标 DOI 对应。Wiley 还须匹配文章类别和指定图文摘要位置。忽略正文引用和第三方缩略图，核验失败时保留原有数据。遇到授权限制或限流时停止该轮订阅历史查询。
+- Springer 正文需要匹配的 citation_doi、摘要区内明确的 Graphical Abstract 小标题、紧邻的单张图以及图片路径中的相同 DOI。[Nano-Micro Letters 的另一种版式](https://link.springer.com/article/10.1007/s40820-026-02359-6) 将唯一未编号的摘要图直接放在 Abstract 段落末尾。仅该刊允许这种位置，要求期刊编号、年份、文章号、完整 DOI 和 `Figa_HTML.png` 均匹配，排除正文编号图和社交预览。
+- Thieme 有时返回 HTTP 200 和访问等待页。遇到已核实的提示文字时记录 `PublisherChallenge` 和访问受限状态，按原有退避计划复查。
 - Wiley 的 adsc、ejoc、celc、tcr、[cssc](https://onlinelibrary.wiley.com/feed/1864564X/most-recent)、[cbic](https://onlinelibrary.wiley.com/feed/14397633/most-recent) 和 [cmtd](https://onlinelibrary.wiley.com/feed/26289725/most-recent) 使用期刊目录中研究或综述条目的首图及短摘要，随后为独立论文摘要。要求来源、期刊域名、ISSN、文章编号和完整结构吻合。单独出现 `blkfxd` 不构成证据。`WILEY_RECOVERY` 仅提供图片候选，不新增文献。[EcoEnergy](https://onlinelibrary.wiley.com/feed/28359399/most-recent) 和 [Transformative Chemistry](https://onlinelibrary.wiley.com/feed/29982006/most-recent) 使用明确带有 `-toc-` 的目录图。新增期刊须验证真实 XML 结构和封面反例。
 - ACS 开放存档有时同时包含 `graphical` 和 `toc-graphic` 两个摘要。优先使用唯一的 `toc-graphic` 槽位和其中唯一的直接图片，拒绝同一槽位内的多图歧义。例子见 [PMC13822787 的公开 XML](https://pmc-oa-opendata.s3.amazonaws.com/PMC13822787.1/PMC13822787.1.xml)。
 - Elsevier 只在 Crossref 返回的 DOI、唯一 PII（文章标识符）与出版社主链接中的 PII 完全一致时检查官方 CDN 的 `-ga1.jpg` 图文摘要。拒绝重定向，不尝试普通的 `-gr1` 正文插图。记录对应的 Crossref 数据来源。

@@ -5,6 +5,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from publisher_toc import load_feed_index, canonical_doi, image_access_status, verified_feed_links
 from archive_toc import archive_graphics, prepare_archive_rows
+from feed_history import history_index
 from fetch_toc import backfill_batch, valid_candidate
 
 def probe_archive(paper, rows, errors):
@@ -30,6 +31,9 @@ def main():
     proofs = verified_feed_links(Path(__file__).resolve().parents[1] / "toc_feed_cache.json")
     print(f"Independently verified feed cache: {len(proofs)} DOI links")
     missing = [p for p in papers if not p.get("toc_url")]
+    history = history_index(missing, index)
+    print(f"TOC history matches: {len(history)}")
+    index.update(history)
     matches = [p for p in missing if canonical_doi(p.get("doi")) in index]
     with ThreadPoolExecutor(max_workers=4) as pool:
         retained = [p for p in papers if p.get("toc_url")]
