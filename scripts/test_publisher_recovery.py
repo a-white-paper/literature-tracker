@@ -3,7 +3,7 @@
 import hashlib
 import json
 import unittest
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
@@ -11,7 +11,8 @@ from urllib.error import HTTPError
 
 from archive_toc import archive_graphics, get_bytes, graphical_refs
 from check_archive import check_archive
-from fetch_toc import backfill_batch, crossref_article_pages, enrich_one, page_image_candidates
+from fetch_toc import (backfill_batch, crossref_article_pages, enrich_one, page_image_candidates,
+                       page_retry_batch)
 from pmc_open import current_versions, open_graphics
 from publisher_toc import (elsevier_graphic, http_status, image_matches_type, matches_image_doi,
                            parse_feed, retain_recent_feed_links,
@@ -69,6 +70,24 @@ class RecoveryTests(unittest.TestCase):
         self.assertFalse(parse_feed(xml, FEED, "wiley"))
         for token in (b"Review", b"tcr70274", b"The Chemical Record", b"<br/>"):
             self.assertFalse(parse_feed(xml.replace(token, b"Cover"), feed, "wiley"))
+
+    def test_chemistry_europe_directory_slots(self):
+        """Verify real directory formats and reject wrong journals, assets and covers."""
+        for code, number, issn, name in [
+            ("cssc", "71283", "1864564X", "ChemSusChem"),
+            ("cbic", "70635", "14397633", "ChemBioChem"),
+            ("cmtd", "70178", "26289725", "Chemistry–Methods"),
+        ]:
+            feed = FEED.replace("10990690", issn)
+            doi = f"10.1002/{code}.{number}"
+            image = IMAGE.replace("ejoc70884", code + number)
+            item = (ITEM.replace(DOI, doi).replace(IMAGE, image)
+                    .replace("European Journal of Organic Chemistry", name))
+            xml = ('<rss xmlns:content="urn:content">' + item + '</rss>').encode()
+            self.assertEqual(parse_feed(xml, feed, "wiley"), {doi: image})
+            self.assertFalse(parse_feed(xml, FEED, "wiley"))
+            for token in (name.encode(), b"Research Article", (code + number).encode(), b"<br/>"):
+                self.assertFalse(parse_feed(xml.replace(token, b"Cover"), feed, "wiley"))
 
     def test_elsevier_registered_graphic(self):
         """Crossref DOI and both PII fields must agree before looking for ga1."""
@@ -186,6 +205,45 @@ class RecoveryTests(unittest.TestCase):
         self.assertEqual(backfill_batch([failed, miss, {"doi": "10.1021/test"}]), {2})
         self.assertEqual(failed["toc_status"], "request_failed")
         self.assertEqual(miss["toc_archive_result"], "no_archive_match")
+
+    def test_page_retry_rotation(self):
+        """A cached archive miss must not suppress retries of failed landing pages."""
+        start = datetime(2026, 12, 13, tzinfo=timezone.utc)
+        paper = dict(doi=DOI, toc_status="access_denied", toc_checked=start.isoformat(),
+                     toc_archive_result="no_archive_match",
+                     toc_archive_retry=(start + timedelta(days=14)).isoformat())
+        timeout = dict(paper, toc_status="request_failed")
+        day1, day3 = start + timedelta(days=1), start + timedelta(days=3)
+        self.assertEqual(page_retry_batch([paper, timeout], set(), {}, day1), {1})
+        self.assertEqual(page_retry_batch([paper], set(), {}, day3), {0})
+        self.assertFalse(page_retry_batch([paper], set(), {DOI: (IMAGE, FEED)}, day3))
+        self.assertFalse(page_retry_batch([paper], {0}, {}, day3))
+        self.assertEqual(len(page_retry_batch([timeout] * 70, set(), {}, day3)), 10)
+        self.assertEqual(len(page_retry_batch([timeout] * 70, set(range(58)), {}, day3)), 2)
+        for extra in (dict(toc_url=IMAGE), dict(toc_status="not_found"),
+                      dict(toc_archive_error="TimeoutError"), dict(toc_denied_link="fingerprint"),
+                      dict(toc_page_failures=2), dict(toc_checked="invalid")):
+            self.assertFalse(page_retry_batch([dict(paper, **extra)], set(), {}, day3))
+
+    def test_page_only_retry(self):
+        """Recheck an article without repeating PMC, clearing failures on success."""
+        paper = dict(doi=DOI, toc_url="", toc_status="request_failed",
+                     toc_archive_result="no_archive_match", toc_archive_retry="2026-12-27")
+        with patch("fetch_toc.archive_graphics") as archive, \
+                patch("fetch_toc.article_pages", return_value=[FEED]), \
+                patch("fetch_toc.page_image_candidates") as page, \
+                patch("fetch_toc.image_access_status", return_value="verified"):
+            page.side_effect = HTTPError(FEED, 404, "", {}, None)
+            _, failed = enrich_one(0, paper, {}, {}, retry_page=True)
+            self.assertEqual(failed["toc_status"], "request_failed")
+            self.assertEqual(failed["toc_page_failures"], 2)
+            self.assertEqual(failed["toc_archive_retry"], paper["toc_archive_retry"])
+            page.side_effect = None
+            page.return_value = [IMAGE]
+            _, success = enrich_one(0, failed, {}, {}, retry_page=True)
+            self.assertEqual(success["toc_url"], IMAGE)
+            self.assertNotIn("toc_page_failures", success)
+            archive.assert_not_called()
 
     def test_retry_delays(self):
         """Retry transient archive failures twice and never retry 403."""
