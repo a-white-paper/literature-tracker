@@ -28,6 +28,8 @@ on:
       - "scripts/enrich_bilingual_metadata.py"
       - "scripts/normalize_affiliation_display.py"
       - "scripts/fetch_toc.py"
+      - "scripts/feed_history.py"
+      - "scripts/test_toc_archive_tools.py"
       - "scripts/archive_toc.py"
       - "scripts/pmc_open.py"
       - "scripts/check_archive.py"
@@ -88,6 +90,8 @@ jobs:
           python -m unittest discover -s scripts -v
           python -m py_compile scripts/enrich_ai.py
           node --check app.js
+          node --check toc-status.js
+          node --check scripts/toc_browser.cjs
           node --check personal-library.js
           node --check research-tools.js
           node scripts/test_personal_library.cjs

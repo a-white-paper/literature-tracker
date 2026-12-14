@@ -765,13 +765,20 @@ def image_is_accessible(image_url):
     return image_access_status(image_url) == "verified"
 
 
-def retain_recent_feed_links(index, path, today=None, verified=None):
-    """Keep public feed URLs for 60 days while OpenAlex catches up with feeds.
+def current_evidence(doi, entry):
+    """Return whether a stored candidate satisfies the current publisher policy."""
+    return publisher_family(doi) != "wiley" or entry.get("evidence_version") == WILEY_EVIDENCE_VERSION
+
+
+def retain_recent_feed_links(index, path, today=None, verified=None, wanted=(), history=None):
+    """Keep the durable DOI index and return recent or explicitly requested candidates.
 
     No image files are stored. Only entries with canonical DOI keys, a usable
     HTTPS image URL and a feed source from this run or a previous run are kept.
-    Optional verified maps DOIs to independently checked (image, source) pairs.
-    Return recent candidates and raise ValueError for a malformed cache.
+    Direct observations outrank historical copies. Never renew verification
+    merely because a DOI was seen. Old records outside the 60-day hot set
+    are returned only for wanted DOIs and must pass fresh verification.
+    Raise ValueError without replacing the file if the index is corrupt.
     """
     today = today or datetime.now(timezone.utc).date()
     cutoff = today - timedelta(days=FEED_RETENTION_DAYS)
@@ -784,18 +791,22 @@ def retain_recent_feed_links(index, path, today=None, verified=None):
 
     retained = {}
     for doi, record in previous.items():
-        if not isinstance(record, dict):
+        if (not isinstance(record, dict) or not doi or canonical_doi(doi) != doi
+                or not public_image_url(record.get("image"), "")
+                or not matches_image_doi(record["image"], doi) or not record.get("source")):
+            raise ValueError(f"Invalid stored TOC candidate: {doi}")
+        date.fromisoformat(record.get("seen", ""))
+        retained[doi] = record
+    for doi, (image, source) in (history or {}).items():
+        if doi in index or (doi in retained and current_evidence(doi, retained[doi])):
             continue
-        try:
-            seen = date.fromisoformat(record.get("seen", ""))
-        except (ValueError, TypeError):
-            continue
-        if (cutoff <= seen <= today and canonical_doi(doi) == doi
-                and public_image_url(record.get("image"), "")
-                and matches_image_doi(record["image"], doi)
-                and record.get("source")):
-            retained[doi] = record
+        if not source or not doi or canonical_doi(doi) != doi or not public_image_url(image, "") or not matches_image_doi(image, doi):
+            raise ValueError(f"Invalid historical candidate: {doi}")
+        retained[doi] = {"image": image, "source": source, "seen": today.isoformat(),
+                         "origin": "history", "evidence_version": WILEY_EVIDENCE_VERSION}
     for doi, (image, source) in index.items():
+        if not source or not doi or canonical_doi(doi) != doi or not public_image_url(image, "") or not matches_image_doi(image, doi):
+            raise ValueError(f"Invalid live candidate: {doi}")
         prior = retained.get(doi, {})
         retained[doi] = {"image": image, "source": source, "seen": today.isoformat()}
         # A publisher rotation must not transfer verification to a fresh URL.
@@ -814,7 +825,8 @@ def retain_recent_feed_links(index, path, today=None, verified=None):
     # Older Wiley caches include cover records. Keep their URLs until expiry
     # but require new feed evidence before promoting one into papers.json.
     return {doi: (r["image"], r["source"]) for doi, r in retained.items()
-            if publisher_family(doi) != "wiley" or r.get("evidence_version") == WILEY_EVIDENCE_VERSION}
+            if current_evidence(doi, r) and r["seen"] <= today.isoformat()
+            and (doi in wanted or r["seen"] >= cutoff.isoformat())}
 
 
 def verified_feed_links(path, today=None):

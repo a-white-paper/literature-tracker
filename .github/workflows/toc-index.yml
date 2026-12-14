@@ -1,0 +1,45 @@
+name: Collect TOC index
+
+on:
+  # The full literature jobs handle 00:00 and 12:00 UTC.
+  schedule:
+    - cron: "0 3,6,9,15,18,21 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Share the writer lock with the full update, and fetch main after acquiring it.
+concurrency:
+  group: literature-update
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Collect public journal links only
+        run: python scripts/fetch_toc.py --index-only
+      - name: Protect published papers and existing DOI records
+        run: |
+          git diff --exit-code -- papers.json ai_enrichment.json weekly_report.md
+          python scripts/check_archive.py
+      - name: Publish changed index only
+        run: |
+          git add -- toc_feed_cache.json
+          if git diff --cached --quiet; then
+            echo "No new TOC candidates."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Collect public TOC links"
+          git push origin HEAD:main

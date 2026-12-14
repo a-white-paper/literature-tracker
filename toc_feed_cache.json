@@ -1241,6 +1241,14 @@
     "seen": "2026-12-14",
     "source": "https://onlinelibrary.wiley.com/feed/16154169/most-recent"
   },
+  "10.1002/adsc.70880": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/5f70470b-f7a4-4524-8045-2b37375f995d/adsc70880-blkfxd-0001-m.png",
+    "origin": "history",
+    "seen": "2026-12-14",
+    "source": "https://onlinelibrary.wiley.com/feed/16154169/most-recent",
+    "verified": "2026-12-14"
+  },
   "10.1002/adsc.70884": {
     "evidence_version": 2,
     "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/0a1add95-4b1b-4359-8f10-2eae7a1bb2d0/adsc70884-blkfxd-0001-m.png",
@@ -1259,6 +1267,14 @@
     "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/1f1a21dc-6ea4-4b1f-87af-ebda84fdf44c/adsc70900-blkfxd-0001-m.png",
     "seen": "2026-12-14",
     "source": "https://onlinelibrary.wiley.com/feed/16154169/most-recent"
+  },
+  "10.1002/adsc.70901": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/d5196e93-24bd-44d8-a95c-40c9061495c4/adsc70901-blkfxd-0001-m.png",
+    "origin": "history",
+    "seen": "2026-12-14",
+    "source": "https://onlinelibrary.wiley.com/feed/16154169/most-recent",
+    "verified": "2026-12-14"
   },
   "10.1002/adsc.70910": {
     "evidence_version": 2,
@@ -4609,6 +4625,14 @@
     "seen": "2026-12-14",
     "source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent"
   },
+  "10.1002/anie.1330012": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/e44e0c28-1044-453a-8381-1a847b1ac57c/anie75789-gra-0001-m.png",
+    "origin": "history",
+    "seen": "2026-12-14",
+    "source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
+    "verified": "2026-12-14"
+  },
   "10.1002/anie.1383236": {
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/d11a2c3a-d80a-40c7-b6c4-4c493d8c6873/anie76134-gra-0001-m.png",
@@ -4627,11 +4651,27 @@
     "seen": "2026-12-14",
     "source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent"
   },
+  "10.1002/anie.1454878": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/03c86fd2-eacf-4e3a-b37c-77cd9c570c35/anie75771-gra-0001-m.png",
+    "origin": "history",
+    "seen": "2026-12-14",
+    "source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
+    "verified": "2026-12-14"
+  },
   "10.1002/anie.1470781": {
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/0b2901b4-de90-4530-a700-05e5e0912a81/anie75594-gra-0001-m.png",
     "seen": "2026-12-14",
     "source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent"
+  },
+  "10.1002/anie.1618909": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/0ebcc2a8-30ba-4566-8878-dd3c6295af34/anie75853-gra-0001-m.png",
+    "origin": "history",
+    "seen": "2026-12-14",
+    "source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
+    "verified": "2026-12-14"
   },
   "10.1002/anie.1660388": {
     "evidence_version": 2,
@@ -4693,6 +4733,14 @@
     "seen": "2026-12-14",
     "source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent"
   },
+  "10.1002/anie.1949347": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/c60e8b11-60bc-4328-a4d8-366643765173/anie75709-gra-0001-m.png",
+    "origin": "history",
+    "seen": "2026-12-14",
+    "source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
+    "verified": "2026-12-14"
+  },
   "10.1002/anie.2026-m0111093800": {
     "image": "https://onlinelibrary.wiley.com/cms/asset/90fb2ca0-c710-44d0-a240-f2f575161a9f/anie75641-gra-0001-m.png",
     "seen": "2026-12-13",
@@ -4717,6 +4765,14 @@
     "image": "https://onlinelibrary.wiley.com/cms/asset/e4188143-9c27-4ed2-b5d3-80d24197e410/anie75652-gra-0001-m.png",
     "seen": "2026-12-13",
     "source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent"
+  },
+  "10.1002/anie.2063270": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/327efeab-8dd6-49e4-b4fe-54fbaedf34d3/anie75590-gra-0001-m.png",
+    "origin": "history",
+    "seen": "2026-12-14",
+    "source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
+    "verified": "2026-12-14"
   },
   "10.1002/anie.2146636": {
     "evidence_version": 2,
@@ -4892,6 +4948,14 @@
     "seen": "2026-12-14",
     "source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent"
   },
+  "10.1002/anie.3685132": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/fa1bc26b-b81c-4509-9ec9-8fcd75192c1e/anie75893-gra-0001-m.png",
+    "origin": "history",
+    "seen": "2026-12-14",
+    "source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
+    "verified": "2026-12-14"
+  },
   "10.1002/anie.3787629": {
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/ec55524f-ab18-4360-be06-7f36b07148e2/anie75508-gra-0001-m.png",
@@ -4910,11 +4974,27 @@
     "seen": "2026-12-14",
     "source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent"
   },
+  "10.1002/anie.3874961": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/73752f39-d92e-45af-b762-d65a50801c73/anie75884-gra-0001-m.png",
+    "origin": "history",
+    "seen": "2026-12-14",
+    "source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
+    "verified": "2026-12-14"
+  },
   "10.1002/anie.3875027": {
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/3c25ef41-b10e-4c5c-814f-c164993cc369/anie75945-gra-0001-m.png",
     "seen": "2026-12-14",
     "source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent"
+  },
+  "10.1002/anie.3995081": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/4dd96fda-bc9b-43df-9929-f7f01f9cff8f/anie75778-gra-0001-m.png",
+    "origin": "history",
+    "seen": "2026-12-14",
+    "source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
+    "verified": "2026-12-14"
   },
   "10.1002/anie.4076828": {
     "evidence_version": 2,
@@ -5156,6 +5236,14 @@
     "seen": "2026-12-14",
     "source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent"
   },
+  "10.1002/anie.6800092": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/bdff60d1-bc87-4b36-b866-d73a4317e620/anie75874-gra-0001-m.png",
+    "origin": "history",
+    "seen": "2026-12-14",
+    "source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
+    "verified": "2026-12-14"
+  },
   "10.1002/anie.6823246": {
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/a9364448-7fd0-4ac2-a042-44f2341d7883/anie75597-gra-0001-m.png",
@@ -5167,6 +5255,14 @@
     "image": "https://onlinelibrary.wiley.com/cms/asset/8e418191-3ef5-4ee2-9921-373a113a6e62/anie76087-gra-0001-m.png",
     "seen": "2026-12-14",
     "source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent"
+  },
+  "10.1002/anie.6905638": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/ed30c53f-c6dd-4a11-86b5-9b8ae68c32a5/anie75013-gra-0001-m.png",
+    "origin": "history",
+    "seen": "2026-12-14",
+    "source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
+    "verified": "2026-12-14"
   },
   "10.1002/anie.7092575": {
     "evidence_version": 2,
@@ -5197,6 +5293,22 @@
     "image": "https://onlinelibrary.wiley.com/cms/asset/eb4873b2-6168-4b5b-993f-d01fccc5c374/anie75535-gra-0001-m.png",
     "seen": "2026-12-14",
     "source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent"
+  },
+  "10.1002/anie.7391422": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/460ddc59-f9b0-4764-b02a-2a7aa69a29e4/anie75799-gra-0001-m.png",
+    "origin": "history",
+    "seen": "2026-12-14",
+    "source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
+    "verified": "2026-12-14"
+  },
+  "10.1002/anie.7446308": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/33b29713-f989-4c02-adf1-af1dcf404c59/anie75693-gra-0001-m.png",
+    "origin": "history",
+    "seen": "2026-12-14",
+    "source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
+    "verified": "2026-12-14"
   },
   "10.1002/anie.7489823": {
     "evidence_version": 2,
@@ -5348,6 +5460,14 @@
     "seen": "2026-12-14",
     "source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent"
   },
+  "10.1002/anie.8795143": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/431db509-fb76-4d83-81b5-437800719989/anie75831-gra-0001-m.png",
+    "origin": "history",
+    "seen": "2026-12-14",
+    "source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
+    "verified": "2026-12-14"
+  },
   "10.1002/anie.8928500": {
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/5995f029-f5db-496f-969d-c1811aa4b198/anie74825-gra-0001-m.png",
@@ -5360,11 +5480,27 @@
     "seen": "2026-12-14",
     "source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent"
   },
+  "10.1002/anie.9101626": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/02f6164f-8906-447f-8be4-3cf5e6d08d1f/anie75806-gra-0001-m.png",
+    "origin": "history",
+    "seen": "2026-12-14",
+    "source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
+    "verified": "2026-12-14"
+  },
   "10.1002/anie.9181872": {
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/3d01a797-e53a-4a22-98b5-8b5392d4f98d/anie76080-gra-0001-m.png",
     "seen": "2026-12-14",
     "source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent"
+  },
+  "10.1002/anie.9261601": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/4d437548-9870-4ac3-bb23-4d51ebfc102f/anie75675-gra-0001-m.png",
+    "origin": "history",
+    "seen": "2026-12-14",
+    "source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
+    "verified": "2026-12-14"
   },
   "10.1002/anie.9274948": {
     "evidence_version": 2,
@@ -6062,6 +6198,14 @@
     "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/4a6cabfc-add2-4227-89a3-245a653b3ff7/chem71866-gra-0001-m.png",
     "seen": "2026-12-14",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
+  },
+  "10.1002/chem.71867": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/ae60d5e5-e97d-4a03-88dc-308548e839fe/chem71867-gra-0001-m.png",
+    "origin": "history",
+    "seen": "2026-12-14",
+    "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent",
+    "verified": "2026-12-14"
   },
   "10.1002/chem.71868": {
     "evidence_version": 2,
@@ -10567,6 +10711,14 @@
     "seen": "2026-12-14",
     "source": "https://onlinelibrary.wiley.com/feed/16136829/most-recent"
   },
+  "10.1002/smll.76501": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/4dfdb194-3b0a-46fa-99b6-2bef7d650880/smll76501-gra-0001-m.png",
+    "origin": "history",
+    "seen": "2026-12-14",
+    "source": "https://onlinelibrary.wiley.com/feed/16136829/most-recent",
+    "verified": "2026-12-14"
+  },
   "10.1002/smll.76502": {
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/36ed5523-97af-464e-bd78-c940bb1c63b2/smll76502-gra-0001-m.png",
@@ -12076,6 +12228,14 @@
     "seen": "2026-12-14",
     "source": "https://pubs.acs.org/rss/inocaj/currentIssue.xml"
   },
+  "10.1021/acs.inorgchem.6c02488": {
+    "evidence_version": 2,
+    "image": "https://acs.silverchair-cdn.com/acs/content_public/journal/inocaj/pap/10.1021_acs.inorgchem.6c02488/1/ic6c02488_0009.png?Expires=2147483647&Signature=fn1Hi8VXwAyR~mG5zYz2KosIehMzT0Sj8GvXldPajoS1RHzCHLHg6g8vp7~U9wlxaSPw8bpkLS5~ej~uy5fP6GcgWparnMIhDko3FB0p8vC5Up0M27l9nsGjL0yH1N2fr~ZhgFu~JJp65pD1QN1524s7VFrCO2~VFFVK2vHTCQmsbUNzIcM-9ueuyNd1I~6ZpcAV6NjwLwIp0KQK9uWSyOuptr4cNMOnQbne4qQgu6A~Q0GPzrtGgCeW8gm5EdpHye-4nloDX8CO392zLJnuXzlZ8YCFsST~3Uetquq0NezxzCJlsZFgznkKjWgYLQeVG~ZnL1jTljFNZTI2kKG9OQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+    "origin": "history",
+    "seen": "2026-12-14",
+    "source": "https://pubs.acs.org/rss/inocaj/asap.xml",
+    "verified": "2026-12-14"
+  },
   "10.1021/acs.inorgchem.6c02589": {
     "image": "https://acs.silverchair-cdn.com/acs/content_public/journal/inocaj/65/48/10.1021_acs.inorgchem.6c02589/1/ic6c02589_0013.png?Expires=2147483647&Signature=Mkw59uxJ3G-Q2fasiyCp27E~rkDpDLvh66h9yoN5KYBy3ka7GKXaFT24KCyPyNlXPdpBIt9JMvvGmaaa2mACGk0vR3AD8f~JpHmyFUw2AWXhRCiCT4kczd6tnlZYM3~48iRrNVvEBy7644MPYjYgx08~-x5rmEwK7epW66Aq5ZQ69O-IEr5MaiLWCfSMRTkhyrfpx3dz~XOEWyXrpG04jevhaMxSArZDUIQYAM2akUQNlW1g6p3Wxa0wEVWfBMrjZPiZ9~1CMElxIGEfO0iZMIdweVbr63Q~bLopHOQ63w0Ce92AcFlZ56cyJOXcq8m9U19AWTFXXZ3DMC0YqbXHvw__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
     "seen": "2026-12-14",
@@ -12546,6 +12706,14 @@
     "seen": "2026-12-14",
     "source": "https://pubs.acs.org/rss/joceah/currentIssue.xml"
   },
+  "10.1021/acs.joc.6c02142": {
+    "evidence_version": 2,
+    "image": "https://acs.silverchair-cdn.com/acs/content_public/journal/joceah/pap/10.1021_acs.joc.6c02142/1/jo-2026-02142e_0009.svg?Expires=2147483647&Signature=acwTtgf2o93a~qulx3wAojPCKfW1Nxk22BV2IqO7v8ndsy9SksK3OuCxmKXcFQML0ij9yyHSxSTgbNCV8VUcgwj8yzw5AMZLmJtbDZ--2L0UTRSOAjFTlb8CGw5L5OglN-negR4zXiEEEKv7Cdtw22ldpBvJBZ~RBKN0bocEphmJmvKcNb5pmY3Nl4f-~GJhC8zYR49ej~lfv2r4FJy0gO2yDmfvbiUlSBVTx0rOeiX1DGU8pG7oenKvRvJ2ClANV6suLIQtFGqy8r8Nv2pa2EWyMnLaItZA92v2WVsLKs7XTV-nGvzrQheP7952yRagPgxkud1rEReqlsuyQ4dbQQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+    "origin": "history",
+    "seen": "2026-12-14",
+    "source": "https://pubs.acs.org/rss/joceah/asap.xml",
+    "verified": "2026-12-14"
+  },
   "10.1021/acs.joc.6c02191": {
     "image": "https://acs.silverchair-cdn.com/acs/content_public/journal/joceah/91/49/10.1021_acs.joc.6c02191/1/jo-2026-021916_0016.png?Expires=2147483647&Signature=w9nnVC4jBPDrAywcsR3q1kVrZfkFs2xE1Chvs~6W~NssQ17BtzPH5SPUyKLv1FSJOjbevcb1A3~-JPMmOcQIZZASqgVw92P7j~QwziE9VgyoeImujZFGPJbsmEZ2MCfJ~8Bz0i8~G0gz10tPjVSMo8pOUZ0mSnoI-qmlnBlPTxl8LtuxFOe6MLlbvbwgJuObSXJ4Cy4qXKGVbTkMJIl1aVr8FMQuueBgxzURpPlOyBPr4ug5Xk~jifRbzp3~e~SV7zz0jrQOtF9DbKXLXsbo9y0bvvjrst1fz~U8Rvn6RHOUJ8JA0y0nqD9q6GKAJ-yGNpEydG8d~hgmwLrhDPW6Pw__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
     "seen": "2026-12-14",
@@ -12645,6 +12813,14 @@
     "image": "https://acs.silverchair-cdn.com/acs/content_public/journal/joceah/pap/10.1021_acs.joc.6c02596/1/jo-2026-02596z_0007.svg?Expires=2147483647&Signature=HJv5yXV-hSSxtiet9cX~vwtNNj6mGaEnYT5Ey2Mmk~VfjCfvMchl6XwTBC47L9QaF3SIZLNJonzV1GNw3xgMOVp-Y02E7aZ90HiR7buuq3AlqocwxmpTGlYuREO9ASLq7YZyRf0u9vPKycWFLjaH99m1fLvHCB4WFqiTlW2ATK8WqFLwdMA2VEAr85kSttEiRiHPqlgVUCXlOaAX28fVTzT3k1j9MuDqo5X8NXgy71NngBCluk0td35wKBQd~Z2B-UQe~FD1rxWsUMuKEEf1xRlatkJm1pHOkfaMISuGnyFcsL1iBt4vhPqo1CvnoJPAEPHAAa-Ia8MS8gSraXDBFw__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
     "seen": "2026-12-14",
     "source": "https://pubs.acs.org/rss/joceah/asap.xml"
+  },
+  "10.1021/acs.jpclett.6c02820": {
+    "evidence_version": 2,
+    "image": "https://acs.silverchair-cdn.com/acs/content_public/journal/jpclcd/pap/10.1021_acs.jpclett.6c02820/1/jz6c02820_0005.png?Expires=2147483647&Signature=qtzzttLcDgP3jqohZ4W7gKyx6a3iwFfbsA2kYpNZbD1uiHEO9QSk91UCdEmyVRgpYn2Q5LgT~etIVgELfcpUnnq3PhZNaEwC996C69D2Gmah80BFGRQ7TtSAQFPOjeojKxHtsK9QuzzrGtI3uq8by2WFxs9I9eZ9X1AX3-SiyWU1Fu3lnKZHrszPHwOZ8WUH4LSpoXshhlFiVF6qNj2nPb1Hn~ZgPO~GcKUQ83zCBc6yyVd1W7KcGFCFy2sRjVIPb6537S6dRDCTDdy3XylnhycIYgX4lR26bpmZtRY1ANmbdkD1kjmu3PMb9xa93Zzl4tic1CdoPwLUsEd7o-K0-A__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+    "origin": "history",
+    "seen": "2026-12-14",
+    "source": "https://pubs.acs.org/rss/jpclcd/asap.xml",
+    "verified": "2026-12-14"
   },
   "10.1021/acs.oprd.6c00130": {
     "image": "https://acs.silverchair-cdn.com/acs/content_public/journal/oprdfk/30/11/10.1021_acs.oprd.6c00130/1/op6c00130_0006.png?Expires=2147483647&Signature=Q7ht1yZ~x9zeQIBIckKu4ffUZLeLgB8crlGO2UX9aitb7umATHnWcvsWCX6rkrHFxBxGWtBa1U6KE~0zx7Tm4tBAaPeJ6y1V6tBXCttjvNI2ifyWWpDUPid93sCFDp25fdXXvu6l6C2J2FFQvZYwBB58gudEUC-hiKyScAFJlaIQ3RMKpNeAS0wpsYSfnEyWD~D1QZHmeioTVsutNw8ISIocMa6akmpXMlm7p8Nv3T56p6slLJvV7LLDtWa2FQ08o5njjGLYMfZvhgDDplE7iu7-kNIQnaZ8nRVqPwl1imoLj4lEYzisoRGmEGBdIEqBaLBE~QYgpI6~deSBQGrZNA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
@@ -12846,20 +13022,52 @@
     "seen": "2026-12-14",
     "source": "https://pubs.acs.org/rss/orgnd7/asap.xml"
   },
+  "10.1021/acs.orglett.6c03767": {
+    "evidence_version": 2,
+    "image": "https://acs.silverchair-cdn.com/acs/content_public/journal/orlef7/pap/10.1021_acs.orglett.6c03767/1/ol6c03767_0006.png?Expires=2147483647&Signature=X~3SZaOkf-rlcBMKLeYl3yt9rSEk5OzhcWnIQMYpQhFzp1mrfMDrH7y78TZ4Y1Yo-qLhurNpl3nlQUQUOndgeOTaFpeiAO1KTLYkRWg8qFKyiKZF4UjhwDh5qRA-OEPKZfFVkQTyClib--rlNNJMU2nhxfSHKr8BNsQNUML2unPdSQQfHPXDFzE0W7m2EKQiEaOLpQQ3H3ApksoaOWuaL3ltsFHoEp71RCgSJZcfrE82sPZxXa1cOsijVkbEZDLBECHgCjbJusCJ9pS98xzjszVZbNxNQOhBeAczJ2FedG3CHx9wqUiU1O2445-I9FcWDB6joh5h~jNuB2f41RZUcQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+    "origin": "history",
+    "seen": "2026-12-14",
+    "source": "https://pubs.acs.org/rss/orlef7/asap.xml",
+    "verified": "2026-12-14"
+  },
   "10.1021/acs.orglett.6c04080": {
     "image": "https://acs.silverchair-cdn.com/acs/content_public/journal/orlef7/pap/10.1021_acs.orglett.6c04080/1/ol6c04080_0007.svg?Expires=2147483647&Signature=zoRHRxEhK0JBKEqIKtvRXgtmsDaH-tqgs4I7onZtlGhP6dtU-kJNUXyEFMnT~oJjPws~aofRBYQwJ9IldHWz0BUjsz1gj28kw5b1qQFzO3jsH-bDxCZWQWKU1BadR17UZZpi0QZ95yPrjEkb-rT~jx~JOYgXkhKJiVHzHVL7sAUP7qNvZcCs5Z9ZHXtrO4HfefYCVHC9-iK3Ys2ZFzQVqAQZGQQOUNg7v0yetDWPUmABi-RbqMYu6Hyb~vi3-a8ieV~wkGuz0o258VfhWvRmNBRtc1ER76YJqb-n6rwbpTecEJ4x0mK975w4~yT1DWySez4GvmVW0OmmItv4pvzBZg__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
     "seen": "2026-12-14",
     "source": "https://pubs.acs.org/rss/orlef7/asap.xml"
+  },
+  "10.1021/acs.orglett.6c04299": {
+    "evidence_version": 2,
+    "image": "https://acs.silverchair-cdn.com/acs/content_public/journal/orlef7/pap/10.1021_acs.orglett.6c04299/1/ol6c04299_0006.png?Expires=2147483647&Signature=bJV4I-WY6xiGIZGJ6-HznnfAB-M06vz4i6fpuTCp5VBoFx-WCIfWlPCfpVvNEX76DTWgEMQJkeN2c1X4nuO1AmjlU0HOYJRmu25uUAu6lFPfbT06TDG-0tcIei2CAD8SnnE35774voIOps7xQjFosVhnGtspdUZ1kUZlX4pwJHNLFKr5C9GgW8iaDuu77oOhug1zjAOKeidAaoQ-0rZu~chr5vONDJH9zU9CLAqpW-oMpDTBgEUQs8aTPCM5s24FAE9zI1LxlB-9~EioBV0B-t5uPdG76kc9WhtK091x~wj~~pYUetA5xJn2H6EVoV-Zn-xylr2sUGpB32gUqoyZxQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+    "origin": "history",
+    "seen": "2026-12-14",
+    "source": "https://pubs.acs.org/rss/orlef7/asap.xml",
+    "verified": "2026-12-14"
   },
   "10.1021/acs.orglett.6c04578": {
     "image": "https://acs.silverchair-cdn.com/acs/content_public/journal/orlef7/pap/10.1021_acs.orglett.6c04578/1/ol6c04578_0005.svg?Expires=2147483647&Signature=eGGh3t7OZFU9ZhITEdcuYEYHyPO56y5a6oNkmq~Ge-XQ93bgPs5J~FO-Hl8hkfLIbav1hidkbg6Yt37jZaK7C35k406ZbWOAWjosHUHrCSx5ROK55~w6iCem-dhc9R39YA-CgdDmajfi3x38WpB6oNc21UhWk4ayfVxFiTufo5I~F1gNB1UILUVroA19TDKsWVi6hZdfHojYnpg-8XQwV3-yB6~xIg4gnZSmKTh-KNRCsW0a7CIa2FHoy73ccORHmMyFlagCkRPXmzBaKovE1I1RHU4Nf00-dPTE2Lt14jRTBG~i4U93hAwl7skywUvJCQXwL7ngSCimo3az-Tb~Zg__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
     "seen": "2026-12-14",
     "source": "https://pubs.acs.org/rss/orlef7/asap.xml"
   },
+  "10.1021/acs.orglett.6c04621": {
+    "evidence_version": 2,
+    "image": "https://acs.silverchair-cdn.com/acs/content_public/journal/orlef7/pap/10.1021_acs.orglett.6c04621/1/ol6c04621_0005.svg?Expires=2147483647&Signature=l7MP0nzMmeil8phMjgBgsxzbvW9cbkkhGbXd95PWC-wHCRL7OWK1J96pd8s4VACs2WUUtMAU-eLezbBIMI0oJHZWkhy5coURT9HG8ZGeDg7w8u7VDeWPq1ggOWZ329GMDI-p5dBM9rwbJFPT-FQXtrVSYueF2rSsP-yZOwxkzf7X1kezvQPvdrx5DEX5FqEdCAHiOEaZc8qz5zVE7m-dSRrKpwS-BHV028qcumiTnbHzLcFXjpaGBhDSAxpA9kK39UeXlVbay1LxkCx-N2ZElTUFjEI7~D4OXum~BtNkok-xWBGxX4XvncsYv10~MmSdXh3vzr3SEIl7ZajpqFzrAA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+    "origin": "history",
+    "seen": "2026-12-14",
+    "source": "https://pubs.acs.org/rss/orlef7/asap.xml",
+    "verified": "2026-12-14"
+  },
   "10.1021/acs.orglett.6c04652": {
     "image": "https://acs.silverchair-cdn.com/acs/content_public/journal/orlef7/pap/10.1021_acs.orglett.6c04652/1/ol6c04652_0007.svg?Expires=2147483647&Signature=aDJR8lUnqEiUJJfY42HI6atgpfNeOUCXt-ojDTIdykVG9f5NEALCDUi7uhk4Q8e9ZOiqD34xPPeaEmoA8UyImkxh1fVdnKmvqKAPWpMU~IcERFoHcn6rBBaiqdwqTARkF4JzxRj5EQZYz8B6wV7Ea-i05BAR9VfWMnWWF6RuK8u50K5kobck9HVnmQJLgfjp-PWa-lA6IdBf-qJlT0nHZfpHARiSp9W57ly8phoKzzPRg31hrFrDEw1YQs0Z2ihGxO2lmVb5CakCWE3-VyWDO0VQVST9V4Dhsh0OQ9wdeHKtHl1VLjRnEtowLmnqfzlHYovhvDZ1zyUYGWJHVJxOpg__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
     "seen": "2026-12-14",
     "source": "https://pubs.acs.org/rss/orlef7/asap.xml"
+  },
+  "10.1021/acs.orglett.6c04689": {
+    "evidence_version": 2,
+    "image": "https://acs.silverchair-cdn.com/acs/content_public/journal/orlef7/pap/10.1021_acs.orglett.6c04689/1/ol6c04689_0006.svg?Expires=2147483647&Signature=r5lUzgqb29RBngdh12xsaFIoTWySDIhriAvKFTq6i2aUR~C2KomJz3deS~uMoGWaKuS5nSf1xGsoNxlZzFOyW1oMMUoK90~UL4ydqRrljPlLQ0YmgVO~eyAMcCiwWe4mfHlyg8-9BnMWdSTNuDLiwjhAcdP-rH~G2RF8YkT3VSMsC82zoEUQ1XMacqTlj9V24~xYKv-mCA-Az8pCoHZuY9UTobwxd82jeFMc8jGBEVyqM9zii5qaqBSHjy6ekExY-hwKKQtxAmcD0VU72AoNCaQUyviK5UJ7juGG6Oj0ff7tXtCQWJBZsxOSx2LiJFWawZES2k4SHAjNihKxQZAJAw__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+    "origin": "history",
+    "seen": "2026-12-14",
+    "source": "https://pubs.acs.org/rss/orlef7/asap.xml",
+    "verified": "2026-12-14"
   },
   "10.1021/acs.orglett.6c04745": {
     "image": "https://acs.silverchair-cdn.com/acs/content_public/journal/orlef7/pap/10.1021_acs.orglett.6c04745/1/ol6c04745_0006.svg?Expires=2147483647&Signature=YhNzd3VLZ6zbZVOQ5pUBprV86HsF0Zwn2a1-6FfCcdVG70UmJEK-UNV5SCB-ajWta2kp7DzaX5tVTPQZoiY0laHN4h-AaSjdeOOaromS6~v7IcJulS1tgMcWh9bLcyE3jtmzfw7CTKiHzr88kjEiOGyP2tifTMFKTKM3iCE4Xlb8TsyGxSl66iJiLgJSsu6i7PLMZQcoC26euwScWqZ8ZB2Rw0UO~e6M-EhJiSCvfBY2xaapt9AbQnv365ZwEKoWe3dNSfyi~GjFofsLqtQQ5Q5Wt4VE7wvXMuUebjsX9QsX4NZCOobQUyMXZfY4GVXEvqnNheuEHxL6redDqtiDOg__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
@@ -13076,6 +13284,14 @@
     "seen": "2026-12-14",
     "source": "https://pubs.acs.org/rss/accacs/currentIssue.xml"
   },
+  "10.1021/acscatal.6c06974": {
+    "evidence_version": 2,
+    "image": "https://acs.silverchair-cdn.com/acs/content_public/journal/accacs/pap/10.1021_acscatal.6c06974/1/cs-2026-069745_0012.svg?Expires=2147483647&Signature=ddhKGbOmIJNIlhrEsW95y~73oH6QasEIqDElUF6gaWKQQBQku1ZccZgws5foGMx7VXQrPnHUQWmJIvXsNABdNk3MmR~doFJlM9YI2MZG8X1uO2BvKZ4u7w6WPguLX51OwTrIc2aesCOXOaYSapasQZLYktlM~gh1posegP2HnTD6QPJy4J428i5r1JQjN3WPB2D~eKUOintc2EdYVrqOVc-m~ZeMOm3OU1qINcFelcu11Rl2HuzduLIMwUhZ~X-tJqlTb7j8KdsUUvDmwQAC8zXEk1MYJv6xcwK7XdfAjw4pPLuKddEYM8OjXD2ygM6N5-cGl1d-LiI~w4H~SgIqEg__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+    "origin": "history",
+    "seen": "2026-12-14",
+    "source": "https://pubs.acs.org/rss/accacs/asap.xml",
+    "verified": "2026-12-14"
+  },
   "10.1021/acscatal.6c07011": {
     "image": "https://acs.silverchair-cdn.com/acs/content_public/journal/accacs/16/23/10.1021_acscatal.6c07011/1/cs-2026-07011k_0006.png?Expires=2147483647&Signature=wRkvnKYfAsVjVGjdKki2sItLQ2UxwBx2LS2JvRBF-tL1Q1Nfqg7guBu7NF3ZunCHqgRQpNDUTYtj9f4FYW8jJhaj2YZSxACnXI1TpTMF-TLYZtogQhYZAe8wHPY1pVaswiaTsR7LIIm~idA2-a8cZ2gsGP0PkQZ8j2cgmJSH1c5Qz~c4kTLHn4hfbJh6SPhZ5p92rcb4Wz7w89sBL5Br7OWpRiRVo3nGlZXU8kDcPlj8rpv9h37Hh9iNLs~iBdj0I78j0aZPsWmmc9FlUSOxi8GJaf~XyZ2IhYz8tEff7UNWhK4zpAXxVgUoW8y~9iqcdDAGzlfVoczxBPhgqWvHLA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
     "seen": "2026-12-14",
@@ -13170,6 +13386,14 @@
     "image": "https://acs.silverchair-cdn.com/acs/content_public/journal/accacs/16/23/10.1021_acscatal.6c07528/1/cs-2026-07528m_0008.svg?Expires=2147483647&Signature=CwNq8bAnyHRU25iAOzmLkmIE9gdQneR8~80WXLK-uSPB5JqeCGzgcukuj4sTV~5~2bREIU9aOuKCvJjrqY3HEC~Zx96NQxkXUQKHVZU2THJA4AgAQEFeH5cUr2iLZeXZrEMgtYU9A1QtxkwVV7VnWIJjCNqfPsE1f6pf2QwGgT0Bvg3ShE48E351xMy5bhg-M5RFJFqajxhNZ97WlkUMEMHkle-rF9fFIsTljWOnMn8OsfhmiJOpEEd3ED6b09nw9f~4JcnnH0X6lhKEF8j3BGuNMZNDVLHQ1pKWXwDYv~b45W00pE620vvv72f6I7qySXKQB4F2HcdnzlNY6NE39g__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
     "seen": "2026-12-14",
     "source": "https://pubs.acs.org/rss/accacs/currentIssue.xml"
+  },
+  "10.1021/acscatal.6c07565": {
+    "evidence_version": 2,
+    "image": "https://acs.silverchair-cdn.com/acs/content_public/journal/accacs/pap/10.1021_acscatal.6c07565/1/cs-2026-07565a_0011.svg?Expires=2147483647&Signature=Hzl5uAg~IbMll1FuyKBpKFySmgYbIIAGuY0Nrevp5wVM0DE0UsZbudjRf0iHcubN6HuOwHUDlkNJTV9K1eIfNnKlNurPanw92PL1jCscDMG7qqPWDxnWkMEUNUDDjzT2XZEKPjnW~JuqmD5F367Us3HgbTtsEYGRzQ5zc~37A~eqokPEBJesn7fe745Vlcs76J5qUyMv6zogQamAA2PopTSZVfaBSUz~tVJFRLmhOU6Z~2-8mZAQEOUa3U0KadRAFo3jKW8maym2S7YXH0qrpRoxvUL~DKZSDt7IwUFoA5VQ5GeR0AFtRAnEekalp8NREzrzQbqKici8sWn4KPNAPw__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+    "origin": "history",
+    "seen": "2026-12-14",
+    "source": "https://pubs.acs.org/rss/accacs/asap.xml",
+    "verified": "2026-12-14"
   },
   "10.1021/acscatal.6c07609": {
     "image": "https://acs.silverchair-cdn.com/acs/content_public/journal/accacs/16/23/10.1021_acscatal.6c07609/1/cs-2026-07609n_0011.png?Expires=2147483647&Signature=F~Nr9CHpYQXlPPGfUkiC~l491qZIHeO2yxJoxerU6s9o-8wFmAlSZA41aiGO~8BRFcFv6IulbMR7eD2uqoADz4nIaXoAzt2ALgnR2AQiUu4PpB~Im9jdQZoCsJlfkh1CpD~t3A3ziPanBpxgVTiRXJ8iW1Hokm9jtm3yk76FLUgkIuC4oNMcztUyuVEU4FwaLgW9neW-~I6VIeiDBRUdPNsgoCcxJU1vPzgZ8V6YdK-NvbUuWDdMBAPwXsVg43y9H9VELRr9uCM8WoJOsv9W1ypSOyHhiqjO0KFHGV3BpvntQCiFcdyXu40cvFr8KDZVCQMG0jGS9zdkBnMIb9o-aA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
@@ -13731,6 +13955,14 @@
     "seen": "2026-12-14",
     "source": "https://pubs.acs.org/rss/acsodf/currentIssue.xml"
   },
+  "10.1021/acsomega.6c10081": {
+    "evidence_version": 2,
+    "image": "https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c10081/1/ao6c10081_0011.png?Expires=2147483647&Signature=goDr7urvNb6MbfPKRTzZYbsjAhHG8wMa97KNc0Gw2NiXgT2RzyHMKdYWYKSKfbsR15OBjJ64FmOEi2CviUw~YpQz-jwOlh30phLcUElbZTz5o8tBxnXEhqkT7vN1WZQAApULlcU~nvers4pshHpcwrg6CSvPGlTa25SlYpiAlZsF8UKPpoHYJvhYSwJGPxOWhd9E4bS-Ks3oGSpVfEeIEQunwRDiD2R6AAzNS9XToxUMj94I~S7F2zj5eI6mCJcNPk0zQPm6hZdQ9dbY6XodEMXirYKsVlT3~K3gOeN2TGFe7lu7~uhmbRMVZroLXQevN7w3fMrq5Sx3Cy8T4HJQ0g__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+    "origin": "history",
+    "seen": "2026-12-14",
+    "source": "https://pubs.acs.org/rss/acsodf/asap.xml",
+    "verified": "2026-12-14"
+  },
   "10.1021/acsomega.6c10099": {
     "image": "https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/11/48/10.1021_acsomega.6c10099/1/ao6c10099_0006.png?Expires=2147483647&Signature=SIOvvstUQORPRwH50y2dvWuQsGvKg3~T-CvXKb4vYyjrfhd2ZKmb4-aDPl9cyKKTxKoBUMrNj2-sW6elIbuxgsDaBBXyhi5y9SJd9NTI--48Jr5FXvPyf7HU5IQ-j4~dkRcmTrAJ64d7GofVxxsdvuW8I2s9a5eJTLbeMDhR3oWjRfpoEeH-zuMB29YmhFmryTN7b3Uq4Xy6Izzz4xa3AjOblIn4igIYgkUH5F1a~9UARrCC9ErA87LhL7LVBQtDSUrgpZFnBIUyV9Gje702udZ8Cfrex7Z96Kta7l5A8~gl1NenPrA3LIvLVZDIJA~HDMn8JFujsYLbSc325dIUsA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
     "seen": "2026-12-14",
@@ -13875,6 +14107,22 @@
     "image": "https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/11/48/10.1021_acsomega.6c11349/1/ao6c11349_0011.svg?Expires=2147483647&Signature=VX1kgzWYCHZiizL3aGnSj489M-Lld5AcwH8zudezOT5OVCnYLphz~ssHpocUF7~b3k60sVa6YiR0ClAV9~YeionqaiJVg0kw~XEpzxgskbqHOogHE-ZPeswrjCpcXEjWll8UlSha7oB8sPaZSD6-VxVlei2bL1RmMgEpzl~qeF~XvP8o7Jy8fjhTGr4MhjoF1IiQqCtIq3eKyjRV5bvqKZdsuNYOjzNU3YakWHT2u-Imysc5Mv4SDuiJUYrrkIGfYPq87-giDJbnLN5cEI4sLZBFN19BYhlAv9BLqE~5CnUND42Qul9CFWfh62XMpIfUfOe3o7-amj7em2guaG9Kaw__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
     "seen": "2026-12-14",
     "source": "https://pubs.acs.org/rss/acsodf/currentIssue.xml"
+  },
+  "10.1021/acsomega.6c11731": {
+    "evidence_version": 2,
+    "image": "https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c11731/1/ao6c11731_0044.png?Expires=2147483647&Signature=B02dc5u3rJvVo58hroD9ecYAF2g3osDF8ZY5jtfFGy9aXTWv8bmxZvKZT9Q7fHroCaLKiiO154aAbifdQKjgltoaj23bbR7HoKl1nMb94NGp1OaEL0KQ48sJ8SEHZJauxEcvcSIepLXKY~5Zt~ixXGz~wdO3aKH5GJlbZoEr3VxIV9-SJ98lt2BszGQTMGTsMo5nb0eJHLQf5u7wpOY8VJaDG-ClqaCp1R1GXIoMoKieep-4DwuE5JWFfsrE9ufRZfnmUV2ksx609cuUbkIR1yRxx2HZmy1p-qm4TXUEXNvQWJXHYNrhfy~RMsQv80jB1WjTKEvv99cPfH92ad4kJA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+    "origin": "history",
+    "seen": "2026-12-14",
+    "source": "https://pubs.acs.org/rss/acsodf/asap.xml",
+    "verified": "2026-12-14"
+  },
+  "10.1021/acsomega.6c11746": {
+    "evidence_version": 2,
+    "image": "https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c11746/1/ao6c11746_0049.svg?Expires=2147483647&Signature=qiNjdDwyCrfRnDJIr7ScjskLq4tKtFzAjNt1YTvtDUN-WbVpyaaL-VK5OkPNz0ksvwzV6ek5LviAK8Iz8zw5m-mGGk46Znj8EOxqY6PB4mtUcvHnAbbI~I2GTNCzev9EOtWQpRnTehRhsPM68wFH8InkkPUs~ZdJ7afPLX7fUGvT0uSzB-cUE~atYD3ttctFVBM7bkLQmYUM8TR33~WWoBHwLVS0ekDQmwipU3gYYoEtiOlljQuwpPikU5XzmNZil8sJAjYbMMRvC~P47nebQNmhckmsfcT1WxHfEjjlNuMhsLd~SfM~VKrJ0DiLP3hT8T2sgfuGQgH7RhVNLepAlQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+    "origin": "history",
+    "seen": "2026-12-14",
+    "source": "https://pubs.acs.org/rss/acsodf/asap.xml",
+    "verified": "2026-12-14"
   },
   "10.1021/acsomega.6c11760": {
     "image": "https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/11/48/10.1021_acsomega.6c11760/1/ao6c11760_0012.png?Expires=2147483647&Signature=rXs9qVeX-Yr-ZaDyZDcEn5kSLkCnXpD4IqVE3D8Zlq4l1F0L-r7JIxNQCzh0qrQvW5Jch53qweKqkbajLurIOkke97Z-Vw8JcTyCcLRUhqkmSKn5VFMT2OtLEDP6WS1dBd~kWQJTKq0nlEfDq-ZcElCPPIlhS8USJ49MXFPZkv2D9yVMzaPtBAVsbbI0eYv8VUiHCRsaUNAu5HHbP0r~Qs50-HiTtMh79sNIyW9-d75KaF2i-QbByh5mvL-1H4hBP0VYWiM4vpjR3na-CcEdKVZU2bifngAmDV7xaxSPTdkv0~16mnum2TcY6iMzLdVS1UvWWWo0NKGTCDMQBPNShQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
@@ -14326,10 +14574,26 @@
     "seen": "2026-12-14",
     "source": "https://pubs.acs.org/rss/jacsat/currentIssue.xml"
   },
+  "10.1021/jacs.6c18929": {
+    "evidence_version": 2,
+    "image": "https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c18929/1/ja6c18929_0006.png?Expires=2147483647&Signature=3N31K2sbjxgG0k6AfawjVRdSVA40HBwlPVpKw4cTvy6PVBpE75slBu5CFbDcw-gBmNWUPjd~0enJsD1LRGWEH1zoJj~QrjG02Fnylj-IWIMlsXvbuagA7ylOVGv62zRdYcgz~9HUA6o8YgYKo3EsCLexpJjykN5gvmRxVETWU3zO8VrRLtDcybgo2NJXwiLg8ymglL5IsGpLMCBWv6Tnj0Qc6pO~axIoxovE4bcJ7YKY0OgABzATDwKiK4qPLE3t1wcbnTbQpLoA5sVRenC49S~17tLO5ExOT086NjAbJzEUaXaPVKWmy-hs1Sh1ARu9cW-xZnBU3SkiICqo145ofg__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+    "origin": "history",
+    "seen": "2026-12-14",
+    "source": "https://pubs.acs.org/rss/jacsat/asap.xml",
+    "verified": "2026-12-14"
+  },
   "10.1021/jacs.6c18933": {
     "image": "https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/148/48/10.1021_jacs.6c18933/1/ja6c18933_0007.png?Expires=2147483647&Signature=N7uKLnQLnxCxswrVFxSqWIfrER8NLFINfr8axtjB49INg181nk1GKchTQeO~ksiS6PafY1~MeBFKKifPqDvK9jpj86R4tikNFp3EKC7AG7q4jYe8a9QChGRWINRugksqx-MQJtMtPjWST37Xe~f0mDEN20uG-Il~d0gOpPqh3Y24ThblLNEQcJRuf-j-HKOwPtU~a3AVEthvKMpkpVLn4iX4BP2LGhTMfYZm4aI9dKfYslEpykDC-vgaKJd8KrBsCYHivWLczaorBVDYDrN-9jRGrMrqsQ34Zyu4flOw~GuiP1zmNX4aJv6Zx9p4SeZDTXc1ZdqKAgS1cBFmTljbeg__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
     "seen": "2026-12-14",
     "source": "https://pubs.acs.org/rss/jacsat/currentIssue.xml"
+  },
+  "10.1021/jacs.6c18958": {
+    "evidence_version": 2,
+    "image": "https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c18958/1/ja6c18958_0009.png?Expires=2147483647&Signature=YKSU5oa-LGOTAsuO2l9ctfgEGfF31N2dE7BrvUGkoY4k6cNlbu9BiZyUwt2iSCNMt4j5oSqEI~IdjyMdf7j6FQ7OlO77FsYGL6ebwoTIkQ-C2bqoY7S7pIYU4qPn6Di1n4eSht2OPxgkTH8US2XckYjmmcv7ZQPvktUky71udwfAeX6aF052F6wh5HxbBPTcKjp6J6ND4fzpcKZ567ZNzfu4tiuB2fepUgIbGc-yHHPZULU2CbuSCBY~og5zlZ46FuMiM0Z4EcSXTy3ylHIoQ6TJ2Rse4lfng04jQMR1VjVCI5HphpjbH5afOtznV7ICmdFDsnXcwKvEOdC~2V1wPg__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+    "origin": "history",
+    "seen": "2026-12-14",
+    "source": "https://pubs.acs.org/rss/jacsat/asap.xml",
+    "verified": "2026-12-14"
   },
   "10.1021/jacs.6c19016": {
     "image": "https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/148/48/10.1021_jacs.6c19016/1/ja6c19016_0006.png?Expires=2147483647&Signature=yVoOIMhV4-tQUt6PL~NTGEabBOkZ-7AKSIiMBkEFOE-jhHRTWGFxNT9jpz4tpP3p2F~04roJ6PpRovgXwlhLcMxOoNeRmFPE-IUzS~2aPOOiXmS1Jyo4N25t7nP-Q3M4Vr5DtrRuDd2qwFvYzhXFUkJmHYCf~pxHOWpVkPJn-WLdQ9IxNTOzYgaDVBvipj1R8PqeavR52c2NKXo4JFKGre20Lv64moEyl3SLSiUCd0o9ZdxUt-fnSmODqNHwMssqKgwwLIBQxV~bUqO-QXMR-6Vr98L~zClHSqaaUWjRP8glN3J2xL-Ql2kZehNsm~I5iJ~t6l1M0SZjNn1cWj6sPg__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",

@@ -4,9 +4,13 @@ Feedly's unauthenticated stream returns at most 50 items, without pagination.
 Query only journal URLs, never private reading data, and trust no mirror image
 or thumbnail. All accepted assets still undergo the normal byte-level checks.
 """
+import html
 import json
+import unicodedata
+from datetime import date, datetime, timedelta, timezone
 import re
 import time
+from html.parser import HTMLParser
 from urllib.error import HTTPError
 from urllib.parse import unquote, urlencode, urlparse
 from urllib.request import Request, urlopen
@@ -21,9 +25,24 @@ ACS_CODES = {
     "jacs": "jacsat", "acs.orglett": "orlef7", "acs.joc": "joceah",
     "acscatal": "accacs", "jacsau": "jaaucr", "acscentsci": "acscii",
     "acs.organomet": "orgnd7", "acsmaterialsau": "amacgu",
+    "acsomega": "acsodf", "acs.oprd": "oprdfk", "acs.inorgchem": "inocaj",
+    "acs.jpclett": "jpclcd", "acsappcat": "aacabd", "acs.macromol": "mamobx",
     "polymscitech": "pstoco", "cbe": "cbehb5",
 }
 WILEY_CODES = {
+    "anie": ("15213773", "onlinelibrary.wiley.com", "gra"),
+    "ange": ("15213757", "onlinelibrary.wiley.com", "gra"),
+    "adsc": ("16154169", "advanced.onlinelibrary.wiley.com", "blkfxd"),
+    "ejoc": ("10990690", "chemistry-europe.onlinelibrary.wiley.com", "blkfxd"),
+    "cssc": ("1864564X", "chemistry-europe.onlinelibrary.wiley.com", "blkfxd"),
+    "cmtd": ("26289725", "chemistry-europe.onlinelibrary.wiley.com", "blkfxd"),
+    "chem": ("15213765", "chemistry-europe.onlinelibrary.wiley.com", "gra"),
+    "cjoc": ("16147065", "onlinelibrary.wiley.com", "toc"),
+    "slct": ("23656549", "chemistry-europe.onlinelibrary.wiley.com", "gra"),
+    "aenm": ("16146840", "advanced.onlinelibrary.wiley.com", "gra"),
+    "adfm": ("16163028", "advanced.onlinelibrary.wiley.com", "gra"),
+    "smll": ("16136829", "onlinelibrary.wiley.com", "gra"),
+    "smtd": ("23669608", "onlinelibrary.wiley.com", "gra"),
     "aoc": ("10990739", "onlinelibrary.wiley.com", "toc"),
     "celc": ("21960216", "chemistry-europe.onlinelibrary.wiley.com", "blkfxd"),
     "ajoc": ("21935815", "aces.onlinelibrary.wiley.com", "gra"),
@@ -39,6 +58,21 @@ def history_feed(doi):
     if prefix == "10.1002" and journal in WILEY_CODES:
         return f"https://onlinelibrary.wiley.com/feed/{WILEY_CODES[journal][0]}/most-recent"
     return ""
+
+
+def title_key(value):
+    """Normalize HTML typography and spacing for an exact (never fuzzy) title check."""
+    text = unicodedata.normalize("NFKC", html.unescape(re.sub(r"<[^>]*>", "", value or "")))
+    return "".join(c for c in text.casefold() if c.isalnum())
+
+
+class ImageTitle(HTMLParser):
+    """Collect the title attached to the sole image in a publisher RSS fragment."""
+
+    def handle_starttag(self, tag, attrs):
+        """Save the decoded alt attribute when parsing an image tag."""
+        if tag == "img":
+            self.alt = dict(attrs).get("alt")
 
 
 def article_graphic(item, feed, wanted):
@@ -71,7 +105,10 @@ def article_graphic(item, feed, wanted):
         if doi not in wanted or history_feed(doi) != feed or not doi.startswith("10.1002/"):
             return None
         tags = [tag.lower() for tag in item.get("keywords", [])]
-        if len(tags) != 1 or tags[0] not in {"research article", "review"}:
+        allowed = {"research article", "review"}
+        if doi.startswith(("10.1002/anie.", "10.1002/ange.")):
+            allowed.update({"communication", "minireview"})
+        if len(tags) != 1 or tags[0] not in allowed:
             return None
         journal, number = doi.split("/")[1].split(".")
         _, host, slot = WILEY_CODES[journal]
@@ -93,8 +130,18 @@ def article_graphic(item, feed, wanted):
                 or not asset.path.startswith(f"/acs/content_public/journal/{parts[1]}/")):
             return None
     else:
+        # Angewandte uses an internal five-digit asset ID distinct from
+        # the seven-digit DOI. Require both the image alt and feed title
+        # to equal the archived title in addition to the two DOI checks.
+        if journal in {"anie", "ange"} and len(number) == 7:
+            title = title_key(wanted.get(doi, {}).get("title")) if isinstance(wanted, dict) else ""
+            label = ImageTitle()
+            label.feed(fragment)
+            if not title or title_key(item.get("title")) != title or title_key(getattr(label, "alt", "")) != title:
+                return None
+            number = r"[0-9]{5}"
         path = rf"/cms/asset/[a-f0-9-]{{36}}/{journal}{number}-{slot}-0001-m\.png"
-        if asset.netloc != host or not re.fullmatch(path, asset.path):
+        if asset.netloc != host or asset.query or asset.fragment or not re.fullmatch(path, asset.path):
             return None
         if slot == "blkfxd" and not re.fullmatch(
                 r"\s*<img\b[^>]+>\s*<p>.+?</p>\s*<br\s*/?>\s*<p>.+?</p>\s*", fragment, re.I | re.S):
@@ -116,18 +163,46 @@ def stream_matches(items, feed, wanted):
     return {doi: (next(iter(images)), feed) for doi, images in candidates.items() if len(images) == 1}
 
 
-def history_index(papers, direct):
+def stream_query(feed, wanted, now):
+    """Choose one public sample per feed near the densest recent missing dates.
+
+    Feedly limits newerThan to 31 days. Use at most 30 to allow clock skew.
+    No continuation, credential or pagination is used. Alternate date clusters
+    across scheduled runs. Without recent dates alternate popular and latest.
+    """
+    params = {"streamId": "feed/" + feed, "count": MAX_ITEMS, "unreadOnly": "false"}
+    floor = now - timedelta(days=30)
+    days = []
+    for paper in wanted.values():
+        try:
+            day = date.fromisoformat(paper.get("date", ""))
+        except (ValueError, TypeError):
+            continue
+        if floor.date() <= day <= now.date() - timedelta(days=2):
+            days.append(day)
+    if not days and now.hour < 12:
+        params["ranked"] = "engagement"
+    if days:
+        # Morning UTC targets the oldest recent gap. Evening UTC focuses
+        # on the densest cluster, breaking ties in favor of newer dates.
+        target = min(days) if now.hour < 12 else max(sorted(set(days), reverse=True), key=days.count)
+        start = datetime.combine(target, datetime.min.time(), timezone.utc)
+        params.update(ranked="oldest", newerThan=int(max(start, floor).timestamp() * 1000))
+    return urlencode(params)
+
+
+def history_index(papers, direct, now=None):
     """Resolve missing papers only, preserving direct hits and stopping on rate limits."""
     groups = {}
     for paper in papers:
         doi = canonical_doi(paper.get("doi"))
         if not paper.get("toc_url") and doi not in direct and (feed := history_feed(doi)):
-            groups.setdefault(feed, set()).add(doi)
+            groups.setdefault(feed, {})[doi] = paper
     results = {}
     for index, (feed, wanted) in enumerate(groups.items()):
         if index:
             time.sleep(1)
-        query = urlencode({"streamId": "feed/" + feed, "count": MAX_ITEMS, "unreadOnly": "false"})
+        query = stream_query(feed, wanted, now or datetime.now(timezone.utc))
         try:
             req = Request(STREAM_API + query, headers={"User-Agent": UA, "Accept": "application/json"})
             with urlopen(req, timeout=8) as response:

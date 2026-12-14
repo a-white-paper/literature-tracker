@@ -26,6 +26,18 @@ def check_archive(previous, current, cache):
             raise ValueError(f"Invalid or duplicate identifier: {key}")
         records[key] = paper
         image = paper.get("toc_url")
+        backup = paper.get("toc_backup_url")
+        if backup:
+            if (not image or image == backup or not paper.get("toc_backup_source")
+                    or not paper.get("toc_backup_checked") or public_image_url(backup, "") != backup
+                    or not matches_image_doi(backup, doi)
+                    or not is_verified_toc({"toc_url": backup, "toc_kind": "graphical abstract"})
+                    or owners.setdefault(backup, key) != key):
+                raise ValueError(f"Invalid or shared backup TOC: {key}")
+        related = paper.get("toc_published_doi")
+        if related and (not doi.startswith("10.26434/chemrxiv.") or related == doi
+                        or canonical_doi(related) != related):
+            raise ValueError(f"Invalid published-version link: {key}")
         if not image:
             continue
         if not is_verified_toc(paper) or not matches_image_doi(image, doi):
@@ -38,7 +50,8 @@ def check_archive(previous, current, cache):
             raise ValueError(f"Lost paper: {key}")
         fresh = records[key]
         for field in ("title_zh", "abstract", "corresponding_authors",
-                      "corresponding_affiliations_zh", "date", "added_at", "toc_url"):
+                      "corresponding_affiliations_zh", "date", "added_at", "toc_url",
+                      "toc_published_doi", "toc_backup_url"):
             if old.get(field) and not fresh.get(field):
                 raise ValueError(f"Lost {field} for {key}")
         if len(old.get("authors", [])) > len(fresh.get("authors", [])):
@@ -60,6 +73,10 @@ def main():
     current = json.loads((ROOT / "papers.json").read_bytes())["papers"]
     cache = json.loads((ROOT / "toc_feed_cache.json").read_bytes())
     check_archive(previous["papers"], current, cache)
+    prior = json.loads(subprocess.check_output(["git", "show", revision + ":toc_feed_cache.json"], cwd=ROOT))
+    lost = set(prior).difference(cache)
+    if lost:
+        raise ValueError(f"Lost {len(lost)} indexed DOIs, including {min(lost)}")
     print(f"Archive integrity passed: {len(current)} papers, {len(cache)} cached candidates")
 
 

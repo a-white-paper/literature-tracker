@@ -432,6 +432,11 @@ def enrich_one(index, paper, cache, feed_index, backfill=False, archive_rows=Non
         info["toc_archive_retry"] = (now + timedelta(days=days)).isoformat()
     if paper.get("toc_status") != info["toc_status"]:
         print(f"TOC {paper.get('doi')}: {paper.get('toc_status')} -> {info['toc_status']} ({info.get('toc_reason', toc_source)})")
+    # If a recheck promotes the independently verified backup, preserve
+    # the former primary as the alternative. Do not count it a second time.
+    if toc_url and toc_url == paper.get("toc_backup_url") and paper.get("toc_url"):
+        enriched.update(toc_backup_url=paper["toc_url"], toc_backup_source=paper["toc_source"],
+                        toc_backup_checked=paper["toc_checked"])
     enriched.update(toc_url=toc_url, toc_kind=toc_kind, toc_source=toc_source, **info)
     return index, enriched
 
@@ -478,6 +483,23 @@ def page_retry_batch(papers, backfill, feed_index, now=None):
     return {index for _, index in sorted(due)[:limit]}
 
 
+def refresh_index(papers, cache_path, include_history=False):
+    """Retain live feed candidates and recent historical matches, keyed by DOI.
+
+    An index-only run never queries mirrors, downloads images or changes papers.
+    Full updates can retrieve older candidates for papers admitted months later.
+    """
+    live = load_feed_index()
+    wanted = {canonical_doi(p.get("doi")) for p in papers if not p.get("toc_url")}
+    direct = retain_recent_feed_links(live, cache_path, wanted=wanted)
+    history = history_index(papers, direct) if include_history else {}
+    if history:
+        direct = retain_recent_feed_links({}, cache_path, wanted=wanted, history=history)
+    print(f"TOC index: {len(live)} live links, {len(history)} historical additions, "
+          f"{len(json.loads(cache_path.read_bytes()))} stored DOIs")
+    return direct
+
+
 def main():
     """Load papers.json, enrich its records concurrently, and save it back."""
     payload = json.loads(PAPERS_FILE.read_text(encoding="utf-8"))
@@ -485,10 +507,7 @@ def main():
     cache_path = ROOT / "toc_feed_cache.json"
     cache = verified_feed_links(cache_path)
     cache.update(load_previous_image_cache())
-    feed_index = retain_recent_feed_links(load_feed_index(), cache_path)
-    # Never replace primary feed matches or refresh their 60-day retention
-    # from a third-party copy. The normal image verifier handles all candidates.
-    feed_index.update(history_index(papers, feed_index))
+    feed_index = refresh_index(papers, cache_path, include_history=True)
 
     backfill = backfill_batch(papers)
     page_retries = page_retry_batch(papers, backfill, feed_index)
@@ -536,4 +555,11 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    import argparse
+
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--index-only", action="store_true", help="Only archive public feed candidates")
+    if parser.parse_args().index_only:
+        refresh_index([], ROOT / "toc_feed_cache.json")
+    else:
+        main()

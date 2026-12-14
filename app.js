@@ -284,6 +284,7 @@ function tocMessage(paper) {
   if (reason === "authentication_required") return "Sign-in required / 需要访问凭据";
   if (reason.includes("403")) return "Access denied / 出版商拒绝访问";
   if (reason.startsWith("redirect")) return "Redirect failed / 图片重定向失败";
+  if (paper.toc_status === "request_failed") return "Request failed / 网络请求失败";
   if (["http_404", "http_410", "invalid_image_response", "invalid_url"].includes(reason)) {
     return "Invalid image link / 图片链接失效";
   }
@@ -299,14 +300,33 @@ function tocMessage(paper) {
     ? messages.verified : "Awaiting backfill / 等待历史补录");
 }
 
+/** Try a separately verified backup once. Never keep looping on two failed sources. */
+function handleTocFailure(img) {
+  const figure = img.closest(".toc-figure");
+  const backup = img.dataset.backup;
+  if (backup && backup !== img.src) {
+    delete img.dataset.backup;
+    img.src = backup;
+    figure.querySelector("figcaption").textContent = "TOC · 备用来源";
+    return;
+  }
+  figure.classList.add("toc-load-error");
+  img.remove();
+}
+
 /** Render the saved link even if the last automated check failed. */
 function tocBlock(paper, targetUrl) {
   const reason = tocMessage(paper);
+  const related = /^10\.26434\/chemrxiv\./i.test(paper.doi || "") &&
+    /^10\.\d{4,9}\/[a-z0-9._\/-]+$/i.test(paper.toc_published_doi || "")
+    ? '<a class="published-version" target="_blank" rel="noopener" href="https://doi.org/' +
+      escapeHTML(paper.toc_published_doi) + '">查看正式发表版本 ↗</a>' : "";
   if (!paper.toc_url) {
     return `
       <div class="toc-unavailable" aria-label="TOC graphic unavailable">
         <span>TOC</span>
         <small>${escapeHTML(reason)}</small>
+        ${related}
       </div>`;
   }
 
@@ -316,11 +336,12 @@ function tocBlock(paper, targetUrl) {
         <img
           class="toc-image"
           src="${escapeHTML(paper.toc_url)}"
+          data-backup="${escapeHTML(/^https:\/\//i.test(paper.toc_backup_url || "") ? paper.toc_backup_url : "")}"
           alt="TOC graphic for ${escapeHTML(paper.title || "this paper")}" 
           loading="lazy"
           decoding="async"
           referrerpolicy="no-referrer"
-          onerror="this.closest('.toc-figure').classList.add('toc-load-error'); this.remove();"
+          onerror="handleTocFailure(this)"
         >
       </a>
       <figcaption>${paper.toc_status === "previously_verified" ? "TOC / last check failed · 最近检查失败" : "TOC / graphical abstract"}</figcaption>
