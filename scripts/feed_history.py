@@ -181,12 +181,12 @@ def stream_query(feed, wanted, now):
         if floor.date() <= day <= now.date() - timedelta(days=2):
             days.append(day)
     if not days and now.hour < 12:
-        params["ranked"] = "oldest"
+        params["ranked"] = "engagement"
     if days:
         # Morning UTC focuses on the densest cluster. Evening UTC targets
         # the most recent gap, without paging through the same result set.
         target = min(days) if now.hour < 12 else max(sorted(set(days), reverse=True), key=days.count)
-        start = datetime.combine(target - timedelta(days=1), datetime.min.time(), timezone.utc)
+        start = datetime.combine(target, datetime.min.time(), timezone.utc)
         params.update(ranked="oldest", newerThan=int(max(start, floor).timestamp() * 1000))
     return urlencode(params)
 
