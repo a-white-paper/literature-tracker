@@ -25,7 +25,7 @@ from urllib.request import Request, urlopen
 from publisher_toc import (
     GraphicHTMLParser, canonical_doi, load_feed_index, publisher_family,
     image_access_status, retain_recent_feed_links, http_status, matches_image_doi,
-    verified_feed_links, springer_abstract_images, elsevier_graphic,
+    verified_feed_links, springer_abstract_images, elsevier_graphic, mdpi_graphic,
 )
 from validate_toc import is_verified_toc
 from feed_history import history_index
@@ -352,6 +352,15 @@ def extract_toc_for_paper(paper, cache, feed_index, diagnostics=None, backfill=F
     # Keep a working archive URL even when a fresh feed issues a new signature.
     if previous and (result := verified(previous[0], previous[2], previous[1])):
         return result
+    # A stored backup can outlive the feed entry that supplied it. Only rotate
+    # on a definite failure, never on a temporary runner block or timeout.
+    backup = paper.get("toc_backup_url")
+    if (previous and previous[0] == paper.get("toc_url")
+            and checked[previous[0]] in {"http_404", "http_410", "expired_url", "invalid_image_response"}
+            and backup and paper.get("toc_backup_source") and paper.get("toc_backup_checked")
+            and paper.get("toc_checked") and paper.get("toc_source")
+            and (result := verified(backup, paper["toc_backup_source"]))):
+        return result
     if match and (result := verified(*match)):
         return result
 
@@ -366,6 +375,21 @@ def extract_toc_for_paper(paper, cache, feed_index, diagnostics=None, backfill=F
     errors = []
     # Do not hammer publisher pages between rotations or repeat an image denial.
     inspect_page = not checked and (backfill or retry_page or (not paper.get("toc_status") and "toc_url" not in paper))
+    metadata_error = None
+    if inspect_page and doi.startswith("10.3390/"):
+        try:
+            asset = mdpi_graphic(doi)
+        except Exception as exc:
+            asset = None
+            if not isinstance(exc, HTTPError) or exc.code not in {404, 410}:
+                metadata_error = http_status(exc) if isinstance(exc, HTTPError) else type(exc).__name__
+        if asset:
+            if result := verified(*asset):
+                return result
+            # An optional publisher slot can be empty. No link was ever
+            # advertised, so this does not prove that an image is broken.
+            if checked[asset[0]] in {"http_404", "http_410"}:
+                del checked[asset[0]]
     graphics = []
     pages = article_pages(paper, graphics) if inspect_page else []
     for image, source in graphics:
@@ -382,13 +406,16 @@ def extract_toc_for_paper(paper, cache, feed_index, diagnostics=None, backfill=F
 
     # A missing article landing page is not evidence of a broken image.
     page_error = next(iter(errors), None)
-    reason = next(iter(checked.values()), None) or info.get("toc_archive_error") or page_error
+    failures = (("image", next(iter(checked.values()), None)),
+                ("archive", info.get("toc_archive_error")), ("article_page", page_error),
+                ("publisher_metadata", metadata_error))
+    stage, reason = next(((s, r) for s, r in failures if r), (None, None))
     if reason:
-        info["toc_reason"] = reason
+        info.update(toc_reason=reason, toc_failure_stage=stage)
         info["toc_status"] = "previously_verified" if previous else display_status(reason)
-        if not previous and not checked and not info.get("toc_archive_error") and page_error:
-            if info["toc_status"] == "image_unreachable":
-                info["toc_status"] = "request_failed"
+        if stage != "image" and info["toc_status"] == "image_unreachable":
+            info["toc_status"] = "request_failed"
+        if stage == "article_page":
             info["toc_page_failures"] = paper.get("toc_page_failures", int(retry_page)) + 1
     elif not inspect_page and not backfill:
         info["toc_status"] = paper.get("toc_status") or "pending"
@@ -456,6 +483,7 @@ def enrich_one(index, paper, cache, feed_index, backfill=False, archive_rows=Non
         paper, cache, feed_index, info, backfill, archive_rows, archive_error, retry_page)
     enriched = dict(paper)
     enriched.pop("toc_reason", None)
+    enriched.pop("toc_failure_stage", None)
     enriched.pop("toc_denied_link", None)
     enriched.pop("toc_page_failures", None)
     if fingerprint and display_status(info.get("toc_reason", "")) == "access_denied":
@@ -500,6 +528,7 @@ def page_retry_batch(papers, backfill, feed_index, now=None):
         status = paper.get("toc_status")
         if (status not in {"access_denied", "request_failed"} or paper.get("toc_url")
                 or index in backfill or paper.get("toc_archive_error")
+                or paper.get("toc_failure_stage") not in {None, "article_page"}
                 or paper.get("toc_denied_link") or canonical_doi(paper.get("doi")) in feed_index
                 or paper.get("toc_archive_result") not in {"no_archive_match", "no_explicit_graphic"}):
             continue

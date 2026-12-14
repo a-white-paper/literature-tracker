@@ -121,7 +121,7 @@ def fill_only(papers, rows, checked):
             seen.add(row["sha256"])
             new.update(toc_url=row["image"], toc_source=row["source"], toc_kind="graphical abstract",
                        toc_checked=checked, toc_status="verified")
-            for key in ("toc_reason", "toc_denied_link", "toc_page_failures"):
+            for key in ("toc_reason", "toc_denied_link", "toc_page_failures", "toc_failure_stage"):
                 new.pop(key, None)
         result.append(new)
     return result

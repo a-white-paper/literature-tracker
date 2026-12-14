@@ -104,8 +104,8 @@ ACS_RECOVERY = {
     }.items() for mode in ("asap", "currentIssue")
 }
 
-# Alternative official publisher endpoints, used only when the primary feed
-# fails or does not expose any explicit graphical abstracts.
+# Wiley journal feeds can contain different issues. Other families use
+# alternate endpoints only when the primary has no usable images.
 FEED_ALTERNATIVES = {
     name: f"https://pubs.rsc.org/en/journals/rss?journalcode={code}"
     for name, code in {
@@ -126,11 +126,16 @@ FEED_ALTERNATIVES.update({
 FEED_ALTERNATIVES.update({
     name: f"https://chemistry-europe.onlinelibrary.wiley.com/feed/{WILEY_FEEDS[name].lower()}/most-recent"
     for name in ("European Journal of Organic Chemistry", "ChemElectroChem",
+                 "Chemistry - A European Journal", "ChemistrySelect",
                  "ChemSusChem", "ChemBioChem", "The Chemical Record")
 })
-FEED_ALTERNATIVES["Advanced Synthesis & Catalysis"] = (
-    "https://advanced.onlinelibrary.wiley.com/feed/16154169/most-recent"
-)
+for name, brand in {
+    "Advanced Synthesis & Catalysis": "advanced", "Advanced Functional Materials": "advanced",
+    "Advanced Energy Materials": "advanced", "Asian Journal of Organic Chemistry": "aces",
+    "Chemistry–Methods": "chemistry-europe",
+}.items():
+    issn = WILEY_FEEDS.get(name) or WILEY_RECOVERY[name]
+    FEED_ALTERNATIVES[name] = f"https://{brand}.onlinelibrary.wiley.com/feed/{issn}/most-recent"
 
 # The public ACS ASAP pages expose native graphical abstracts in article cards.
 # These are a useful secondary source when the feed carries only text.
@@ -381,7 +386,7 @@ WILEY_SLOT_TITLES = {
     "tcr": "The Chemical Record", "cssc": "ChemSusChem",
     "cbic": "ChemBioChem", "cmtd": "Chemistry–Methods",
 }
-NON_ARTICLE = re.compile(r"cover|frontispiece|editorial|retraction|correction|corrigendum|erratum", re.I)
+NON_ARTICLE = re.compile(r"\b(?:covers?|frontispieces?|editorials?|retractions?|corrections?|corrigenda|corrigendum|errata|erratum)\b", re.I)
 
 
 def wiley_toc_slot(entry, base, fragment, images):
@@ -434,10 +439,48 @@ def elsevier_graphic(doi, work):
     return f"https://ars.els-cdn.com/content/image/1-s2.0-{pii}-ga1.jpg"
 
 
+def mdpi_assets(doi):
+    """Return the publisher ID, JATS and graphical-abstract slots for supported DOI formats."""
+    match = re.fullmatch(r"10\.3390/(molecules|catal)([1-9][0-9])(?:0[1-9]|1[0-9]|2[0-4])([0-9]{4})", doi)
+    if not match:
+        return None
+    code, volume, number = match.groups()
+    journal = {"molecules": "molecules", "catal": "catalysts"}[code]
+    key = f"{journal}-{volume}-{number.zfill(5)}"
+    base = f"https://mdpi-res.com/d_attachment/{journal}/{key}/article_deploy/"
+    return key, base + key + ".xml", base + "html/images/" + key + "-ag.png"
+
+
+def mdpi_graphic(doi):
+    """Require exact top-level publisher metadata before testing the dedicated -ag slot."""
+    assets = mdpi_assets(doi)
+    if not assets:
+        return None
+    key, source, image = assets
+    with urlopen(Request(source, headers={"User-Agent": UA}), timeout=12) as response:
+        if response.geturl() != source:
+            return None
+        raw = response.read(4_000_001)
+    if len(raw) > 4_000_000 or re.search(br"<!\s*ENTITY\b", raw, re.I):
+        return None
+    article = ET.fromstring(raw)
+    meta = article.findall("./front/article-meta")
+    if article.tag != "article" or len(meta) != 1 or article.get("article-type") not in {"research-article", "review-article"}:
+        return None
+    for field, expected in (("doi", doi), ("publisher-id", key)):
+        values = meta[0].findall(f"article-id[@pub-id-type='{field}']")
+        if len(values) != 1 or (values[0].text or "").strip().lower() != expected:
+            return None
+    return image, source
+
+
 def matches_image_doi(url, doi):
     """Return false when a publisher CDN path embeds a different DOI."""
     parsed = urlparse(url)
     path = unquote(parsed.path).lower()
+    if parsed.hostname == "mdpi-res.com":
+        assets = mdpi_assets(doi)
+        return bool(assets and url == assets[2])
     if parsed.hostname == "ars.els-cdn.com":
         return (doi.startswith("10.1016/") and
                 bool(re.fullmatch(r"/content/image/1-s2\.0-s[0-9x]{16}-ga\d+\.(?:jpg|jpeg|png)", path)))
@@ -605,8 +648,9 @@ class ACSListingParser(HTMLParser):
 def fetch_feed(item):
     """Try configured public feed URLs with bounded timeouts."""
     name, (family, primary) = item
+    results, visited = {}, set()
     for url in dict.fromkeys([primary, FEED_ALTERNATIVES.get(name)]):
-        if not url:
+        if not url or url in visited:
             continue
         try:
             request = Request(url, headers={"User-Agent": UA, "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml"})
@@ -614,6 +658,7 @@ def fetch_feed(item):
                 raw = response.read(4_000_001)
                 if len(raw) > 4_000_000:
                     raise ValueError("Feed exceeds the size limit")
+                visited.add(response.geturl())
                 images = parse_feed(raw, response.geturl(), family)
             # Diagnostic counts distinguish a feed without images from an
             # inaccessible feed or one whose entries lack DOI identifiers.
@@ -632,11 +677,15 @@ def fetch_feed(item):
                                or (urlparse(image).hostname or "").endswith("." + domain)
                                for domain in domains)
                     }
-                if images:
-                    return {doi: (image, url) for doi, image in images.items()}
+                for doi, image in images.items():
+                    results.setdefault(doi, (image, url))
+                if results and family != "wiley":
+                    break
         except Exception as exc:
             print(f"Publisher feed unavailable {name} ({url}): {exc}")
-    return {}
+            if isinstance(exc, HTTPError) and exc.code in {401, 403, 429}:
+                break
+    return results
 
 
 def fetch_acs_listing(item):
@@ -740,7 +789,7 @@ def image_access_status(image_url):
             with urlopen(request, timeout=12) as response:
                 mime = response.headers.get("Content-Type", "").split(";")[0].strip().lower()
                 final = response.geturl()
-                if urlparse(image_url).hostname == "ars.els-cdn.com" and final != image_url:
+                if urlparse(image_url).hostname in {"ars.els-cdn.com", "mdpi-res.com"} and final != image_url:
                     return "redirect_error"
                 if final != image_url and (urlparse(final).scheme != "https" or not mime.startswith("image/")):
                     return "redirect_error"
@@ -821,7 +870,8 @@ def retain_recent_feed_links(index, path, today=None, verified=None, wanted=(), 
         retained[doi] = {"image": image, "source": source, "seen": today.isoformat()}
         # A publisher rotation must not transfer verification to a fresh URL.
         if (prior.get("image"), prior.get("source")) == (image, source) and prior.get("verified"):
-            retained[doi]["verified"] = prior["verified"]
+            if prior.get("evidence_version") == WILEY_EVIDENCE_VERSION:
+                retained[doi].update(verified=prior["verified"], evidence_version=WILEY_EVIDENCE_VERSION)
         if publisher_family(doi) == "wiley":
             retained[doi]["evidence_version"] = WILEY_EVIDENCE_VERSION
     for doi, (image, source) in (verified or {}).items():
