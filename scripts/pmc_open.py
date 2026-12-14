@@ -41,7 +41,7 @@ def current_versions(dois, read):
     return versions
 
 
-def open_graphics(doi, version, read, extract):
+def open_graphics(doi, version, read, extract, diagnostics=None):
     """Return verified-provenance (URL, XML source) pairs or [] for an OA article.
 
     Use read(url, limit) and extract(xml, doi) to share JATS validation with
@@ -55,6 +55,8 @@ def open_graphics(doi, version, read, extract):
             or (meta.get("doi") or "").lower() != doi):
         raise ValueError("Inconsistent PMC metadata")
     if meta.get("is_pmc_openaccess") is not True or meta.get("is_retracted") is not False:
+        if diagnostics is not None:
+            diagnostics["toc_archive_result"] = "ineligible_media"
         return []
     source = base + ".xml"
     refs = extract(read(source, XML_LIMIT), doi)

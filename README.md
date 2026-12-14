@@ -20,6 +20,11 @@
 - Wiley 的 adsc、ejoc、celc、tcr、[cssc](https://onlinelibrary.wiley.com/feed/1864564X/most-recent)、[cbic](https://onlinelibrary.wiley.com/feed/14397633/most-recent) 和 [cmtd](https://onlinelibrary.wiley.com/feed/26289725/most-recent) 使用期刊目录中研究或综述条目的首图及短摘要，随后为独立论文摘要。要求来源、期刊域名、ISSN、文章编号和完整结构吻合。单独出现 `blkfxd` 不构成证据。`WILEY_RECOVERY` 仅提供图片候选，不新增文献。[EcoEnergy](https://onlinelibrary.wiley.com/feed/28359399/most-recent) 和 [Transformative Chemistry](https://onlinelibrary.wiley.com/feed/29982006/most-recent) 使用明确带有 `-toc-` 的目录图。新增期刊须验证真实 XML 结构和封面反例。
 - [ACS 的 ASAP 与当期目录](https://pubs.acs.org/pages/rss)分别采集，额外 5 种期刊只补图。Wiley 的期刊专属订阅沿用同刊、同 ISSN 及相同图片位置要求。RSC 要求官方订阅、文章链接、期刊代码、CDN 目录 DOI 与专用 GA 文件名全部匹配。
 - ACS 开放存档有时同时包含 `graphical` 和 `toc-graphic` 两个摘要。优先使用唯一的 `toc-graphic` 槽位和其中唯一的直接图片，拒绝同一槽位内的多图歧义。例子见 [PMC13822787 的公开 XML](https://pmc-oa-opendata.s3.amazonaws.com/PMC13822787.1/PMC13822787.1.xml)。
+- MDPI 的 Molecules 和 Catalysts 仅检查支持的 DOI 格式。要求出版商 JATS 的文章类型、唯一 DOI 和唯一出版商文章编号相符，再验证该编号下的 `-ag.png` 图文摘要。拒绝重定向、普通正文图和无效响应。可选位置返回 404 或 410 时继续核查文章页。
+- Wiley 主订阅和期刊专属订阅按 DOI 合并，重复条目保留主来源。遇到 401、403 或 429 时停止该订阅的后续请求。重见同一条目不会延长图片验证有效期。
+- 主图链接过期、返回 404、410 或图片内容无效时，后台可直接复查已保存的备用图。验证成功后交换主备来源并保留旧链接。页面加载失败时也会独立尝试一次备用图。
+- “本机图片实测”仅在点击时运行，最多同时检查三篇，主图失败时尝试备用图。单个地址等待 15 秒，可随时停止。结果可筛选和导出，刷新即清除，不改动文献库。浏览器失败无法直接确认服务器状态码。
+- [TOC 覆盖情况](./toc-status.html) 可按失败环节和开放档案结果交叉筛选。旧记录没有环节证据时显示“未记录失败环节”。复查时间只表示开放档案最早可再次查询的时间，页面显示北京时间，CSV 保留原始时间及偏移量。
 - Elsevier 只在 Crossref 返回的 DOI、唯一 PII（文章标识符）与出版社主链接中的 PII 完全一致时检查官方 CDN 的 `-ga1.jpg` 图文摘要。拒绝重定向，不尝试普通的 `-gr1` 正文插图。记录对应的 Crossref 数据来源。
 - 验证完整响应的 MIME 和格式特征，限制为 8 MB。拒绝登录页和类型错配。403 记录拒绝或挑战提示，只有可证实过期时才记为过期。保留签名 URL，不尝试绕过访问控制。
 - `toc_feed_cache.json` 长期保留按 DOI 归档的候选地址。常用索引只加载近 60 天的数据和本轮指定的缺图 DOI。过期的核验记录不能作为新证据，旧候选需要重新检查图片。已验证地址独立存于文献库，每 7 天复查。拒绝访问的同一链接通常等待 3 天，新签名或轮到开放补录时可提前检查。历史查无结果时，按 DOI 分散到 7 至 14 天内的 15 个半天批次，网络错误按 1、2、4、7 天退避。最多两个并发历史任务。完整参数见上述三个抓取模块。

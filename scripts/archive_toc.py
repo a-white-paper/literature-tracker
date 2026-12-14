@@ -149,10 +149,12 @@ def graphical_refs(raw, doi):
         name = local_name(node.tag)
         if name not in {"abstract", "fig", "boxed-text"}:
             continue
-        label = " ".join(str(node.get(k) or "") for k in ("abstract-type", "fig-type", "sec-type", "content-type"))
-        label += " " + " ".join("".join(n.itertext()) for n in node
-                               if local_name(n.tag) in {"title", "label"})
-        if label.strip().lower() not in {"graphical", "graphical abstract", "toc"} and not EXPLICIT_LABEL.fullmatch(label.strip()):
+        # JATS can repeat the role in both an attribute and a visible title.
+        # Test each field separately so "graphical Graphical Abstract" is not lost.
+        labels = [node.get(k, "") for k in ("abstract-type", "fig-type", "sec-type", "content-type")]
+        labels.extend("".join(n.itertext()) for n in node if local_name(n.tag) in {"title", "label"})
+        if not any(label.strip().lower() in {"graphical", "toc"} or EXPLICIT_LABEL.fullmatch(label.strip())
+                   for label in labels):
             continue
         for n in node.iter():
             if local_name(n.tag) != "graphic":
@@ -163,12 +165,12 @@ def graphical_refs(raw, doi):
     return sorted(refs)
 
 
-def archive_graphics(doi, rows=None):
+def archive_graphics(doi, rows=None, diagnostics=None):
     """Return exact-DOI OA links, propagating lookup errors for retry scheduling."""
     with ARCHIVE_SLOTS:
         if rows and rows[0].get("version") and rows[0].get("doi") == doi:
             try:
-                return open_graphics(doi, rows[0]["version"], get_bytes, graphical_refs)
+                return open_graphics(doi, rows[0]["version"], get_bytes, graphical_refs, diagnostics)
             # A transport outage permits a second OA service. A mismatched
             # version, missing manifest entry or bad checksum must fail closed.
             except OSError as exc:
