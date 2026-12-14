@@ -7,6 +7,30 @@ from publisher_toc import load_feed_index, canonical_doi, image_access_status, v
 from archive_toc import archive_graphics, prepare_archive_rows
 from fetch_toc import backfill_batch, valid_candidate
 
+from urllib.parse import urlencode
+from urllib.request import Request, urlopen
+from publisher_toc import FEEDS, UA
+
+
+def check_public_streams(missing):
+    """Count older items in public RSS mirrors without importing untrusted content."""
+    for title in ("Chemical Communications", "Advanced Synthesis & Catalysis", "ChemRxiv",
+                  "Organic Letters", "JACS", "ChemElectroChem", "Green Chemistry"):
+        feed = FEEDS[title][1]
+        query = urlencode({"streamId": "feed/" + feed, "count": 50, "unreadOnly": "false"})
+        try:
+            req = Request("https://cloud.feedly.com/v3/streams/contents?" + query,
+                          headers={"User-Agent": UA, "Accept": "application/json"})
+            with urlopen(req, timeout=8) as response:
+                items = json.loads(response.read(3000000))["items"]
+            rows = [json.dumps(item).lower() for item in items]
+            hits = [p["doi"] for p in missing if any(p["doi"] in row for row in rows)]
+            print(f"Public RSS history {title}: {len(rows)} items, "
+                  f"{sum('<img' in row for row in rows)} with images, DOI mentions {hits}")
+        except (OSError, ValueError, TypeError, KeyError) as exc:
+            print(f"Public RSS history unavailable {title}: {type(exc).__name__} {getattr(exc, 'code', '')}")
+
+
 def probe_archive(paper, rows, errors):
     """Test one historical lookup without changing published data."""
     doi = canonical_doi(paper.get("doi"))
@@ -30,6 +54,7 @@ def main():
     proofs = verified_feed_links(Path(__file__).resolve().parents[1] / "toc_feed_cache.json")
     print(f"Independently verified feed cache: {len(proofs)} DOI links")
     missing = [p for p in papers if not p.get("toc_url")]
+    check_public_streams(missing)
     matches = [p for p in missing if canonical_doi(p.get("doi")) in index]
     with ThreadPoolExecutor(max_workers=4) as pool:
         retained = [p for p in papers if p.get("toc_url")]
