@@ -26,7 +26,7 @@ ACS_CODES = {
     "acscatal": "accacs", "jacsau": "jaaucr", "acscentsci": "acscii",
     "acs.organomet": "orgnd7", "acsmaterialsau": "amacgu",
     "acsomega": "acsodf", "acs.oprd": "oprdfk", "acs.inorgchem": "inocaj",
-    "acs.jpclett": "jpclcd", "acsappcat": "aacabd", "acs.macromol": "mamobx",
+    "acs.jpclett": "jpclcd", "acs.macromol": "mamobx",
     "polymscitech": "pstoco", "cbe": "cbehb5",
 }
 WILEY_CODES = {
@@ -57,7 +57,25 @@ def history_feed(doi):
         return f"https://pubs.acs.org/rss/{ACS_CODES[journal]}/asap.xml"
     if prefix == "10.1002" and journal in WILEY_CODES:
         return f"https://onlinelibrary.wiley.com/feed/{WILEY_CODES[journal][0]}/most-recent"
+    if match := re.fullmatch(r"10\.1039/[a-z]\d(gc|cc|ob|fd|sc|ra)\d+[a-z]", doi):
+        return "http://feeds.rsc.org/rss/" + match[1].upper()
     return ""
+
+
+def journal_feed(doi):
+    """Use only audited publisher-specific Wiley streams for the same journal and ISSN."""
+    from publisher_toc import FEEDS, FEED_ALTERNATIVES
+    source = history_feed(doi)
+    for name, (family, link) in FEEDS.items():
+        if family == "wiley" and link == source:
+            return FEED_ALTERNATIVES.get(name, "")
+    return ""
+
+
+def issue_feed(doi):
+    """Map eligible ACS DOIs to the journal's separate issue stream."""
+    feed = history_feed(doi)
+    return feed.replace("/asap.xml", "/currentIssue.xml") if feed.endswith("/asap.xml") else ""
 
 
 def title_key(value):
@@ -90,19 +108,26 @@ def article_graphic(item, feed, wanted):
     page = urlparse(link)
     if page.scheme != "https":
         return None
-    if page.netloc == "pubs.acs.org":
+    if page.netloc in {"pubs.acs.org", "pubs.rsc.org"}:
         parts = unquote(page.path).lower().split("/")
         if (len(parts) < 7 or parts[2:4] != ["article", "doi"]
                 or item.get("originId") != link):
             return None
         doi = "/".join(parts[4:6])
-        if doi not in wanted or history_feed(doi) != feed or feed != f"https://pubs.acs.org/rss/{parts[1]}/asap.xml":
+        if doi not in wanted or feed not in {history_feed(doi), issue_feed(doi)}:
             return None
+        if page.netloc == "pubs.acs.org":
+            if not feed.startswith(f"https://pubs.acs.org/rss/{parts[1]}/"):
+                return None
+            family = "acs"
+        else:
+            if feed != "http://feeds.rsc.org/rss/" + parts[1].upper():
+                return None
+            family = "rsc"
         fragment = item.get("summary", {}).get("content", "")
-        family = "acs"
     else:
         doi = item.get("originId", "").lower()
-        if doi not in wanted or history_feed(doi) != feed or not doi.startswith("10.1002/"):
+        if doi not in wanted or not doi.startswith("10.1002/") or feed not in {history_feed(doi), journal_feed(doi)}:
             return None
         tags = [tag.lower() for tag in item.get("keywords", [])]
         allowed = {"research article", "review"}
@@ -125,7 +150,16 @@ def article_graphic(item, feed, wanted):
         return None
     image = parser.raw_images[0]
     asset = urlparse(image)
-    if family == "acs":
+    if family == "rsc":
+        # Require a single dedicated GA, with the same journal, DOI folder and filename.
+        suffix = doi.partition("/")[2]
+        path = unquote(asset.path).lower()
+        if (asset.netloc != "rscj.silverchair-cdn.com"
+                or not path.startswith(f"/rscj/content_public/journal/{parts[1]}/")
+                or "/" + doi.replace("/", "_") + "/" not in path
+                or not re.fullmatch(r"(?:m_)?" + re.escape(suffix) + r"-ga\.(png|jpg|webp)", path.split("/")[-1])):
+            return None
+    elif family == "acs":
         if (asset.netloc != "acs.silverchair-cdn.com" or not is_acs_feed_graphic(image, doi)
                 or not asset.path.startswith(f"/acs/content_public/journal/{parts[1]}/")):
             return None
@@ -198,11 +232,23 @@ def history_index(papers, direct, now=None):
         doi = canonical_doi(paper.get("doi"))
         if not paper.get("toc_url") and doi not in direct and (feed := history_feed(doi)):
             groups.setdefault(feed, {})[doi] = paper
+            if extra := journal_feed(doi):
+                groups.setdefault(extra, {})[doi] = paper
+            if issue := issue_feed(doi):
+                groups.setdefault(issue, {})[doi] = paper
     results = {}
     for index, (feed, wanted) in enumerate(groups.items()):
+        # The issue feed can still contain an article after it leaves ASAP.
+        wanted = {d: p for d, p in wanted.items() if d not in results}
+        if not wanted:
+            continue
         if index:
             time.sleep(1)
-        query = stream_query(feed, wanted, now or datetime.now(timezone.utc))
+        # Issue publication often lags online publication. Sample the latest
+        # issue without applying a misleading online-publication cutoff.
+        query = (urlencode({"streamId": "feed/" + feed, "count": MAX_ITEMS, "unreadOnly": "false"})
+                 if feed.endswith("/currentIssue.xml") else
+                 stream_query(feed, wanted, now or datetime.now(timezone.utc)))
         try:
             req = Request(STREAM_API + query, headers={"User-Agent": UA, "Accept": "application/json"})
             with urlopen(req, timeout=8) as response:
@@ -212,6 +258,8 @@ def history_index(papers, direct, now=None):
             items = json.loads(data)["items"]
             if isinstance(items, list):
                 results.update(stream_matches(items, feed, wanted))
+                if feed.endswith("/currentIssue.xml"):
+                    print(f"Issue stream {feed}: {len(items)} entries, {len(set(results) & set(wanted))} matches")
         except (OSError, ValueError, TypeError, KeyError) as exc:
             print(f"RSS history unavailable for {feed}: {type(exc).__name__} {getattr(exc, 'code', '')}")
             if isinstance(exc, HTTPError) and exc.code in {401, 403, 429}:

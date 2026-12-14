@@ -39,6 +39,8 @@ MAX_WORKERS = 4
 REQUEST_TIMEOUT = 15
 BACKFILL_LIMIT = 60
 MISS_DAYS = 14
+MIN_MISS_DAYS = 7
+RUNS_PER_DAY = 2
 RECHECK_DAYS = 7
 MAX_FAILURE_DAYS = 7
 DENIAL_RETRY_DAYS = 3
@@ -395,6 +397,40 @@ def extract_toc_for_paper(paper, cache, feed_index, diagnostics=None, backfill=F
     return previous or ("", "", "")
 
 
+def archive_delay(doi, failures):
+    """Return a stable retry interval for a DOI, or exponential backoff for errors.
+
+    Spread successful misses over half-day slots. A large import on one day
+    should not cause every record to come due again in the same run.
+    """
+    if failures:
+        return timedelta(days=min(MAX_FAILURE_DAYS, 2 ** min(failures - 1, 3)))
+    slots = (MISS_DAYS - MIN_MISS_DAYS) * RUNS_PER_DAY + 1
+    seed = hashlib.sha256(doi.encode("utf-8")).digest()[:4]
+    slot = int.from_bytes(seed, "big") % slots
+    return timedelta(days=MIN_MISS_DAYS + slot / RUNS_PER_DAY)
+
+
+def spread_previous_misses(papers):
+    """Move only legacy 14-day misses earlier in place, preserving failures and original checks."""
+    for paper in papers:
+        if (paper.get("toc_url") or paper.get("toc_archive_failures") or paper.get("toc_archive_error")
+                or paper.get("toc_archive_result") not in {"no_archive_match", "no_explicit_graphic"}):
+            continue
+        doi = canonical_doi(paper.get("doi"))
+        try:
+            checked = datetime.fromisoformat(paper.get("toc_archive_checked") or "")
+            retry = datetime.fromisoformat(paper.get("toc_archive_retry") or "")
+        except (TypeError, ValueError):
+            continue
+        if not doi or not checked.tzinfo or not retry.tzinfo:
+            continue
+        # Earlier releases computed retry from the start of the HTTP batch.
+        # Accept the small start-to-finish difference, never delay a sooner retry.
+        if abs((retry - checked) - timedelta(days=MISS_DAYS)) < timedelta(minutes=30):
+            paper["toc_archive_retry"] = min(retry, checked + archive_delay(doi, 0)).isoformat()
+
+
 def enrich_one(index, paper, cache, feed_index, backfill=False, archive_rows=None, archive_error=None, retry_page=False):
     """Return (index, paper) with TOC fields only, preserving prior successes on failure.
 
@@ -428,8 +464,8 @@ def enrich_one(index, paper, cache, feed_index, backfill=False, archive_rows=Non
         enriched.pop("toc_archive_error", None)
         failures = paper.get("toc_archive_failures", 0) + 1 if info.get("toc_archive_error") else 0
         info["toc_archive_failures"] = failures
-        days = min(MAX_FAILURE_DAYS, 2 ** min(failures - 1, 3)) if failures else MISS_DAYS
-        info["toc_archive_retry"] = (now + timedelta(days=days)).isoformat()
+        delay = archive_delay(canonical_doi(paper.get("doi")), failures)
+        info["toc_archive_retry"] = (now + delay).isoformat()
     if paper.get("toc_status") != info["toc_status"]:
         print(f"TOC {paper.get('doi')}: {paper.get('toc_status')} -> {info['toc_status']} ({info.get('toc_reason', toc_source)})")
     # If a recheck promotes the independently verified backup, preserve
@@ -509,6 +545,7 @@ def main():
     cache.update(load_previous_image_cache())
     feed_index = refresh_index(papers, cache_path, include_history=True)
 
+    spread_previous_misses(papers)
     backfill = backfill_batch(papers)
     page_retries = page_retry_batch(papers, backfill, feed_index)
     print(f"Publisher page retries outside archive batch: {len(page_retries)}")

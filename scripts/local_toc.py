@@ -12,7 +12,8 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 from check_archive import check_archive
-from fetch_toc import publisher_url_candidates, valid_candidate
+from fetch_toc import valid_candidate
+from toc_pages import IMAGE_HOSTS, article_url, paired_source
 from publisher_toc import (GraphicHTMLParser, canonical_doi, current_evidence,
                            image_matches_type, matches_image_doi, publisher_family,
                            public_image_url, springer_abstract_images)
@@ -22,11 +23,7 @@ PAPERS = ROOT / "papers.json"
 INDEX = ROOT / "toc_feed_cache.json"
 REPORT = ROOT / ".probe" / "toc-browser.json"
 # Only stable public image hosts actually used by this repository.
-HOSTS = {"acs.silverchair-cdn.com", "rscj.silverchair-cdn.com", "media.springernature.com",
-         "europepmc.org", "ars.els-cdn.com", "www.beilstein-journals.org",
-         "pubs.rsc.org", "pubs.acs.org", "onlinelibrary.wiley.com",
-         "advanced.onlinelibrary.wiley.com", "aces.onlinelibrary.wiley.com",
-         "chemistry-europe.onlinelibrary.wiley.com"}
+HOSTS = IMAGE_HOSTS | {"europepmc.org", "ars.els-cdn.com", "www.beilstein-journals.org"}
 
 
 def eligible(url, doi):
@@ -50,12 +47,7 @@ def from_page(markup, page, doi):
               if family == "springer" else list(dict.fromkeys(parser.images)))
     if len(images) != 1 or not eligible(images[0], doi):
         return ""
-    host = urlparse(images[0]).hostname
-    if family == "wiley" and not host.endswith("wiley.com"):
-        return ""
-    if family == "acs" and host not in {"pubs.acs.org", "acs.silverchair-cdn.com"}:
-        return ""
-    return images[0]
+    return images[0] if paired_source(page, images[0], doi) else ""
 
 
 def browser_request(proc, kind, url):
@@ -82,10 +74,9 @@ def inspect_one(paper, cache, request, blocked, verify=False):
     elif candidate and current_evidence(doi, candidate) and candidate.get("source"):
         image, source = candidate.get("image"), candidate["source"]
     else:
-        pages = publisher_url_candidates(doi)
-        if not pages:
+        source = article_url(doi)
+        if not source:
             return row
-        source = pages[0]
         host = urlparse(source).hostname
         if host in blocked:
             return dict(row, status="skipped_blocked_host")
@@ -141,7 +132,6 @@ def select_papers(papers, cache, verify, limit, doi):
     chosen = [p for p in papers if bool(p.get("toc_url")) == verify and p.get("doi")
               and (not doi or canonical_doi(p["doi"]) == doi)]
     if not verify:
-        chosen = [p for p in chosen if p["doi"] in cache or publisher_url_candidates(p["doi"])]
         chosen.sort(key=lambda p: p["doi"] not in cache)
     return chosen[:limit]
 
@@ -163,9 +153,15 @@ def run_browser(selected, cache, verify):
             return browser_request(proc, kind, url)
 
         try:
-            for paper in selected:
+            for position, paper in enumerate(selected, 1):
                 row = inspect_one(paper, cache, request, blocked, verify)
-                print(f"{row['doi']}  {row['status']}", flush=True)
+                if verify and paper.get("toc_backup_url"):
+                    backup = dict(paper, toc_url=paper["toc_backup_url"], toc_source=paper["toc_backup_source"])
+                    fallback = inspect_one(backup, cache, request, blocked, verify=True)
+                    row["backup_status"] = fallback["status"]
+                    if fallback.get("sha256"):
+                        row["backup_sha256"] = fallback["sha256"]
+                print(f"[{position}/{len(selected)}] {row['doi']}  {row['status']}", flush=True)
                 rows.append(row)
         finally:
             proc.stdin.close()
@@ -222,11 +218,14 @@ def main():
     updated = fill_only(papers, rows, checked)
     check_archive(papers, updated, cache)
     added = sum(a != b for a, b in zip(papers, updated))
-    report = {"checked": checked, "verified": sum(r["status"] == "verified" for r in rows),
+    backup_count = sum(r.get("backup_status") == "verified" for r in rows)
+    report = {"checked": checked, "verified_backups": backup_count, "verified": sum(r["status"] == "verified" for r in rows),
               "additions": added, "results": rows}
     REPORT.parent.mkdir(exist_ok=True)
     REPORT.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"检查 {len(rows)} 篇，验证通过 {report['verified']} 张，可补录 {added} 张。报告 {REPORT}")
+    if args.verify:
+        print(f"备用图验证通过 {backup_count} 张。")
     if (args.apply or args.publish) and added:
         if args.publish:
             ensure_publishable()

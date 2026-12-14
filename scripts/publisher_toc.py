@@ -93,6 +93,16 @@ ISSUE_FEEDS = {
     name + " (current issue)": ("acs", url.replace("/asap.xml", "/currentIssue.xml"))
     for name, (family, url) in FEEDS.items() if family == "acs"
 }
+# These extra feeds supply only graphic evidence for existing records.
+# Do not change journal admission rules or add papers from this list.
+ACS_RECOVERY = {
+    name + " (" + mode + ")": ("acs", f"https://pubs.acs.org/rss/{code}/{mode}.xml")
+    for name, code in {
+        "Macromolecules": "mamobx",
+        "J. Phys. Chem. Lett.": "jpclcd", "ACS Materials Au": "amacgu",
+        "Polymer Science & Technology": "pstoco", "Chem & Bio Engineering": "cbehb5",
+    }.items() for mode in ("asap", "currentIssue")
+}
 
 # Alternative official publisher endpoints, used only when the primary feed
 # fails or does not expose any explicit graphical abstracts.
@@ -659,7 +669,7 @@ def load_feed_index():
         for name, issn in WILEY_RECOVERY.items()
     }
     with ThreadPoolExecutor(max_workers=4) as executor:
-        for rows in executor.map(fetch_feed, {**FEEDS, **ISSUE_FEEDS, **supplemental}.items()):
+        for rows in executor.map(fetch_feed, {**FEEDS, **ISSUE_FEEDS, **ACS_RECOVERY, **supplemental}.items()):
             for doi, record in rows.items():
                 index.setdefault(doi, record)
         feed_count = len(index)

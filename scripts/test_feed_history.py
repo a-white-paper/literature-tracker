@@ -3,7 +3,7 @@ import unittest
 from unittest.mock import patch
 from urllib.error import HTTPError
 
-from feed_history import history_feed, history_index, stream_matches
+from feed_history import history_feed, history_index, issue_feed, stream_matches
 from fetch_toc import extract_toc_for_paper
 from publisher_toc import springer_abstract_images
 
@@ -21,6 +21,19 @@ def example(doi=DOI, link=LINK, image=ASSET):
 
 class HistoricalFeedTests(unittest.TestCase):
     """Keep journal sources, article links, and asset identities bound together."""
+
+    def test_issue_source(self):
+        """An issue copy must match both the journal stream and the article identity."""
+        feed = issue_feed(DOI)
+        self.assertEqual(feed, "https://pubs.acs.org/rss/jacsat/currentIssue.xml")
+        item = example()
+        item["origin"]["streamId"] = "feed/" + feed
+        self.assertEqual(stream_matches([item], feed, {DOI}), {DOI: (ASSET, feed)})
+        self.assertFalse(stream_matches([item], history_feed(DOI), {DOI}))
+        wrong = feed.replace("jacsat", "joceah")
+        item["origin"]["streamId"] = "feed/" + wrong
+        self.assertFalse(stream_matches([item], wrong, {DOI}))
+        self.assertFalse(issue_feed("10.1002/anie.1234567"))
 
     def test_acs_identity(self):
         """Reject incidental DOI mentions, competing links and images from other papers."""

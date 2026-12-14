@@ -5,6 +5,9 @@ on:
   pull_request:
     paths:
       - "scripts/*.py"
+      - "TOC-Assistant.cmd"
+      - "scripts/toc_browser.cjs"
+      - "toc-status.js"
       - "scripts/run_local_ai.sh"
       - "app.js"
       - "personal-library.js"
@@ -34,11 +37,16 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
+      - name: Install local PDF fixture dependencies
+        run: |
+          python -m pip install --only-binary=:all: pypdfium2==5.14.0 Pillow==12.3.0 reportlab==4.4.9
       # Deterministic regression tests do not require publisher access.
       - name: Run regression tests
         run: |
           python -m unittest discover -s scripts -v
           node --check app.js
+          node --check scripts/toc_browser.cjs
+          node --check toc-status.js
           node --check personal-library.js
           node --check research-tools.js
           node scripts/test_personal_library.cjs
