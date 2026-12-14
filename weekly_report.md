@@ -1,16 +1,54 @@
 # Literature Tracker — Weekly Literature Report
 
 **Reporting period:** 2026-12-14 to 2026-12-20
-**Papers in archive for this period:** 3
+**Papers in archive for this period:** 7
 
 ## Research-topic distribution
-- Photocatalysis: 2
-- Boron Chemistry: 1
-- Cu Catalysis: 1
+- Photocatalysis: 5
+- Cu Catalysis: 2
+- Decarboxylative Coupling: 2
+- Boron Chemistry: 2
+- Skeletal Editing: 1
 
 ## Selected papers
 
-### 1. Synthesis of Fused Indolin-3-ones via Pd-Catalyzed Cascade Reaction of Acetonitrile-Tethered Isatins with Arylboronic Acids
+### 1. A Direct, Photomediated, Decarboxylative Copper-Catalyzed C–N Coupling between Bicyclo[1.1.1]pentane Carboxylic Acids and Lactams
+
+- **Journal:** ChemRxiv
+- **Publication date:** 2026-12-14
+- **Relevance score:** 78
+- **Research tags:** Photocatalysis, Cu Catalysis, Decarboxylative Coupling
+- **DOI:** https://doi.org/10.26434/chemrxiv.15013845/v1
+
+**Publisher / indexed abstract excerpt**
+
+Bicyclo[1.1.1]pentanes (BCPs) are valuable in medicinal chemistry as sp3-rich bioisosteres of the phenyl ring, yet methods for their installation into complex molecules remain circuitous. We report a direct, visible-light-driven decarboxylative copper-catalyzed C–N coupling of BCP carboxylic acids with lactams. The transformation proceeds by cooperative copper/iridium photoredox catalysis under mild, air-tolerant conditions using an inexpensive, readily available terminal oxidant, and couples native carboxylic acids, without activated redox auxiliaries or prefunctionalized partners, to a diverse range of lactams. Mechanistically, the reaction is proposed to proceed by photoredox-mediated generation of a bicycloalkyl radical from the carboxylate followed by copper-mediated C–N bond formation. This strategy provides a general, practical entry to nitrogen-functionalized strained hydrocarbon
+
+### 2. Driving Closed-Loop Photooxidative Transformations Using Efficient Thiazolothiazole Photocatalysts
+
+- **Journal:** ChemRxiv
+- **Publication date:** 2026-12-14
+- **Relevance score:** 76
+- **Research tags:** Photocatalysis, Decarboxylative Coupling
+- **DOI:** https://doi.org/10.26434/chemrxiv.15013843/v1
+
+**Publisher / indexed abstract excerpt**
+
+Thiazolo(5,4-d)thiazole (TTz) organic derivatives are attractive materials for photochemical applications due to their low-cost, single-reaction-step syntheses, non-halogenated, and high photochemically stable TTz heterobicyclic core. There is a strong effort to expand and develop new photochemically active materials as organic photoredox catalysts to expand the number of available photocatalyst tools, potentially opening new synthetic pathways. Here we demonstrate the ability of a series of highly fluorescent (ΦF = 0.58 – 0.99) dipyridinium TTz2+ photocatalysts to drive the formal addition of potassium organoborates (alkyl-BF3K) to imines with excellent efficiencies (isolated yields ~90%), surprisingly low catalyst loading (0.05-0.2 mol%), and with high photocatalyst turnover numbers (TONmax = 753). This represents a >43% product yield improvement compared to the existing iridium comple
+
+### 3. Divergent peripheral and skeletal editing of azaarenes enabled by ion-pair organophotocatalysis
+
+- **Journal:** ChemRxiv
+- **Publication date:** 2026-12-14
+- **Relevance score:** 76
+- **Research tags:** Photocatalysis, Skeletal Editing
+- **DOI:** https://doi.org/10.26434/chemrxiv.15013862/v1
+
+**Publisher / indexed abstract excerpt**
+
+Herein, we describe an ion-pair organophotocatalytic strategy that enables molecular editing of azaarenes, allowing the divergent synthesis of functionalized quinolines and indoles from the same quinoline precursors. Mechanistically, photoexcitation of the in situ-formed diarylquinolinium phosphate catalyst pair accesses dichotomic solvent-dependent charge-transfer channels, which evolves into a quinolinium and a phosphate radical as key enabling species. Such a radical pair, distinguished by their philicities and redox properties, then operates in concert to orchestrate bidirectional diversification of pharmaceutically relevant azaarenes. In CHCl3, organophotocatalytic peripheral methylation and alkylations of quinolines and other azaarenes proceed efficiently with only a slight excess of MeOH or other (un)functionalized alkanes. By contrast, the same catalytic manifold, under simple so
+
+### 4. Synthesis of Fused Indolin-3-ones via Pd-Catalyzed Cascade Reaction of Acetonitrile-Tethered Isatins with Arylboronic Acids
 
 - **Journal:** The Journal of Organic Chemistry
 - **Publication date:** 2026-12-14
@@ -32,7 +70,7 @@
 
 该研究提供了一种高效合成融合吲啉-3-酮的新方法，扩展了异苯胺C2羰基的反应性，并为构建新的融合骨架提供了创新途径。该方法具有广泛的应用前景，特别是在生物活性化合物的合成中。
 
-### 2. Photoinduced Copper-Catalyzed Carboaminoxylation of Alkene-Tethered Aryl Iodides via Radical Process
+### 5. Photoinduced Copper-Catalyzed Carboaminoxylation of Alkene-Tethered Aryl Iodides via Radical Process
 
 - **Journal:** The Journal of Organic Chemistry
 - **Publication date:** 2026-12-14
@@ -54,7 +92,7 @@
 
 该研究开发了一种新型的铜催化羧氨基化反应，利用可见光驱动和自由基机制，实现了对芳基碘的高效转化。生成的醇氧胺作为多功能中间体，可进一步转化为醇和其他衍生物，为氧杂杂环化合物的合成提供了新的实用方法。该方法具有操作简便、条件温和等优势，具有广泛的应用前景。
 
-### 3. Mechanophotocatalysis: Towards a generalisable methodology for solvent-minimised light-driven organic synthesis reactions (thesis data)
+### 6. Mechanophotocatalysis: Towards a generalisable methodology for solvent-minimised light-driven organic synthesis reactions (thesis data)
 
 - **Journal:** University of St Andrews
 - **Publication date:** 2026-12-19
@@ -65,6 +103,18 @@
 **Publisher / indexed abstract excerpt**
 
 The data files are embargoed until 19/12/2026
+
+### 7. Organobismuth-Mediated Pentafluorosulfanylation of Arylboronates
+
+- **Journal:** ChemRxiv
+- **Publication date:** 2026-12-14
+- **Relevance score:** 48
+- **Research tags:** Boron Chemistry
+- **DOI:** https://doi.org/10.26434/chemrxiv.15013844/v1
+
+**Publisher / indexed abstract excerpt**
+
+Despite their demonstrated utility in various fields, pentafluorosulfanyl-containing arenes remain difficult to access, as established syntheses rely on de novo oxidative fluorination strategies that limit functional group tolerance. Herein, we report the first direct Caryl–SF5 bond formation achieved by merging radical pentafluorosulfanylation with organobismuth chemistry. This strategy enables formal pentafluorosulfanylation from readily available arylboronates, introducing a long-sought, cross-coupling-like retrosynthetic disconnection for aryl–SF5 synthesis. By circumventing oxidative fluorination, the reaction tolerates functional groups and heteroarenes that are incompatible with existing pentafluorosulfanylation methods. The reaction proceeds on gram scale and enabled the synthesis and comparative in vitro profiling of three drug derivatives, including the first ADME characterizat
 
 ## Interpretation notes
 
