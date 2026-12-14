@@ -60,6 +60,10 @@ def main():
     current = json.loads((ROOT / "papers.json").read_bytes())["papers"]
     cache = json.loads((ROOT / "toc_feed_cache.json").read_bytes())
     check_archive(previous["papers"], current, cache)
+    prior = json.loads(subprocess.check_output(["git", "show", revision + ":toc_feed_cache.json"], cwd=ROOT))
+    lost = set(prior).difference(cache)
+    if lost:
+        raise ValueError(f"Lost {len(lost)} indexed DOIs, including {min(lost)}")
     print(f"Archive integrity passed: {len(current)} papers, {len(cache)} cached candidates")
 
 
