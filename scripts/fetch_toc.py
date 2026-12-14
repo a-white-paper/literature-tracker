@@ -313,7 +313,8 @@ def archive_lookup(doi, rows, error, info):
     """Return OA candidates and record a cacheable outcome or a retryable error in info."""
     info["toc_archive_checked"] = datetime.now(timezone.utc).isoformat()
     try:
-        candidates = [] if error else archive_graphics(doi, rows)
+        info.pop("toc_archive_result", None)
+        candidates = [] if error else archive_graphics(doi, rows, info)
     except Exception as exc:
         error = http_status(exc) if isinstance(exc, HTTPError) else type(exc).__name__
         candidates = []
@@ -322,7 +323,7 @@ def archive_lookup(doi, rows, error, info):
     elif candidates:
         info["toc_archive_result"] = "matched"
     else:
-        info["toc_archive_result"] = "no_explicit_graphic" if rows else "no_archive_match"
+        info.setdefault("toc_archive_result", "no_explicit_graphic" if rows else "no_archive_match")
     return candidates
 
 
@@ -442,7 +443,7 @@ def spread_previous_misses(papers):
     """Move only legacy 14-day misses earlier in place, preserving failures and original checks."""
     for paper in papers:
         if (paper.get("toc_url") or paper.get("toc_archive_failures") or paper.get("toc_archive_error")
-                or paper.get("toc_archive_result") not in {"no_archive_match", "no_explicit_graphic"}):
+                or paper.get("toc_archive_result") not in {"no_archive_match", "no_explicit_graphic", "ineligible_media"}):
             continue
         doi = canonical_doi(paper.get("doi"))
         try:
@@ -530,7 +531,7 @@ def page_retry_batch(papers, backfill, feed_index, now=None):
                 or index in backfill or paper.get("toc_archive_error")
                 or paper.get("toc_failure_stage") not in {None, "article_page"}
                 or paper.get("toc_denied_link") or canonical_doi(paper.get("doi")) in feed_index
-                or paper.get("toc_archive_result") not in {"no_archive_match", "no_explicit_graphic"}):
+                or paper.get("toc_archive_result") not in {"no_archive_match", "no_explicit_graphic", "ineligible_media"}):
             continue
         try:
             checked = datetime.fromisoformat(paper.get("toc_checked") or "")

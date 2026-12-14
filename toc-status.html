@@ -27,6 +27,12 @@ section,.stat{padding:14px}.controls>*{flex-basis:100%}.row{grid-template-column
 <header><div><a href="./">← 返回文献库</a><h1>TOC 覆盖情况</h1><p id="stamp" role="status">正在读取文献库…</p></div></header>
 <main hidden>
 <div class="stats" id="stats"></div>
+<section><h2>本机图片实测</h2>
+<div class="controls"><button id="check" type="button">检测已保存的图片</button>
+<button id="stop" type="button" hidden>停止</button>
+<progress id="progress" aria-label="图片检测进度" hidden></progress></div>
+<p id="checkResult" role="status">点击后浏览器会向图片来源请求主图，失败时尝试备用图。检测可能消耗较多流量，结果仅在本页保留。</p>
+</section>
 <div class="charts">
 <section><h2>最近一次采集状态</h2><div id="reasons" class="reasons"></div><p>访问受限表示有请求被拒绝。只有记录了失败环节，才能区分文章页和图片请求。</p></section>
 <section><h2>缺图论文的开放档案核查</h2><div id="archives"></div><p>这里按开放档案的查询结果统计同一批缺图论文。档案中找不到图，出版商仍可能单独提供。</p></section>
@@ -36,7 +42,7 @@ section,.stat{padding:14px}.controls>*{flex-basis:100%}.row{grid-template-column
 <section><h2>期刊与平台</h2><p>按缺图篇数从多到少排列。进度条表示覆盖率，右侧显示有图篇数与总篇数。</p><div id="journals" tabindex="0" aria-label="期刊覆盖率"></div></section>
 </div>
 <section><h2>逐篇核对</h2>
-<div class="controls"><select id="state" aria-label="图片状态"><option value="missing">全部缺图</option><option value="backup">有备用图</option><option value="previously_verified">有图，最近复查失败</option><option value="related">有正式发表版本</option></select>
+<div class="controls"><select id="state" aria-label="图片状态"><option value="missing">全部缺图</option><option value="saved">全部有链接</option><option value="backup">有备用图</option><option value="previously_verified">有图，最近复查失败</option><option value="related">有正式发表版本</option></select>
 <input id="search" type="search" placeholder="期刊、标题或 DOI" aria-label="搜索文献">
 <button id="download" type="button">导出当前清单</button></div>
 <div class="controls diagnostics">
@@ -47,6 +53,6 @@ section,.stat{padding:14px}.controls>*{flex-basis:100%}.row{grid-template-column
 <p id="total" aria-live="polite"></p><div id="list"></div><button type="button" id="more">显示更多</button>
 </section>
 </main>
-<script src="toc-status.js?v=2"></script>
+<script src="toc-status.js?v=3"></script>
 </body>
 </html>

@@ -883,7 +883,16 @@ def retain_recent_feed_links(index, path, today=None, verified=None, wanted=(), 
                          "verified": today.isoformat(), "evidence_version": WILEY_EVIDENCE_VERSION}
     temporary = path.with_suffix(".tmp")
     temporary.write_text(json.dumps(retained, indent=2, sort_keys=True) + "\n", encoding="utf-8")
-    temporary.replace(path)
+    # On Windows a short-lived reader can hold the target open. Keep the
+    # previous cache intact and retry only the atomic replacement.
+    for attempt in range(4):
+        try:
+            temporary.replace(path)
+            break
+        except PermissionError:
+            if attempt == 3:
+                raise
+            time.sleep(0.1 * 2 ** attempt)
     # Older Wiley caches include cover records. Keep their URLs until expiry
     # but require new feed evidence before promoting one into papers.json.
     return {doi: (r["image"], r["source"]) for doi, r in retained.items()

@@ -319,6 +319,8 @@ function handleTocFailure(img) {
     figure.querySelector("figcaption").textContent = "TOC · 备用来源";
     return;
   }
+  figure.dataset.error = "本机暂时无法显示图片，可前往论文原文查看";
+  figure.querySelector("figcaption").textContent = "TOC · 图片未加载";
   figure.classList.add("toc-load-error");
   img.remove();
 }

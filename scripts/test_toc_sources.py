@@ -6,8 +6,9 @@ from tempfile import TemporaryDirectory
 from unittest.mock import MagicMock, patch
 from urllib.error import HTTPError
 
-from fetch_toc import enrich_one
+from fetch_toc import archive_lookup, enrich_one
 from feed_history import journal_feed
+from archive_toc import graphical_refs
 from publisher_toc import (image_access_status, FEEDS, FEED_ALTERNATIVES, NON_ARTICLE, fetch_feed, matches_image_doi,
                            mdpi_assets, mdpi_graphic, retain_recent_feed_links, verified_feed_links)
 
@@ -30,6 +31,36 @@ def response(url, raw):
 
 class SourceTests(unittest.TestCase):
     """Keep publisher evidence specific to one article."""
+
+    def test_ineligible_media(self):
+        """A manuscript without open media must not be reported as lacking a label."""
+        raw = ('{"pmcid":"PMC42","version":1,"doi":"' + DOI + '",'
+               '"is_pmc_openaccess":false,"is_retracted":false}').encode()
+        info = {}
+        with patch("archive_toc.get_bytes", return_value=raw) as read:
+            self.assertFalse(archive_lookup(DOI, [{"doi": DOI, "version": "PMC42.1"}], None, info))
+            self.assertEqual(info["toc_archive_result"], "ineligible_media")
+            self.assertEqual(read.call_count, 1)
+
+    def test_repeated_jats_role(self):
+        """Repeated role labels must not hide an unambiguous graphical abstract."""
+        raw = XML.replace("</article-meta>", '<abstract abstract-type="graphical"><title>Graphical Abstract</title>'
+                          '<p><graphic href="ga.webp"/></p></abstract></article-meta>')
+        self.assertEqual(graphical_refs(raw.encode(), DOI), ["ga.webp"])
+        self.assertFalse(graphical_refs(raw.encode(), DOI + "x"))
+        other = raw.replace("graphical", "summary").replace("Graphical Abstract", "Abstract")
+        self.assertFalse(graphical_refs(other.encode(), DOI))
+
+    def test_atomic_retry(self):
+        """A transient Windows lock must not replace or truncate the original file."""
+        with TemporaryDirectory() as folder:
+            path = Path(folder) / "cache.json"
+            path.write_text("{}", encoding="utf-8")
+            with patch.object(Path, "replace", side_effect=PermissionError), patch("publisher_toc.time.sleep") as sleep:
+                with self.assertRaises(PermissionError):
+                    retain_recent_feed_links({DOI: (IMAGE, SOURCE)}, path)
+                self.assertEqual(sleep.call_count, 3)
+                self.assertEqual(path.read_text(encoding="utf-8"), "{}")
 
     def test_exact_jats(self):
         """Require a single DOI and publisher ID and a dedicated image path."""
