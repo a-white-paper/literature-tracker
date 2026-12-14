@@ -18,19 +18,34 @@
 - Springer 正文需要匹配的 citation_doi、摘要区内明确的 Graphical Abstract 小标题、紧邻的单张图以及图片路径中的相同 DOI。[Nano-Micro Letters 的另一种版式](https://link.springer.com/article/10.1007/s40820-026-02359-6) 将唯一未编号的摘要图直接放在 Abstract 段落末尾。仅该刊允许这种位置，要求期刊编号、年份、文章号、完整 DOI 和 `Figa_HTML.png` 均匹配，排除正文编号图和社交预览。
 - Thieme 有时返回 HTTP 200 和访问等待页。遇到已核实的提示文字时记录 `PublisherChallenge` 和访问受限状态，按原有退避计划复查。
 - Wiley 的 adsc、ejoc、celc、tcr、[cssc](https://onlinelibrary.wiley.com/feed/1864564X/most-recent)、[cbic](https://onlinelibrary.wiley.com/feed/14397633/most-recent) 和 [cmtd](https://onlinelibrary.wiley.com/feed/26289725/most-recent) 使用期刊目录中研究或综述条目的首图及短摘要，随后为独立论文摘要。要求来源、期刊域名、ISSN、文章编号和完整结构吻合。单独出现 `blkfxd` 不构成证据。`WILEY_RECOVERY` 仅提供图片候选，不新增文献。[EcoEnergy](https://onlinelibrary.wiley.com/feed/28359399/most-recent) 和 [Transformative Chemistry](https://onlinelibrary.wiley.com/feed/29982006/most-recent) 使用明确带有 `-toc-` 的目录图。新增期刊须验证真实 XML 结构和封面反例。
+- [ACS 的 ASAP 与当期目录](https://pubs.acs.org/pages/rss)分别采集，额外 5 种期刊只补图。Wiley 的期刊专属订阅沿用同刊、同 ISSN 及相同图片位置要求。RSC 要求官方订阅、文章链接、期刊代码、CDN 目录 DOI 与专用 GA 文件名全部匹配。
 - ACS 开放存档有时同时包含 `graphical` 和 `toc-graphic` 两个摘要。优先使用唯一的 `toc-graphic` 槽位和其中唯一的直接图片，拒绝同一槽位内的多图歧义。例子见 [PMC13822787 的公开 XML](https://pmc-oa-opendata.s3.amazonaws.com/PMC13822787.1/PMC13822787.1.xml)。
 - Elsevier 只在 Crossref 返回的 DOI、唯一 PII（文章标识符）与出版社主链接中的 PII 完全一致时检查官方 CDN 的 `-ga1.jpg` 图文摘要。拒绝重定向，不尝试普通的 `-gr1` 正文插图。记录对应的 Crossref 数据来源。
 - 验证完整响应的 MIME 和格式特征，限制为 8 MB。拒绝登录页和类型错配。403 记录拒绝或挑战提示，只有可证实过期时才记为过期。保留签名 URL，不尝试绕过访问控制。
-- `toc_feed_cache.json` 长期保留按 DOI 归档的候选地址。常用索引只加载近 60 天的数据和本轮指定的缺图 DOI。过期的核验记录不能作为新证据，旧候选需要重新检查图片。已验证地址独立存于文献库，每 7 天复查。拒绝访问的同一链接通常等待 3 天，新签名或轮到开放补录时可提前检查。历史未命中缓存 14 天，网络错误按 1、2、4、7 天退避。最多两个并发历史任务。完整参数见上述三个抓取模块。
+- `toc_feed_cache.json` 长期保留按 DOI 归档的候选地址。常用索引只加载近 60 天的数据和本轮指定的缺图 DOI。过期的核验记录不能作为新证据，旧候选需要重新检查图片。已验证地址独立存于文献库，每 7 天复查。拒绝访问的同一链接通常等待 3 天，新签名或轮到开放补录时可提前检查。历史查无结果时，按 DOI 分散到 7 至 14 天内的 15 个半天批次，网络错误按 1、2、4、7 天退避。最多两个并发历史任务。完整参数见上述三个抓取模块。
 - 当开放档案未命中且文章页请求失败时，独立安排文章页复查，无需等待 14 天。请求失败按 1、2、4、7 天退避，拒绝访问按 3、6、7 天退避。每轮最多复查 10 篇，和历史补录合计最多 60 篇，优先处理历史补录。文章页返回 404 时记录页面请求失败，只有实际检查过图片链接才能判定图片不可达。旧记录沿用最近检查时间，无需重置缓存。
 
 ## TOC 补录与检查
 
 - [覆盖情况](https://a-white-paper.github.io/literature-tracker/toc-status.html) 读取同一份 `papers.json`，可按缺图原因、期刊或 DOI 查找和导出清单。覆盖率按有图链接的论文计数，最近复查失败的旧图仍计入。主图加载失败时只尝试一次已核对的备用来源。两者都失败时仍可打开论文。手工核对过双向 DOI 关系的预印本可跳转正式版，两个版本的图片不会混用。
 - 北京时间 08:00、20:00 运行完整更新。02:00、05:00、11:00、14:00、17:00、23:00 的 `Collect TOC index` 只运行 `python scripts/fetch_toc.py --index-only`，不写文献库。两个任务共用写入锁，实际启动时间取决于 GitHub 排队情况。可从 Actions 手动运行任一任务。
-- 双击 Windows 根目录的 `TOC-Assistant.cmd`。选 1 预览缺图，选 2 重查并仅补入本地缺图，选 3 复查已有主图。选 4 是独立的发布流程，要求当前分支是已同步、无本地改动的 main，并有 Git 推送权限。它重新检查后只向新分支推送通过检查的新增图片，输出创建 PR 的链接。选 2 后已有本地修改时，需单独提交这些修改。
+- 双击 Windows 根目录的 `TOC-Assistant.cmd`。选 1 预览缺图，选 2 重查并仅补入本地缺图，选 3 复查已有主图和备用图。选 4 是独立的发布流程，要求当前分支是已同步、无本地改动的 main，并有 Git 推送权限。它重新检查后只向新分支推送通过检查的新增图片，输出创建 PR 的链接。选 2 后已有本地修改时，需单独提交这些修改。
 - 本地需要 Python 3.12、Node.js、Playwright 和 Chrome 或 Edge。若没有 Playwright，在仓库目录运行 `npm install --no-save --no-package-lock playwright`。也可用 `python scripts/local_toc.py --limit 10` 预览，或用 `--verify --doi 论文DOI` 检查一篇。浏览器使用临时会话，不读取个人登录信息，遇到拒绝或限流即停止访问该主机。报告写入本地 `.probe/toc-browser.json`，不提交到仓库。
 - 不同网络的图片可访问性可能不同。仅在已知来源、DOI、图片类型、文件特征和实际解码均通过时补录。Angewandte 订阅中部分图片使用独立编号，须额外比对原始标题和图片替代文本，不能通过猜编号拼图。
+
+### 本地 PDF 核对
+
+将自己有权阅读的 PDF 拖到 `TOC-Assistant.cmd` 上即可离线检查。也可在菜单中选 6，通过 OpenAlex 查询缺图论文的公开 PDF 地址。在线模式仅向 OpenAlex 发送公开 DOI，再按白名单读取开放全文，不上传本地文档。遇到访问限制会暂停该主机，不重定向至登录页。浏览器检查与 PDF 报告分开，不互相覆盖。浏览器报告中的 `no_candidate` 表示尚无已审查的来源入口，`skipped_blocked_host` 表示此前被同一主机拒绝。
+
+仅本地 PDF 工具需要额外依赖。可在同一 Python 环境运行以下命令。
+
+```sh
+python -m pip install pypdfium2 Pillow
+python scripts/toc_pdf.py paper.pdf --show
+python scripts/toc_pdf.py --open-access --limit 20 --resume --show
+```
+
+程序核对首页完整 DOI、版本号和规范化标题，检查独立的 Graphical Abstract 或 TOC Graphic 等图文摘要标记。仅在其下方存在唯一、边界清晰、没有正文图注的位图时提取本地预览。遇到矢量图、多图或复杂版面会标记页码供复核。拒绝大于 24 MB 或超过 60 页的文档。扫描结果保存在 `.probe/pdf-review/local/` 或 `.probe/pdf-review/open/` 下的 `index.html` 和 `report.json` 中。每个链接处理后保存进度，`--resume` 可复用本地上次成功读取的同 DOI、同地址结果。去掉该参数可重新核对。PDF 和候选图片不自动发布，核对报告不计入覆盖率。
 
 ## 运行与部署
 

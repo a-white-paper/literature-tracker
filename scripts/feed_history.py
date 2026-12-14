@@ -257,17 +257,7 @@ def history_index(papers, direct, now=None):
                 raise ValueError("Oversized feed history")
             items = json.loads(data)["items"]
             if isinstance(items, list):
-                matches = stream_matches(items, feed, wanted)
-                results.update(matches)
-                for d,(image,source) in matches.items():
-                    if d.startswith("10.1002/"):
-                        print("Verified feed slot",json.dumps([d,image,source]))
-                for item in items:
-                    if item.get("originId","").lower() in wanted:
-                        fragment = item.get("content",{}).get("content","")
-                        print("Wiley entry",item["originId"],item.get("keywords"),str(re.findall(r'<img[^>]+>',fragment))[:520])
-                if "feeds.rsc" in feed and items:
-                    print("GA sample",feed,str(items[0].get("summary",{}))[:460].split("?")[0])
+                results.update(stream_matches(items, feed, wanted))
                 if feed.endswith("/currentIssue.xml"):
                     print(f"Issue stream {feed}: {len(items)} entries, {len(set(results) & set(wanted))} matches")
         except (OSError, ValueError, TypeError, KeyError) as exc:

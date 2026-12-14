@@ -155,6 +155,12 @@ def run_browser(selected, cache, verify):
         try:
             for position, paper in enumerate(selected, 1):
                 row = inspect_one(paper, cache, request, blocked, verify)
+                if verify and paper.get("toc_backup_url"):
+                    backup = dict(paper, toc_url=paper["toc_backup_url"], toc_source=paper["toc_backup_source"])
+                    fallback = inspect_one(backup, cache, request, blocked, verify=True)
+                    row["backup_status"] = fallback["status"]
+                    if fallback.get("sha256"):
+                        row["backup_sha256"] = fallback["sha256"]
                 print(f"[{position}/{len(selected)}] {row['doi']}  {row['status']}", flush=True)
                 rows.append(row)
         finally:
@@ -212,11 +218,14 @@ def main():
     updated = fill_only(papers, rows, checked)
     check_archive(papers, updated, cache)
     added = sum(a != b for a, b in zip(papers, updated))
-    report = {"checked": checked, "verified": sum(r["status"] == "verified" for r in rows),
+    backup_count = sum(r.get("backup_status") == "verified" for r in rows)
+    report = {"checked": checked, "verified_backups": backup_count, "verified": sum(r["status"] == "verified" for r in rows),
               "additions": added, "results": rows}
     REPORT.parent.mkdir(exist_ok=True)
     REPORT.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"检查 {len(rows)} 篇，验证通过 {report['verified']} 张，可补录 {added} 张。报告 {REPORT}")
+    if args.verify:
+        print(f"备用图验证通过 {backup_count} 张。")
     if (args.apply or args.publish) and added:
         if args.publish:
             ensure_publishable()
