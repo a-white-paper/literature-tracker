@@ -57,6 +57,18 @@ def history_feed(doi):
         return f"https://pubs.acs.org/rss/{ACS_CODES[journal]}/asap.xml"
     if prefix == "10.1002" and journal in WILEY_CODES:
         return f"https://onlinelibrary.wiley.com/feed/{WILEY_CODES[journal][0]}/most-recent"
+    if match := re.fullmatch(r"10\.1039/[a-z]\d(gc|cc|ob|fd|sc|ra)\d+[a-z]", doi):
+        return "http://feeds.rsc.org/rss/" + match[1].upper()
+    return ""
+
+
+def journal_feed(doi):
+    """Use only audited publisher-specific Wiley streams for the same journal and ISSN."""
+    from publisher_toc import FEEDS, FEED_ALTERNATIVES
+    source = history_feed(doi)
+    for name, (family, link) in FEEDS.items():
+        if family == "wiley" and link == source:
+            return FEED_ALTERNATIVES.get(name, "")
     return ""
 
 
@@ -96,20 +108,26 @@ def article_graphic(item, feed, wanted):
     page = urlparse(link)
     if page.scheme != "https":
         return None
-    if page.netloc == "pubs.acs.org":
+    if page.netloc in {"pubs.acs.org", "pubs.rsc.org"}:
         parts = unquote(page.path).lower().split("/")
         if (len(parts) < 7 or parts[2:4] != ["article", "doi"]
                 or item.get("originId") != link):
             return None
         doi = "/".join(parts[4:6])
-        if (doi not in wanted or feed not in {history_feed(doi), issue_feed(doi)}
-                or not feed.startswith(f"https://pubs.acs.org/rss/{parts[1]}/")):
+        if doi not in wanted or feed not in {history_feed(doi), issue_feed(doi)}:
             return None
+        if page.netloc == "pubs.acs.org":
+            if not feed.startswith(f"https://pubs.acs.org/rss/{parts[1]}/"):
+                return None
+            family = "acs"
+        else:
+            if feed != "http://feeds.rsc.org/rss/" + parts[1].upper():
+                return None
+            family = "rsc"
         fragment = item.get("summary", {}).get("content", "")
-        family = "acs"
     else:
         doi = item.get("originId", "").lower()
-        if doi not in wanted or history_feed(doi) != feed or not doi.startswith("10.1002/"):
+        if doi not in wanted or not doi.startswith("10.1002/") or feed not in {history_feed(doi), journal_feed(doi)}:
             return None
         tags = [tag.lower() for tag in item.get("keywords", [])]
         allowed = {"research article", "review"}
@@ -132,7 +150,16 @@ def article_graphic(item, feed, wanted):
         return None
     image = parser.raw_images[0]
     asset = urlparse(image)
-    if family == "acs":
+    if family == "rsc":
+        # Require a single dedicated GA, with the same journal, DOI folder and filename.
+        suffix = doi.partition("/")[2]
+        path = unquote(asset.path).lower()
+        if (asset.netloc != "rscj.silverchair-cdn.com"
+                or not path.startswith(f"/rscj/content_public/journal/{parts[1]}/")
+                or "/" + doi.replace("/", "_") + "/" not in path
+                or not re.fullmatch(r"(?:m_)?" + re.escape(suffix) + r"-ga\.(png|jpg|webp)", path.split("/")[-1])):
+            return None
+    elif family == "acs":
         if (asset.netloc != "acs.silverchair-cdn.com" or not is_acs_feed_graphic(image, doi)
                 or not asset.path.startswith(f"/acs/content_public/journal/{parts[1]}/")):
             return None
@@ -198,17 +225,6 @@ def stream_query(feed, wanted, now):
     return urlencode(params)
 
 
-def supplemental_history(doi):
-    """Request only the publisher's existing alternative feed, if available."""
-    from publisher_toc import FEED_ALTERNATIVES, FEEDS
-    if doi.startswith("10.1039/"):
-        code = doi[10:12].upper()
-        return f"http://feeds.rsc.org/rss/{code}" if code in {"CC","OB","GC","FD"} else ""
-    source = history_feed(doi)
-    return next((FEED_ALTERNATIVES[name] for name, (family, link) in FEEDS.items()
-                 if link == source and family == "wiley" and name in FEED_ALTERNATIVES), "")
-
-
 def history_index(papers, direct, now=None):
     """Resolve missing papers only, preserving direct hits and stopping on rate limits."""
     groups = {}
@@ -216,10 +232,10 @@ def history_index(papers, direct, now=None):
         doi = canonical_doi(paper.get("doi"))
         if not paper.get("toc_url") and doi not in direct and (feed := history_feed(doi)):
             groups.setdefault(feed, {})[doi] = paper
+            if extra := journal_feed(doi):
+                groups.setdefault(extra, {})[doi] = paper
             if issue := issue_feed(doi):
                 groups.setdefault(issue, {})[doi] = paper
-        if not paper.get("toc_url") and doi not in direct and (extra := supplemental_history(doi)):
-            groups.setdefault(extra, {})[doi] = paper
     results = {}
     for index, (feed, wanted) in enumerate(groups.items()):
         # The issue feed can still contain an article after it leaves ASAP.
@@ -241,16 +257,17 @@ def history_index(papers, direct, now=None):
                 raise ValueError("Oversized feed history")
             items = json.loads(data)["items"]
             if isinstance(items, list):
-                results.update(stream_matches(items, feed, wanted))
-                if items and (feed.endswith("Issue.xml") or "feeds.rsc" in feed or ".onlinelibrary." in feed):
-                    sample = items[0]
-                    print("Historical structure",feed,len(items),str(sample.get("originId"))[:136],str(sample.get("alternate"))[:135])
+                matches = stream_matches(items, feed, wanted)
+                results.update(matches)
+                for d,(image,source) in matches.items():
+                    if d.startswith("10.1002/"):
+                        print("Verified feed slot",json.dumps([d,image,source]))
                 for item in items:
-                    body = json.dumps(item).lower()
-                    for doi in wanted:
-                        if doi in body or doi.replace("/", "_") in body:
-                            print("Historical hit",feed,doi,str(item.get('originId'))[:121],str(item.get('keywords'))[:100],
-                                  str(item.get('alternate'))[:135],str(item.get("content",item.get("summary",{})))[:220].split("?")[0])
+                    if item.get("originId","").lower() in wanted:
+                        fragment = item.get("content",{}).get("content","")
+                        print("Wiley entry",item["originId"],item.get("keywords"),str(re.findall(r'<img[^>]+>',fragment))[:520])
+                if "feeds.rsc" in feed and items:
+                    print("GA sample",feed,str(items[0].get("summary",{}))[:460].split("?")[0])
                 if feed.endswith("/currentIssue.xml"):
                     print(f"Issue stream {feed}: {len(items)} entries, {len(set(results) & set(wanted))} matches")
         except (OSError, ValueError, TypeError, KeyError) as exc:
