@@ -33,6 +33,9 @@ def main():
     missing = [p for p in papers if not p.get("toc_url")]
     history = history_index(missing, index)
     print(f"TOC history matches: {len(history)}")
+    for doi, record in history.items():
+        if doi.startswith("10.1002/"):
+            print("Wiley candidate " + json.dumps([doi, *record]))
     index.update(history)
     matches = [p for p in missing if canonical_doi(p.get("doi")) in index]
     with ThreadPoolExecutor(max_workers=4) as pool:
