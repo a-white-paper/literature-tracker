@@ -15,11 +15,12 @@
 
 - 仅接收明确图文摘要标签或已验证的出版商专用位置。跳过封面、普通正文插图、社交图片、标识符冲突和多图歧义。ACS 的订阅卡片须满足官方来源与 CDN 路径 DOI 规则。
 - Springer 正文需要匹配的 citation_doi、摘要区内明确的 Graphical Abstract 小标题、紧邻的单张图以及图片路径中的相同 DOI。页面头部的社交预览图不能作为证据。
-- Wiley 的 adsc、ejoc、celc 和 tcr 使用期刊目录中研究或综述条目的首图及短摘要，随后为独立论文摘要。要求来源、期刊域名、ISSN、文章编号和完整结构吻合。单独出现 `blkfxd` 不构成证据。`WILEY_RECOVERY` 仅提供图片候选，不新增文献。新增期刊须验证真实 XML 结构和封面反例。
+- Wiley 的 adsc、ejoc、celc、tcr、[cssc](https://onlinelibrary.wiley.com/feed/1864564X/most-recent)、[cbic](https://onlinelibrary.wiley.com/feed/14397633/most-recent) 和 [cmtd](https://onlinelibrary.wiley.com/feed/26289725/most-recent) 使用期刊目录中研究或综述条目的首图及短摘要，随后为独立论文摘要。要求来源、期刊域名、ISSN、文章编号和完整结构吻合。单独出现 `blkfxd` 不构成证据。`WILEY_RECOVERY` 仅提供图片候选，不新增文献。[EcoEnergy](https://onlinelibrary.wiley.com/feed/28359399/most-recent) 和 [Transformative Chemistry](https://onlinelibrary.wiley.com/feed/29982006/most-recent) 使用明确带有 `-toc-` 的目录图。新增期刊须验证真实 XML 结构和封面反例。
 - ACS 开放存档有时同时包含 `graphical` 和 `toc-graphic` 两个摘要。优先使用唯一的 `toc-graphic` 槽位和其中唯一的直接图片，拒绝同一槽位内的多图歧义。例子见 [PMC13822787 的公开 XML](https://pmc-oa-opendata.s3.amazonaws.com/PMC13822787.1/PMC13822787.1.xml)。
 - Elsevier 只在 Crossref 返回的 DOI、唯一 PII（文章标识符）与出版社主链接中的 PII 完全一致时检查官方 CDN 的 `-ga1.jpg` 图文摘要。拒绝重定向，不尝试普通的 `-gr1` 正文插图。记录对应的 Crossref 数据来源。
 - 验证完整响应的 MIME 和格式特征，限制为 8 MB。拒绝登录页和类型错配。403 记录拒绝或挑战提示，只有可证实过期时才记为过期。保留签名 URL，不尝试绕过访问控制。
 - `toc_feed_cache.json` 保存 60 天候选。已验证地址独立存于文献库，每 7 天复查。拒绝访问的同一链接通常等待 3 天，新签名或轮到开放补录时可提前检查。历史未命中缓存 14 天，网络错误按 1、2、4、7 天退避。最多两个并发历史任务。完整参数见上述三个抓取模块。
+- 当开放档案未命中且文章页请求失败时，独立安排文章页复查，无需等待 14 天。请求失败按 1、2、4、7 天退避，拒绝访问按 3、6、7 天退避。每轮最多复查 10 篇，和历史补录合计最多 60 篇，优先处理历史补录。文章页返回 404 时记录页面请求失败，只有实际检查过图片链接才能判定图片不可达。旧记录沿用最近检查时间，无需重置缓存。
 
 ## 运行与部署
 

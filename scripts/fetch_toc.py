@@ -41,6 +41,9 @@ MISS_DAYS = 14
 RECHECK_DAYS = 7
 MAX_FAILURE_DAYS = 7
 DENIAL_RETRY_DAYS = 3
+# Reserve most of the 60 slots for fresh DOI and archive work. Page retries
+# can involve several publisher requests, unlike a single batched PMC query.
+PAGE_RETRY_LIMIT = 10
 
 USER_AGENT = (
     "Mozilla/5.0 (compatible; LiteratureTracker/1.0; "
@@ -182,8 +185,9 @@ def crossref_article_pages(doi, graphics=None):
             if not isinstance(item, dict):
                 continue
             content_type = str(item.get("content-type") or "").lower()
-            intended_for = str(item.get("intended-application") or "").lower()
-            if "html" in content_type or intended_for in {"text-mining", "similarity-checking"}:
+            # The page parser consumes HTML only. PDF and XML mining endpoints
+            # can require separate credentials and give misleading 403s.
+            if "html" in content_type:
                 add_unique_url(urls, item.get("URL"))
 
         main_url = message.get("URL") or ""
@@ -310,7 +314,7 @@ def archive_lookup(doi, rows, error, info):
     return candidates
 
 
-def extract_toc_for_paper(paper, cache, feed_index, diagnostics=None, backfill=False, archive_rows=None, archive_error=None):
+def extract_toc_for_paper(paper, cache, feed_index, diagnostics=None, backfill=False, archive_rows=None, archive_error=None, retry_page=False):
     """Return a verified link; record why retrieval did not succeed if requested."""
     info = diagnostics if diagnostics is not None else {}
     doi = canonical_doi(paper.get("doi"))
@@ -349,7 +353,7 @@ def extract_toc_for_paper(paper, cache, feed_index, diagnostics=None, backfill=F
     family = publisher_family(doi)
     errors = []
     # Do not hammer publisher pages between rotations or repeat an image denial.
-    inspect_page = not checked and (backfill or (not paper.get("toc_status") and "toc_url" not in paper))
+    inspect_page = not checked and (backfill or retry_page or (not paper.get("toc_status") and "toc_url" not in paper))
     graphics = []
     pages = article_pages(paper, graphics) if inspect_page else []
     for image, source in graphics:
@@ -364,18 +368,24 @@ def extract_toc_for_paper(paper, cache, feed_index, diagnostics=None, backfill=F
         if len(candidates) == 1 and (result := verified(candidates[0], page_url)):
             return result
 
-    reason = next(iter(checked.values()), None) or info.get("toc_archive_error") or next(iter(errors), None)
+    # A missing article landing page is not evidence of a broken image.
+    page_error = next(iter(errors), None)
+    reason = next(iter(checked.values()), None) or info.get("toc_archive_error") or page_error
     if reason:
         info["toc_reason"] = reason
         info["toc_status"] = "previously_verified" if previous else display_status(reason)
+        if not previous and not checked and not info.get("toc_archive_error") and page_error:
+            if info["toc_status"] == "image_unreachable":
+                info["toc_status"] = "request_failed"
+            info["toc_page_failures"] = paper.get("toc_page_failures", int(retry_page)) + 1
     elif not inspect_page and not backfill:
         info["toc_status"] = paper.get("toc_status") or "pending"
     else:
-        info["toc_status"] = "not_found" if backfill else "pending"
+        info["toc_status"] = "not_found" if backfill or retry_page else "pending"
     return previous or ("", "", "")
 
 
-def enrich_one(index, paper, cache, feed_index, backfill=False, archive_rows=None, archive_error=None):
+def enrich_one(index, paper, cache, feed_index, backfill=False, archive_rows=None, archive_error=None, retry_page=False):
     """Return (index, paper) with TOC fields only, preserving prior successes on failure.
 
     The DOI-keyed cache and feed index are read-only. A due archive batch may
@@ -387,7 +397,7 @@ def enrich_one(index, paper, cache, feed_index, backfill=False, archive_rows=Non
         return index, paper
     match = feed_index.get(canonical_doi(paper.get("doi")))
     fingerprint = hashlib.sha256(match[0].encode()).hexdigest() if match else ""
-    if not backfill:
+    if not backfill and not retry_page:
         if (not paper.get("toc_url") and paper.get("toc_status") and not match
                 and not any(key in cache for key in paper_cache_keys(paper))):
             return index, paper
@@ -396,10 +406,12 @@ def enrich_one(index, paper, cache, feed_index, backfill=False, archive_rows=Non
                 and paper.get("toc_checked", "") > (now - timedelta(days=DENIAL_RETRY_DAYS)).isoformat()):
             return index, paper
     info = {"toc_checked": now.isoformat()}
-    toc_url, toc_kind, toc_source = extract_toc_for_paper(paper, cache, feed_index, info, backfill, archive_rows, archive_error)
+    toc_url, toc_kind, toc_source = extract_toc_for_paper(
+        paper, cache, feed_index, info, backfill, archive_rows, archive_error, retry_page)
     enriched = dict(paper)
     enriched.pop("toc_reason", None)
     enriched.pop("toc_denied_link", None)
+    enriched.pop("toc_page_failures", None)
     if fingerprint and display_status(info.get("toc_reason", "")) == "access_denied":
         info["toc_denied_link"] = fingerprint
     if "toc_archive_checked" in info:
@@ -424,6 +436,38 @@ def backfill_batch(papers, limit=BACKFILL_LIMIT):
     return set(pending[:limit])
 
 
+def page_retry_batch(papers, backfill, feed_index, now=None):
+    """Return due page-only indices outside the active archive and feed work.
+
+    Use the last check for legacy records whose PMC miss hid a page failure.
+    Missing or malformed dates are left to normal archive rotation. Limit
+    repeated denials more strictly than timeouts and never retry in place.
+    """
+    now = now or datetime.now(timezone.utc)
+    due = []
+    for index, paper in enumerate(papers):
+        status = paper.get("toc_status")
+        if (status not in {"access_denied", "request_failed"} or paper.get("toc_url")
+                or index in backfill or paper.get("toc_archive_error")
+                or paper.get("toc_denied_link") or canonical_doi(paper.get("doi")) in feed_index
+                or paper.get("toc_archive_result") not in {"no_archive_match", "no_explicit_graphic"}):
+            continue
+        try:
+            checked = datetime.fromisoformat(paper.get("toc_checked") or "")
+        except (ValueError, TypeError):
+            continue
+        if checked.tzinfo is None:
+            continue
+        failures = max(1, paper.get("toc_page_failures", 1))
+        initial = DENIAL_RETRY_DAYS if status == "access_denied" else 1
+        delay = min(MAX_FAILURE_DAYS, initial * 2 ** min(3, failures - 1))
+        retry_at = checked + timedelta(days=delay)
+        if retry_at <= now:
+            due.append((retry_at, index))
+    limit = min(PAGE_RETRY_LIMIT, max(0, BACKFILL_LIMIT - len(backfill)))
+    return {index for _, index in sorted(due)[:limit]}
+
+
 def main():
     """Load papers.json, enrich its records concurrently, and save it back."""
     payload = json.loads(PAPERS_FILE.read_text(encoding="utf-8"))
@@ -434,6 +478,8 @@ def main():
     feed_index = retain_recent_feed_links(load_feed_index(), cache_path)
 
     backfill = backfill_batch(papers)
+    page_retries = page_retry_batch(papers, backfill, feed_index)
+    print(f"Publisher page retries outside archive batch: {len(page_retries)}")
     print(f"Open-access archive backfill batch: {len(backfill)} records")
     archive_rows, archive_errors = prepare_archive_rows([canonical_doi(papers[i].get("doi")) for i in sorted(backfill)])
     print(f"Archive search: {len(archive_rows)} resolved searches, {len(archive_errors)} failed searches")
@@ -445,7 +491,8 @@ def main():
         futures = [
             executor.submit(enrich_one, index, paper, cache, feed_index, index in backfill,
                             archive_rows.get(canonical_doi(paper.get("doi")), []),
-                            archive_errors.get(canonical_doi(paper.get("doi"))))
+                            archive_errors.get(canonical_doi(paper.get("doi"))),
+                            retry_page=index in page_retries)
             for index, paper in enumerate(papers)
         ]
 

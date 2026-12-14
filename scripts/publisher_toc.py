@@ -55,6 +55,9 @@ WILEY_FEEDS = {
 }
 # Collect additional TOC evidence without changing the paper admission pipeline.
 WILEY_RECOVERY = {
+    "EcoEnergy": "28359399",
+    "Transformative Chemistry": "29982006",
+    "Chemistry–Methods": "26289725",
     "Applied Organometallic Chemistry": "10990739",
     "Carbon Energy": "26379368",
     "Advanced Functional Materials": "16163028",
@@ -330,6 +333,13 @@ WILEY_TOC_SLOTS = {
     "ejoc": ("10990690", "chemistry-europe.onlinelibrary.wiley.com"),
     "celc": ("21960216", "chemistry-europe.onlinelibrary.wiley.com"),
     "tcr": ("15280691", "onlinelibrary.wiley.com"),
+    "cssc": ("1864564x", "chemistry-europe.onlinelibrary.wiley.com"),
+    "cbic": ("14397633", "chemistry-europe.onlinelibrary.wiley.com"),
+    "cmtd": ("26289725", "chemistry-europe.onlinelibrary.wiley.com"),
+}
+WILEY_SLOT_TITLES = {
+    "tcr": "The Chemical Record", "cssc": "ChemSusChem",
+    "cbic": "ChemBioChem", "cmtd": "Chemistry–Methods",
 }
 NON_ARTICLE = re.compile(r"cover|frontispiece|editorial|retraction|correction|corrigendum|erratum", re.I)
 
@@ -345,11 +355,12 @@ def wiley_toc_slot(entry, base, fragment, images):
         return ""
     journal, number = match.groups()
     issn, host = WILEY_TOC_SLOTS[journal]
-    if journal == "tcr" and entry.findtext("source") != "Wiley: The Chemical Record: Table of Contents":
+    title = WILEY_SLOT_TITLES.get(journal)
+    if title and entry.findtext("source") != f"Wiley: {title}: Table of Contents":
         return ""
     feed, image = urlparse(base), urlparse(images[0])
     if (feed.scheme != "https" or feed.hostname not in {host, "onlinelibrary.wiley.com"}
-            or feed.path != f"/feed/{issn}/most-recent" or image.hostname != host
+            or feed.path.lower() != f"/feed/{issn}/most-recent" or image.hostname != host
             or entry.findtext("category") not in {"Research Article", "Review"}
             or not entry.findtext("source", "").endswith(": Table of Contents")
             or not re.fullmatch(r"/cms/asset/[0-9a-f-]{36}/" + journal + number
