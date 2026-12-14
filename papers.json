@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "papers": [
     {
       "title": "SYNTHESIS, SPECTROSCOPIC CHARACTERIZATION, SOLVENT-DEPENDENT KETO–ENOL TAUTOMERISM, AND ELECTROCHEMICAL BEHAVIOR OF OXADIAZOLE- AND TRIAZOLE-LINKED β-KETO ESTERS",
@@ -116,6 +116,81 @@
       "toc_reason": "http_403_challenge",
       "toc_archive_failures": 0,
       "toc_archive_retry": "2026-12-27T13:53:32.868054+00:00"
+    },
+    {
+      "title": "Synthesis of Fused Indolin-3-ones via Pd-Catalyzed Cascade Reaction of Acetonitrile-Tethered Isatins with Arylboronic Acids",
+      "doi": "10.1021/acs.joc.6c01850",
+      "journal": "The Journal of Organic Chemistry",
+      "date": "2026-12-14",
+      "authors": [
+        "Chan Shen, Jun-Jie Yao, Feng-Cheng Jia, and Shuang-Xi Gu"
+      ],
+      "url": "https://doi.org/10.1021/acs.joc.6c01850",
+      "abstract": "Abstract Fused indolin-3-ones represent privileged structural motifs prevalent in bioactive compounds, making the development of an efficient and modular synthetic method for their construction highly attractive. Herein, a palladium-catalyzed cascade protocol is reported to assemble structurally novel fused indolin-3-ones from tailor-made N -cyanomethyl isatin derivatives with simple arylboronic acids. This protocol features a broad substrate scope and excellent functional group compatibility, furnishing more than 20 products in decent yields. Mechanistic investigations reveal that this transformation proceeds through nucleophilic addition of arylpalladium species to the nitrile, followed by intramolecular cyclization and dehydration. This reaction not only expands the reactivity profile of the isatin C2 carbonyl, but also presents an ingenious approach to the assembly of new fused indolin-3-one scaffolds.",
+      "abstract_source": "publisher feed summary",
+      "discovery_source": "https://pubs.acs.org/rss/joceah/asap.xml",
+      "publication_date_source": "publisher feed date",
+      "tags": [
+        "Boron Chemistry"
+      ],
+      "relevance": 70,
+      "added_at": "2026-12-14",
+      "corresponding_authors": [
+        "Feng‐Cheng Jia",
+        "Shuang‐Xi Gu"
+      ],
+      "corresponding_affiliations": [
+        "Wuhan Institute of Technology, China"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "通过乙腈-系链异色柠酮与芳基硼酸的钯催化级联反应合成稠合吲哚啉-3-酮",
+      "corresponding_affiliations_zh": [
+        "武汉理工大学，中国"
+      ],
+      "translation_version": 3,
+      "toc_url": "https://acs.silverchair-cdn.com/acs/content_public/journal/joceah/pap/10.1021_acs.joc.6c01850/1/jo-2026-018504_0008.png?Expires=2147483647&Signature=lm7ILOYIj5qfBrSNlsTP6RzWRXh5G8PlQIrJLeLbTZ91NqlNEIhXBGZ86dNRmOBFu8E0lWUdgqBIybFHL3JtMXD-2A9~XyWLstFclmpKpk5~n6LiT~aCKvdnSOiqZ3uUexe-oIJFXMY8LkQcGnzqVNUdYshdgo0azhUgMANVL-UTYFiNUqXt~RSSy4XDEQyZgM~QhZ6blot-PeEeMFfgB9ZcTiTr4Ebl3sq8rNNKF~deH9M9A3uj0448e4dnYkP7dv~CguQmA8HHcZartwBWC2edkkZ3h4mpiHW95qi9-ww2lxjJtUzfp-WclMOsF3WtJMIsbb8rhatsATszHEPyHA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+      "toc_kind": "graphical abstract",
+      "toc_source": "https://pubs.acs.org/rss/joceah/asap.xml",
+      "toc_checked": "2026-12-14T03:13:50.734151+00:00",
+      "toc_status": "verified"
+    },
+    {
+      "title": "Photoinduced Copper-Catalyzed Carboaminoxylation of Alkene-Tethered Aryl Iodides via Radical Process",
+      "doi": "10.1021/acs.joc.6c02596",
+      "journal": "The Journal of Organic Chemistry",
+      "date": "2026-12-14",
+      "authors": [
+        "Site Sui, Yanlong Ma, Lei Gao, Hang Luo, Peng Yan, Shizhao Xu, and Luqing Lin"
+      ],
+      "url": "https://doi.org/10.1021/acs.joc.6c02596",
+      "abstract": "Abstract A visible-light-driven copper-catalyzed carboaminoxylation of aryl iodides with tethered alkenes is reported. Using TEMPO as the radical trap, the reaction proceeds through a photoinduced single-electron transfer (1e process)/5-exo-trig cyclization/radical trapping cascade to deliver alkoxyamines in good yields. The method features inexpensive copper catalysis, mild conditions, simple operation, and a broad scope. The resulting alkoxyamines are versatile intermediates that can be readily converted into alcohols and other functionalized derivatives. This 1e radical pathway, with TEMPO serving as the oxygen source, offers a practical alternative for the synthesis of oxygenated heterocycles.",
+      "abstract_source": "publisher feed summary",
+      "discovery_source": "https://pubs.acs.org/rss/joceah/asap.xml",
+      "publication_date_source": "publisher feed date",
+      "tags": [
+        "Photocatalysis",
+        "Cu Catalysis"
+      ],
+      "relevance": 66,
+      "added_at": "2026-12-14",
+      "corresponding_authors": [
+        "Shizhao Xu",
+        "Luqing Lin"
+      ],
+      "corresponding_affiliations": [
+        "Dalian University of Technology, China"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "通过自由基过程实现烯烃连接芳基碘化物的光诱导铜催化羰基氨基氧化反应",
+      "corresponding_affiliations_zh": [
+        "大连理工大学，中国"
+      ],
+      "translation_version": 3,
+      "toc_url": "https://acs.silverchair-cdn.com/acs/content_public/journal/joceah/pap/10.1021_acs.joc.6c02596/1/jo-2026-02596z_0007.svg?Expires=2147483647&Signature=HJv5yXV-hSSxtiet9cX~vwtNNj6mGaEnYT5Ey2Mmk~VfjCfvMchl6XwTBC47L9QaF3SIZLNJonzV1GNw3xgMOVp-Y02E7aZ90HiR7buuq3AlqocwxmpTGlYuREO9ASLq7YZyRf0u9vPKycWFLjaH99m1fLvHCB4WFqiTlW2ATK8WqFLwdMA2VEAr85kSttEiRiHPqlgVUCXlOaAX28fVTzT3k1j9MuDqo5X8NXgy71NngBCluk0td35wKBQd~Z2B-UQe~FD1rxWsUMuKEEf1xRlatkJm1pHOkfaMISuGnyFcsL1iBt4vhPqo1CvnoJPAEPHAAa-Ia8MS8gSraXDBFw__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+      "toc_kind": "graphical abstract",
+      "toc_source": "https://pubs.acs.org/rss/joceah/asap.xml",
+      "toc_checked": "2026-12-14T03:13:50.734445+00:00",
+      "toc_status": "verified"
     },
     {
       "title": "Electrosynthesis of Bis-spirocycles via a Radical Strain-Release Dearomatization Cascade",

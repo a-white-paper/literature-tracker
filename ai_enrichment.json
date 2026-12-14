@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "model": "Qwen3-4B-Q4_K_M",
   "papers": {
     "10.1021/acs.orglett.6c04080": {
@@ -340,6 +340,111 @@
       "source_fingerprint": "a5cba73921a3c3079118ad0a8fc54cab207b10db32b18242ede0ce2350a20c40",
       "model": "Qwen3-4B-Q4_K_M",
       "updated_at": "2026-12-13T13:53:26.053169+00:00"
+    },
+    "10.1021/acs.joc.6c01850": {
+      "summary_zh": "本文报道了一种钯催化的串联反应，用于高效合成结构新颖的融合吲啉-3-酮。该方法通过定制的N-氰甲基异苯胺衍生物与简单的芳基硼酸反应，生成多种融合吲啉-3-酮产物，具有广泛的底物适用性和良好的官能团兼容性。反应机制涉及芳基钯物种对硝基的亲核加成，随后发生分子内环化和脱水。",
+      "novelty_points": [
+        "开发了一种钯催化的串联反应策略，用于合成结构新颖的融合吲啉-3-酮",
+        "该方法具有广泛的底物适用性和良好的官能团兼容性",
+        "揭示了反应机制，包括亲核加成、环化和脱水步骤"
+      ],
+      "significance_zh": "该研究提供了一种高效合成融合吲啉-3-酮的新方法，扩展了异苯胺C2羰基的反应性，并为构建新的融合骨架提供了创新途径。该方法具有广泛的应用前景，特别是在生物活性化合物的合成中。",
+      "caveats_zh": [
+        "反应的具体条件和优化参数需要进一步验证",
+        "产物的结构鉴定和纯化方法未详细说明",
+        "反应的底物适用范围和官能团兼容性需通过更多实验确认"
+      ],
+      "title": "Synthesis of Fused Indolin-3-ones via Pd-Catalyzed Cascade Reaction of Acetonitrile-Tethered Isatins with Arylboronic Acids",
+      "journal": "The Journal of Organic Chemistry",
+      "date": "2026-12-14",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "8c5340a1a4956205dc00450f4eba86ee75ecacb33278e5be56f6dc7cf80d2775",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-14T03:10:15.882314+00:00"
+    },
+    "10.1021/acs.joc.6c02596": {
+      "summary_zh": "该论文报道了一种可见光驱动的铜催化烯烃 tethered 芳基碘的羧氨基化反应。通过TEMPO作为自由基陷阱，反应经过光诱导单电子转移/5-endo-trig环化/自由基捕获 cascade，高效生成醇氧胺。该方法具有成本低、条件温和、操作简便、底物范围广的优点，生成的醇氧胺可进一步转化为醇和其他功能化衍生物。该自由基路径以TEMPO作为氧源，为氧杂杂环化合物的合成提供了实用替代方案。",
+      "novelty_points": [
+        "利用可见光驱动的铜催化体系实现芳基碘的羧氨基化反应",
+        "通过TEMPO作为自由基陷阱，构建光诱导单电子转移/环化/捕获 cascade 反应路径",
+        "该方法具有成本低、条件温和、操作简便等优势，适用于广泛底物范围"
+      ],
+      "significance_zh": "该研究开发了一种新型的铜催化羧氨基化反应，利用可见光驱动和自由基机制，实现了对芳基碘的高效转化。生成的醇氧胺作为多功能中间体，可进一步转化为醇和其他衍生物，为氧杂杂环化合物的合成提供了新的实用方法。该方法具有操作简便、条件温和等优势，具有广泛的应用前景。",
+      "caveats_zh": [
+        "反应的具体机理细节仍需通过进一步实验验证",
+        "TEMPO作为氧源的反应路径是否适用于所有底物尚需确认",
+        "该方法在工业放大或实际应用中的稳定性及效率仍需进一步评估"
+      ],
+      "title": "Photoinduced Copper-Catalyzed Carboaminoxylation of Alkene-Tethered Aryl Iodides via Radical Process",
+      "journal": "The Journal of Organic Chemistry",
+      "date": "2026-12-14",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "4ea52d06e0cc545fb927ebbc5d4b0f5704e2fd51c89116502fd47acb69b3c699",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-14T03:11:08.081218+00:00"
+    },
+    "10.1021/acs.joc.6c02556": {
+      "summary_zh": "该研究报道了一种温和高效的直接脱氧转化醇为烯烃的方法。该方法在温和条件下，能够高效合成结构多样的烯烃，产率良好。反应通过脱氧生成磷自由基中间体，再经氢原子转移生成目标烯烃产物。该方法具有广泛的底物适用性和良好的官能团兼容性。",
+      "novelty_points": [
+        "利用外源性碘自由基与三价烷氧膦生成磷自由基中间体",
+        "光催化剂与DMF协同作用实现氢原子转移过程",
+        "展现出广泛的底物适用范围和良好的官能团兼容性"
+      ],
+      "significance_zh": "该方法为醇类化合物高效转化为烯烃提供了新的策略，具有良好的反应条件和广泛的应用前景。通过磷自由基中间体的生成和氢原子转移过程，实现了对多种醇类底物的高效转化，为有机合成提供了新的反应路径。",
+      "caveats_zh": [
+        "反应条件的具体参数（如光照强度、催化剂用量）需进一步验证",
+        "不同官能团的兼容性可能因具体反应条件而异",
+        "磷自由基中间体的生成机制和稳定性尚未完全明确"
+      ],
+      "title": "Photocatalytic Deoxygenation of Alcohols to Alkenes via Phosphoranyl Radicals from Exogenous Radical Addition",
+      "journal": "The Journal of Organic Chemistry",
+      "date": "2026-12-11",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "fafad5625c9b40f4dae3939f1ae1e73a192f3bd1eec14a319749033119ee3944",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-14T03:11:48.781249+00:00"
+    },
+    "10.1002/anie.9542805": {
+      "summary_zh": "本文报道了一种新型的配体接力催化（LRC）策略，用于钯催化的异构体生物芳基的动态动力学不对称转化（DyKAT）。该方法能够高效地将手性生物芳基转化为对映体富集的产物，且具有高产率和对映选择性。研究发现，非手性三芳基膦配体在配体交换中起关键作用，有助于形成旋转势能较低的六元钯环，从而促进异构体的快速互变。该策略适用于多种电子性质不同的芳基硼酸和生物芳基电亲电试剂。",
+      "novelty_points": [
+        "开发了一种配体接力催化策略，用于解决传统DyKAT在生物芳基中的应用难题。",
+        "通过非手性三芳基膦配体促进配体交换，形成旋转势能较低的六元钯环，促进异构体互变。",
+        "该策略适用于多种电子性质不同的芳基硼酸和生物芳基电亲电试剂，显示出良好的鲁棒性。"
+      ],
+      "significance_zh": "该研究成功实现了对异构体生物芳基的高效动态动力学不对称转化，为手性化合物的合成提供了新的催化策略。通过配体接力催化策略，解决了传统方法在生物芳基中的应用限制，拓展了DyKAT反应的适用范围，具有重要的催化方法学意义。",
+      "caveats_zh": [
+        "摘要未明确说明具体反应条件和优化参数，需阅读全文确认催化体系的稳定性与适用性。",
+        "对映选择性的机制细节未完全展开，需进一步实验验证关键步骤的立体控制过程。",
+        "虽然策略适用于多种电子性质的芳基硼酸，但未提及具体底物范围的限制或例外情况。"
+      ],
+      "title": "Ligand Relay Catalysis (LRC) Enables Dynamic Kinetic Asymmetric Transformation (DyKAT) of Atropisomeric Biaryls",
+      "journal": "Angewandte Chemie International Edition",
+      "date": "2026-12-11",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "af30340d5ef5f32398bbe8fea1dcfad174187735194c7af2c7ae00d029188163",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-14T03:13:00.013511+00:00"
+    },
+    "10.26434/chemrxiv.15013783/v1": {
+      "summary_zh": "本文展示了一种基于贝叶斯优化的方法在电合成与电分析中的广泛应用，扩展了传统优化范围，涵盖反应器几何、电波形、流体力学条件和分析设置。在咖啡因的电化学C–H三氟甲基化反应中，多目标优化实现了电荷消耗减少三分之一而产物收率不变。通过整合反应器几何和操作条件，流式硫氧化反应的空间时间收率提升至38.0。",
+      "novelty_points": [
+        "将贝叶斯优化应用于电合成与电分析，拓展了传统优化维度",
+        "多目标优化实现电荷消耗减少而产物收率不变",
+        "整合反应器几何与操作条件提升流式硫氧化反应收率"
+      ],
+      "significance_zh": "该研究展示了贝叶斯优化在电化学反应优化中的潜力，通过扩展优化空间，实现了对反应器几何、电波形等非传统参数的控制，为提高反应效率和收率提供了新方法。这种跨领域的优化策略可能推动电化学合成与分析技术的发展。",
+      "caveats_zh": [
+        "实验条件的具体参数未在摘要中明确说明，需阅读全文确认",
+        "优化效果是否可推广至其他电化学反应尚需进一步验证",
+        "贝叶斯优化的适用范围和边界条件未在摘要中详细阐述"
+      ],
+      "title": "Multipurpose Bayesian Optimization across Electrosynthesis and Electroanalysis",
+      "journal": "ChemRxiv",
+      "date": "2026-12-11",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "20b86679b41c6261fffbb6a3c9512ea0f294fe5468da9921a6647db845ed8fd5",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-14T03:13:44.384699+00:00"
     }
   }
 }
