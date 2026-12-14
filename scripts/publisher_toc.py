@@ -98,7 +98,7 @@ ISSUE_FEEDS = {
 ACS_RECOVERY = {
     name + " (" + mode + ")": ("acs", f"https://pubs.acs.org/rss/{code}/{mode}.xml")
     for name, code in {
-        "Macromolecules": "mamobx", "ACS Applied Catalysis": "aacabd",
+        "Macromolecules": "mamobx",
         "J. Phys. Chem. Lett.": "jpclcd", "ACS Materials Au": "amacgu",
         "Polymer Science & Technology": "pstoco", "Chem & Bio Engineering": "cbehb5",
     }.items() for mode in ("asap", "currentIssue")

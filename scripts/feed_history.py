@@ -26,7 +26,7 @@ ACS_CODES = {
     "acscatal": "accacs", "jacsau": "jaaucr", "acscentsci": "acscii",
     "acs.organomet": "orgnd7", "acsmaterialsau": "amacgu",
     "acsomega": "acsodf", "acs.oprd": "oprdfk", "acs.inorgchem": "inocaj",
-    "acs.jpclett": "jpclcd", "acsappcat": "aacabd", "acs.macromol": "mamobx",
+    "acs.jpclett": "jpclcd", "acs.macromol": "mamobx",
     "polymscitech": "pstoco", "cbe": "cbehb5",
 }
 WILEY_CODES = {
@@ -198,6 +198,17 @@ def stream_query(feed, wanted, now):
     return urlencode(params)
 
 
+def supplemental_history(doi):
+    """Request only the publisher's existing alternative feed, if available."""
+    from publisher_toc import FEED_ALTERNATIVES, FEEDS
+    if doi.startswith("10.1039/"):
+        code = doi[10:12].upper()
+        return f"http://feeds.rsc.org/rss/{code}" if code in {"CC","OB","GC","FD"} else ""
+    source = history_feed(doi)
+    return next((FEED_ALTERNATIVES[name] for name, (family, link) in FEEDS.items()
+                 if link == source and family == "wiley" and name in FEED_ALTERNATIVES), "")
+
+
 def history_index(papers, direct, now=None):
     """Resolve missing papers only, preserving direct hits and stopping on rate limits."""
     groups = {}
@@ -207,6 +218,8 @@ def history_index(papers, direct, now=None):
             groups.setdefault(feed, {})[doi] = paper
             if issue := issue_feed(doi):
                 groups.setdefault(issue, {})[doi] = paper
+        if not paper.get("toc_url") and doi not in direct and (extra := supplemental_history(doi)):
+            groups.setdefault(extra, {})[doi] = paper
     results = {}
     for index, (feed, wanted) in enumerate(groups.items()):
         # The issue feed can still contain an article after it leaves ASAP.
@@ -229,6 +242,15 @@ def history_index(papers, direct, now=None):
             items = json.loads(data)["items"]
             if isinstance(items, list):
                 results.update(stream_matches(items, feed, wanted))
+                if items and (feed.endswith("Issue.xml") or "feeds.rsc" in feed or ".onlinelibrary." in feed):
+                    sample = items[0]
+                    print("Historical structure",feed,len(items),str(sample.get("originId"))[:136],str(sample.get("alternate"))[:135])
+                for item in items:
+                    body = json.dumps(item).lower()
+                    for doi in wanted:
+                        if doi in body or doi.replace("/", "_") in body:
+                            print("Historical hit",feed,doi,str(item.get('originId'))[:121],str(item.get('keywords'))[:100],
+                                  str(item.get('alternate'))[:135],str(item.get("content",item.get("summary",{})))[:220].split("?")[0])
                 if feed.endswith("/currentIssue.xml"):
                     print(f"Issue stream {feed}: {len(items)} entries, {len(set(results) & set(wanted))} matches")
         except (OSError, ValueError, TypeError, KeyError) as exc:
