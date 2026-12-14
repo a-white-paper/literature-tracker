@@ -180,10 +180,12 @@ def stream_query(feed, wanted, now):
             continue
         if floor.date() <= day <= now.date() - timedelta(days=2):
             days.append(day)
+    if not days and now.hour < 12:
+        params["ranked"] = "oldest"
     if days:
         # Morning UTC focuses on the densest cluster. Evening UTC targets
         # the most recent gap, without paging through the same result set.
-        target = max(sorted(set(days)), key=days.count) if now.hour < 12 else max(days)
+        target = min(days) if now.hour < 12 else max(sorted(set(days), reverse=True), key=days.count)
         start = datetime.combine(target - timedelta(days=1), datetime.min.time(), timezone.utc)
         params.update(ranked="oldest", newerThan=int(max(start, floor).timestamp() * 1000))
     return urlencode(params)
@@ -209,6 +211,8 @@ def history_index(papers, direct, now=None):
                 raise ValueError("Oversized feed history")
             items = json.loads(data)["items"]
             if isinstance(items, list):
+                if items:
+                    print('Stream window', feed, len(items), items[0].get('published'), items[-1].get('published'))
                 results.update(stream_matches(items, feed, wanted))
         except (OSError, ValueError, TypeError, KeyError) as exc:
             print(f"RSS history unavailable for {feed}: {type(exc).__name__} {getattr(exc, 'code', '')}")
