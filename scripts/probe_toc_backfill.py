@@ -16,13 +16,13 @@ import time
 
 def check_public_streams(missing):
     """Inspect publisher metadata and DOI-linked article assets in public streams."""
-    sources = {**FEEDS, **ISSUE_FEEDS}
+    sources = {code: ("acs", f"https://pubs.acs.org/rss/{code}/asap.xml")
+               for code in ("jpclcd", "pstoco", "cbehb5", "aacabd", "mamobx", "amacgu")}
+    sources.update({key: FEEDS[key] for key in ("Asian Journal of Organic Chemistry",
+                    "ChemElectroChem", "Chinese Journal of Chemistry", "ChemSusChem")})
+    sources.update({key: ("wiley", f"https://onlinelibrary.wiley.com/feed/{key}/most-recent")
+                    for key in ("10990739", "26289725", "16146840", "23669608")})
     for title, (family, feed) in sources.items():
-        if family not in {"wiley", "acs", "rsc"} or title in {
-                "Advanced Science", "ChemBioChem", "ChemistrySelect", "The Chemical Record",
-                "RSC Advances", "Chemical Society Reviews", "RSC Medicinal Chemistry",
-                "Materials Chemistry Frontiers", "Chemical Science"}:
-            continue
         query = urlencode({"streamId": "feed/" + feed, "count": 50, "unreadOnly": "false"})
         time.sleep(1)
         try:
@@ -36,14 +36,14 @@ def check_public_streams(missing):
                 if not hits:
                     continue
                 data = dict(origin=item.get("origin",{}).get("streamId"), identifier=item.get("originId"),
-                            links=item.get("alternate"), category=item.get("categories"), hit=hits)
+                            links=item.get("alternate"), category=item.get("categories"), tags=item.get("keywords", [])[:3], hit=hits)
                 for key in ["summary", "content"]:
                     fragment = item.get(key, {}).get("content", "")
                     parser = GraphicHTMLParser(feed, family)
                     parser.feed(fragment)
                     imgs = [u for u in parser.raw_images if urlparse(u).hostname in
                             {"acs.silverchair-cdn.com", "rscj.silverchair-cdn.com", "pubs.rsc.org",
-                             "onlinelibrary.wiley.com", "advanced.onlinelibrary.wiley.com",
+                             "aces.onlinelibrary.wiley.com", "onlinelibrary.wiley.com", "advanced.onlinelibrary.wiley.com",
                              "chemistry-europe.onlinelibrary.wiley.com"}]
                     data[key] = [imgs[:2], re.findall(r"</?\w+", fragment)[:18]]
                 print("TOC history " + json.dumps(data))
