@@ -5478,13 +5478,14 @@
       "toc_url": "",
       "toc_kind": "",
       "toc_source": "",
-      "toc_checked": "2026-12-13T13:20:00.393621+00:00",
+      "toc_checked": "2026-12-14T04:37:02.965499+00:00",
       "toc_status": "access_denied",
       "toc_archive_checked": "2026-12-13T13:20:00.393642+00:00",
       "toc_archive_result": "no_archive_match",
-      "toc_reason": "http_403_challenge",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-27T13:20:00.393621+00:00"
+      "toc_archive_retry": "2026-12-27T13:20:00.393621+00:00",
+      "toc_reason": "http_403_challenge",
+      "toc_denied_link": "713faf3fd1672e51b747a41dcf06b4ce524a261022ce2acb4b0e6ca542121ab0"
     },
     {
       "title": "Photoinduced Eosin Y Self-Disproportionation Enables Reactivity beyond Direct Excited-State Electron Transfer",
