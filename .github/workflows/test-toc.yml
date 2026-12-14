@@ -38,7 +38,8 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install local PDF fixture dependencies
-        run: python -m pip install --only-binary=:all: pypdfium2==5.14.0 Pillow==12.3.0 reportlab==4.4.9
+        run: |
+          python -m pip install --only-binary=:all: pypdfium2==5.14.0 Pillow==12.3.0 reportlab==4.4.9
       # Deterministic regression tests do not require publisher access.
       - name: Run regression tests
         run: |
