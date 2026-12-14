@@ -60,6 +60,12 @@ def history_feed(doi):
     return ""
 
 
+def issue_feed(doi):
+    """Map eligible ACS DOIs to the journal's separate issue stream."""
+    feed = history_feed(doi)
+    return feed.replace("/asap.xml", "/currentIssue.xml") if feed.endswith("/asap.xml") else ""
+
+
 def title_key(value):
     """Normalize HTML typography and spacing for an exact (never fuzzy) title check."""
     text = unicodedata.normalize("NFKC", html.unescape(re.sub(r"<[^>]*>", "", value or "")))
@@ -96,7 +102,8 @@ def article_graphic(item, feed, wanted):
                 or item.get("originId") != link):
             return None
         doi = "/".join(parts[4:6])
-        if doi not in wanted or history_feed(doi) != feed or feed != f"https://pubs.acs.org/rss/{parts[1]}/asap.xml":
+        if (doi not in wanted or feed not in {history_feed(doi), issue_feed(doi)}
+                or not feed.startswith(f"https://pubs.acs.org/rss/{parts[1]}/")):
             return None
         fragment = item.get("summary", {}).get("content", "")
         family = "acs"
@@ -198,11 +205,21 @@ def history_index(papers, direct, now=None):
         doi = canonical_doi(paper.get("doi"))
         if not paper.get("toc_url") and doi not in direct and (feed := history_feed(doi)):
             groups.setdefault(feed, {})[doi] = paper
+            if issue := issue_feed(doi):
+                groups.setdefault(issue, {})[doi] = paper
     results = {}
     for index, (feed, wanted) in enumerate(groups.items()):
+        # The issue feed can still contain an article after it leaves ASAP.
+        wanted = {d: p for d, p in wanted.items() if d not in results}
+        if not wanted:
+            continue
         if index:
             time.sleep(1)
-        query = stream_query(feed, wanted, now or datetime.now(timezone.utc))
+        # Issue publication often lags online publication. Sample the latest
+        # issue without applying a misleading online-publication cutoff.
+        query = (urlencode({"streamId": "feed/" + feed, "count": MAX_ITEMS, "unreadOnly": "false"})
+                 if feed.endswith("/currentIssue.xml") else
+                 stream_query(feed, wanted, now or datetime.now(timezone.utc)))
         try:
             req = Request(STREAM_API + query, headers={"User-Agent": UA, "Accept": "application/json"})
             with urlopen(req, timeout=8) as response:
@@ -212,6 +229,8 @@ def history_index(papers, direct, now=None):
             items = json.loads(data)["items"]
             if isinstance(items, list):
                 results.update(stream_matches(items, feed, wanted))
+                if feed.endswith("/currentIssue.xml"):
+                    print(f"Issue stream {feed}: {len(items)} entries, {len(set(results) & set(wanted))} matches")
         except (OSError, ValueError, TypeError, KeyError) as exc:
             print(f"RSS history unavailable for {feed}: {type(exc).__name__} {getattr(exc, 'code', '')}")
             if isinstance(exc, HTTPError) and exc.code in {401, 403, 429}:
