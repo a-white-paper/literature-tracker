@@ -64,12 +64,14 @@ def history_feed(doi):
 
 def journal_feed(doi):
     """Use only audited publisher-specific Wiley streams for the same journal and ISSN."""
-    from publisher_toc import FEEDS, FEED_ALTERNATIVES
     source = history_feed(doi)
-    for name, (family, link) in FEEDS.items():
-        if family == "wiley" and link == source:
-            return FEED_ALTERNATIVES.get(name, "")
-    return ""
+    if not source or not doi.startswith("10.1002/"):
+        return ""
+    journal = doi.partition("/")[2].rpartition(".")[0]
+    issn, host, _ = WILEY_CODES[journal]
+    if host == "onlinelibrary.wiley.com":
+        return ""
+    return f"https://{host}/feed/{issn.lower()}/most-recent"
 
 
 def issue_feed(doi):

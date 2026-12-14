@@ -789,6 +789,8 @@ def image_access_status(image_url):
             with urlopen(request, timeout=12) as response:
                 mime = response.headers.get("Content-Type", "").split(";")[0].strip().lower()
                 final = response.geturl()
+                if urlparse(image_url).hostname == "mdpi-res.com" and mime != "image/png":
+                    return "invalid_image_response"
                 if urlparse(image_url).hostname in {"ars.els-cdn.com", "mdpi-res.com"} and final != image_url:
                     return "redirect_error"
                 if final != image_url and (urlparse(final).scheme != "https" or not mime.startswith("image/")):

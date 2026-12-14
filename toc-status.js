@@ -5,6 +5,25 @@ const labels = {
   not_found: "未找到明确标记", pending: "等待补录", previously_verified: "已保留，复查失败", verified: "有图"
 };
 const statusOf = p => labels[p.toc_status] || (p.toc_url ? "有图" : "等待补录");
+const archiveLabels = {
+  no_archive_match: "未匹配开放档案", no_explicit_graphic: "档案中未定位到唯一摘要图",
+  failed: "开放档案查询失败", matched: "档案已提供候选图", unchecked: "尚无档案检查结果"
+};
+const stages = {
+  article_page: "文章页面", publisher_metadata: "出版商元数据", image: "候选图片", archive: "开放档案",
+  unknown: "未记录失败环节", none: "无报错记录"
+};
+const archiveOf = p => p.toc_archive_result || "unchecked";
+function stageOf(p) {
+  if (p.toc_failure_stage) return p.toc_failure_stage;
+  if (p.toc_page_failures && p.toc_reason) return "article_page";
+  return p.toc_reason ? "unknown" : "none";
+}
+function localTime(iso) {
+  const date = new Date(iso);
+  return iso && Number.isFinite(date.getTime()) ? date.toLocaleString("zh-CN",
+    {timeZone:"Asia/Shanghai", year:"numeric", month:"2-digit", day:"2-digit", hour:"2-digit", minute:"2-digit", hour12:false}) : "";
+}
 const PAGE_SIZE = 30;
 let selected = [], limit = PAGE_SIZE;
 
@@ -49,6 +68,11 @@ function showList() {
     link.target = "_blank";
     link.rel = "noopener";
     append(article, "small", [p.journal, p.date, p.doi, statusOf(p), p.toc_reason].filter(Boolean).join(" · "));
+    if (!p.toc_url) {
+      const retry = localTime(p.toc_archive_retry);
+      const details = [stages[stageOf(p)], archiveLabels[archiveOf(p)], retry && "档案复查最早 " + retry];
+      append(article, "small", details.filter(Boolean).join(" · "));
+    }
     if (p.toc_published_doi) {
       const published = append(article, "a", "查看正式发表版本 ↗");
       published.href = "https://doi.org/" + encodeURIComponent(p.toc_published_doi).replaceAll("%2F", "/");
@@ -81,6 +105,16 @@ function render(data) {
       el("state").add(new Option(label, code));
     }
   }
+  for (const [key, label] of Object.entries(archiveLabels)) {
+    const count = missing.filter(p => archiveOf(p) === key).length;
+    if (!count) continue;
+    row(el("archives"), label, count, missing.length, false);
+    el("archive").add(new Option(label, key));
+  }
+  for (const [key, label] of Object.entries(stages)) {
+    const count = missing.filter(p => stageOf(p) === key).length;
+    if (count) el("stage").add(new Option(label + "（" + count + "）", key));
+  }
   for (const [key, group] of groups(papers, p => (p.date || "未知").slice(0, 7)).sort().reverse()) {
     row(el("months"), key, group.available, group.total);
   }
@@ -89,7 +123,14 @@ function render(data) {
   }
   function filter() {
     const key = el("state").value, query = el("search").value.trim().toLowerCase();
+    const showMissing = !["backup", "related", "previously_verified"].includes(key);
+    for (const id of ["stage", "archive"]) {
+      el(id).hidden = !showMissing;
+      if (!showMissing) el(id).value = "";
+    }
     selected = papers.filter(p => {
+      if (el("stage").value && stageOf(p) !== el("stage").value) return false;
+      if (el("archive").value && archiveOf(p) !== el("archive").value) return false;
       const pass = key === "missing" ? !p.toc_url : key === "backup" ? p.toc_backup_url :
         key === "related" ? p.toc_published_doi : (p.toc_status || "pending") === key;
       return pass && [p.title, p.title_zh, p.journal, p.doi].join(" ").toLowerCase().includes(query);
@@ -97,13 +138,14 @@ function render(data) {
     limit = PAGE_SIZE;
     showList();
   }
-  el("state").onchange = el("search").oninput = filter;
+  el("stage").onchange = el("archive").onchange = el("state").onchange = el("search").oninput = filter;
   el("more").onclick = () => { limit += PAGE_SIZE; showList(); };
   el("download").onclick = () => {
     // Export public paper identifiers and diagnostic fields only.
-    const fields = ["doi","date","toc_status","toc_reason","toc_checked","toc_published_doi"];
+    const fields = ["doi","date","toc_status","toc_reason","toc_checked","toc_published_doi",
+      "toc_failure_stage","toc_archive_result","toc_archive_checked","toc_archive_error","toc_archive_retry"];
     const quote = v => '"' + String(v || "").replace(/^[\s=+@-]/, "'$&").replaceAll('"','""') + '"';
-    const csv = [fields.join(","), ...selected.map(p => fields.map(k => quote(p[k])).join(","))].join("\r\n");
+    const csv = [fields.join(","), ...selected.map(p => fields.map(k => quote(k === "toc_failure_stage" && !p.toc_url ? stageOf(p) : p[k])).join(","))].join("\r\n");
     const a = document.createElement("a");
     a.href = URL.createObjectURL(new Blob(["\uFEFF",csv], {type:"text/csv;charset=utf-8"}));
     a.download = "TOC-" + data.updated + ".csv";

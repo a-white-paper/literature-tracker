@@ -7,7 +7,8 @@ from unittest.mock import MagicMock, patch
 from urllib.error import HTTPError
 
 from fetch_toc import enrich_one
-from publisher_toc import (FEEDS, FEED_ALTERNATIVES, NON_ARTICLE, fetch_feed, matches_image_doi,
+from feed_history import journal_feed
+from publisher_toc import (image_access_status, FEEDS, FEED_ALTERNATIVES, NON_ARTICLE, fetch_feed, matches_image_doi,
                            mdpi_assets, mdpi_graphic, retain_recent_feed_links, verified_feed_links)
 
 DOI = "10.3390/molecules31224079"
@@ -50,6 +51,15 @@ class SourceTests(unittest.TestCase):
             self.assertIsNone(mdpi_graphic(DOI))
             get.return_value = response(SOURCE, XML)
             self.assertEqual(mdpi_graphic(DOI), (IMAGE, SOURCE))
+
+    def test_mdpi_payload(self):
+        """Reject redirects and mismatched MIME types even on a known asset slot."""
+        with patch("publisher_toc.urlopen") as get:
+            for url, mime, reason in [(IMAGE, "image/jpeg", "invalid_image_response"),
+                                      (IMAGE + "?other", "image/png", "redirect_error")]:
+                get.return_value = response(url, "not an image")
+                get.return_value.headers = {"Content-Type": mime}
+                self.assertEqual(image_access_status(IMAGE), reason)
 
     def test_mdpi_verification(self):
         """A vacant slot is inconclusive and the bytes must be checked before publication."""
@@ -101,6 +111,9 @@ class SourceTests(unittest.TestCase):
 
     def test_complementary_feeds(self):
         """Keep primary provenance and add unique records even after a non-empty feed."""
+        self.assertEqual(journal_feed("10.1002/aenm.12345"), FEED_ALTERNATIVES["Advanced Energy Materials"])
+        self.assertEqual(journal_feed("10.1002/cmtd.12345"), FEED_ALTERNATIVES["Chemistry–Methods"])
+        self.assertFalse(journal_feed("10.1002/anie.12345"))
         name = "ChemistrySelect"
         primary = FEEDS[name][1]
         extra = FEED_ALTERNATIVES[name]

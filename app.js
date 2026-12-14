@@ -280,19 +280,28 @@ function bilingualMetadataBlock(paper) {
  */
 function tocMessage(paper) {
   const reason = paper.toc_reason || "";
+  const stage = paper.toc_failure_stage || (paper.toc_page_failures && reason ? "article_page" : "");
+  if (!paper.toc_url && stage) {
+    const label = {article_page:"文章页", archive:"开放档案", publisher_metadata:"出版商元数据", image:"候选图片"}[stage];
+    if (label && paper.toc_status === "access_denied") return "Access limited / " + label + "访问受限";
+    if (label && paper.toc_status === "request_failed") return "Request failed / " + label + "请求失败";
+  }
+  if (!paper.toc_url && !stage && paper.toc_status === "image_unreachable") {
+    return "Resource unavailable / 资源暂不可用";
+  }
   if (reason === "expired_url") return "Link expired / 图片链接已过期";
   if (reason === "authentication_required") return "Sign-in required / 需要访问凭据";
-  if (reason.includes("403")) return "Access denied / 出版商拒绝访问";
+  if (reason.includes("403")) return "Access denied / 采集时访问受限";
   if (reason.startsWith("redirect")) return "Redirect failed / 图片重定向失败";
   if (paper.toc_status === "request_failed") return "Request failed / 网络请求失败";
   if (["http_404", "http_410", "invalid_image_response", "invalid_url"].includes(reason)) {
     return "Invalid image link / 图片链接失效";
   }
   const messages = {
-    access_denied: "Access denied / 出版商拒绝访问",
+    access_denied: "Access denied / 采集时访问受限",
     image_unreachable: "Image unavailable / 图片链接失效",
     request_failed: "Request failed / 网络请求失败",
-    not_found: "No graphical abstract found / 未找到图文摘要",
+    not_found: "No confirmed graphic / 尚未确认图文摘要",
     previously_verified: "Image request failed / 图片请求失败",
     verified: "Image failed to load / 图片加载失败"
   };
