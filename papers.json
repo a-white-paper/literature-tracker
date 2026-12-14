@@ -5475,17 +5475,15 @@
         "基础科学研究所，韩国"
       ],
       "translation_version": 3,
-      "toc_url": "",
-      "toc_kind": "",
-      "toc_source": "",
-      "toc_checked": "2026-12-14T04:37:02.965499+00:00",
-      "toc_status": "access_denied",
+      "toc_url": "https://onlinelibrary.wiley.com/cms/asset/bc2b2f23-10f6-4ea1-b338-e8ac46a82edd/anie75826-gra-0001-m.png",
+      "toc_kind": "graphical abstract",
+      "toc_source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
+      "toc_checked": "2026-12-14T04:37:44.932054+00:00",
+      "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T13:20:00.393642+00:00",
       "toc_archive_result": "no_archive_match",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-27T13:20:00.393621+00:00",
-      "toc_reason": "http_403_challenge",
-      "toc_denied_link": "713faf3fd1672e51b747a41dcf06b4ce524a261022ce2acb4b0e6ca542121ab0"
+      "toc_archive_retry": "2026-12-27T13:20:00.393621+00:00"
     },
     {
       "title": "Photoinduced Eosin Y Self-Disproportionation Enables Reactivity beyond Direct Excited-State Electron Transfer",
