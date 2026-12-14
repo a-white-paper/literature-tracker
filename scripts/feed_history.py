@@ -168,7 +168,7 @@ def stream_query(feed, wanted, now):
 
     Feedly limits newerThan to 31 days. Use at most 30 to allow clock skew.
     No continuation, credential or pagination is used. Alternate date clusters
-    across scheduled runs. Fall back to latest items without usable dates.
+    across scheduled runs. Without recent dates alternate popular and latest.
     """
     params = {"streamId": "feed/" + feed, "count": MAX_ITEMS, "unreadOnly": "false"}
     floor = now - timedelta(days=30)
@@ -183,8 +183,8 @@ def stream_query(feed, wanted, now):
     if not days and now.hour < 12:
         params["ranked"] = "engagement"
     if days:
-        # Morning UTC focuses on the densest cluster. Evening UTC targets
-        # the most recent gap, without paging through the same result set.
+        # Morning UTC targets the oldest recent gap. Evening UTC focuses
+        # on the densest cluster, breaking ties in favor of newer dates.
         target = min(days) if now.hour < 12 else max(sorted(set(days), reverse=True), key=days.count)
         start = datetime.combine(target, datetime.min.time(), timezone.utc)
         params.update(ranked="oldest", newerThan=int(max(start, floor).timestamp() * 1000))
@@ -211,8 +211,6 @@ def history_index(papers, direct, now=None):
                 raise ValueError("Oversized feed history")
             items = json.loads(data)["items"]
             if isinstance(items, list):
-                if items:
-                    print('Stream window', feed, len(items), items[0].get('published'), items[-1].get('published'))
                 results.update(stream_matches(items, feed, wanted))
         except (OSError, ValueError, TypeError, KeyError) as exc:
             print(f"RSS history unavailable for {feed}: {type(exc).__name__} {getattr(exc, 'code', '')}")

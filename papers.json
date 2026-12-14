@@ -266,7 +266,10 @@
       "toc_archive_checked": "2026-12-13T13:53:32.900472+00:00",
       "toc_archive_result": "matched",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-27T13:53:32.871830+00:00"
+      "toc_archive_retry": "2026-12-27T13:53:32.871830+00:00",
+      "toc_backup_url": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/8c916386-ea51-4a66-9bd3-2dae0c2e4993/chem71892-gra-0001-m.png",
+      "toc_backup_source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent",
+      "toc_backup_checked": "2026-12-14"
     },
     {
       "title": "Photocatalysis in Living Systems: From Photocatalytic Chemistry to Biological Applications",
@@ -347,7 +350,10 @@
       "toc_archive_checked": "2026-12-13T13:53:33.454846+00:00",
       "toc_archive_result": "matched",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-27T13:53:33.428029+00:00"
+      "toc_archive_retry": "2026-12-27T13:53:33.428029+00:00",
+      "toc_backup_url": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/d82c093f-fbdf-4376-bdf3-084bd1e27ed6/chem71884-gra-0001-m.png",
+      "toc_backup_source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent",
+      "toc_backup_checked": "2026-12-14"
     },
     {
       "title": "Copper‐Catalyzed Total Synthesis of Complex Natural Products",
@@ -2185,7 +2191,10 @@
       "toc_archive_checked": "2026-12-13T13:53:36.684765+00:00",
       "toc_archive_result": "matched",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-27T13:53:36.656111+00:00"
+      "toc_archive_retry": "2026-12-27T13:53:36.656111+00:00",
+      "toc_backup_url": "https://advanced.onlinelibrary.wiley.com/cms/asset/effef64b-1d87-4bc7-b664-e78cc63d12ac/advs77851-gra-0001-m.png",
+      "toc_backup_source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent",
+      "toc_backup_checked": "2026-12-14"
     },
     {
       "title": "Recent Advances in Electrochemical Direct Synthesis of Functionalized Nitrogen-Containing Heterocycles",
@@ -2582,7 +2591,10 @@
       "toc_archive_checked": "2026-12-13T13:53:37.831772+00:00",
       "toc_archive_result": "matched",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-27T13:53:37.805211+00:00"
+      "toc_archive_retry": "2026-12-27T13:53:37.805211+00:00",
+      "toc_backup_url": "https://onlinelibrary.wiley.com/cms/asset/8de7417d-bb61-4ab3-81c2-a8a6a2ed35a3/anie74763-gra-0001-m.png",
+      "toc_backup_source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
+      "toc_backup_checked": "2026-12-14"
     },
     {
       "title": "Replacing precious metal catalysts in photocatalytic decarboxylation chemistry",
@@ -3591,7 +3603,10 @@
       "toc_archive_checked": "2026-12-13T13:19:54.247046+00:00",
       "toc_archive_result": "matched",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-27T13:19:54.232803+00:00"
+      "toc_archive_retry": "2026-12-27T13:19:54.232803+00:00",
+      "toc_backup_url": "https://advanced.onlinelibrary.wiley.com/cms/asset/12a1175a-9b62-4e76-8b95-e7df351db940/advs77873-gra-0001-m.png",
+      "toc_backup_source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent",
+      "toc_backup_checked": "2026-12-14"
     },
     {
       "title": "Hexafluorodimethyl Sulfoxide (DMSO-F 6): An Efficient Radical Trifluoromethylating Reagent",
@@ -6662,14 +6677,13 @@
         "塞萨洛尼基亚里士多德大学，希腊"
       ],
       "translation_version": 3,
-      "toc_url": "",
-      "toc_kind": "",
-      "toc_source": "",
-      "toc_checked": "2026-12-13T13:11:22.759556+00:00",
-      "toc_status": "access_denied",
+      "toc_url": "https://onlinelibrary.wiley.com/cms/asset/fa1bc26b-b81c-4509-9ec9-8fcd75192c1e/anie75893-gra-0001-m.png",
+      "toc_kind": "graphical abstract",
+      "toc_source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
+      "toc_checked": "2026-12-14T04:29:19.482120+00:00",
+      "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T13:11:22.759585+00:00",
       "toc_archive_result": "no_archive_match",
-      "toc_reason": "http_403_challenge",
       "toc_archive_failures": 0,
       "toc_archive_retry": "2026-12-27T13:11:22.759556+00:00"
     },
@@ -6706,14 +6720,13 @@
         "华中科技大学，中国"
       ],
       "translation_version": 3,
-      "toc_url": "",
-      "toc_kind": "",
-      "toc_source": "",
-      "toc_checked": "2026-12-13T13:11:22.894363+00:00",
-      "toc_status": "access_denied",
+      "toc_url": "https://onlinelibrary.wiley.com/cms/asset/4dd96fda-bc9b-43df-9929-f7f01f9cff8f/anie75778-gra-0001-m.png",
+      "toc_kind": "graphical abstract",
+      "toc_source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
+      "toc_checked": "2026-12-14T04:29:19.482120+00:00",
+      "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T13:11:22.894388+00:00",
       "toc_archive_result": "no_archive_match",
-      "toc_reason": "http_403_challenge",
       "toc_archive_failures": 0,
       "toc_archive_retry": "2026-12-27T13:11:22.894363+00:00"
     },
@@ -6890,14 +6903,13 @@
         "南京林业大学，中国"
       ],
       "translation_version": 3,
-      "toc_url": "",
-      "toc_kind": "",
-      "toc_source": "",
-      "toc_checked": "2026-12-13T13:11:23.961625+00:00",
-      "toc_status": "access_denied",
+      "toc_url": "https://onlinelibrary.wiley.com/cms/asset/bdff60d1-bc87-4b36-b866-d73a4317e620/anie75874-gra-0001-m.png",
+      "toc_kind": "graphical abstract",
+      "toc_source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
+      "toc_checked": "2026-12-14T04:29:19.482120+00:00",
+      "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T13:11:23.961657+00:00",
       "toc_archive_result": "no_archive_match",
-      "toc_reason": "http_403_challenge",
       "toc_archive_failures": 0,
       "toc_archive_retry": "2026-12-27T13:11:23.961625+00:00"
     },
@@ -8405,7 +8417,10 @@
       "toc_archive_checked": "2026-12-13T13:11:29.064070+00:00",
       "toc_archive_result": "matched",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-27T13:11:29.064043+00:00"
+      "toc_archive_retry": "2026-12-27T13:11:29.064043+00:00",
+      "toc_backup_url": "https://onlinelibrary.wiley.com/cms/asset/bfc97c5b-a469-444d-a49a-537c7c0c8aad/tcr70219-blkfxd-0001-m.png",
+      "toc_backup_source": "https://onlinelibrary.wiley.com/feed/15280691/most-recent",
+      "toc_backup_checked": "2026-12-14"
     },
     {
       "title": "Photocatalytic 1,2‐Boron Migrative Alkene Homologation to Access 1,3‐Difunctionalized Alkenes",
@@ -8441,14 +8456,13 @@
         "金华职业技术大学，中国"
       ],
       "translation_version": 3,
-      "toc_url": "",
-      "toc_kind": "",
-      "toc_source": "",
-      "toc_checked": "2026-12-13T13:11:29.229805+00:00",
-      "toc_status": "access_denied",
+      "toc_url": "https://onlinelibrary.wiley.com/cms/asset/03c86fd2-eacf-4e3a-b37c-77cd9c570c35/anie75771-gra-0001-m.png",
+      "toc_kind": "graphical abstract",
+      "toc_source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
+      "toc_checked": "2026-12-14T04:29:19.482120+00:00",
+      "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T13:11:29.229837+00:00",
       "toc_archive_result": "no_archive_match",
-      "toc_reason": "http_403_challenge",
       "toc_archive_failures": 0,
       "toc_archive_retry": "2026-12-27T13:11:29.229805+00:00"
     },
@@ -11574,7 +11588,10 @@
       "toc_archive_checked": "2026-12-13T12:43:41.448219+00:00",
       "toc_archive_result": "matched",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-27T12:43:41.421054+00:00"
+      "toc_archive_retry": "2026-12-27T12:43:41.421054+00:00",
+      "toc_backup_url": "https://onlinelibrary.wiley.com/cms/asset/8cc2d4ed-56ce-4ea3-9f10-fbe06bbef957/anie75424-gra-0001-m.png",
+      "toc_backup_source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
+      "toc_backup_checked": "2026-12-14"
     },
     {
       "title": "A Porphyrinic Metal–Organic Framework Platform for Red-Light Photoredox Catalysis",
@@ -11787,7 +11804,10 @@
       "toc_archive_checked": "2026-12-13T12:43:43.131975+00:00",
       "toc_archive_result": "matched",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-27T12:43:43.106302+00:00"
+      "toc_archive_retry": "2026-12-27T12:43:43.106302+00:00",
+      "toc_backup_url": "https://onlinelibrary.wiley.com/cms/asset/7ae56338-0647-4705-b592-562f4f06d064/anie75585-gra-0001-m.png",
+      "toc_backup_source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
+      "toc_backup_checked": "2026-12-14"
     },
     {
       "title": "Design and characterization of novel pyridylbenzimidazole-based ruthenium(II) complexes, and their evaluation in singlet oxygen generation",
@@ -14078,7 +14098,8 @@
       "toc_archive_result": "no_archive_match",
       "toc_reason": "http_403_challenge",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-27T12:40:51.041018+00:00"
+      "toc_archive_retry": "2026-12-27T12:40:51.041018+00:00",
+      "toc_published_doi": "10.1039/d6re00528d"
     },
     {
       "title": "Redox‐Neutral C(sp3)─H Alkenylation via Photocatalyzed Tandem Hydrogen Atom Transfer and Downstream Oxidative Radical Polar Crossover",

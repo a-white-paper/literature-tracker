@@ -9,7 +9,8 @@ from unittest.mock import patch
 from urllib.parse import parse_qs
 
 from feed_history import history_feed, stream_matches, stream_query
-from fetch_toc import refresh_index
+from check_archive import check_archive
+from fetch_toc import enrich_one, refresh_index
 from local_toc import fill_only, from_page, inspect_one
 from publisher_toc import retain_recent_feed_links, verified_feed_links
 
@@ -81,6 +82,32 @@ class HistoryAndIndexTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 retain_recent_feed_links({}, path)
             self.assertEqual(path.read_text(), '{"bad": null}')
+
+    def test_backup_ownership(self):
+        """Reject duplicate, shared or unsourced backups even if both URLs are valid."""
+        primary = IMAGE.replace("75754", "76543")
+        paper = dict(doi=DOI, title=TITLE, toc_url=primary, toc_kind="graphical abstract",
+                     toc_backup_url=IMAGE, toc_backup_source=FEED, toc_backup_checked="2026-12-14")
+        check_archive([], [paper], {})
+        for bad in [dict(paper, toc_backup_url=primary), dict(paper, toc_backup_source=""),
+                    dict(paper, toc_backup_checked=""), dict(paper, toc_url="")]:
+            with self.assertRaises(ValueError):
+                check_archive([], [bad], {})
+        other = dict(paper, doi="10.1002/anie.1111111", toc_url=IMAGE, toc_backup_url="")
+        with self.assertRaises(ValueError):
+            check_archive([], [paper, other], {})
+
+    def test_promote_backup(self):
+        """Keep the original as a backup if a previously verified alternative takes over."""
+        primary = IMAGE.replace("75754", "76543")
+        paper = dict(doi=DOI, title=TITLE, toc_url=primary, toc_kind="graphical abstract",
+                     toc_source=ARTICLE, toc_checked="2024-01-01", toc_status="verified",
+                     toc_backup_url=IMAGE, toc_backup_source=FEED, toc_backup_checked="2024-01-01")
+        with patch("fetch_toc.image_access_status", side_effect=["http_404", "verified"]):
+            _, updated = enrich_one(0, paper, {}, {DOI: (IMAGE, FEED)})
+        self.assertEqual((updated["toc_url"], updated["toc_backup_url"]), (IMAGE, primary))
+        self.assertEqual(updated["toc_backup_source"], ARTICLE)
+        check_archive([paper], [updated], {})
 
     def test_lightweight_index(self):
         """An index-only update must not run article enrichment or mirror queries."""

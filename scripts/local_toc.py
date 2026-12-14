@@ -119,11 +119,12 @@ def fill_only(papers, rows, checked):
     """Return a copy with missing TOCs filled only from this scan's unique verified results."""
     updates = {r["doi"]: r for r in rows if r["status"] == "verified"}
     owners = {p["toc_url"] for p in papers if p.get("toc_url")}
+    owners.update(p["toc_backup_url"] for p in papers if p.get("toc_backup_url"))
     seen = set()
     result = []
     for paper in papers:
         new = dict(paper)
-        row = updates.get(canonical_doi(paper["doi"]))
+        row = updates.get(canonical_doi(paper.get("doi")))
         if row and not paper.get("toc_url") and row["image"] not in owners and row["sha256"] not in seen:
             owners.add(row["image"])
             seen.add(row["sha256"])
@@ -183,9 +184,11 @@ def ensure_publishable():
     """Allow user-requested publishing only from clean, current main in this repository."""
     if git("branch", "--show-current") != "main" or git("status", "--porcelain"):
         raise RuntimeError("仅支持在干净的 main 分支提交。请先保存现有改动。")
-    url = git("remote", "get-url", "origin").removesuffix(".git")
-    if url not in {"https://github.com/a-white-paper/literature-tracker",
-                   "git@github.com:a-white-paper/literature-tracker"}:
+    urls = [git("remote", "get-url", "origin"),
+            *git("remote", "get-url", "--push", "--all", "origin").splitlines()]
+    allowed = {"https://github.com/a-white-paper/literature-tracker",
+               "git@github.com:a-white-paper/literature-tracker"}
+    if len(urls) != 2 or any(url.removesuffix(".git") not in allowed for url in urls):
         raise RuntimeError("origin 与文献库不一致，未推送。")
     git("fetch", "origin", "main")
     if git("rev-parse", "HEAD") != git("rev-parse", "FETCH_HEAD"):

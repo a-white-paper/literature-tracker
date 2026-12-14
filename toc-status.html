@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TOC 覆盖情况 · Literature Tracker</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f7fb;color:#17243c;font:15px/1.6 system-ui,sans-serif}
+main,header>div{max-width:1120px;margin:auto;padding:24px}header{background:#203654;color:white}
+header a{color:#d6e7ff}header p{margin:0;color:#d6e7ff}h1{font-size:clamp(24px,4vw,34px);margin:14px 0 3px}
+h2{font-size:19px;margin:0 0 12px}p{margin:10px 0 0;color:#51657b}a{color:#245483;text-underline-offset:3px}
+section,.stat{background:white;border:1px solid #dae3ee;border-radius:14px;padding:20px;min-width:0}
+section{margin-top:18px}.stats,.charts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.charts{grid-template-columns:1fr 1fr}.stat{color:#52657d}.stat strong{display:block;color:#163d64;font-size:clamp(24px,3vw,33px);font-variant-numeric:tabular-nums}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 90px 85px;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid #edf1f5}
+.row span{overflow-wrap:anywhere}.row span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+progress{width:100%;height:12px;accent-color:#147c78}.reasons progress{accent-color:#ad621c}
+select,input,button{min-width:0;border-radius:8px;border:1px solid #c9d5e5;background:white;color:#203654;padding:9px;font:inherit}
+button{cursor:pointer;color:white;background:#2f507a}button:disabled{opacity:.6;cursor:default}.controls{display:flex;gap:10px;flex-wrap:wrap}
+input{flex:1}select{max-width:100%}article{padding:12px 0;border-bottom:1px solid #e4ebf4;overflow-wrap:anywhere}
+article a{font-weight:600}small{display:block;color:#52657d;margin-top:4px}#journals{max-height:372px;overflow:auto;padding-right:8px}
+@media(max-width:720px){main,header>div{padding:14px}.stats{grid-template-columns:1fr 1fr;gap:8px}.charts{display:block}
+section,.stat{padding:14px}.controls>*{flex-basis:100%}.row{grid-template-columns:minmax(0,1fr) 52px 75px;gap:7px;font-size:14px}}
+</style>
+</head>
+<body>
+<header><div><a href="./">← 返回文献库</a><h1>TOC 覆盖情况</h1><p id="stamp" role="status">正在读取文献库…</p></div></header>
+<main hidden>
+<div class="stats" id="stats"></div>
+<div class="charts">
+<section><h2>缺图原因</h2><div id="reasons" class="reasons"></div><p>访问受限表示采集时请求被拒绝，论文仍可能提供图文摘要。</p></section>
+<section><h2>按发表月统计</h2><div id="months"></div><p>按库中发表日期统计，包含已登记的未来期次。分子为有图篇数，分母为当月全部篇数。</p></section>
+</div>
+<section><h2>期刊与平台</h2><p>按缺图篇数从多到少排列。进度条表示覆盖率，右侧显示有图篇数与总篇数。</p><div id="journals" tabindex="0" aria-label="期刊覆盖率"></div></section>
+<section><h2>逐篇核对</h2>
+<div class="controls"><select id="state" aria-label="图片状态"><option value="missing">全部缺图</option><option value="backup">有备用图</option><option value="previously_verified">有图，最近复查失败</option><option value="related">有正式发表版本</option></select>
+<input id="search" type="search" placeholder="期刊、标题或 DOI" aria-label="搜索文献">
+<button id="download" type="button">导出当前清单</button></div>
+<p id="total" aria-live="polite"></p><div id="list"></div><button type="button" id="more">显示更多</button>
+</section>
+</main>
+<script src="toc-status.js"></script>
+</body>
+</html>

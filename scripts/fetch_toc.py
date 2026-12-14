@@ -432,6 +432,11 @@ def enrich_one(index, paper, cache, feed_index, backfill=False, archive_rows=Non
         info["toc_archive_retry"] = (now + timedelta(days=days)).isoformat()
     if paper.get("toc_status") != info["toc_status"]:
         print(f"TOC {paper.get('doi')}: {paper.get('toc_status')} -> {info['toc_status']} ({info.get('toc_reason', toc_source)})")
+    # If a recheck promotes the independently verified backup, preserve
+    # the former primary as the alternative. Do not count it a second time.
+    if toc_url and toc_url == paper.get("toc_backup_url") and paper.get("toc_url"):
+        enriched.update(toc_backup_url=paper["toc_url"], toc_backup_source=paper["toc_source"],
+                        toc_backup_checked=paper["toc_checked"])
     enriched.update(toc_url=toc_url, toc_kind=toc_kind, toc_source=toc_source, **info)
     return index, enriched
 
