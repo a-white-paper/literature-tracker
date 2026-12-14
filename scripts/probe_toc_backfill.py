@@ -7,28 +7,50 @@ from publisher_toc import load_feed_index, canonical_doi, image_access_status, v
 from archive_toc import archive_graphics, prepare_archive_rows
 from fetch_toc import backfill_batch, valid_candidate
 
-from urllib.parse import urlencode
+from urllib.parse import urlencode, urlparse
 from urllib.request import Request, urlopen
-from publisher_toc import FEEDS, UA
+from publisher_toc import FEEDS, ISSUE_FEEDS, UA, GraphicHTMLParser, PUBLISHER_DOMAINS
+import re
+import time
 
 
 def check_public_streams(missing):
-    """Count older items in public RSS mirrors without importing untrusted content."""
-    for title in ("Chemical Communications", "Advanced Synthesis & Catalysis", "ChemRxiv",
-                  "Organic Letters", "JACS", "ChemElectroChem", "Green Chemistry"):
-        feed = FEEDS[title][1]
+    """Inspect publisher metadata and DOI-linked article assets in public streams."""
+    sources = {**FEEDS, **ISSUE_FEEDS}
+    for title, (family, feed) in sources.items():
+        if family not in {"wiley", "acs", "rsc"} or title in {
+                "Advanced Science", "ChemBioChem", "ChemistrySelect", "The Chemical Record",
+                "RSC Advances", "Chemical Society Reviews", "RSC Medicinal Chemistry",
+                "Materials Chemistry Frontiers", "Chemical Science"}:
+            continue
         query = urlencode({"streamId": "feed/" + feed, "count": 50, "unreadOnly": "false"})
+        time.sleep(1)
         try:
             req = Request("https://cloud.feedly.com/v3/streams/contents?" + query,
                           headers={"User-Agent": UA, "Accept": "application/json"})
-            with urlopen(req, timeout=8) as response:
+            with urlopen(req, timeout=10) as response:
                 items = json.loads(response.read(3000000))["items"]
-            rows = [json.dumps(item).lower() for item in items]
-            hits = [p["doi"] for p in missing if any(p["doi"] in row for row in rows)]
-            print(f"Public RSS history {title}: {len(rows)} items, "
-                  f"{sum('<img' in row for row in rows)} with images, DOI mentions {hits}")
+            for item in items:
+                raw = json.dumps(item).lower()
+                hits = [p["doi"] for p in missing if p['doi'] in raw]
+                if not hits:
+                    continue
+                data = dict(origin=item.get("origin",{}).get("streamId"), identifier=item.get("originId"),
+                            links=item.get("alternate"), category=item.get("categories"), hit=hits)
+                for key in ["summary", "content"]:
+                    fragment = item.get(key, {}).get("content", "")
+                    parser = GraphicHTMLParser(feed, family)
+                    parser.feed(fragment)
+                    imgs = [u for u in parser.raw_images if urlparse(u).hostname in
+                            {"acs.silverchair-cdn.com", "rscj.silverchair-cdn.com", "pubs.rsc.org",
+                             "onlinelibrary.wiley.com", "advanced.onlinelibrary.wiley.com",
+                             "chemistry-europe.onlinelibrary.wiley.com"}]
+                    data[key] = [imgs[:2], re.findall(r"</?\w+", fragment)[:18]]
+                print("TOC history " + json.dumps(data))
         except (OSError, ValueError, TypeError, KeyError) as exc:
             print(f"Public RSS history unavailable {title}: {type(exc).__name__} {getattr(exc, 'code', '')}")
+            if getattr(exc, "code", 0) == 429:
+                break
 
 
 def probe_archive(paper, rows, errors):
