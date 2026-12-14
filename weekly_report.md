@@ -1,12 +1,12 @@
 # Literature Tracker — Weekly Literature Report
 
 **Reporting period:** 2026-12-14 to 2026-12-20
-**Papers in archive for this period:** 7
+**Papers in archive for this period:** 8
 
 ## Research-topic distribution
-- Photocatalysis: 5
+- Photocatalysis: 6
+- Decarboxylative Coupling: 3
 - Cu Catalysis: 2
-- Decarboxylative Coupling: 2
 - Boron Chemistry: 2
 - Skeletal Editing: 1
 
@@ -92,7 +92,19 @@ Herein, we describe an ion-pair organophotocatalytic strategy that enables molec
 
 该研究开发了一种新型的铜催化羧氨基化反应，利用可见光驱动和自由基机制，实现了对芳基碘的高效转化。生成的醇氧胺作为多功能中间体，可进一步转化为醇和其他衍生物，为氧杂杂环化合物的合成提供了新的实用方法。该方法具有操作简便、条件温和等优势，具有广泛的应用前景。
 
-### 6. Mechanophotocatalysis: Towards a generalisable methodology for solvent-minimised light-driven organic synthesis reactions (thesis data)
+### 6. Photocatalytic Alkylative Formyloxylation of Olefins Enables a Radical Grignard-Type Disconnection
+
+- **Journal:** ChemRxiv
+- **Publication date:** 2026-12-14
+- **Relevance score:** 64
+- **Research tags:** Photocatalysis, Decarboxylative Coupling
+- **DOI:** https://doi.org/10.26434/chemrxiv.15013900/v1
+
+**Publisher / indexed abstract excerpt**
+
+Herein, we report a photocatalytic three-component strategy for the alkylative formyloxylation of styrenes, providing streamlined access to protected secondary alcohols via the simultaneous installation of two orthogonal functional groups across the C=C bond in a single step. This cascade protocol accommodates a broad range of aryl olefins and readily prepared carboxylic acid-derived redox-active esters (RAEs) bearing polar and protic functionalities, with N,N-dimethylformamide (DMF) serving as a formate synthon, thereby enriching the synthetic toolbox with a radical disconnection that enables preparation of compounds otherwise challenging to obtain through conventional Grignard additions to benzaldehydes. The integration of machine learning-driven optimization with continuous flow delivers more resource-efficient and faster reaction conditions, facilitating gram-scale synthesis and unde
+
+### 7. Mechanophotocatalysis: Towards a generalisable methodology for solvent-minimised light-driven organic synthesis reactions (thesis data)
 
 - **Journal:** University of St Andrews
 - **Publication date:** 2026-12-19
@@ -104,7 +116,7 @@ Herein, we describe an ion-pair organophotocatalytic strategy that enables molec
 
 The data files are embargoed until 19/12/2026
 
-### 7. Organobismuth-Mediated Pentafluorosulfanylation of Arylboronates
+### 8. Organobismuth-Mediated Pentafluorosulfanylation of Arylboronates
 
 - **Journal:** ChemRxiv
 - **Publication date:** 2026-12-14

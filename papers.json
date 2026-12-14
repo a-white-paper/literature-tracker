@@ -319,6 +319,50 @@
       "toc_status": "verified"
     },
     {
+      "title": "Photocatalytic Alkylative Formyloxylation of Olefins Enables a Radical Grignard-Type Disconnection",
+      "doi": "10.26434/chemrxiv.15013900/v1",
+      "journal": "ChemRxiv",
+      "date": "2026-12-14",
+      "authors": [
+        "Lepori, Mattia",
+        "de Luca, Chiara",
+        "Girón-Elola, Carlota",
+        "van den Berg, Christopher",
+        "Savino, Elia",
+        "Regnier, Morgan",
+        "Noel, Timothy"
+      ],
+      "url": "https://doi.org/10.26434/chemrxiv.15013900/v1",
+      "abstract": "Herein, we report a photocatalytic three-component strategy for the alkylative formyloxylation of styrenes, providing streamlined access to protected secondary alcohols via the simultaneous installation of two orthogonal functional groups across the C=C bond in a single step. This cascade protocol accommodates a broad range of aryl olefins and readily prepared carboxylic acid-derived redox-active esters (RAEs) bearing polar and protic functionalities, with N,N-dimethylformamide (DMF) serving as a formate synthon, thereby enriching the synthetic toolbox with a radical disconnection that enables preparation of compounds otherwise challenging to obtain through conventional Grignard additions to benzaldehydes. The integration of machine learning-driven optimization with continuous flow delivers more resource-efficient and faster reaction conditions, facilitating gram-scale synthesis and underscoring the synthetic utility of the methodology.",
+      "abstract_source": "publisher feed summary",
+      "discovery_source": "https://chemrxiv.org/action/showFeed?type=latest&format=rss",
+      "publication_date_source": "publisher feed date",
+      "tags": [
+        "Photocatalysis",
+        "Decarboxylative Coupling"
+      ],
+      "relevance": 64,
+      "added_at": "2026-12-14",
+      "corresponding_authors": [],
+      "corresponding_affiliations": [],
+      "corresponding_source": "",
+      "title_zh": "烯烃的光催化烷基化甲酰基化实现自由基格氏试剂型断键",
+      "corresponding_affiliations_zh": [],
+      "translation_version": 3,
+      "toc_url": "",
+      "toc_kind": "",
+      "toc_source": "",
+      "toc_checked": "2026-12-14T15:54:38.732327+00:00",
+      "toc_archive_checked": "2026-12-14T15:54:38.732342+00:00",
+      "toc_archive_result": "no_archive_match",
+      "toc_reason": "http_403_challenge",
+      "toc_failure_stage": "article_page",
+      "toc_status": "access_denied",
+      "toc_page_failures": 1,
+      "toc_archive_failures": 0,
+      "toc_archive_retry": "2026-12-23T03:54:38.732327+00:00"
+    },
+    {
       "title": "Organobismuth-Mediated Pentafluorosulfanylation of Arylboronates",
       "doi": "10.26434/chemrxiv.15013844/v1",
       "journal": "ChemRxiv",
@@ -1476,14 +1520,16 @@
       "toc_url": "",
       "toc_kind": "",
       "toc_source": "",
-      "toc_checked": "2026-12-13T13:53:34.526426+00:00",
+      "toc_checked": "2026-12-14T15:54:38.733109+00:00",
       "toc_status": "request_failed",
       "abstract_source": "OpenAlex",
       "toc_archive_checked": "2026-12-13T13:53:34.526447+00:00",
       "toc_archive_result": "no_archive_match",
-      "toc_reason": "http_406",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-26T01:53:34.526447+00:00"
+      "toc_archive_retry": "2026-12-26T01:53:34.526447+00:00",
+      "toc_reason": "http_406",
+      "toc_failure_stage": "article_page",
+      "toc_page_failures": 2
     },
     {
       "title": "A Controlled B–C(sp2/sp3) Coupling of Boron Clusters via Copper Catalysis",
@@ -8238,7 +8284,7 @@
         "Taras Shevchenko National University of Kyiv, UA",
         "Enamine (Ukraine), UA"
       ],
-      "corresponding_source": "last_author_fallback",
+      "corresponding_source": "openalex_explicit",
       "title_zh": "甲酰基取代硼酸酯的脱氧氟化:合成含二氟甲基有机硼砌块的实用方法",
       "corresponding_affiliations_zh": [
         "乌克兰基辅塔拉斯·舍甫琴科国立大学",
@@ -10093,17 +10139,23 @@
       ],
       "relevance": 48,
       "corresponding_authors": [
+        "Hao Zhou",
+        "Jiong Lu",
         "Xiaonan Wang"
       ],
       "corresponding_affiliations": [
-        "State Key Laboratory of Chemical Engineering, China",
-        "Tsinghua University, China"
+        "Shanghai Artificial Intelligence Laboratory, China",
+        "Tsinghua University, China",
+        "National University of Singapore, Singapore",
+        "State Key Laboratory of Chemical Engineering, China"
       ],
-      "corresponding_source": "last_author_fallback",
+      "corresponding_source": "openalex_explicit",
       "title_zh": "自适应催化剂的发现源于可组合的科学智能",
       "corresponding_affiliations_zh": [
-        "化学工程国家重点实验室，中国",
-        "清华大学，中国"
+        "上海人工智能实验室，中国",
+        "清华大学，中国",
+        "国立大学，新加坡",
+        "化学工程国家重点实验室，中国"
       ],
       "translation_version": 3,
       "toc_url": "",
@@ -11610,15 +11662,19 @@
       ],
       "relevance": 51,
       "corresponding_authors": [
+        "Andrés Felipe Quintero-Jaime",
+        "Michael S. Freund",
         "Micheál D. Scanlon"
       ],
       "corresponding_affiliations": [
-        "University of Limerick, Ireland"
+        "University of Limerick, Ireland",
+        "Dalhousie University, Canada"
       ],
-      "corresponding_source": "last_author_fallback",
+      "corresponding_source": "openalex_explicit",
       "title_zh": "可极化液|液界面电合成独立式多金属氧酸盐-PEDOT杂化薄膜",
       "corresponding_affiliations_zh": [
-        "利莫瑞克大学，爱尔兰"
+        "利莫瑞克大学，爱尔兰",
+        "达尔豪西大学，加拿大"
       ],
       "translation_version": 3,
       "toc_url": "",
@@ -15308,7 +15364,7 @@
       "corresponding_affiliations": [
         "City University of Hong Kong, Hong Kong"
       ],
-      "corresponding_source": "last_author_fallback",
+      "corresponding_source": "openalex_explicit",
       "title_zh": "用于从 R-22 气体安全、按需生成 HCF 2 N 3 并获得 N -CF 2 H 三唑的模块化连续流平台",
       "corresponding_affiliations_zh": [
         "City University of Hong Kong，中国香港"
@@ -16735,7 +16791,7 @@
       "corresponding_affiliations": [
         "Nanchang University, China"
       ],
-      "corresponding_source": "last_author_fallback",
+      "corresponding_source": "openalex_explicit",
       "title_zh": "脂肪族胺的α-C (sp3) -H氨基甲基化:对邻位二胺的一般和模块化访问",
       "corresponding_affiliations_zh": [
         "南昌大学，中国"
@@ -17463,13 +17519,15 @@
       "toc_url": "",
       "toc_kind": "",
       "toc_source": "",
-      "toc_checked": "2026-12-13T11:21:28.371555+00:00",
+      "toc_checked": "2026-12-14T15:54:38.737125+00:00",
       "toc_archive_checked": "2026-12-13T11:21:28.371568+00:00",
       "toc_archive_result": "no_archive_match",
-      "toc_reason": "http_403_challenge",
       "toc_status": "access_denied",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-23T23:21:28.371568+00:00"
+      "toc_archive_retry": "2026-12-23T23:21:28.371568+00:00",
+      "toc_reason": "http_403_challenge",
+      "toc_failure_stage": "image",
+      "toc_denied_link": "2fa88c566763260c5b1f1afe14ee08b60bd329f8d84f8d29d4f0258b38122c6f"
     },
     {
       "title": "Mechanophotochemistry : Lighting up EDA Complexes in the Solid State",
