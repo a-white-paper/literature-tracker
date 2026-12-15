@@ -89,10 +89,10 @@ function showList() {
 // Use the same loading policy as the paper cards. Never infer the HTTP
 // status of a cross-origin image from a browser error or timeout.
 const checks = new Map();
-const checkLabels = {primary: "主图可显示", fallback: "备用图可显示", failed: "本机加载失败"};
+const checkLabels = {primary: "主图可显示", fallback: "备用图可显示", local: "本机备用图可显示", failed: "本机加载失败"};
 function canDisplay(url, signal) {
   return new Promise(resolve => {
-    if (signal.aborted || !/^https:\/\//i.test(url || "")) return resolve(false);
+    if (signal.aborted || !/^https:\/\//i.test(url || "") && !/^data:image\/(png|webp|jpeg);base64,/.test(url || "")) return resolve(false);
     const img = new Image();
     img.referrerPolicy = "no-referrer";
     const cancel = () => finish(false);
@@ -123,7 +123,7 @@ function setupChecks(papers, filter) {
   }
   start.onclick = async () => {
     const control = new AbortController();
-    const counts = {primary:0, fallback:0, failed:0};
+    const counts = {primary:0, fallback:0, local:0, failed:0};
     let next = 0;
     checks.clear();
     start.disabled = true;
@@ -138,13 +138,17 @@ function setupChecks(papers, filter) {
       bar.value = checks.size;
       el("checkResult").textContent = prefix + " " + checks.size + " / " + queue.length +
         " · 主图可显示 " + counts.primary + " · 备用图可显示 " + counts.fallback +
-        " · 加载失败 " + counts.failed + "。结果仅反映本机当前网络，可在下方筛选和导出。";
+        " · 本机备用图可显示 " + counts.local + " · 加载失败 " + counts.failed + "。结果仅反映本机当前网络，可在下方筛选和导出。";
     }
     async function worker() {
       while (next < queue.length && !control.signal.aborted) {
         const p = queue[next++];
-        const result = await canDisplay(p.toc_url, control.signal) ? "primary" :
+        let result = await canDisplay(p.toc_url, control.signal) ? "primary" :
           await canDisplay(p.toc_backup_url, control.signal) ? "fallback" : "failed";
+        if (result === "failed" && !control.signal.aborted && window.TocPrivate) {
+          const local = await window.TocPrivate.lookup(p.doi, p.toc_url);
+          if (await canDisplay(local, control.signal)) result = "local";
+        }
         if (control.signal.aborted) break;
         checks.set(p, result);
         counts[result]++;
@@ -217,6 +221,7 @@ function render(data) {
     limit = PAGE_SIZE;
     showList();
   }
+  window.TocPrivate?.setup(papers);
   setupChecks(papers, filter);
   el("stage").onchange = el("archive").onchange = el("state").onchange = el("search").oninput = filter;
   el("more").onclick = () => { limit += PAGE_SIZE; showList(); };

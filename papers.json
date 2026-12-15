@@ -17516,18 +17516,15 @@
         "的里雅斯特大学，意大利"
       ],
       "translation_version": 3,
-      "toc_url": "",
-      "toc_kind": "",
-      "toc_source": "",
-      "toc_checked": "2026-12-14T15:54:38.737125+00:00",
+      "toc_url": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/78790373-8005-4b05-b8ba-331ae7ca2f41/cmtd70171-blkfxd-0001-m.png",
+      "toc_kind": "graphical abstract",
+      "toc_source": "https://chemistry-europe.onlinelibrary.wiley.com/feed/26289725/most-recent",
+      "toc_checked": "2026-12-15T00:10:48.659595+00:00",
       "toc_archive_checked": "2026-12-13T11:21:28.371568+00:00",
       "toc_archive_result": "no_archive_match",
-      "toc_status": "access_denied",
+      "toc_status": "verified",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-23T23:21:28.371568+00:00",
-      "toc_reason": "http_403_challenge",
-      "toc_failure_stage": "image",
-      "toc_denied_link": "2fa88c566763260c5b1f1afe14ee08b60bd329f8d84f8d29d4f0258b38122c6f"
+      "toc_archive_retry": "2026-12-23T23:21:28.371568+00:00"
     },
     {
       "title": "Mechanophotochemistry : Lighting up EDA Complexes in the Solid State",

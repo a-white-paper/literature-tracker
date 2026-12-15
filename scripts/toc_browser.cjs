@@ -72,7 +72,9 @@ async function inspect(browser, task) {
       return [img.naturalWidth, img.naturalHeight];
     });
     if (width < 50 || height < 30) return {status: "invalid_dimensions"};
-    return {status: "decoded", width, height, mime, data: bytes.toString("base64")};
+    const headers = response.headers();
+    return {status: "decoded", width, height, mime, data: bytes.toString("base64"),
+      cacheControl: headers["cache-control"] || "", age: headers.age || "0"};
   } finally {
     await context.close();
   }
