@@ -1,19 +1,77 @@
 # Literature Tracker — Weekly Literature Report
 
 **Reporting period:** 2026-12-14 to 2026-12-20
-**Papers in archive for this period:** 11
+**Papers in archive for this period:** 22
 
 ## Research-topic distribution
-- Photocatalysis: 7
-- Decarboxylative Coupling: 3
-- Boron Chemistry: 3
+- Photocatalysis: 12
+- Boron Chemistry: 5
+- Decarboxylative Coupling: 4
+- Skeletal Editing: 3
+- Electrochemistry: 3
 - Cu Catalysis: 2
-- Skeletal Editing: 1
-- Electrochemistry: 1
+- Difluoromethylation: 1
 
 ## Selected papers
 
-### 1. A Direct, Photomediated, Decarboxylative Copper-Catalyzed C–N Coupling between Bicyclo[1.1.1]pentane Carboxylic Acids and Lactams
+### 1. Visible Light-Mediated 1,2,5-Functionalization of Unactivated Alkenes via Cyano Migration and C(sp 3 )–H Functionalization
+
+- **Journal:** Organic Letters
+- **Publication date:** 2026-12-14
+- **Relevance score:** 88
+- **Research tags:** Photocatalysis, Difluoromethylation
+- **DOI:** https://doi.org/10.1021/acs.orglett.6c04648
+- **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/orlef7/pap/10.1021_acs.orglett.6c04648/1/ol6c04648_0008.svg?Expires=2147483647&Signature=qWd6viJ0BdjeeW73C0lqVN4M800Yujbd7MiJh9oMEo23QnSe1boJzmchjGhcuwR5RgP~W-HNrob43jWHb7T~CSIHZdjmAm1iHieFIm2pOYdVNJFM2AzEs6UOIgnWfAQkAd73kJJEhxN~FG89dtW4LQdlRJGxpjqsWIooMpjeruztpu2pthvRyDJDHnG42EmdrIADj8xLpY1tympAeF1w98GNl0NbF~jT~AUORABd4NLDKT7-6OqBChdEssFfJg9C47YhBHBiiZBskQ2JPG3HfRpKIqvEuBifjZkteRPocb3-sUwrgnAB0yLw2vSXZ08m8zRjT5h5KAysCbZjCm2-7g__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
+
+**AI-assisted Chinese summary**
+
+该研究开发了一种可见光介导的1,2,5功能化方法，用于未活化烯烃的转化，实现非天然氨基酸合成和肽组装。该方法通过氰迁移和C(sp³)-H功能化，在甘氨酸衍生物上同时引入生物重要的二氟甲基集团。反应兼容多种氨基酸中的功能基团，且机制研究揭示了有机光催化剂与胺碱的氧化还原催化体系。
+
+**Potential contributions (verify against the full paper)**
+- 可见光介导的1,2,5功能化策略用于未活化烯烃转化
+- 同时实现氰迁移与C(sp³)-H功能化，引入二氟甲基集团
+- 适用于多种氨基酸中的功能基团，具有广泛适用性
+
+**Research significance**
+
+该方法为非天然氨基酸和肽的高效合成提供了新途径，通过可见光催化实现了复杂功能化反应，具有温和条件和广泛兼容性，对生物分子合成具有潜在价值。
+
+### 2. Oxidative Alkyl–Alkyl Cross-Coupling of C(sp 3 )–H Bonds with Carboxylic Acids Enabled by Nickel/Photoredox Catalysis
+
+- **Journal:** Organic Letters
+- **Publication date:** 2026-12-14
+- **Relevance score:** 84
+- **Research tags:** Photocatalysis
+- **DOI:** https://doi.org/10.1021/acs.orglett.6c04834
+- **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/orlef7/pap/10.1021_acs.orglett.6c04834/1/ol6c04834_0005.svg?Expires=2147483647&Signature=voBnHO6ZWERZaSZYJz5cw5AOD3G6npUkdPuw79aw6yeIJ9PdT0P7QlHkALF01KMHlPfAwnAXvcckcoed5GH~TajgQJBs8P~2x9d50wqh~e4egTJwYrcX~jV-r0SkY5~p4tSS0hQSR276tS33haBckD9XniNz2tHj~qcxcMuxJ8Hn9ceoQGBhiC8p6enLYGE83xfH50JjISpT8Uh3x8p1FXUUimsctGs4-j-kIj~-kobe5nwycZKuvWbycpIOEljv8YgUOxunjvzKgcQ3DGUsPOC4UnGTlAyFY~96AVtwcg56gt4Nq-dkCSVaz-dMBi~wghFfSH4AdPS0jfrCO0s2cg__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
+
+**Publisher / indexed abstract excerpt**
+
+Abstract We present a direct oxidative alkyl–alkyl cross-coupling of C(sp 3 )–H bonds with carboxylic acids by the synergistic merger of peroxide photosensitization and nickel catalysis. This method provides an unprecedented solution for C(sp 3 )–C(sp 3 ) bond formation via radical–radical cross-coupling. This oxidative alkyl–alkyl cross-coupling features a broad substrate scope with good functional group compatibility and offers a straightforward and practical platform for the construction of valuable C(sp 3 )-rich motifs and late-stage functionalization of biologically relevant molecules.
+
+### 3. Solvent-Switchable Rh(III)-Catalyzed Divergent Annulation of Aryl Imidates with Itaconimides: Access to Isoquinoline Spiro-Succinimides and Succinimide-Substituted Isoindoles
+
+- **Journal:** Organic Letters
+- **Publication date:** 2026-12-14
+- **Relevance score:** 82
+- **Research tags:** Skeletal Editing
+- **DOI:** https://doi.org/10.1021/acs.orglett.6c04722
+- **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/orlef7/pap/10.1021_acs.orglett.6c04722/1/ol6c04722_0010.svg?Expires=2147483647&Signature=LWKSPuu-C8c--1APtM9bz3Kpyfp5kOZEG2EHG-l1xBouQaKNtdoCjisjur18vOYphUAaALa1RtFB-NixNL6gCW3eoB~1K3UQE~NVr78qGHZJ99jDo~m19FMFu0l1a1Him1BD0vk50AZZ30J75nGU9N518R0sUI9aE6Eq8f9zyC7s2WfmHB9sDkmjxsaWjQSnSCIwPTVVX9JfF~8uLyCuV~mTqQymb~OWJRBWpWZP~KodrpQLRtbzyEUqEKUIwn6g1ZOt06jhSpUs4DNTalBQS3eUf4NiIOGKWpgGAbhx7fHFst5pSIk-jbNKRbWckfha76zmqForsTDjdWRHBu7CQA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
+
+**AI-assisted Chinese summary**
+
+该研究开发了一种可切换溶剂的Rh(III)催化的交叉偶联反应，用于芳基酰亚胺与戊二酸亚胺的 divergent 环化反应。在氯苯中，反应通过螺环化生成异喹啉螺_succinimide；而在乙腈中，反应路径改变，生成带succinimide取代的isoindole。这些骨架具有良好的合成实用性，可通过碱促进的环扩张生成中等大小的环系统，或通过酸促进的水解生成isoindolinone。
+
+**Potential contributions (verify against the full paper)**
+- 开发了可切换溶剂的Rh(III)催化的交叉偶联反应，实现不同溶剂下不同产物的生成
+- 通过螺环化和环扩张两种路径构建了多种结构多样的骨架
+- 展示了产物的多种衍生化方法，拓展了其合成应用范围
+
+**Research significance**
+
+该研究通过溶剂切换实现了同一反应体系下不同产物的生成，为构建多样的环状骨架提供了新的方法学。同时，产物的多种衍生化方式展示了其在有机合成中的广泛用途，为后续的药物开发和材料合成提供了新的思路。
+
+### 4. A Direct, Photomediated, Decarboxylative Copper-Catalyzed C–N Coupling between Bicyclo[1.1.1]pentane Carboxylic Acids and Lactams
 
 - **Journal:** ChemRxiv
 - **Publication date:** 2026-12-14
@@ -25,7 +83,51 @@
 
 Bicyclo[1.1.1]pentanes (BCPs) are valuable in medicinal chemistry as sp3-rich bioisosteres of the phenyl ring, yet methods for their installation into complex molecules remain circuitous. We report a direct, visible-light-driven decarboxylative copper-catalyzed C–N coupling of BCP carboxylic acids with lactams. The transformation proceeds by cooperative copper/iridium photoredox catalysis under mild, air-tolerant conditions using an inexpensive, readily available terminal oxidant, and couples native carboxylic acids, without activated redox auxiliaries or prefunctionalized partners, to a diverse range of lactams. Mechanistically, the reaction is proposed to proceed by photoredox-mediated generation of a bicycloalkyl radical from the carboxylate followed by copper-mediated C–N bond formation. This strategy provides a general, practical entry to nitrogen-functionalized strained hydrocarbon
 
-### 2. Driving Closed-Loop Photooxidative Transformations Using Efficient Thiazolothiazole Photocatalysts
+### 5. Skeletal Editing of Acyclic All-Carbon Quaternary Stereocenters via Nickel-Catalyzed Dyotropic Rearrangement
+
+- **Journal:** Journal of the American Chemical Society
+- **Publication date:** 2026-12-14
+- **Relevance score:** 78
+- **Research tags:** Skeletal Editing
+- **DOI:** https://doi.org/10.1021/jacs.6c20965
+- **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c20965/1/ja6c20965_0010.svg?Expires=2147483647&Signature=QY45HdIsbOBcX198N2KRRfq2Dryfwald1XvVLZ-1x-t870P6bkZIjEklhkoqq5v1KCwY-JJVgOU8qWNX0ZOWX9OhwlxvdZ9gFY9nAuX~FojmcVIU~DB2oM9lFaY5-A2fqh6gDy2z5KJeTlZAf~koYhaoHFRDUW39EcgUXzk-9izOBqT0SneEabOhtQYdKK0RTg29k4clVuvhBDEQDtKmEg-I6WM6Zockx11cIXXls0F7WPnMX8-GcZ~gpJsJElC0kCsJ-oMbKKSUWCH6EGXZ~bITp8FrXVjIFgAHpK1F-8W2oTTSC60MKZtx4L2PHjCve5he3InGys5luQeLgJECrA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
+
+**AI-assisted Chinese summary**
+
+该研究提出了一种镍催化的dyotropic重排策略，用于对无环的全碳四级中心进行骨架编辑。通过选择性断裂和重组惰性C-C键，实现对四级中心的精确修饰。该方法无需预安装活化基团，能够在温和条件下高效构建立体阻碍的无环四级中心，并展示出良好的化学选择性和区域选择性。该方法具有良好的合成鲁棒性和实用性，适用于多种底物，并可扩展至药物前体的结构修饰。
+
+**Potential contributions (verify against the full paper)**
+- 镍催化的dyotropic重排策略实现对无环全碳四级中心的精确骨架编辑
+- 无需预安装活化基团，通过单电子催化平台实现选择性1,2迁移
+- 在温和条件下高效构建立体阻碍的无环四级中心，具有高化学和区域选择性
+
+**Research significance**
+
+该方法为构建无环全碳四级中心提供了新的策略，突破了传统骨架重排对活化基团的依赖，具有广泛的应用前景。该方法在药物化学领域具有重要价值，能够用于合成具有生物活性的药物骨架，如GlyT1抑制剂前体和verapamil类似物。
+
+### 6. Synergistic Iminium and Manganese Catalysis: Highly Stereoselective and Modular β-Alkenylation/Arylation of α,β-Unsaturated Aromatic Aldehydes
+
+- **Journal:** Organic Letters
+- **Publication date:** 2026-12-15
+- **Relevance score:** 76
+- **Research tags:** Boron Chemistry
+- **DOI:** https://doi.org/10.1021/acs.orglett.6c04830
+- **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/orlef7/pap/10.1021_acs.orglett.6c04830/1/ol6c04830_0007.svg?Expires=2147483647&Signature=k7kRWOia1wg3JDWKdJKBwRmhYiU2EJq6bNfN87TPpjHF8pfrBjeufeplb63sHqBYu9Qw6yWWUcTwQeNTC3FjjoIVy0U4ZU5OpGxhwUUC6DXKH5ppVAiv0tIqH-wd~aw66r5~x5kWkmod8eBf76dGcRg~rneDjf8Kj1qbOsclP5T9Hjie-8jUZ~NOlKKYoYGN2J9pKqNKX3DgQCu-cFAy2BVyTVT0cgNh5FbsWeFPAXtvCrqw2Nh-YSfVci15cgRkKdt64oMOWst3n7eyynRfqOlQxH7oJUlryU8X17fjPT9-1aoZLPB00mnTvGkUcvBzjHwmCzNB9hIhPnLaA6Fu2A__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
+
+**AI-assisted Chinese summary**
+
+该研究报道了一种协同使用亚胺催化剂和锰催化的高效方法，实现了对α,β-不饱和芳香醛的β-烯基化/芳基化反应的高对映选择性控制。该方法在高温条件下仍能保持优异的立体选择性，利用地球丰富的锰元素，避免了复杂手性配体的使用。反应通过双HOMO/LUMO活化机制进行，适用于多种烯基和芳基硼酸，生成高立体选择性的C(sp²)–C(sp³)键。该方法具有广泛的底物兼容性和功能团耐受性，并支持反应物的模块化互换。
+
+**Potential contributions (verify against the full paper)**
+- 在高温条件下实现亚胺/锰协同催化的高对映选择性控制
+- 利用地球丰富的锰元素替代复杂手性配体，提升催化体系的可持续性
+- 通过双HOMO/LUMO活化机制实现广泛底物范围的高效偶联
+
+**Research significance**
+
+该方法为不对称催化提供了新的策略，通过亚胺与锰的协同作用，在高温条件下实现高立体选择性的β-烯基化/芳基化反应。该方法具有广泛的底物兼容性和功能团耐受性，同时避免了复杂手性配体的使用，具有重要的合成应用价值，特别是在药物合成领域。
+
+### 7. Driving Closed-Loop Photooxidative Transformations Using Efficient Thiazolothiazole Photocatalysts
 
 - **Journal:** ChemRxiv
 - **Publication date:** 2026-12-14
@@ -37,7 +139,7 @@ Bicyclo[1.1.1]pentanes (BCPs) are valuable in medicinal chemistry as sp3-rich bi
 
 Thiazolo(5,4-d)thiazole (TTz) organic derivatives are attractive materials for photochemical applications due to their low-cost, single-reaction-step syntheses, non-halogenated, and high photochemically stable TTz heterobicyclic core. There is a strong effort to expand and develop new photochemically active materials as organic photoredox catalysts to expand the number of available photocatalyst tools, potentially opening new synthetic pathways. Here we demonstrate the ability of a series of highly fluorescent (ΦF = 0.58 – 0.99) dipyridinium TTz2+ photocatalysts to drive the formal addition of potassium organoborates (alkyl-BF3K) to imines with excellent efficiencies (isolated yields ~90%), surprisingly low catalyst loading (0.05-0.2 mol%), and with high photocatalyst turnover numbers (TONmax = 753). This represents a >43% product yield improvement compared to the existing iridium comple
 
-### 3. Divergent peripheral and skeletal editing of azaarenes enabled by ion-pair organophotocatalysis
+### 8. Divergent peripheral and skeletal editing of azaarenes enabled by ion-pair organophotocatalysis
 
 - **Journal:** ChemRxiv
 - **Publication date:** 2026-12-14
@@ -49,7 +151,7 @@ Thiazolo(5,4-d)thiazole (TTz) organic derivatives are attractive materials for p
 
 Herein, we describe an ion-pair organophotocatalytic strategy that enables molecular editing of azaarenes, allowing the divergent synthesis of functionalized quinolines and indoles from the same quinoline precursors. Mechanistically, photoexcitation of the in situ-formed diarylquinolinium phosphate catalyst pair accesses dichotomic solvent-dependent charge-transfer channels, which evolves into a quinolinium and a phosphate radical as key enabling species. Such a radical pair, distinguished by their philicities and redox properties, then operates in concert to orchestrate bidirectional diversification of pharmaceutically relevant azaarenes. In CHCl3, organophotocatalytic peripheral methylation and alkylations of quinolines and other azaarenes proceed efficiently with only a slight excess of MeOH or other (un)functionalized alkanes. By contrast, the same catalytic manifold, under simple so
 
-### 4. Photocatalytic Regioselective Functionalization of Propane and n‐Butane Through Nickel‐Mediated Radical Locking‐and‐Release
+### 9. Photocatalytic Regioselective Functionalization of Propane and n‐Butane Through Nickel‐Mediated Radical Locking‐and‐Release
 
 - **Journal:** Angewandte Chemie International Edition
 - **Publication date:** 2026-12-14
@@ -62,7 +164,7 @@ Herein, we describe an ion-pair organophotocatalytic strategy that enables molec
 
 The merger of hydrogen atom transfer photocatalysis and nickel catalysis enables highly regioselective functionalization of gaseous propane and n -butane. Density functional theory studies reveal that selectivity is determined after hydrogen atom abstraction through a nickel-mediated radical-locking mechanism, where the metal acts as an alkyl radical reservoir, selectively releasing secondary radicals while sequestering primary ones. ABSTRACT Gaseous alkanes constitute the most abundant carbon feedstock, yet their direct utilization in synthesis remains challenging due to their gaseous nature and the inertness of their C(sp 3 )–H bonds. Regioselective functionalization of C 3 and C 4 alkanes, such as propane and n -butane, poses an additional significant challenge. Herein, we report a dual catalysis platform that departs from conventional photocatalytic hydrogen atom transfer (HAT) strat
 
-### 5. Synthesis of Fused Indolin-3-ones via Pd-Catalyzed Cascade Reaction of Acetonitrile-Tethered Isatins with Arylboronic Acids
+### 10. Synthesis of Fused Indolin-3-ones via Pd-Catalyzed Cascade Reaction of Acetonitrile-Tethered Isatins with Arylboronic Acids
 
 - **Journal:** The Journal of Organic Chemistry
 - **Publication date:** 2026-12-14
@@ -84,7 +186,7 @@ The merger of hydrogen atom transfer photocatalysis and nickel catalysis enables
 
 该研究提供了一种高效合成融合吲啉-3-酮的新方法，扩展了异苯胺C2羰基的反应性，并为构建新的融合骨架提供了创新途径。该方法具有广泛的应用前景，特别是在生物活性化合物的合成中。
 
-### 6. Palladium‐Catalyzed Three‐Component Coupling of Styrenes With C1 Synthons to Form Gem‐Borylsilyl Alkenes
+### 11. Palladium‐Catalyzed Three‐Component Coupling of Styrenes With C1 Synthons to Form Gem‐Borylsilyl Alkenes
 
 - **Journal:** Angewandte Chemie International Edition
 - **Publication date:** 2026-12-14
@@ -97,7 +199,33 @@ The merger of hydrogen atom transfer photocatalysis and nickel catalysis enables
 
 A Pd-catalyzed three-component gem -borylsilyl olefinative functionalization of styrenes uses borylsilyl dibromomethanes as C 1 synthons. Initiated by single electron transfer, the cascade reaction enables selective C─Br bond activation and the one-step synthesis of multifunctional gem -borylsilyl alkenes with excellent chemo-, regio-, and stereoselectivity. This strategy provides a new synthetic approach to gem -borylsilyl alkenes. ABSTRACT Gem -borylsilyl alkenes are versatile synthetic intermediates for the construction of structurally diverse and functionalized olefins. However, their modular synthesis remains challenging. Herein, we report a palladium-catalyzed three-component coupling of borylsilyl dibromomethanes, styrenes, and nucleophiles for the direct synthesis of multifunctional gem -borylsilyl alkenes. This transformation employs borylsilyl dibromomethanes as versatile C 1 s
 
-### 7. Photoinduced Copper-Catalyzed Carboaminoxylation of Alkene-Tethered Aryl Iodides via Radical Process
+### 12. Photoinduced Step-Growth Radical Polymerization via 1,2-Aryl Migration
+
+- **Journal:** Journal of the American Chemical Society
+- **Publication date:** 2026-12-14
+- **Relevance score:** 70
+- **Research tags:** Photocatalysis
+- **DOI:** https://doi.org/10.1021/jacs.6c17703
+- **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c17703/1/ja6c17703_0008.png?Expires=2147483647&Signature=qTKfBNquQWqIXoIi3IeyJel-JaGeRqMzNZnCgAD6po~G8QqsWAcQw1nYrYAJc8L8mrX1~hc1Lej2HK1sOKfcXvZ0pyzHCR8G2lHKhvxIpsU~xHd6VdDnJ2Qct-w8mgp59EktA151z4zqtGtWN5vjhdU8922lYOtudzNPlEUZdSua0EkerMRp7V7BYS8k68NiOuY919z9vA~2fSjSO-NCya5vJUfnA7tm0o770XYjuB88r68bzXqiWg66h3gXil2aCXCfbP73WtxYqhljvEyIs110F0brZjbLxwb-q5aWa5u07lCfCgYHeTf6IOQgMMUn58CNPobx0H7YX0kexOjGcQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
+
+**Publisher / indexed abstract excerpt**
+
+Abstract Radical polymerization represents a powerful strategy for constructing polymeric materials, yet conventional chain-growth mechanisms often limit backbone structural diversity. Step-growth radical polymerization has emerged as a complementary approach that enables the incorporation of functional groups into polymer main chains through efficient radical-based coupling or addition reactions. Despite its versatility, the range of elementary reactions exploited in step-growth radical polymerization remains largely confined to these two modes. Here, we expand this mechanistic scope by reporting a photoinduced step-growth radical polymerization between allylic alcohol-bearing dienes and activated bis(haloalkane)s, which proceeds via a distinctive 1,2-aryl migration pathway. Upon radical addition to the diene, the resulting alkyl radical undergoes a spirocyclization-aryl shift sequence 
+
+### 13. Cage-Confined Enzyme-Mimetic Photocatalysis Enables Reaction-Network Editing for Enantioselective [4 + 2] Photocycloadditions
+
+- **Journal:** Journal of the American Chemical Society
+- **Publication date:** 2026-12-14
+- **Relevance score:** 70
+- **Research tags:** Photocatalysis
+- **DOI:** https://doi.org/10.1021/jacs.6c21012
+- **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c21012/1/ja6c21012_0006.svg?Expires=2147483647&Signature=0zJu90q2PK83f2iTz~KB4BS709Rpy674PoauseYV7TFmrGcqHNXPzFerh0iV71gFC8Z-5iIC4k9rGnatyf6hkPA8YoI0SAKtL5bldB4pqaDNFMMieSo3BCRpxYpm5-LnNLBg12uTi4y~FTvAnm2oV2zSnTFFCeJa4iKiy3S5t0ITXE9UMPuRWqsRefvKNOEs40tJX~94ZbXfdc8H2Qo6Aw7XiLHdvljTitSYXUgxu-pK97Q0eztS8QEqDX~j70709vt-G7vWRa3XqVs3O0dle8fTTOpdWdXE~u-N1vTUyZg6UXvX57EQIlKeQn0YFTYpdNZym-LPT7NSULh37rn00Q__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
+
+**Publisher / indexed abstract excerpt**
+
+Abstract Precise control of excited-state intermediates in visible-light-induced photochemical reactions remains a fundamental challenge in synthetic chemistry. Here, we report an enzyme-mimetic catalytic system based on a chiral photosensitive metal–organic cage (PMOC) that dynamically edits divergent photocycloaddition networks under visible-light irradiation, achieving the first asymmetric [4 + 2] photocycloaddition between pyranones and cinnamates with exceptional chemo-, regio-, diastereo-, and enantioselectivity (up to 98% yield, 98% ee, >20:1 dr). Notably, the regio- and diastereoselectivity of this process are opposite to those of classic thermal [4 + 2] cycloadditions, providing a valuable complementary approach to pyranone transformations. This network editing stems from the cage’s capacity to capture and enrich trace reactive species through host–guest interactions, shifting d
+
+### 14. Photoinduced Copper-Catalyzed Carboaminoxylation of Alkene-Tethered Aryl Iodides via Radical Process
 
 - **Journal:** The Journal of Organic Chemistry
 - **Publication date:** 2026-12-14
@@ -119,7 +247,20 @@ A Pd-catalyzed three-component gem -borylsilyl olefinative functionalization of 
 
 该研究开发了一种新型的铜催化羧氨基化反应，利用可见光驱动和自由基机制，实现了对芳基碘的高效转化。生成的醇氧胺作为多功能中间体，可进一步转化为醇和其他衍生物，为氧杂杂环化合物的合成提供了新的实用方法。该方法具有操作简便、条件温和等优势，具有广泛的应用前景。
 
-### 8. Photocatalytic Alkylative Formyloxylation of Olefins Enables a Radical Grignard-Type Disconnection
+### 15. Electrochemical Synthesis of Seleninyl Dibenzoxepines and Downstream Transformation to Dibenzoxepinones
+
+- **Journal:** The Journal of Organic Chemistry
+- **Publication date:** 2026-12-15
+- **Relevance score:** 64
+- **Research tags:** Electrochemistry
+- **DOI:** https://doi.org/10.1021/acs.joc.6c02305
+- **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/joceah/pap/10.1021_acs.joc.6c02305/1/jo-2026-02305j_0010.svg?Expires=2147483647&Signature=nLKcg15aUSN0QSxizfii3BYVm7n9ja8zaWjpbk~HhLoXE9TXYWa3v2-KIq6kaNKfH6O0CtLQ7tRXW-j3rXLFBzedACc47VgTQrp19y8XaDDyWZ9f6NL2kCbtqfHXf7jZ7PwwVL826tqgGGY7cosVoqdGt3e4e87eqfpe4q6yVYmkVsmtY37SJcW3BiWtW3caz-qSWGipVJ1LxluwQxH53pdI8EocgukvOlkDjVwnhBq80uoDOTK0Lq9~q0C4vcoNn5u2tqsOU2S3N24dtni0i0rxJbD78PH-fr-0Q~QMI8T7N1vjhy4lSzQ0oHxzJfsXlBhJZcAPkkytVLieBOOYww__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
+
+**Publisher / indexed abstract excerpt**
+
+Abstract Dibenzo[ b,f ]oxepines are privileged motifs in medicinal chemistry and functional materials due to their rigid, nonplanar tricyclic architecture. Herein, we report an external catalyst- and oxidant-free electrochemical protocol for the synthesis of seleninyl dibenzo[ b,f ]oxepines via the endo -dig selenocyclization of 2-(aryloxy)aryl alkynes. The oxidation state of the selenium center is selectively controlled by solvent hydration: electrolysis in undried solvent affords seleninyl dibenzo[ b,f ]oxepine directly in a single pot, circumventing the need for a separate postsynthetic oxidation step, whereas anhydrous conditions selectively deliver the corresponding selanyl dibenzo[ b,f ]oxepine. Downstream transformation of the synthesized seleninyl dibenzo[ b,f ]oxepines to dibenzo[ b,f ]oxepin-10(11 H )-ones was also achieved.
+
+### 16. Photocatalytic Alkylative Formyloxylation of Olefins Enables a Radical Grignard-Type Disconnection
 
 - **Journal:** ChemRxiv
 - **Publication date:** 2026-12-14
@@ -131,7 +272,7 @@ A Pd-catalyzed three-component gem -borylsilyl olefinative functionalization of 
 
 Herein, we report a photocatalytic three-component strategy for the alkylative formyloxylation of styrenes, providing streamlined access to protected secondary alcohols via the simultaneous installation of two orthogonal functional groups across the C=C bond in a single step. This cascade protocol accommodates a broad range of aryl olefins and readily prepared carboxylic acid-derived redox-active esters (RAEs) bearing polar and protic functionalities, with N,N-dimethylformamide (DMF) serving as a formate synthon, thereby enriching the synthetic toolbox with a radical disconnection that enables preparation of compounds otherwise challenging to obtain through conventional Grignard additions to benzaldehydes. The integration of machine learning-driven optimization with continuous flow delivers more resource-efficient and faster reaction conditions, facilitating gram-scale synthesis and unde
 
-### 9. Vacancy‐Enabled Activation of Inert Lattice Oxygen in Scandium‐Based Oxyhydroxide for Efficient 5‐Hydroxymethylfurfural Electrooxidation
+### 17. Vacancy‐Enabled Activation of Inert Lattice Oxygen in Scandium‐Based Oxyhydroxide for Efficient 5‐Hydroxymethylfurfural Electrooxidation
 
 - **Journal:** Angewandte Chemie International Edition
 - **Publication date:** 2026-12-14
@@ -144,7 +285,45 @@ Herein, we report a photocatalytic three-component strategy for the alkylative f
 
 Oxygen vacancies activate otherwise inert lattice oxygen in γ-ScOOH, creating spatially differentiated sites for substrate adsorption and oxygen activation. This vacancy-mediated synergy redirects HMF oxidation toward a DFF pathway while enabling continuous lattice oxygen regeneration. ABSTRACT Electrooxidation of 5-hydroxymethylfurfural (HMF) into 2,5-furandicarboxylic acid (FDCA) offers a sustainable pathway toward renewable polymer precursors, but conventional adsorbate evolution mechanism (AEM) catalysts suffer from competition between substrate activation and oxygen-species generation at identical catalytic sites. Here, we report a vacancy-enabled lattice oxygen activation strategy that converts intrinsically inert oxyhydroxides into highly active electrocatalysts for HMF oxidation. Using γ-scandium oxyhydroxide (γ-ScOOH) as a model, we demonstrate that oxygen vacancies induce inter
 
-### 10. Mechanophotocatalysis: Towards a generalisable methodology for solvent-minimised light-driven organic synthesis reactions (thesis data)
+### 18. Visible light promoted desulfurative borylation reaction under batch and continuous-flow conditions
+
+- **Journal:** ChemRxiv
+- **Publication date:** 2026-12-15
+- **Relevance score:** 56
+- **Research tags:** Photocatalysis, Boron Chemistry
+- **DOI:** https://doi.org/10.26434/chemrxiv.15014017/v1
+
+**Publisher / indexed abstract excerpt**
+
+A new visible light promoted continuous-flow method for borylation of aryl sulfides is reported. The reaction proceeds under visible light in presence of isoquinoline as a photocatalyst. The borylation reaction occurs under basic medium (triethyl amine) at rt with moderate to good yields (up to 60%). The reaction conditions were optimized in a batch process at rt with reaction time of 12h, and continuous flow condition with residence time of 90 min.
+
+### 19. Challenges and Opportunities for Redox-Active Polyoxometalates: From Electron Storage to Electrocatalysis and Electrosynthesis
+
+- **Journal:** ACS Central Science
+- **Publication date:** 2026-12-15
+- **Relevance score:** 56
+- **Research tags:** Electrochemistry
+- **DOI:** https://doi.org/10.1021/acscentsci.6c01543
+- **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/acscii/pap/10.1021_acscentsci.6c01543/1/oc6c01543_0006.png?Expires=2147483647&Signature=hstZMDOELyAPsfil~sBssUrDqwh69R~LbjSiwmgXWTqiEl2KhSidODJc5RSQYJbBHAakEBPVHpcwszjVj4E~SjneHr1p-z37hzbm~69TbGeuBd8eqqRRF~8SzxTT8iLOw6WuofkRSCZlSF36R4HIZusTy2zUstMXJIE0229xy8EgcGy6javGti4RVIc2reLZh-~F4sVYGzG4vCZhYS8Fu0L8HKKOuA9sTbIv4Y2c72Ak9Js7YkTmjzKFZgyEtsHs5l63FhFVrhpQLKdc3e9wyg3yhOvzC4z8OzO5mcR5edzlknuDZ3w0ZRFZ9aQbjW9GhM4hhFk0xhOfpa3ps8IQ1Q__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
+
+**Publisher / indexed abstract excerpt**
+
+Abstract Polyoxometalates (POMs) are nanoscale anionic metal oxo clusters based on early, high-valent transition-metal cations. POMs feature reversible (proton-coupled) multielectron redox chemistry without breakdown of the cluster structure, making them attractive building blocks for electron transfer and storage. Despite decades of research, the complex redox chemistry of POMs and the influence of solvents, electrolytes, and other chemical parameters on their electron-transfer behavior are not fully mapped and understood. This molecular-level insight is essential for the rational design of POM-based systems for electrocatalysis, redox-flow batteries, photoelectrochemistry, and electrosynthesis. This Outlook aims to identify key bottlenecks in our understanding of POM redox activity, highlight how these limitations constrain technological development, and propose emerging research direc
+
+### 20. Advances in the Application of Aza‐π‐Allylpalladium Zwitterions Generated In Situ From Methylene Cyclic Carbamates
+
+- **Journal:** European Journal of Organic Chemistry
+- **Publication date:** 2026-12-14
+- **Relevance score:** 54
+- **Research tags:** Decarboxylative Coupling
+- **DOI:** https://doi.org/10.1002/ejoc.71064
+- **TOC graphic:** https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/3aa71f1c-d0fc-4019-94bc-af649c802a78/ejoc71064-blkfxd-0001-m.png
+
+**Publisher / indexed abstract excerpt**
+
+This review systematically summarizes the research progress on various palladium-catalyzed decarboxylative transformations of methylene cyclic carbamates. These methylene cyclic carbamates readily undergo palladium-catalyzed decarboxylation to generate highly reactive aza- π -allylpalladium zwitterionic intermediates, which can act as either electrophiles or nucleophiles for driving the reactions with diverse partners, enabling the synthesis of a wide variety of nitrogen-containing compounds, especially nitrogen-containing heterocycles. Methylene cyclic carbamates are versatile substrates that readily undergo palladium-catalyzed decarboxylation to generate highly reactive aza- π -allylpalladium zwitterionic intermediates. These intermediates have been successfully utilized in C─C and C─heteroatom bond formations, as well as in the construction of diverse cyclic frameworks. Their broad sy
+
+### 21. Mechanophotocatalysis: Towards a generalisable methodology for solvent-minimised light-driven organic synthesis reactions (thesis data)
 
 - **Journal:** University of St Andrews
 - **Publication date:** 2026-12-19
@@ -156,7 +335,7 @@ Oxygen vacancies activate otherwise inert lattice oxygen in γ-ScOOH, creating s
 
 The data files are embargoed until 19/12/2026
 
-### 11. Organobismuth-Mediated Pentafluorosulfanylation of Arylboronates
+### 22. Organobismuth-Mediated Pentafluorosulfanylation of Arylboronates
 
 - **Journal:** ChemRxiv
 - **Publication date:** 2026-12-14

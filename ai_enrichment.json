@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "model": "Qwen3-4B-Q4_K_M",
   "papers": {
     "10.1021/acs.orglett.6c04080": {
@@ -445,6 +445,90 @@
       "source_fingerprint": "20b86679b41c6261fffbb6a3c9512ea0f294fe5468da9921a6647db845ed8fd5",
       "model": "Qwen3-4B-Q4_K_M",
       "updated_at": "2026-12-14T03:13:44.384699+00:00"
+    },
+    "10.1021/acs.orglett.6c04648": {
+      "summary_zh": "该研究开发了一种可见光介导的1,2,5功能化方法，用于未活化烯烃的转化，实现非天然氨基酸合成和肽组装。该方法通过氰迁移和C(sp³)-H功能化，在甘氨酸衍生物上同时引入生物重要的二氟甲基集团。反应兼容多种氨基酸中的功能基团，且机制研究揭示了有机光催化剂与胺碱的氧化还原催化体系。",
+      "novelty_points": [
+        "可见光介导的1,2,5功能化策略用于未活化烯烃转化",
+        "同时实现氰迁移与C(sp³)-H功能化，引入二氟甲基集团",
+        "适用于多种氨基酸中的功能基团，具有广泛适用性"
+      ],
+      "significance_zh": "该方法为非天然氨基酸和肽的高效合成提供了新途径，通过可见光催化实现了复杂功能化反应，具有温和条件和广泛兼容性，对生物分子合成具有潜在价值。",
+      "caveats_zh": [
+        "未明确说明反应的具体底物范围和官能团耐受性细节",
+        "光催化体系的机理细节需要进一步验证",
+        "二氟甲基集团的引入是否适用于所有氨基酸类型尚需确认"
+      ],
+      "title": "Visible Light-Mediated 1,2,5-Functionalization of Unactivated Alkenes via Cyano Migration and C(sp 3 )–H Functionalization",
+      "journal": "Organic Letters",
+      "date": "2026-12-14",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "d8ec425198e9444f38507bdd3d040735c63aa20efc433f3a11f106a3dddb2703",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-15T09:27:33.855230+00:00"
+    },
+    "10.1021/acs.orglett.6c04722": {
+      "summary_zh": "该研究开发了一种可切换溶剂的Rh(III)催化的交叉偶联反应，用于芳基酰亚胺与戊二酸亚胺的 divergent 环化反应。在氯苯中，反应通过螺环化生成异喹啉螺_succinimide；而在乙腈中，反应路径改变，生成带succinimide取代的isoindole。这些骨架具有良好的合成实用性，可通过碱促进的环扩张生成中等大小的环系统，或通过酸促进的水解生成isoindolinone。",
+      "novelty_points": [
+        "开发了可切换溶剂的Rh(III)催化的交叉偶联反应，实现不同溶剂下不同产物的生成",
+        "通过螺环化和环扩张两种路径构建了多种结构多样的骨架",
+        "展示了产物的多种衍生化方法，拓展了其合成应用范围"
+      ],
+      "significance_zh": "该研究通过溶剂切换实现了同一反应体系下不同产物的生成，为构建多样的环状骨架提供了新的方法学。同时，产物的多种衍生化方式展示了其在有机合成中的广泛用途，为后续的药物开发和材料合成提供了新的思路。",
+      "caveats_zh": [
+        "溶剂切换对反应路径的具体影响机制尚不明确",
+        "产物的衍生化方法是否适用于所有类型反应仍需进一步验证",
+        "反应条件的优化和底物范围的扩展需要进一步研究"
+      ],
+      "title": "Solvent-Switchable Rh(III)-Catalyzed Divergent Annulation of Aryl Imidates with Itaconimides: Access to Isoquinoline Spiro-Succinimides and Succinimide-Substituted Isoindoles",
+      "journal": "Organic Letters",
+      "date": "2026-12-14",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "c0f0e17b2706322046808cb739e490b14fff976cdcc687555bb58ececee7b885",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-15T09:29:08.368550+00:00"
+    },
+    "10.1021/jacs.6c20965": {
+      "summary_zh": "该研究提出了一种镍催化的dyotropic重排策略，用于对无环的全碳四级中心进行骨架编辑。通过选择性断裂和重组惰性C-C键，实现对四级中心的精确修饰。该方法无需预安装活化基团，能够在温和条件下高效构建立体阻碍的无环四级中心，并展示出良好的化学选择性和区域选择性。该方法具有良好的合成鲁棒性和实用性，适用于多种底物，并可扩展至药物前体的结构修饰。",
+      "novelty_points": [
+        "镍催化的dyotropic重排策略实现对无环全碳四级中心的精确骨架编辑",
+        "无需预安装活化基团，通过单电子催化平台实现选择性1,2迁移",
+        "在温和条件下高效构建立体阻碍的无环四级中心，具有高化学和区域选择性"
+      ],
+      "significance_zh": "该方法为构建无环全碳四级中心提供了新的策略，突破了传统骨架重排对活化基团的依赖，具有广泛的应用前景。该方法在药物化学领域具有重要价值，能够用于合成具有生物活性的药物骨架，如GlyT1抑制剂前体和verapamil类似物。",
+      "caveats_zh": [
+        "该方法的底物范围和反应条件是否适用于复杂分子仍需进一步验证",
+        "对立体阻碍的四级中心的构建是否具有普适性尚需更多实验支持",
+        "该方法在实际药物合成中的应用潜力和效率仍需通过后续研究确认"
+      ],
+      "title": "Skeletal Editing of Acyclic All-Carbon Quaternary Stereocenters via Nickel-Catalyzed Dyotropic Rearrangement",
+      "journal": "Journal of the American Chemical Society",
+      "date": "2026-12-14",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "4f854c1d0b14bca4973d412dc7b78688cb67155acacdc38990fb79db5c56b986",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-15T09:30:00.508236+00:00"
+    },
+    "10.1021/acs.orglett.6c04830": {
+      "summary_zh": "该研究报道了一种协同使用亚胺催化剂和锰催化的高效方法，实现了对α,β-不饱和芳香醛的β-烯基化/芳基化反应的高对映选择性控制。该方法在高温条件下仍能保持优异的立体选择性，利用地球丰富的锰元素，避免了复杂手性配体的使用。反应通过双HOMO/LUMO活化机制进行，适用于多种烯基和芳基硼酸，生成高立体选择性的C(sp²)–C(sp³)键。该方法具有广泛的底物兼容性和功能团耐受性，并支持反应物的模块化互换。",
+      "novelty_points": [
+        "在高温条件下实现亚胺/锰协同催化的高对映选择性控制",
+        "利用地球丰富的锰元素替代复杂手性配体，提升催化体系的可持续性",
+        "通过双HOMO/LUMO活化机制实现广泛底物范围的高效偶联"
+      ],
+      "significance_zh": "该方法为不对称催化提供了新的策略，通过亚胺与锰的协同作用，在高温条件下实现高立体选择性的β-烯基化/芳基化反应。该方法具有广泛的底物兼容性和功能团耐受性，同时避免了复杂手性配体的使用，具有重要的合成应用价值，特别是在药物合成领域。",
+      "caveats_zh": [
+        "反应条件的具体温度范围和催化剂负载量未明确说明",
+        "对映选择性的绝对值（如E值）未提供",
+        "底物范围的详细实验数据需进一步验证"
+      ],
+      "title": "Synergistic Iminium and Manganese Catalysis: Highly Stereoselective and Modular β-Alkenylation/Arylation of α,β-Unsaturated Aromatic Aldehydes",
+      "journal": "Organic Letters",
+      "date": "2026-12-15",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "b6c2debb1ccda43aebb342af37e0c912cb02aa3376383c6f5a2d29a377a1085a",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-15T09:30:55.534516+00:00"
     }
   }
 }
