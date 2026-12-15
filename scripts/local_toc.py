@@ -136,7 +136,7 @@ def select_papers(papers, cache, verify, limit, doi):
     return chosen[:limit]
 
 
-def run_browser(selected, cache, verify):
+def run_browser(selected, cache, verify, collect=None):
     """Use a temporary, non-persistent Chrome or Edge profile and a single worker."""
     env = os.environ.copy()
     bundled = Path.home() / ".cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules"
@@ -150,7 +150,10 @@ def run_browser(selected, cache, verify):
         def request(kind, url):
             """Pace public requests and pass the result to the Python validators."""
             time.sleep(0.4 if kind == "image" else 1.5)
-            return browser_request(proc, kind, url)
+            result = browser_request(proc, kind, url)
+            if collect is not None and kind == "image":
+                collect(url, result)
+            return result
 
         try:
             for position, paper in enumerate(selected, 1):

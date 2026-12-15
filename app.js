@@ -310,14 +310,25 @@ function tocMessage(paper) {
 }
 
 /** Try a separately verified backup once. Never keep looping on two failed sources. */
-function handleTocFailure(img) {
+async function handleTocFailure(img) {
   const figure = img.closest(".toc-figure");
   const backup = img.dataset.backup;
   if (backup && backup !== img.src) {
+    img.dataset.original = img.src;
     delete img.dataset.backup;
     img.src = backup;
     figure.querySelector("figcaption").textContent = "TOC · 备用来源";
     return;
+  }
+  if (!img.dataset.localTried && window.TocPrivate && img.dataset.doi) {
+    img.dataset.localTried = "1";
+    const copy = await window.TocPrivate.lookup(img.dataset.doi, img.dataset.original || img.src);
+    if (!img.isConnected) return;
+    if (copy) {
+      img.src = copy;
+      figure.querySelector("figcaption").textContent = "TOC · 本机备用图";
+      return;
+    }
   }
   figure.dataset.error = "本机暂时无法显示图片，可前往论文原文查看";
   figure.querySelector("figcaption").textContent = "TOC · 图片未加载";
@@ -346,6 +357,7 @@ function tocBlock(paper, targetUrl) {
       <a href="${escapeHTML(targetUrl)}" target="_blank" rel="noopener">
         <img
           class="toc-image"
+          data-doi="${escapeHTML(paper.doi || "")}"
           src="${escapeHTML(paper.toc_url)}"
           data-backup="${escapeHTML(/^https:\/\//i.test(paper.toc_backup_url || "") ? paper.toc_backup_url : "")}"
           alt="TOC graphic for ${escapeHTML(paper.title || "this paper")}" 

@@ -47,6 +47,7 @@ DENIAL_RETRY_DAYS = 3
 # Reserve most of the 60 slots for fresh DOI and archive work. Page retries
 # can involve several publisher requests, unlike a single batched PMC query.
 PAGE_RETRY_LIMIT = 10
+BACKUP_LIMIT = 12
 
 USER_AGENT = (
     "Mozilla/5.0 (compatible; LiteratureTracker/1.0; "
@@ -549,6 +550,62 @@ def page_retry_batch(papers, backfill, feed_index, now=None):
     return {index for _, index in sorted(due)[:limit]}
 
 
+def backup_batch(papers, limit=BACKUP_LIMIT, now=None):
+    """Rotate independent archive checks without consuming the missing-paper budget."""
+    now = now or datetime.now(timezone.utc)
+    candidates = []
+    for index, paper in enumerate(papers):
+        doi = canonical_doi(paper.get("doi"))
+        if (not doi or not is_verified_toc(paper) or paper.get("toc_backup_url")
+                or urlparse(paper["toc_url"]).hostname == "europepmc.org"):
+            continue
+        try:
+            retry = datetime.fromisoformat(paper.get("toc_backup_retry") or "")
+            if retry.tzinfo and retry > now:
+                continue
+        except (ValueError, TypeError):
+            pass
+        candidates.append((paper.get("toc_backup_scanned") or "", not doi.startswith("10.1002/"), doi, index))
+    return [index for _, _, _, index in sorted(candidates)[:limit]]
+
+
+def collect_backups(papers):
+    """Attach checked Europe PMC links only, keeping primary metadata and schedules intact."""
+    indices = backup_batch(papers)
+    if not indices:
+        return
+    dois = [canonical_doi(papers[i]["doi"]) for i in indices]
+    rows, errors = prepare_archive_rows(dois)
+    owners = {p.get(k) for p in papers for k in ("toc_url", "toc_backup_url")}
+    added = 0
+    for index, doi in zip(indices, dois):
+        paper = papers[index]
+        info = {}
+        links = archive_lookup(doi, rows.get(doi, []), errors.get(doi), info)
+        now = datetime.now(timezone.utc)
+        outcome = info["toc_archive_result"]
+        if len(links) == 1:
+            image, source = links[0]
+            if (urlparse(image).netloc == "europepmc.org" and image not in owners
+                    and source and valid_candidate(image) and matches_image_doi(image, doi)):
+                outcome = image_access_status(image)
+                if outcome == "verified":
+                    paper.update(toc_backup_url=image, toc_backup_source=source, toc_backup_checked=now.isoformat())
+                    owners.add(image)
+                    added += 1
+            else:
+                outcome = "not_independent"
+        if outcome == "matched":
+            outcome = "ambiguous"
+        wait = timedelta(days=DENIAL_RETRY_DAYS) if outcome == "failed" or links else archive_delay(doi, 0)
+        paper.update(toc_backup_scanned=now.isoformat(), toc_backup_result=outcome)
+        if outcome == "verified":
+            paper.pop("toc_backup_retry", None)
+        else:
+            paper["toc_backup_retry"] = (now + wait).isoformat()
+    print(f"TOC backup search: {len(indices)} checked, {added} independent images added")
+
+
 def refresh_index(papers, cache_path, include_history=False):
     """Retain live feed candidates and recent historical matches, keyed by DOI.
 
@@ -607,6 +664,7 @@ def main():
                     f"{paper.get('title', 'Untitled')}"
                 )
 
+    collect_backups(enriched)
     payload["papers"] = enriched
     PAPERS_FILE.write_text(
         json.dumps(payload, ensure_ascii=False, indent=2),
