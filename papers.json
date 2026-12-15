@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "papers": [
     {
       "title": "SYNTHESIS, SPECTROSCOPIC CHARACTERIZATION, SOLVENT-DEPENDENT KETO–ENOL TAUTOMERISM, AND ELECTROCHEMICAL BEHAVIOR OF OXADIAZOLE- AND TRIAZOLE-LINKED β-KETO ESTERS",
@@ -244,6 +244,43 @@
       "toc_archive_retry": "2026-12-25T09:35:24.902411+00:00"
     },
     {
+      "title": "Photocatalytic Regioselective Functionalization of Propane and n‐Butane Through Nickel‐Mediated Radical Locking‐and‐Release",
+      "doi": "10.1002/anie.2139573",
+      "journal": "Angewandte Chemie International Edition",
+      "date": "2026-12-14",
+      "authors": [
+        "Hugo Jiménez‐Cristóbal, Akshay M. Nair, Poulami Mukherjee, Adhya Suresh, Hanshika Arya, Ángel Rentería‐Gómez, Osvaldo Gutierrez, Martín Fañanás‐Mastral"
+      ],
+      "url": "https://doi.org/10.1002/anie.2139573",
+      "abstract": "The merger of hydrogen atom transfer photocatalysis and nickel catalysis enables highly regioselective functionalization of gaseous propane and n -butane. Density functional theory studies reveal that selectivity is determined after hydrogen atom abstraction through a nickel-mediated radical-locking mechanism, where the metal acts as an alkyl radical reservoir, selectively releasing secondary radicals while sequestering primary ones. ABSTRACT Gaseous alkanes constitute the most abundant carbon feedstock, yet their direct utilization in synthesis remains challenging due to their gaseous nature and the inertness of their C(sp 3 )–H bonds. Regioselective functionalization of C 3 and C 4 alkanes, such as propane and n -butane, poses an additional significant challenge. Herein, we report a dual catalysis platform that departs from conventional photocatalytic hydrogen atom transfer (HAT) strategies, where site-selectivity is dictated by the HAT step. Instead, as demonstrated by density functional theory (DFT) studies, regioselectivity is controlled post-HAT through a radical locking-and-release mechanism in which the nickel co-catalyst serves as an alkyl radical reservoir, prolonging radical lifetime and selectively releasing the secondary radical while sequestering the primary one. This approach delivers excellent regioselectivity (>20:1 b:l) and broad applicability across Giese-type additions, alkene dicarbofunctionalizations, and defluorinative alkylations.",
+      "abstract_source": "publisher feed summary",
+      "discovery_source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
+      "publication_date_source": "publisher feed date",
+      "tags": [
+        "Photocatalysis"
+      ],
+      "relevance": 76,
+      "added_at": "2026-12-15",
+      "corresponding_authors": [],
+      "corresponding_affiliations": [],
+      "corresponding_source": "",
+      "title_zh": "通过镍介导的自由基锁定和释放实现丙烷和正丁烷的光催化区域选择性官能化",
+      "corresponding_affiliations_zh": [],
+      "translation_version": 3,
+      "toc_url": "https://onlinelibrary.wiley.com/cms/asset/9efa46fd-6177-4723-b9d9-084367bd917e/anie76177-gra-0001-m.png",
+      "toc_kind": "graphical abstract",
+      "toc_source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
+      "toc_checked": "2026-12-15T00:22:18.499291+00:00",
+      "toc_archive_checked": "2026-12-15T00:22:18.525978+00:00",
+      "toc_archive_result": "no_archive_match",
+      "toc_reason": "http_403_challenge",
+      "toc_failure_stage": "image",
+      "toc_status": "previously_verified",
+      "toc_denied_link": "4ff09af4260a5b75cc0ae40501d2eae0cd0dc1603b4cdb593cfba33574253a0e",
+      "toc_archive_failures": 0,
+      "toc_archive_retry": "2026-12-27T00:22:18.499291+00:00"
+    },
+    {
       "title": "Synthesis of Fused Indolin-3-ones via Pd-Catalyzed Cascade Reaction of Acetonitrile-Tethered Isatins with Arylboronic Acids",
       "doi": "10.1021/acs.joc.6c01850",
       "journal": "The Journal of Organic Chemistry",
@@ -279,6 +316,43 @@
       "toc_source": "https://pubs.acs.org/rss/joceah/asap.xml",
       "toc_checked": "2026-12-14T03:13:50.734151+00:00",
       "toc_status": "verified"
+    },
+    {
+      "title": "Palladium‐Catalyzed Three‐Component Coupling of Styrenes With C1 Synthons to Form Gem‐Borylsilyl Alkenes",
+      "doi": "10.1002/anie.9031756",
+      "journal": "Angewandte Chemie International Edition",
+      "date": "2026-12-14",
+      "authors": [
+        "Ruiming Ding, Sixian Peng, Qiuling Song"
+      ],
+      "url": "https://doi.org/10.1002/anie.9031756",
+      "abstract": "A Pd-catalyzed three-component gem -borylsilyl olefinative functionalization of styrenes uses borylsilyl dibromomethanes as C 1 synthons. Initiated by single electron transfer, the cascade reaction enables selective C─Br bond activation and the one-step synthesis of multifunctional gem -borylsilyl alkenes with excellent chemo-, regio-, and stereoselectivity. This strategy provides a new synthetic approach to gem -borylsilyl alkenes. ABSTRACT Gem -borylsilyl alkenes are versatile synthetic intermediates for the construction of structurally diverse and functionalized olefins. However, their modular synthesis remains challenging. Herein, we report a palladium-catalyzed three-component coupling of borylsilyl dibromomethanes, styrenes, and nucleophiles for the direct synthesis of multifunctional gem -borylsilyl alkenes. This transformation employs borylsilyl dibromomethanes as versatile C 1 synthons and enables the selective activation of C─Br bonds through a proposed single electron transfer initiated radical Heck/Tsuji–Trost cascade. The reaction exhibits excellent chemo-, regio-, and stereoselectivity, providing a diverse range of gem -borylsilyl alkenes with high E -selectivity ( E / Z > 20:1). The synthetic utility of this methodology is further demonstrated through late-stage functionalization and subsequent derivatizations of the products. This strategy extends the synthetic utility of borylsilyl halomethanes beyond conventional C( sp 3 )-centered transformations, providing modular access to C( sp 2 )-based gem -borylsilyl alkenes.",
+      "abstract_source": "publisher feed summary",
+      "discovery_source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
+      "publication_date_source": "publisher feed date",
+      "tags": [
+        "Boron Chemistry"
+      ],
+      "relevance": 70,
+      "added_at": "2026-12-15",
+      "corresponding_authors": [],
+      "corresponding_affiliations": [],
+      "corresponding_source": "",
+      "title_zh": "苯乙烯与C1合成子经钯催化的三组分偶联形成双官能基硼硅基烯烃",
+      "corresponding_affiliations_zh": [],
+      "translation_version": 3,
+      "toc_url": "https://onlinelibrary.wiley.com/cms/asset/e01ec2a0-8d29-4434-86d8-4a71bd9f3db3/anie76131-gra-0001-m.png",
+      "toc_kind": "graphical abstract",
+      "toc_source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
+      "toc_checked": "2026-12-15T00:22:18.503131+00:00",
+      "toc_archive_checked": "2026-12-15T00:22:18.518371+00:00",
+      "toc_archive_result": "no_archive_match",
+      "toc_reason": "http_403_challenge",
+      "toc_failure_stage": "image",
+      "toc_status": "previously_verified",
+      "toc_denied_link": "2effa3a5a4c30e13fa4d3867eb248c1cd567ea4e3d1c32f1a90d4c89480c9cd6",
+      "toc_archive_failures": 0,
+      "toc_archive_retry": "2026-12-29T00:22:18.503131+00:00"
     },
     {
       "title": "Photoinduced Copper-Catalyzed Carboaminoxylation of Alkene-Tethered Aryl Iodides via Radical Process",
@@ -363,6 +437,43 @@
       "toc_archive_retry": "2026-12-23T03:54:38.732327+00:00"
     },
     {
+      "title": "Vacancy‐Enabled Activation of Inert Lattice Oxygen in Scandium‐Based Oxyhydroxide for Efficient 5‐Hydroxymethylfurfural Electrooxidation",
+      "doi": "10.1002/anie.6581211",
+      "journal": "Angewandte Chemie International Edition",
+      "date": "2026-12-14",
+      "authors": [
+        "Songan Zhao, Yufeng Wu, Ziyi Xu, Hongmei Li, Min Liu, Changlong Wang"
+      ],
+      "url": "https://doi.org/10.1002/anie.6581211",
+      "abstract": "Oxygen vacancies activate otherwise inert lattice oxygen in γ-ScOOH, creating spatially differentiated sites for substrate adsorption and oxygen activation. This vacancy-mediated synergy redirects HMF oxidation toward a DFF pathway while enabling continuous lattice oxygen regeneration. ABSTRACT Electrooxidation of 5-hydroxymethylfurfural (HMF) into 2,5-furandicarboxylic acid (FDCA) offers a sustainable pathway toward renewable polymer precursors, but conventional adsorbate evolution mechanism (AEM) catalysts suffer from competition between substrate activation and oxygen-species generation at identical catalytic sites. Here, we report a vacancy-enabled lattice oxygen activation strategy that converts intrinsically inert oxyhydroxides into highly active electrocatalysts for HMF oxidation. Using γ-scandium oxyhydroxide (γ-ScOOH) as a model, we demonstrate that oxygen vacancies induce interfacial electronic redistribution, tune the Sc-O interaction, and spatially separate HMF adsorption from lattice oxygen activation. Density functional theory calculations reveal a vacancy-mediated lattice oxygen synergy mechanism (LOM-VoSM) that bypasses the conventional HMFCA pathway and promotes lower energy dehydrogenation through 2,5-diformylfuran (DFF) intermediates. Electrochemically reconstructed oxygen-vacancy-rich γ-ScOOH/C nanosheets derived from MIL-88B(Sc) achieve >95% FDCA yield and Faradaic efficiency with long-term stability. Operando spectroscopic analyses, 18 O isotope tracing, and molecular probe experiments directly verify lattice oxygen participation, dynamic oxygen replenishment, and reaction-site decoupling. Furthermore, paired with CO 2 reduction, the electrolyzer produces FDCA and formate with an overall Faradaic efficiency of 187.2%. The approach further extends to inactive Al and Ga oxyhydroxides, establishing defect-enabled activation of inert oxygen reservoirs as a universal electrosynthesis catalyst design strategy.",
+      "abstract_source": "publisher feed summary",
+      "discovery_source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
+      "publication_date_source": "publisher feed date",
+      "tags": [
+        "Electrochemistry"
+      ],
+      "relevance": 61,
+      "added_at": "2026-12-15",
+      "corresponding_authors": [],
+      "corresponding_affiliations": [],
+      "corresponding_source": "",
+      "title_zh": "基于钪的氢氧化物中空位介导的惰性晶格氧活化,用于高效的5-羟甲基糠醛电氧化",
+      "corresponding_affiliations_zh": [],
+      "translation_version": 3,
+      "toc_url": "https://onlinelibrary.wiley.com/cms/asset/10b483f4-2bf8-4544-a8aa-c14fbce96280/anie76210-gra-0001-m.png",
+      "toc_kind": "graphical abstract",
+      "toc_source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
+      "toc_checked": "2026-12-15T00:22:18.503484+00:00",
+      "toc_archive_checked": "2026-12-15T00:22:18.517885+00:00",
+      "toc_archive_result": "no_archive_match",
+      "toc_reason": "http_403_challenge",
+      "toc_failure_stage": "image",
+      "toc_status": "previously_verified",
+      "toc_denied_link": "e3207539d4a6de1eea830886ee6758139fbdef1bef09da5b6d13e56f9b0acc22",
+      "toc_archive_failures": 0,
+      "toc_archive_retry": "2026-12-24T00:22:18.503484+00:00"
+    },
+    {
       "title": "Organobismuth-Mediated Pentafluorosulfanylation of Arylboronates",
       "doi": "10.26434/chemrxiv.15013844/v1",
       "journal": "ChemRxiv",
@@ -404,6 +515,84 @@
       "toc_page_failures": 1,
       "toc_archive_failures": 0,
       "toc_archive_retry": "2026-12-25T09:35:24.906082+00:00"
+    },
+    {
+      "title": "Palladium‐Catalyzed Regio‐ and Stereocontrolled Cyclative Unsymmetrical Diarylation of Bisallenes",
+      "doi": "10.1002/advs.79199",
+      "journal": "Advanced Science",
+      "date": "2026-12-13",
+      "authors": [
+        "Mou Mandal, Arijit Saha, Roger Monreal‐Corona, Albert Poater, Anna Roglans, Anna Pla‐Quintana"
+      ],
+      "url": "https://doi.org/10.1002/advs.79199",
+      "abstract": "Cyclative dicarbofunctionalization meets allene chemistry. A palladium catalyst orchestrates sequential carbopalladation, cyclization, and transmetallation to selectively install two differentiated aryl groups onto bisallenes. The directing‐group‐free protocol affords densely functionalized carbocycles with broad scope and excellent stereocontrol. ABSTRACT Cyclative dicarbofunctionalization offers an attractive strategy for simultaneously constructing molecular complexity and installing multiple carbon–carbon bonds, yet its realization through unsymmetrical diarylation remains largely unexplored. Herein, we report a palladium‐catalyzed cyclative unsymmetrical diarylation of symmetrical 1,5‐bisallenes bearing terminal allene units that merges the reactivity of aryl–Pd species with π‐allyl palladium chemistry to achieve the programmed installation of two differentiated aryl groups in a single catalytic cascade. Central to this strategy is the orthogonal engagement of electronically differentiated aryl iodides and arylboronic acids as electrophilic and nucleophilic coupling partners through sequential oxidative addition and transmetallation. The protocol enables the regio‐ and stereoselective carbocyclization of N‐, C‐, and O‐tethered 1,5‐bisallenes, providing densely functionalized pyrrolidines and related carbocycles with exclusive cis‐selectivity and broad functional‐group tolerance. Mechanistic investigations, supported by DFT calculations, reveal that dynamic DMSO coordination, together with conformational organization of the bisallene–Pd intermediate, governs the regio‐ and stereochemical outcome while suppressing competing pathways, including β‐hydride elimination. Beyond establishing a new cyclative dicarbofunctionalization manifold, the methodology enables the late‐stage diversification of marketed drugs, providing rapid access to structurally complex and synthetically valuable molecular scaffolds.",
+      "abstract_source": "publisher feed summary",
+      "discovery_source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent",
+      "publication_date_source": "publisher feed date",
+      "tags": [
+        "Boron Chemistry"
+      ],
+      "relevance": 72,
+      "added_at": "2026-12-15",
+      "corresponding_authors": [],
+      "corresponding_affiliations": [],
+      "corresponding_source": "",
+      "title_zh": "钯催化的双烯烃区域选择性和立体选择性控制的环化不对称双芳基化反应",
+      "corresponding_affiliations_zh": [],
+      "translation_version": 3,
+      "toc_url": "https://advanced.onlinelibrary.wiley.com/cms/asset/a3125ce2-7b00-4bef-b7c2-e0d762ec97d2/advs79199-gra-0001-m.png",
+      "toc_kind": "graphical abstract",
+      "toc_source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent",
+      "toc_checked": "2026-12-15T00:22:18.503681+00:00",
+      "toc_archive_checked": "2026-12-15T00:22:18.524571+00:00",
+      "toc_archive_result": "no_archive_match",
+      "toc_reason": "http_403_challenge",
+      "toc_failure_stage": "image",
+      "toc_status": "previously_verified",
+      "toc_denied_link": "59a5217b8c465f6c79e1c894e103bdf393c721e9917f2f485ec86c1825017484",
+      "toc_archive_failures": 0,
+      "toc_archive_retry": "2026-12-23T00:22:18.503681+00:00",
+      "toc_backup_scanned": "2026-12-15T00:22:18.572442+00:00",
+      "toc_backup_result": "no_archive_match",
+      "toc_backup_retry": "2026-12-23T00:22:18.572442+00:00"
+    },
+    {
+      "title": "Additive‐Free EDA Complex‐Mediated Photochemical C─C, C─N, and C─S Bond Formation",
+      "doi": "10.1002/cssc.71304",
+      "journal": "ChemSusChem",
+      "date": "2026-12-13",
+      "authors": [
+        "Sichang Wang, Jingjing Han, Xiaochun Liu, Yongli Yan, Wujuan Sun, Congyu Ke, Shenlin Huang"
+      ],
+      "url": "https://doi.org/10.1002/cssc.71304",
+      "abstract": "This review highlights additive‐free EDA‐complex photoactivation for the construction of C─C, C─N, and C─S bonds via decarboxylation, deamination, and cascade cyclizations. Operating in the absence of external photocatalysts, bases, acids, oxidants, or reductants, this strategy provides a sustainable radical‐generation manifold. Mechanistic insights and future opportunities toward complex‐molecule synthesis are discussed. Electron donor–acceptor (EDA) complex photoactivation has emerged as a powerful strategy in synthetic chemistry, offering a distinct pathway for radical generation without exogenous photocatalysts or transition metals. However, many reported EDA protocols still rely on stoichiometric bases, photosensitizers, or other auxiliaries, compromising their sustainability and atom economy. This review covers the literature from 2018 to 2026, with a focus on reactions that proceed without any external photocatalysts, bases, acids, oxidants, or reductants. We critically examine advances in the construction of C─C, C─N, and C─S bonds, classifying them by activation modes such as decarboxylation, deamination, and cascade cyclizations. Particular emphasis is placed on elucidating the diverse mechanistic manifolds of charge transfer and the strategic design of self‐assembling precursors. Finally, we discuss current limitations, including stereoselectivity challenges and mechanistic characterization, while highlighting future opportunities for expanding this atom‐economical paradigm into complex‐molecule synthesis.",
+      "abstract_source": "publisher feed summary",
+      "discovery_source": "https://onlinelibrary.wiley.com/feed/1864564X/most-recent",
+      "publication_date_source": "publisher feed date",
+      "tags": [
+        "Photocatalysis",
+        "Decarboxylative Coupling"
+      ],
+      "relevance": 62,
+      "added_at": "2026-12-15",
+      "corresponding_authors": [],
+      "corresponding_affiliations": [],
+      "corresponding_source": "",
+      "title_zh": "无添加剂EDA络合物介导的光化学C─C、C─N和C─S键形成",
+      "corresponding_affiliations_zh": [],
+      "translation_version": 3,
+      "toc_url": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/cf56b01f-620e-4462-b45e-2a7456b734a3/cssc71304-blkfxd-0001-m.png",
+      "toc_kind": "graphical abstract",
+      "toc_source": "https://onlinelibrary.wiley.com/feed/1864564X/most-recent",
+      "toc_checked": "2026-12-15T00:22:18.517962+00:00",
+      "toc_archive_checked": "2026-12-15T00:22:18.540572+00:00",
+      "toc_archive_result": "no_archive_match",
+      "toc_reason": "http_403_challenge",
+      "toc_failure_stage": "image",
+      "toc_status": "previously_verified",
+      "toc_denied_link": "aa587e33a28ca399b63da1e9d4e9bd35473630015c8b8940209fc1ee9823cdb2",
+      "toc_archive_failures": 0,
+      "toc_archive_retry": "2026-12-22T00:22:18.517962+00:00"
     },
     {
       "title": "Electrosynthesis of Bis-spirocycles via a Radical Strain-Release Dearomatization Cascade",
@@ -2365,7 +2554,10 @@
       "toc_reason": "http_403_challenge",
       "toc_denied_link": "63f101f5712e278ec01683cef9e7cf19fd87e7a2da4e3e42e0f677422dc4c3b4",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-27T13:53:36.620000+00:00"
+      "toc_archive_retry": "2026-12-27T13:53:36.620000+00:00",
+      "toc_backup_scanned": "2026-12-15T00:22:18.572394+00:00",
+      "toc_backup_result": "no_archive_match",
+      "toc_backup_retry": "2026-12-27T12:22:18.572394+00:00"
     },
     {
       "title": "Temporal‐Targeted Accelerated 40 Hz tACS Enhances Cognitive Function and Network Integration in Alzheimer's Disease: A Randomized Clinical Trial",
@@ -3349,7 +3541,10 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://onlinelibrary.wiley.com/feed/16154169/most-recent",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00"
+      "toc_checked": "2026-12-13T11:00:53.710137+00:00",
+      "toc_backup_scanned": "2026-12-15T00:22:18.572410+00:00",
+      "toc_backup_result": "no_archive_match",
+      "toc_backup_retry": "2026-12-24T12:22:18.572410+00:00"
     },
     {
       "title": "A Keggin–type silicotungstate-based copper–organic framework for visible-light-driven oxidative [3+2] annulation of phenols with alkenes",
@@ -3439,7 +3634,10 @@
       "toc_reason": "http_403_challenge",
       "toc_denied_link": "6880690a927e39ae22095ca12ef42f0959c7288f0aadaf3d1bfefae7ce85b2d1",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-27T13:19:51.204430+00:00"
+      "toc_archive_retry": "2026-12-27T13:19:51.204430+00:00",
+      "toc_backup_scanned": "2026-12-15T00:22:18.572434+00:00",
+      "toc_backup_result": "no_archive_match",
+      "toc_backup_retry": "2026-12-29T00:22:18.572434+00:00"
     },
     {
       "title": "Microwave‐Assisted Synthesis of Diaryldifluoromethanes via Nickel‐Catalyzed Cross‐Coupling of ArylBoronic Acids with CF2Br2: Experimental and Molecular Docking Studies",
@@ -4007,7 +4205,10 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://onlinelibrary.wiley.com/feed/16154169/most-recent",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00"
+      "toc_checked": "2026-12-13T11:00:53.710137+00:00",
+      "toc_backup_scanned": "2026-12-15T00:22:18.572419+00:00",
+      "toc_backup_result": "no_archive_match",
+      "toc_backup_retry": "2026-12-26T12:22:18.572419+00:00"
     },
     {
       "title": "Recent Progress in the Design, Regulation, and Performance of Catalysts for Photocatalytic C─N Coupling Toward Urea Synthesis",
@@ -4049,7 +4250,10 @@
       "toc_reason": "http_403_challenge",
       "toc_denied_link": "ac0e36fe67faa71f0c9c1c3fbdecc2047459ca318460c66772f2e20eec0cb0dc",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-27T13:19:56.106970+00:00"
+      "toc_archive_retry": "2026-12-27T13:19:56.106970+00:00",
+      "toc_backup_scanned": "2026-12-15T00:22:18.572374+00:00",
+      "toc_backup_result": "no_archive_match",
+      "toc_backup_retry": "2026-12-28T00:22:18.572374+00:00"
     },
     {
       "title": "Oxygen‐Mediated Catalytic Halogenation of Aryl or Alkyl C─H Bonds",
@@ -4131,7 +4335,10 @@
       "toc_reason": "http_403_challenge",
       "toc_denied_link": "2d5742ea58e5a470da69abeafdd112d2bc62b1a1a6ef2a89027fe15aefecc5c6",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-27T13:19:56.581489+00:00"
+      "toc_archive_retry": "2026-12-27T13:19:56.581489+00:00",
+      "toc_backup_scanned": "2026-12-15T00:22:18.572427+00:00",
+      "toc_backup_result": "no_archive_match",
+      "toc_backup_retry": "2026-12-27T00:22:18.572427+00:00"
     },
     {
       "title": "Catalytic Enantioselective Synthesis of Vinyl‐ and Fluoroalkyl‐Substituted Cyclopropanes and Cyclopropenes",
@@ -6247,7 +6454,10 @@
       "toc_archive_checked": "2026-12-13T13:11:21.650543+00:00",
       "toc_archive_result": "no_archive_match",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-27T13:11:21.650524+00:00"
+      "toc_archive_retry": "2026-12-27T13:11:21.650524+00:00",
+      "toc_backup_scanned": "2026-12-15T00:22:18.572349+00:00",
+      "toc_backup_result": "no_archive_match",
+      "toc_backup_retry": "2026-12-28T00:22:18.572349+00:00"
     },
     {
       "title": "Photothermal Nucleophilic Aromatic Substitution via a Traceless Carboxylate Directing Group",
@@ -8389,7 +8599,10 @@
       "toc_archive_checked": "2026-12-13T13:11:27.797645+00:00",
       "toc_archive_result": "no_archive_match",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-27T13:11:27.797628+00:00"
+      "toc_archive_retry": "2026-12-27T13:11:27.797628+00:00",
+      "toc_backup_scanned": "2026-12-15T00:22:18.572385+00:00",
+      "toc_backup_result": "no_archive_match",
+      "toc_backup_retry": "2026-12-27T00:22:18.572385+00:00"
     },
     {
       "title": "Electrochemical-Flow Scholl Reaction of Tris(diarylamino)benzenes en Route to Azatruxenes",
@@ -13343,7 +13556,10 @@
       "toc_archive_checked": "2026-12-13T12:40:46.324310+00:00",
       "toc_archive_result": "no_archive_match",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-27T12:40:46.324286+00:00"
+      "toc_archive_retry": "2026-12-27T12:40:46.324286+00:00",
+      "toc_backup_scanned": "2026-12-15T00:22:18.572456+00:00",
+      "toc_backup_result": "no_archive_match",
+      "toc_backup_retry": "2026-12-28T12:22:18.572456+00:00"
     },
     {
       "title": "Precise modular engineering of neutral organometallic rectangles from binuclear palladacycles via hierarchical assembly strategy",
@@ -13525,7 +13741,10 @@
       "toc_archive_checked": "2026-12-13T12:40:46.644312+00:00",
       "toc_archive_result": "no_archive_match",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-27T12:40:46.644295+00:00"
+      "toc_archive_retry": "2026-12-27T12:40:46.644295+00:00",
+      "toc_backup_scanned": "2026-12-15T00:22:18.572463+00:00",
+      "toc_backup_result": "no_archive_match",
+      "toc_backup_retry": "2026-12-23T12:22:18.572463+00:00"
     },
     {
       "title": "Ligand‐Free Copper‐Catalyzed Suzuki‐Miyaura‐Type Coupling via a Photo‐Mediated Radical Relay",
@@ -14070,7 +14289,10 @@
       "toc_archive_checked": "2026-12-13T12:40:49.395060+00:00",
       "toc_archive_result": "no_archive_match",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-27T12:40:49.395042+00:00"
+      "toc_archive_retry": "2026-12-27T12:40:49.395042+00:00",
+      "toc_backup_scanned": "2026-12-15T00:22:18.572449+00:00",
+      "toc_backup_result": "no_archive_match",
+      "toc_backup_retry": "2026-12-25T12:22:18.572449+00:00"
     },
     {
       "title": "Mes‐Acr + BF 4 − Catalyzed Visible‐Light Aerobic Synthesis of α ‐ketoamides From β ‐Keto Acids and Amines",

@@ -1,14 +1,15 @@
 # Literature Tracker — Weekly Literature Report
 
 **Reporting period:** 2026-12-14 to 2026-12-20
-**Papers in archive for this period:** 8
+**Papers in archive for this period:** 11
 
 ## Research-topic distribution
-- Photocatalysis: 6
+- Photocatalysis: 7
 - Decarboxylative Coupling: 3
+- Boron Chemistry: 3
 - Cu Catalysis: 2
-- Boron Chemistry: 2
 - Skeletal Editing: 1
+- Electrochemistry: 1
 
 ## Selected papers
 
@@ -48,7 +49,20 @@ Thiazolo(5,4-d)thiazole (TTz) organic derivatives are attractive materials for p
 
 Herein, we describe an ion-pair organophotocatalytic strategy that enables molecular editing of azaarenes, allowing the divergent synthesis of functionalized quinolines and indoles from the same quinoline precursors. Mechanistically, photoexcitation of the in situ-formed diarylquinolinium phosphate catalyst pair accesses dichotomic solvent-dependent charge-transfer channels, which evolves into a quinolinium and a phosphate radical as key enabling species. Such a radical pair, distinguished by their philicities and redox properties, then operates in concert to orchestrate bidirectional diversification of pharmaceutically relevant azaarenes. In CHCl3, organophotocatalytic peripheral methylation and alkylations of quinolines and other azaarenes proceed efficiently with only a slight excess of MeOH or other (un)functionalized alkanes. By contrast, the same catalytic manifold, under simple so
 
-### 4. Synthesis of Fused Indolin-3-ones via Pd-Catalyzed Cascade Reaction of Acetonitrile-Tethered Isatins with Arylboronic Acids
+### 4. Photocatalytic Regioselective Functionalization of Propane and n‐Butane Through Nickel‐Mediated Radical Locking‐and‐Release
+
+- **Journal:** Angewandte Chemie International Edition
+- **Publication date:** 2026-12-14
+- **Relevance score:** 76
+- **Research tags:** Photocatalysis
+- **DOI:** https://doi.org/10.1002/anie.2139573
+- **TOC graphic:** https://onlinelibrary.wiley.com/cms/asset/9efa46fd-6177-4723-b9d9-084367bd917e/anie76177-gra-0001-m.png
+
+**Publisher / indexed abstract excerpt**
+
+The merger of hydrogen atom transfer photocatalysis and nickel catalysis enables highly regioselective functionalization of gaseous propane and n -butane. Density functional theory studies reveal that selectivity is determined after hydrogen atom abstraction through a nickel-mediated radical-locking mechanism, where the metal acts as an alkyl radical reservoir, selectively releasing secondary radicals while sequestering primary ones. ABSTRACT Gaseous alkanes constitute the most abundant carbon feedstock, yet their direct utilization in synthesis remains challenging due to their gaseous nature and the inertness of their C(sp 3 )–H bonds. Regioselective functionalization of C 3 and C 4 alkanes, such as propane and n -butane, poses an additional significant challenge. Herein, we report a dual catalysis platform that departs from conventional photocatalytic hydrogen atom transfer (HAT) strat
+
+### 5. Synthesis of Fused Indolin-3-ones via Pd-Catalyzed Cascade Reaction of Acetonitrile-Tethered Isatins with Arylboronic Acids
 
 - **Journal:** The Journal of Organic Chemistry
 - **Publication date:** 2026-12-14
@@ -70,7 +84,20 @@ Herein, we describe an ion-pair organophotocatalytic strategy that enables molec
 
 该研究提供了一种高效合成融合吲啉-3-酮的新方法，扩展了异苯胺C2羰基的反应性，并为构建新的融合骨架提供了创新途径。该方法具有广泛的应用前景，特别是在生物活性化合物的合成中。
 
-### 5. Photoinduced Copper-Catalyzed Carboaminoxylation of Alkene-Tethered Aryl Iodides via Radical Process
+### 6. Palladium‐Catalyzed Three‐Component Coupling of Styrenes With C1 Synthons to Form Gem‐Borylsilyl Alkenes
+
+- **Journal:** Angewandte Chemie International Edition
+- **Publication date:** 2026-12-14
+- **Relevance score:** 70
+- **Research tags:** Boron Chemistry
+- **DOI:** https://doi.org/10.1002/anie.9031756
+- **TOC graphic:** https://onlinelibrary.wiley.com/cms/asset/e01ec2a0-8d29-4434-86d8-4a71bd9f3db3/anie76131-gra-0001-m.png
+
+**Publisher / indexed abstract excerpt**
+
+A Pd-catalyzed three-component gem -borylsilyl olefinative functionalization of styrenes uses borylsilyl dibromomethanes as C 1 synthons. Initiated by single electron transfer, the cascade reaction enables selective C─Br bond activation and the one-step synthesis of multifunctional gem -borylsilyl alkenes with excellent chemo-, regio-, and stereoselectivity. This strategy provides a new synthetic approach to gem -borylsilyl alkenes. ABSTRACT Gem -borylsilyl alkenes are versatile synthetic intermediates for the construction of structurally diverse and functionalized olefins. However, their modular synthesis remains challenging. Herein, we report a palladium-catalyzed three-component coupling of borylsilyl dibromomethanes, styrenes, and nucleophiles for the direct synthesis of multifunctional gem -borylsilyl alkenes. This transformation employs borylsilyl dibromomethanes as versatile C 1 s
+
+### 7. Photoinduced Copper-Catalyzed Carboaminoxylation of Alkene-Tethered Aryl Iodides via Radical Process
 
 - **Journal:** The Journal of Organic Chemistry
 - **Publication date:** 2026-12-14
@@ -92,7 +119,7 @@ Herein, we describe an ion-pair organophotocatalytic strategy that enables molec
 
 该研究开发了一种新型的铜催化羧氨基化反应，利用可见光驱动和自由基机制，实现了对芳基碘的高效转化。生成的醇氧胺作为多功能中间体，可进一步转化为醇和其他衍生物，为氧杂杂环化合物的合成提供了新的实用方法。该方法具有操作简便、条件温和等优势，具有广泛的应用前景。
 
-### 6. Photocatalytic Alkylative Formyloxylation of Olefins Enables a Radical Grignard-Type Disconnection
+### 8. Photocatalytic Alkylative Formyloxylation of Olefins Enables a Radical Grignard-Type Disconnection
 
 - **Journal:** ChemRxiv
 - **Publication date:** 2026-12-14
@@ -104,7 +131,20 @@ Herein, we describe an ion-pair organophotocatalytic strategy that enables molec
 
 Herein, we report a photocatalytic three-component strategy for the alkylative formyloxylation of styrenes, providing streamlined access to protected secondary alcohols via the simultaneous installation of two orthogonal functional groups across the C=C bond in a single step. This cascade protocol accommodates a broad range of aryl olefins and readily prepared carboxylic acid-derived redox-active esters (RAEs) bearing polar and protic functionalities, with N,N-dimethylformamide (DMF) serving as a formate synthon, thereby enriching the synthetic toolbox with a radical disconnection that enables preparation of compounds otherwise challenging to obtain through conventional Grignard additions to benzaldehydes. The integration of machine learning-driven optimization with continuous flow delivers more resource-efficient and faster reaction conditions, facilitating gram-scale synthesis and unde
 
-### 7. Mechanophotocatalysis: Towards a generalisable methodology for solvent-minimised light-driven organic synthesis reactions (thesis data)
+### 9. Vacancy‐Enabled Activation of Inert Lattice Oxygen in Scandium‐Based Oxyhydroxide for Efficient 5‐Hydroxymethylfurfural Electrooxidation
+
+- **Journal:** Angewandte Chemie International Edition
+- **Publication date:** 2026-12-14
+- **Relevance score:** 61
+- **Research tags:** Electrochemistry
+- **DOI:** https://doi.org/10.1002/anie.6581211
+- **TOC graphic:** https://onlinelibrary.wiley.com/cms/asset/10b483f4-2bf8-4544-a8aa-c14fbce96280/anie76210-gra-0001-m.png
+
+**Publisher / indexed abstract excerpt**
+
+Oxygen vacancies activate otherwise inert lattice oxygen in γ-ScOOH, creating spatially differentiated sites for substrate adsorption and oxygen activation. This vacancy-mediated synergy redirects HMF oxidation toward a DFF pathway while enabling continuous lattice oxygen regeneration. ABSTRACT Electrooxidation of 5-hydroxymethylfurfural (HMF) into 2,5-furandicarboxylic acid (FDCA) offers a sustainable pathway toward renewable polymer precursors, but conventional adsorbate evolution mechanism (AEM) catalysts suffer from competition between substrate activation and oxygen-species generation at identical catalytic sites. Here, we report a vacancy-enabled lattice oxygen activation strategy that converts intrinsically inert oxyhydroxides into highly active electrocatalysts for HMF oxidation. Using γ-scandium oxyhydroxide (γ-ScOOH) as a model, we demonstrate that oxygen vacancies induce inter
+
+### 10. Mechanophotocatalysis: Towards a generalisable methodology for solvent-minimised light-driven organic synthesis reactions (thesis data)
 
 - **Journal:** University of St Andrews
 - **Publication date:** 2026-12-19
@@ -116,7 +156,7 @@ Herein, we report a photocatalytic three-component strategy for the alkylative f
 
 The data files are embargoed until 19/12/2026
 
-### 8. Organobismuth-Mediated Pentafluorosulfanylation of Arylboronates
+### 11. Organobismuth-Mediated Pentafluorosulfanylation of Arylboronates
 
 - **Journal:** ChemRxiv
 - **Publication date:** 2026-12-14
