@@ -57,6 +57,20 @@ class HistoricalFeedTests(unittest.TestCase):
         self.assertNotIn("newerThan", late)
         self.assertNotIn("continuation", early)
 
+    def test_numbered_issue(self):
+        """Bind a numbered article to the registered link, DOI and issue simultaneously."""
+        link = "https://pubs.acs.org/jacsat/article/148/46/50331/5468934/All-Visible"
+        image = ASSET.replace("/pap/", "/148/46/")
+        item = example(link=link, image=image)
+        feed = issue_feed(DOI)
+        item["origin"]["streamId"] = "feed/" + feed
+        good = {link: DOI}
+        self.assertEqual(stream_matches([item], feed, {DOI}, good), {DOI: (image, feed)})
+        self.assertFalse(stream_matches([item], feed, {DOI}))
+        for broken in [image.replace("/46/", "/45/"), image.replace("16934", "16931")]:
+            bad = dict(item, summary={"content": f'<img src="{broken}">'})
+            self.assertFalse(stream_matches([bad], feed, {DOI}, good))
+
     def test_issue_source(self):
         """An issue copy must match both the journal stream and the article identity."""
         feed = issue_feed(DOI)
@@ -115,7 +129,8 @@ class HistoricalFeedTests(unittest.TestCase):
                 item["content"]["content"] = content.split("<br>")[0]
                 self.assertFalse(stream_matches([item], feed, {doi}))
 
-    def test_direct_priority_and_limits(self):
+    @patch("feed_history.issue_registry", return_value={})
+    def test_direct_priority_and_limits(self, registry):
         """Do not fetch resolved papers, override direct feeds or retry rate limits."""
         paper = {"doi": DOI}
         with patch("feed_history.urlopen", side_effect=HTTPError(LINK, 429, "", {}, None)) as read:

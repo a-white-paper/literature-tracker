@@ -97,7 +97,42 @@ class ImageTitle(HTMLParser):
             self.alt = dict(attrs).get("alt")
 
 
-def article_graphic(item, feed, wanted):
+def issue_registry(wanted):
+    """Bind up to 30 unresolved ACS DOIs to their exact registered issue URLs.
+
+    Query Crossref once using public DOIs only. Ignore unrequested records,
+    duplicate URLs, and unrecognized hosts. On transport failure the caller
+    can still process the original DOI-bearing feeds.
+    """
+    keys = sorted(d for d in wanted if issue_feed(d))[:30]
+    if not keys:
+        return {}
+    params = urlencode({"filter": ",".join("doi:" + d for d in keys), "rows": len(keys),
+                        "select": "DOI,resource"})
+    request = Request("https://api.crossref.org/works?" + params,
+                      headers={"User-Agent": UA, "Accept": "application/json"})
+    try:
+        with urlopen(request, timeout=10) as response:
+            data = response.read(MAX_BYTES + 1)
+        if len(data) > MAX_BYTES:
+            raise ValueError("Oversized Crossref metadata")
+        rows = json.loads(data)["message"]["items"]
+        records = {}
+        for row in rows:
+            doi = row["DOI"].lower()
+            url = row.get("resource", {}).get("primary", {}).get("URL", "")
+            if doi not in keys:
+                continue
+            code = ACS_CODES[doi.split("/")[1].rpartition(".")[0]]
+            if re.fullmatch(rf"https://pubs\.acs\.org/{code}/article/\d+/\d+/\d+/\d+/[\w-]+", url):
+                records.setdefault(url, set()).add(doi)
+        return {url: next(iter(ids)) for url, ids in records.items() if len(ids) == 1}
+    except (OSError, ValueError, TypeError, KeyError, AttributeError) as exc:
+        print(f"ACS issue registration unavailable: {type(exc).__name__}")
+        return {}
+
+
+def article_graphic(item, feed, wanted, registry=None):
     """Return a (DOI, image) pair or None for an ambiguous or unrelated entry.
 
     Match originId and the publisher landing link independently. References
@@ -114,10 +149,15 @@ def article_graphic(item, feed, wanted):
         return None
     if page.netloc in {"pubs.acs.org", "pubs.rsc.org"}:
         parts = unquote(page.path).lower().split("/")
-        if (len(parts) < 7 or parts[2:4] != ["article", "doi"]
-                or item.get("originId") != link):
+        if len(parts) < 7 or item.get("originId") != link:
             return None
-        doi = "/".join(parts[4:6])
+        numbered = parts[2:4] != ["article", "doi"]
+        if numbered:
+            doi = (registry or {}).get(link)
+            if not doi or page.netloc != "pubs.acs.org" or feed != issue_feed(doi):
+                return None
+        else:
+            doi = "/".join(parts[4:6])
         if doi not in wanted or feed not in {history_feed(doi), issue_feed(doi)}:
             return None
         if page.netloc == "pubs.acs.org":
@@ -164,6 +204,11 @@ def article_graphic(item, feed, wanted):
                 or not re.fullmatch(r"(?:m_)?" + re.escape(suffix) + r"-ga\.(png|jpg|webp)", path.split("/")[-1])):
             return None
     elif family == "acs":
+        # Numbered issue pages omit the DOI. Require the registered page,
+        # the exact journal/volume/issue path AND an independently embedded DOI.
+        if numbered and not asset.path.startswith(
+                f"/acs/content_public/journal/{parts[1]}/{parts[3]}/{parts[4]}/"):
+            return None
         if (asset.netloc != "acs.silverchair-cdn.com" or not is_acs_feed_graphic(image, doi)
                 or not asset.path.startswith(f"/acs/content_public/journal/{parts[1]}/")):
             return None
@@ -187,12 +232,12 @@ def article_graphic(item, feed, wanted):
     return doi, image
 
 
-def stream_matches(items, feed, wanted):
+def stream_matches(items, feed, wanted, registry=None):
     """Index distinct verified-source candidates, dropping malformed items and conflicts."""
     candidates = {}
     for item in items[:MAX_ITEMS]:
         try:
-            pair = article_graphic(item, feed, wanted)
+            pair = article_graphic(item, feed, wanted, registry)
         except (TypeError, KeyError, ValueError, AttributeError, IndexError):
             continue
         if pair:
@@ -273,6 +318,9 @@ def history_index(papers, direct, now=None):
             if issue := issue_feed(doi):
                 groups.setdefault(issue, {})[doi] = paper
     results = {}
+    registry = issue_registry({d for source, group in groups.items()
+                               if source.endswith("/currentIssue.xml") for d in group})
+    print(f"Registered numbered ACS articles: {len(registry)}")
     moment = now or datetime.now(timezone.utc)
     for index, (feed, wanted) in enumerate(groups.items()):
         # The issue feed can still contain an article after it leaves ASAP.
@@ -291,7 +339,25 @@ def history_index(papers, direct, now=None):
                 raise ValueError("Oversized feed history")
             items = json.loads(data)["items"]
             if isinstance(items, list):
-                matches = stream_matches(items, feed, wanted)
+                matches = stream_matches(items, feed, wanted, registry)
+                if feed.endswith("/currentIssue.xml"):
+                    linked = {registry[x["href"]] for item in items if isinstance(item, dict)
+                              for x in item.get("alternate") or [] if isinstance(x, dict)
+                              and isinstance(x.get("href"), str) and x["href"] in registry}
+                    print(f"Registered links in {feed}: {len(linked)} hits")
+                    for item in items[:MAX_ITEMS]:
+                        if not isinstance(item, dict):
+                            continue
+                        for doi in wanted:
+                            if doi in matches:
+                                continue
+                            if doi.split("/")[1] in str(item).lower() or any(
+                                    registry.get(x.get("href")) == doi for x in item.get("alternate", [])
+                                    if isinstance(x, dict) and isinstance(x.get("href"), str)):
+                                print(f"Unmatched issue {doi}: "
+                                      f"same={item.get('originId') == item['alternate'][0]['href']} "
+                                      f"images={str(item.get('summary')).count('<img')} "
+                                      f"content={str(item.get('content')).count('<img')}")
                 results.update(matches)
                 print(f"History range {feed}: {crawl_range(items)}, {len(items)} entries, {len(matches)} matches")
         except (OSError, ValueError, TypeError, KeyError) as exc:
