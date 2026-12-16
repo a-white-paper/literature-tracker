@@ -166,6 +166,38 @@
       "toc_archive_retry": "2026-12-27T01:53:32.868100+00:00"
     },
     {
+      "title": "Asymmetric Construction of Contiguous Carbon and Sulfur Stereocenters via Oxy-Sulfilimination of Alkenes under Photoredox and Copper Catalysis",
+      "doi": "10.1021/acscatal.6c08980",
+      "journal": "ACS Catalysis",
+      "date": "2026-12-15",
+      "authors": [
+        "Juan Tan, Jichao Xiao, Wanxin Wang, Guangshou Feng, Minqing Zhao, and Xingwei Li"
+      ],
+      "url": "https://doi.org/10.1021/acscatal.6c08980",
+      "abstract": "Abstract Chiral sulfilimines are functional molecules with synthetic and biological interests. The catalytic asymmetric synthesis of sulfilimines bearing contiguous stereocenters remains a formidable challenge. Reported herein is synergistic photoredox and copper catalysis that enables asymmetric oxy-sulfilimination of olefins via a distonic radical cation intermediate. This protocol establishes a general platform for the direct construction of chiral β , β-difluoromethyl sulfilimines bearing contiguous carbon and sulfur stereocenters. This method accommodates a broad spectrum of difluoroalkenes and sulfenamide substrates and proves amenable to the late-stage functionalization of complex pharmaceutical scaffolds with high regio-, diastereo-, and enantioselectivity. The catalytic system proceeds through a sequential single-electron oxidation, nucleophilic addition, and radical interception pathway. Non-covalent Cu···F interactions, in conjunction with steric repulsion between the substrate and the ligand framework, are identified as the key determinants of the stereochemical outcome.",
+      "abstract_source": "publisher feed summary",
+      "discovery_source": "https://pubs.acs.org/rss/accacs/asap.xml",
+      "publication_date_source": "publisher feed date",
+      "tags": [
+        "Photocatalysis",
+        "Cu Catalysis",
+        "Difluoromethylation"
+      ],
+      "relevance": 100,
+      "added_at": "2026-12-16",
+      "corresponding_authors": [],
+      "corresponding_affiliations": [],
+      "corresponding_source": "",
+      "title_zh": "通过光氧化还原和铜催化下的烯烃氧-硫亚胺化实现邻近碳和硫立体中心的非对称构筑",
+      "corresponding_affiliations_zh": [],
+      "translation_version": 3,
+      "toc_url": "https://acs.silverchair-cdn.com/acs/content_public/journal/accacs/pap/10.1021_acscatal.6c08980/1/cs-2026-089809_0007.svg?Expires=2147483647&Signature=0iXCYHfGIDTYIbn5Ui-aJ3ugqkswGM01-RqphCwfUuKBOHAXtLatCqiUpgnQvaitxLpNKhEjT8xzq13KrYjIk~~5YTMrBh4JNsMPLr8BOifDFNqxDkNfOCmcsfaqLs6tSqiU0LjYEI9FLBXsQJDMBp4RS~MR1efl457DpOMoyo3LXeGWfBr30Bp1ul98~sRB67oUu6t2cOrc0~uw7KDRTf52W~p9hdGhZmGF3kzqGRti2esNPHoLymXxC1a~CBNMkr4z77IllwtjuC3pj~KevOGV1Quf~DtAFTcnynWNQ7RJwn0ZDGivSCkAubeAVfhIch~9w9mW5cuQlNacpdV1IA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+      "toc_kind": "graphical abstract",
+      "toc_source": "https://pubs.acs.org/rss/accacs/asap.xml",
+      "toc_checked": "2026-12-16T05:35:24.815581+00:00",
+      "toc_status": "verified"
+    },
+    {
       "title": "Synergistic Iminium and Manganese Catalysis: Highly Stereoselective and Modular β-Alkenylation/Arylation of α,β-Unsaturated Aromatic Aldehydes",
       "doi": "10.1021/acs.orglett.6c04830",
       "journal": "Organic Letters",
@@ -227,7 +259,71 @@
       "toc_archive_result": "no_archive_match",
       "toc_status": "verified",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-28T15:24:49.820667+00:00"
+      "toc_archive_retry": "2026-12-28T15:24:49.820667+00:00",
+      "toc_backup_scanned": "2026-12-16T05:35:25.315329+00:00",
+      "toc_backup_result": "no_archive_match",
+      "toc_backup_retry": "2026-12-28T17:35:25.315329+00:00"
+    },
+    {
+      "title": "4-Aminopyridines to 1,3,5-Triazines: Skeletal Editing through Tetratomic Swap from CCCC to CNCN",
+      "doi": "10.1021/acs.orglett.6c05301",
+      "journal": "Organic Letters",
+      "date": "2026-12-15",
+      "authors": [
+        "Shou-Yi Bai, Gao-Wang Zhang, Xiao-Wei Liu, Cong Xu, and Mang Wang"
+      ],
+      "url": "https://doi.org/10.1021/acs.orglett.6c05301",
+      "abstract": "Abstract Skeletal editing of widely available pyridine via atom replacement has garnered significant recent interest; however, current efforts have been largely confined to single- and dual-atom swaps, with multiatom replacement strategies remaining underdeveloped. Herein, we report an unprecedented four-atom CCCC-to-CNCN transmutation that enables the first synthesis of 1,3,5-triazine from 4-aminopyridine. This transformation leverages the facile defluorination of an NCF 3 -Zincke-type intermediate, representing the seminal application of pyridine N -trifluoromethylation activation in skeletal editing reactions.",
+      "abstract_source": "publisher feed summary",
+      "discovery_source": "https://pubs.acs.org/rss/orlef7/asap.xml",
+      "publication_date_source": "publisher feed date",
+      "tags": [
+        "Skeletal Editing"
+      ],
+      "relevance": 72,
+      "added_at": "2026-12-16",
+      "corresponding_authors": [],
+      "corresponding_affiliations": [],
+      "corresponding_source": "",
+      "title_zh": "4-氨基吡啶至1,3,5-三嗪:通过从CCCC到CNCN的四原子交换进行骨架编辑",
+      "corresponding_affiliations_zh": [],
+      "translation_version": 3,
+      "toc_url": "https://acs.silverchair-cdn.com/acs/content_public/journal/orlef7/pap/10.1021_acs.orglett.6c05301/1/ol6c05301_0005.svg?Expires=2147483647&Signature=jXded2B8XjMkdhbBYYjX4h0RmnVetl0cvSdExpHWIGUeHkjFjO3CcmNowAaxiB~HBSlDp5y7ffjF8UIvmZaw5prwkQHVW~6u0qepE-ZgWICVItqzFD39FoSkzZdY2uESLgc3c~GmevIHLh3zDWG-BlAbcEUlcfE9m~B2pAZf9CozpeSN1VB9TVb2BInjfRPOtNeRFZ7fSVkGt7JLG0XVpwxPhL8oBlsKvsfNi27kHXNcdtqeXKTn~B6OFce3mKGwblC4Id-S8~y1U2Jo5hsPSem2bbV1axtef1ILsaauwhR5cQqvt3vnDTNDTHvgcChdyg2Ni2mOjaorvM4K5Q8xDw__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+      "toc_kind": "graphical abstract",
+      "toc_source": "https://pubs.acs.org/rss/orlef7/asap.xml",
+      "toc_checked": "2026-12-16T05:35:24.824866+00:00",
+      "toc_status": "verified"
+    },
+    {
+      "title": "Nickel(II) Pincer Complex Mediated C–O Bond Formation for Aryl Ether Synthesis",
+      "doi": "10.1021/acsomega.6c10636",
+      "journal": "ACS Omega",
+      "date": "2026-12-15",
+      "authors": [
+        "Raja Shekhar Kondrapolu, Paul Omituyaki, Peter K. Szwedo, Md Mohsin Patwary, and Anindya Ghosh"
+      ],
+      "url": "https://doi.org/10.1021/acsomega.6c10636",
+      "abstract": "Abstract An amide-based Ni(II) pincer complex ( 2 ), previously established for C–C and C–N bond formation, is applied here to C–O cross-coupling for the first time. At a loading of only 0.2 mol % in DMSO with lithium hexamethyldisilazide (LiHMDS) at 110 °C for 120 min under argon, complex ( 2 ) converts aryl halides into 50 structurally distinct aryl ethers, with turnover numbers reaching 368 ± 3; 15 representative products were isolated in 48–84% yield. This loading is an order of magnitude below that of comparable nickel and copper systems, which typically require 5 mol %. The electrophiles span the full halide series: aryl chlorides are used throughout, and six ethers are formed from monofluoroarenes, in which the strong C–F bond is the one activated. The reaction is site-selective, functionalizing one C–X bond of a dihaloarene and leaving the second halide intact for further elaboration, and it tolerates nitro, trifluoromethyl, naphthyl, and epoxide groups. The drugs pramoxine and guaifenesin were assembled under the same conditions, pramoxine on a gram scale in 75% isolated yield, and catalyst-free controls gave either no product or less than 5% of the catalyzed turnover even for the activated nitroarenes, confirming that catalysis is required across the full electronic range of the scope. Kinetics (first order in aryl halide and in nickel catalyst, zero order in LiHMDS and KO t Bu), Eyring analysis, a positive Hammett constant, voltammetry, and mass spectrometric detection of both proposed intermediates indicate that LiHMDS generates a low-valent nickel species that activates the aryl halide, so that conventional heating alone suffices: no photocatalyst and no electrolysis are required, and LiHMDS itself serves as the reducing agent. Consistent with this activating role rather than a simple deprotonating one, the same conditions couple preformed methoxide, ethoxide, and tert -butoxide as readily as free n -butanol, benzyl alcohol, and glycidol, with no change of catalyst, base, solvent, temperature, or time.",
+      "abstract_source": "publisher feed summary",
+      "discovery_source": "https://pubs.acs.org/rss/acsodf/asap.xml",
+      "publication_date_source": "publisher feed date",
+      "tags": [
+        "Electrochemistry",
+        "Photocatalysis"
+      ],
+      "relevance": 68,
+      "added_at": "2026-12-16",
+      "corresponding_authors": [],
+      "corresponding_affiliations": [],
+      "corresponding_source": "",
+      "title_zh": "镍(II)钳形络合物介导的C–O键形成用于芳基醚合成",
+      "corresponding_affiliations_zh": [],
+      "translation_version": 3,
+      "toc_url": "https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c10636/1/ao6c10636_0014.png?Expires=2147483647&Signature=oBY9Jqba0aucP6XVEJyBDUUnF80AlyTfzEHw2vCWKenZ9iFtKDwm2vYjwSfvNoiE--C-GO0cWvQOWa7zlf7xqJaZOGroozs2egCWzvR4FVuysPLuHBJIBeT0Vcuxkr1TKw9Qgwdcxiikp4K2r6c0LewA8ll3ggjzHUQMOp-MduSv~7mOIgZsiRcdhoZR4-rQOivT02tc-iYJ-jO5dTlNCecO5yUu37BLFsZjehCB1P~H0m7~6kkV4xTV6iz6T7hjHbIBuL2Xy6PQ0-VEzYAZC1Hf32kLPJDFL2o5CZWKvLmE2piuTO87p63jpynPS2zKmZcKOMD8PO-0J8X8rOFtOw__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+      "toc_kind": "graphical abstract",
+      "toc_source": "https://pubs.acs.org/rss/acsodf/asap.xml",
+      "toc_checked": "2026-12-16T05:35:24.825761+00:00",
+      "toc_status": "verified"
     },
     {
       "title": "Weak Solvation Engineering of Reduction‐Stable Electrolytes for Durable Continuous Lithium‐Mediated Ammonia Electrosynthesis",
@@ -272,7 +368,10 @@
       "toc_archive_result": "no_archive_match",
       "toc_status": "verified",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-29T15:24:49.820878+00:00"
+      "toc_archive_retry": "2026-12-29T15:24:49.820878+00:00",
+      "toc_backup_scanned": "2026-12-16T05:35:25.315336+00:00",
+      "toc_backup_result": "no_archive_match",
+      "toc_backup_retry": "2026-12-29T17:35:25.315336+00:00"
     },
     {
       "title": "Boron‐Stabilized Diradicaloids of Chichibabin and Müller Hydrocarbons and Their Extended Analogues",
@@ -389,7 +488,40 @@
       "toc_archive_result": "no_archive_match",
       "toc_status": "verified",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-30T03:24:49.854923+00:00"
+      "toc_archive_retry": "2026-12-30T03:24:49.854923+00:00",
+      "toc_backup_scanned": "2026-12-16T05:35:25.315323+00:00",
+      "toc_backup_result": "no_archive_match",
+      "toc_backup_retry": "2026-12-30T05:35:25.315323+00:00"
+    },
+    {
+      "title": "Polyquinane Synthesis Facilitated by Skeletal Reorganization Approaches",
+      "doi": "10.1021/acs.accounts.6c00873",
+      "journal": "Accounts of Chemical Research",
+      "date": "2026-12-15",
+      "authors": [
+        "Ziqi Jia, Haibo Zhang, and Hanfeng Ding"
+      ],
+      "url": "https://doi.org/10.1021/acs.accounts.6c00873",
+      "abstract": "Conspectus Polyquinane natural products, an array of secondary metabolites characterized by the bicyclo[3.3.0]octane skeleton, have long captivated synthetic chemists owing to their structural complexity and biological activities. Although elegant syntheses of individual polyquinanes have been demonstrated, the development of general approaches for assembling diverse scaffolds remains an outstanding challenge. To bridge this gap, we envision that skeletal reorganization centered on bridged-to-fused logic offers a unique opportunity for the divergent syntheses of polyquinane natural products.Our previous investigations toward tetracyclic diterpenoids have established oxidative dearomatization-induced (ODI) cycloaddition platforms for robust and rapid access to bicyclo[3.2.1]octane and bicyclo[2.2.2]octane skeletons. Strain release from these bridged frameworks provides the intrinsic driving force, while deliberately positioned functional groups serve as handles for external control, their interplay facilitating skeletal remodeling. This strategic blueprint has culminated in the establishment of six skeletal reorganization approaches that provide general access to diverse polyquinane cores. In this Account, we summarize our efforts to develop this strategy, from the initial design to subsequent refinements, and illustrate its utility in the total syntheses of polyquinane natural products.First, we focused on diquinane synthesis. A retro -Dieckmann fragmentation/vinylogous Dieckmann cyclization cascade (SR1) permitted the total synthesis of rhodomollanol A, while a complementary Dowd–Beckwith rearrangement/Wagner–Meerwein rearrangement sequence (SR2) delivered an advanced intermediate en route to rhodomollein XIV. We next extended the strategy to linear and oxa-linear triquinanes. Here, the stereospecific assembly of a common tricyclic intermediate via a pinacol coupling/Grob fragmentation cascade (SR3) provided divergent entry into aberrarone, elisabanolides, and elisapteranes. In parallel, a cascade consisting of pinacol coupling, Dowd–Beckwith rearrangement, and acyloin rearrangement (SR4) enabled the total synthesis of the angular triquinane retigeranic acid A. Toward daphlongamine B, an advanced intermediate containing the characteristic aza-angular triquinane core was obtained through a photochemical di-π-methane rearrangement (SR5). Finally, a hydrogen atom transfer (HAT)-initiated Dowd–Beckwith rearrangement (SR6) furnished a common tetraquinane intermediate for the divergent total syntheses of crinipellin diterpenoids. Encouraged by these results, we anticipate that the conceptual framework of our skeletal reorganization strategy will inspire further advances and broader applications in complex natural product synthesis.",
+      "abstract_source": "publisher feed summary",
+      "discovery_source": "https://pubs.acs.org/rss/achre4/asap.xml",
+      "publication_date_source": "publisher feed date",
+      "tags": [
+        "Photocatalysis"
+      ],
+      "relevance": 66,
+      "added_at": "2026-12-16",
+      "corresponding_authors": [],
+      "corresponding_affiliations": [],
+      "corresponding_source": "",
+      "title_zh": "通过骨架重排方法促进的多环烷烃合成",
+      "corresponding_affiliations_zh": [],
+      "translation_version": 3,
+      "toc_url": "https://acs.silverchair-cdn.com/acs/content_public/journal/achre4/pap/10.1021_acs.accounts.6c00873/1/ar6c00873_0018.svg?Expires=2147483647&Signature=ZbSsu8IA8Xe1ENCz97H-E~-pxB~48g3Gnc-ltYAKB4pFtCWKO7~uUl8DnahJlkNX-5JTwO6LhK~hWz3ZQgxQFF9761Rabe95YECrBqQ8dxT14KA2ijvEnVpmv59Bwu4SjT~Jgh0ovhPzWQbmuz4h3rSrRY9lOj8nWaD7tCywAfr6uSc~-VIqIQHTQyKz-XwtCsbgYBRGRZZ~UpfF4ACOrpiTQAwshyS2Od~Ai~8lCgzrRpDtS1jjyxljiZAdTwx92dWF~-yGPuyxIR3kUHDJl-sBDhDXDmnpDt9gP~UgFBB~mF8quDQS9gr0SI0AukcO4GpBzap5zvlJLSoDcVxVMQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+      "toc_kind": "graphical abstract",
+      "toc_source": "https://pubs.acs.org/rss/achre4/asap.xml",
+      "toc_checked": "2026-12-16T05:35:24.826056+00:00",
+      "toc_status": "verified"
     },
     {
       "title": "Electrochemical Synthesis of Seleninyl Dibenzoxepines and Downstream Transformation to Dibenzoxepinones",
@@ -506,7 +638,70 @@
       "toc_archive_result": "no_archive_match",
       "toc_status": "verified",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-29T03:24:49.857373+00:00"
+      "toc_archive_retry": "2026-12-29T03:24:49.857373+00:00",
+      "toc_backup_scanned": "2026-12-16T05:35:25.315316+00:00",
+      "toc_backup_result": "no_archive_match",
+      "toc_backup_retry": "2026-12-29T05:35:25.315316+00:00"
+    },
+    {
+      "title": "Ferromagnetic Platinum(II)-Acetylide Framework for Spin-Polarized Near-Infrared Photoredox Catalysis",
+      "doi": "10.1021/jacs.6c12637",
+      "journal": "Journal of the American Chemical Society",
+      "date": "2026-12-15",
+      "authors": [
+        "Xueqian Zhao, Zikang Li, Fangzhou Yang, Yidi Wang, Yisa Xiao, Wai-Yeung Wong, and Linli Xu"
+      ],
+      "url": "https://doi.org/10.1021/jacs.6c12637",
+      "abstract": "Abstract The efficient utilization of near-infrared (NIR) photons for selective redox catalysis remains a formidable challenge, largely owing to the wide bandgaps and rapid charge recombination of conventional semiconductor photocatalysts. Here, we report a π-delocalized, radical-bearing two-dimensional platinum(II)-acetylide framework (PTM R -Pt-AF) featuring −C≡C–Pt(PEt 3 ) 2 –C≡C– linkages, which exhibits a narrow bandgap ( E g = 1.31 eV) with NIR absorption extending beyond 1400 nm and intrinsic ferromagnetic ordering with a saturation magnetization ( M s ) of 0.19 emu g –1 at 4 K and with magnetic ordering emerging below ∼12.6 K. Under NIR irradiation, PTM R -Pt-AF catalyzes the oxidative coupling of benzylamine to imine with >95% conversion and >99% selectivity, and tolerates a broad range of electronically diverse benzylamine derivatives, outperforming its closed-shell analogue. Spectroscopic and computational studies reveal a spin-polarized electronic structure─arising from the same SOMO– d –SOMO superexchange coupling that gives rise to the low-temperature ferromagnetic order─that is associated with spatially separated photogenerated charge carriers persisting for up to ∼546 ps and with photoinduced 1 O 2 formation. This metal–radical platform provides a modular route to intrinsically magnetic, NIR-active photocatalysts within the aerobic oxidative manifold, and charts a path toward spin-polarized solar-to-chemical energy conversion.",
+      "abstract_source": "publisher feed summary",
+      "discovery_source": "https://pubs.acs.org/rss/jacsat/asap.xml",
+      "publication_date_source": "publisher feed date",
+      "tags": [
+        "Photocatalysis"
+      ],
+      "relevance": 61,
+      "added_at": "2026-12-16",
+      "corresponding_authors": [],
+      "corresponding_affiliations": [],
+      "corresponding_source": "",
+      "title_zh": "用于自旋极化近红外光氧化还原催化的铁磁性铂(II)-乙炔化物骨架",
+      "corresponding_affiliations_zh": [],
+      "translation_version": 3,
+      "toc_url": "https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c12637/1/ja6c12637_0009.png?Expires=2147483647&Signature=ws5l40VwQ1M85CVy2iwHZ-TB4eRVY8ifw997r36s7PZD3M9zxm-UDI-d2qyzzrem6jyyP1kmBNj4G~FwsTiewROy9YExGnvjLrJoxsMANERaGWjQ5XNFbtfjCIu1M1uwQrIsKGYZP00NdDkBjSMNUICdr7Qs93SKjdb0KTEhDllGYAOqwlQ-JoXu6UrL7gWqTw4xkQMaTxthTezAIUwXQwZCHiCIoHpgyuFExhzNE3KcQnJp0Wr0B-XCGzFbIxn49yr97Q-~v7moaDhYXJif3O4J4D7DNcgJO8Ar4nsaoguqwOMblXaCiIvGc2BpxnZopIOkXZkJ5IsBmg07l8U0cQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+      "toc_kind": "graphical abstract",
+      "toc_source": "https://pubs.acs.org/rss/jacsat/asap.xml",
+      "toc_checked": "2026-12-16T05:35:24.968178+00:00",
+      "toc_status": "verified"
+    },
+    {
+      "title": "Convergent and Robust Assembly of a Complex Linker-Drug for BRM Degrader-Antibody Conjugates",
+      "doi": "10.1021/acs.oprd.6c00436",
+      "journal": "Organic Process Research & Development",
+      "date": "2026-12-15",
+      "authors": [
+        "Guy Pillon, Daniel Zell, Carmela Molinaro, Qingping Tian, Lauren E. Sirois, Chong Han, and Francis Gosselin"
+      ],
+      "url": "https://doi.org/10.1021/acs.oprd.6c00436",
+      "abstract": "Abstract A convergent synthesis was developed for the linker-drug precursor of Brahma homologue (BRM) degrader-antibody conjugates (DACs). Replacing expensive palladium catalysis with a transition metal-free, three-step S N Ar sequence significantly improved process metrics and cost efficiency for the pyridazine-containing fragment of the BRM-targeting ligand, which was then advanced via a telescoped Miyaura borylation/Suzuki–Miyaura cross-coupling. To maintain the integrity of the protease-cleavable linker’s sensitive citrulline stereocenter, the revised endgame utilized mild saponification conditions, followed by a Lewis acid-mediated Boc-deprotection with enhanced functional group tolerance. After installation of the von Hippel-Lindau (VHL) ligand moiety via reductive amination, a final amide coupling was optimized to control side reactions during installation of the maleimide handle for downstream antibody conjugation. Overall, this robust new process preserved stereochemical purity, realized higher yields, and provided reliable access to the complex linker-degrader component of BRM-targeted DACs.",
+      "abstract_source": "publisher feed summary",
+      "discovery_source": "https://pubs.acs.org/rss/oprdfk/asap.xml",
+      "publication_date_source": "publisher feed date",
+      "tags": [
+        "Boron Chemistry"
+      ],
+      "relevance": 60,
+      "added_at": "2026-12-16",
+      "corresponding_authors": [],
+      "corresponding_affiliations": [],
+      "corresponding_source": "",
+      "title_zh": "用于BRM降解剂-抗体偶联物的复杂连接肽-药物的聚合型和稳健型组装",
+      "corresponding_affiliations_zh": [],
+      "translation_version": 3,
+      "toc_url": "https://acs.silverchair-cdn.com/acs/content_public/journal/oprdfk/pap/10.1021_acs.oprd.6c00436/1/op6c00436_0012.svg?Expires=2147483647&Signature=XWdkMVkMkWdR1QvtGzuOGGadMv7y7fmDEiZ3mHFEzL6VP8mBRRMjJ22j5MvOveomkhJy5s2dRGjp4OsdJvoLEOBdWOS7Kxuk1nig9PtPUOKTwM9bF5GyoK--0jTyHbYa24HPOPNmHfyWhoIHJESS3SaI3xgzRn1N~P-vdU-iKbubeo171SV6sCc8fSjaezFDJJUzT0l1djz8iNCsN8QwKRxqRIQSmwl74vhj9xyYgVAWQ6DQDOLvnE84Tl9u~S0tR5i~-vVqyAwP5DoS4HQuWFsbKeLETS2tO-KYCtD4OHl00iVoQ4orHWr-8Zin1Pn-wdlYpeHf5wu9tKu5v0iXaA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+      "toc_kind": "graphical abstract",
+      "toc_source": "https://pubs.acs.org/rss/oprdfk/asap.xml",
+      "toc_checked": "2026-12-16T05:35:24.986904+00:00",
+      "toc_status": "verified"
     },
     {
       "title": "Heterogeneous Palladium‐Catalyzed Trideuteromethylation and 13C‐Trideuteromethylation of Arylboron Compounds via D2O as the Deuterium Source",
@@ -644,6 +839,96 @@
       "toc_status": "verified",
       "toc_archive_failures": 0,
       "toc_archive_retry": "2026-12-24T03:24:49.885072+00:00"
+    },
+    {
+      "title": "Triplet Nitrene Insertion into Hydrazones to Access 1,2,4-Triazoles",
+      "doi": "10.1021/acs.orglett.6c04635",
+      "journal": "Organic Letters",
+      "date": "2026-12-15",
+      "authors": [
+        "Oj Shikhar Srivastava, Ruchir Kant, and Namrata Rastogi"
+      ],
+      "url": "https://doi.org/10.1021/acs.orglett.6c04635",
+      "abstract": "Abstract An organophotocatalytic formal [4+1] annulation between aldehyde hydrazones and tosyl azide led to the construction of 1,2,4-triazoles. Mechanistic investigations suggested that the reaction involves initial nitrene transfer followed by an intramolecular aza-Mannich reaction. The strategy was also effectively extended to access triazolo-oxazines.",
+      "abstract_source": "publisher feed summary",
+      "discovery_source": "https://pubs.acs.org/rss/orlef7/asap.xml",
+      "publication_date_source": "publisher feed date",
+      "tags": [
+        "Photocatalysis"
+      ],
+      "relevance": 58,
+      "added_at": "2026-12-16",
+      "corresponding_authors": [],
+      "corresponding_affiliations": [],
+      "corresponding_source": "",
+      "title_zh": "三线态亚氮插入肟肟基以获得1,2,4-三唑",
+      "corresponding_affiliations_zh": [],
+      "translation_version": 3,
+      "toc_url": "https://acs.silverchair-cdn.com/acs/content_public/journal/orlef7/pap/10.1021_acs.orglett.6c04635/1/ol6c04635_0008.svg?Expires=2147483647&Signature=Z~m~4x3JNHv9s3m6wjQluRAhLq23szx-ki8Y5O4YSJdZGEaSwE3TxUv9phqMQ-XUFK7kzlSJ7LZKk9zZZSu~CpaUAyGgfi2KgMfF9rvUQabnbRhCXWTsOv07W7xrmg83MU8ICG-ctAXtErn~83QOiV8GCEPCLVMMJpfxEdzgjVQ2~dH2gpCYKS8SUBH8vWEe-o41uR10FXnrKM6yskg4aVKlhYzSeJPdKuGA~E-seRMZWwIGc0yZd4kkp3JOzDcOxw3L-5GL7M6GPyKjYvEeyGXVG9nWwJelGnryva3jRBR6hFgucIsru0JE5PAPs6CzGUHcHcCkEOn8FlOi40Lvdw__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+      "toc_kind": "graphical abstract",
+      "toc_source": "https://pubs.acs.org/rss/orlef7/asap.xml",
+      "toc_checked": "2026-12-16T05:35:25.034110+00:00",
+      "toc_status": "verified"
+    },
+    {
+      "title": "Selective Photocyclization of Trifluoromethylstyrenes",
+      "doi": "10.1021/acs.orglett.6c04766",
+      "journal": "Organic Letters",
+      "date": "2026-12-15",
+      "authors": [
+        "Linqing Ding, Mengran Gan, Dong-Fang Jiang, Jun Ying, Huawen Huang, Guo-Jun Deng, and Xiaochen Ji"
+      ],
+      "url": "https://doi.org/10.1021/acs.orglett.6c04766",
+      "abstract": "Abstract Herein, we report a selective photocyclization of trifluoromethylstyrenes, providing an atom-economical route for the construction of CF 3 -functionalized phenanthrenes and 9,10-dihydrophenanthrenes with high selectivity. It is worth noting that the bromate additive was found to be crucial for the dehydrocyclization process. Remarkably, the catalytic system is also compatible with stilbene trifluoromethyl alkenes, delivering CF 3 -substituted naphthalenes and dihydronaphthalenes under mild reaction conditions. This strategy is amenable to gram-scale synthesis, featuring broad functional group compatibility and generally high chemoselectivity. Mechanistic studies indicate the involvement of energy transfer (EnT) between the excited-state photocatalyst and trifluoromethylstyrenes as the initial step of this transformation.",
+      "abstract_source": "publisher feed summary",
+      "discovery_source": "https://pubs.acs.org/rss/orlef7/asap.xml",
+      "publication_date_source": "publisher feed date",
+      "tags": [
+        "Photocatalysis"
+      ],
+      "relevance": 58,
+      "added_at": "2026-12-16",
+      "corresponding_authors": [],
+      "corresponding_affiliations": [],
+      "corresponding_source": "",
+      "title_zh": "三氟甲基苯乙烯的选择性光环化",
+      "corresponding_affiliations_zh": [],
+      "translation_version": 3,
+      "toc_url": "https://acs.silverchair-cdn.com/acs/content_public/journal/orlef7/pap/10.1021_acs.orglett.6c04766/1/ol6c04766_0006.svg?Expires=2147483647&Signature=JRUgh5jakX~kMU24J2f3r3JwoLGrGCX~fsztv59kalNxl56su8T59axbeBnWgu5Z4aNDJSLAfYDSppvJHebhqpDGIK2bKGOM7MAON2pzy21IdAOjIjnmvddEp-oKKxbeXcV13dmfh6Ypkfpa5QSBMj7bkr6CsmIwrHL5vxyIsdezvwAmnu~7ErgkZ1opcsS6~ht5LvJrXJXPlAYliUNJocRwTcIT67qC8Tcr3ZSlTQBFFSR2EEOebn-AOPE48p8ai3hTiL8j7dfq3A9oqKjGtCTcwu~q11euP2NEmJb3ink4Ex7m~zIA5be7D92skmfnUZUROh8auPBPG5KfXOI6bQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+      "toc_kind": "graphical abstract",
+      "toc_source": "https://pubs.acs.org/rss/orlef7/asap.xml",
+      "toc_checked": "2026-12-16T05:35:25.053462+00:00",
+      "toc_status": "verified"
+    },
+    {
+      "title": "Designed Alkynyl Boranes for Rh-Catalyzed Desymmetric B−H Bond Insertion Reaction",
+      "doi": "10.1021/acscatal.6c08834",
+      "journal": "ACS Catalysis",
+      "date": "2026-12-15",
+      "authors": [
+        "Wentao Ge, Li Su, Xuewei Qin, Fengjin Wu, Mengli Hu, Shihua Su, Zhi Ren, Jiean Chen, and Zhaofeng Wang"
+      ],
+      "url": "https://doi.org/10.1021/acscatal.6c08834",
+      "abstract": "Abstract The catalytic asymmetric synthesis of configurationally stable acyclic amine-coordinated boron-stereogenic compounds remains a formidable challenge due to the inherent configurational lability of tetracoordinate boron and the lack of effective stereocontrol in flexible coordination environments. Herein, we report a robust two-step strategy that overcomes these limitations. Initially, a gold-catalyzed borylation of alkynyl hypervalent iodonium reagents provides facile access to a diverse array of prochiral trialkylamine−alkynylborane adducts. Subsequent rhodium(II)-catalyzed desymmetrization via B−H bond insertion with diaryldiazomethanes furnishes the corresponding boron-stereogenic products in high yields (up to 94%), high enantioselectivities (up to 99:1 enantiomeric ratio (e.r.)), and good diastereoselectivities (up to >20:1) for unsymmetrical diaryl carbenes. Notably, this protocol accommodates sterically demanding trialkylamine ligands that were previously incompatible with existing methods. Mechanistic and computational studies elucidate the distinctive role of the linear alkynyl substituent in enabling efficient insertion of diaryl carbenes into the B−H bond. This work establishes a general strategy for constructing acyclic boron-stereogenic centers with broad functional-group tolerance and holds strong potential for applications in chiral ligand design and medicinal chemistry.",
+      "abstract_source": "publisher feed summary",
+      "discovery_source": "https://pubs.acs.org/rss/accacs/asap.xml",
+      "publication_date_source": "publisher feed date",
+      "tags": [
+        "Boron Chemistry"
+      ],
+      "relevance": 58,
+      "added_at": "2026-12-16",
+      "corresponding_authors": [],
+      "corresponding_affiliations": [],
+      "corresponding_source": "",
+      "title_zh": "用于铑催化非对称B-H键插入反应的定制炔基硼烷",
+      "corresponding_affiliations_zh": [],
+      "translation_version": 3,
+      "toc_url": "https://acs.silverchair-cdn.com/acs/content_public/journal/accacs/pap/10.1021_acscatal.6c08834/1/cs-2026-088343_0009.svg?Expires=2147483647&Signature=z1HD8RcPPcvq5v~efVi~98lte9OZMcxCvs4vaQ8nbUDaYqP35v~o0aklIJ-RnZlUPJsgF0H8hRot5R2vikY7DLxz8cX9JWjfUVCDzwofUNuf-3JSLoeBQvjd4qxuvKYUCXXBLo-10PoLHgnqg3VLbOlokYbQjFNl7h9PdFNEFPP~KCXp4NFejTM25y-DvI0084Ktp6-j65KIxnovkZ8Th0XvJ4~HnFfyQSpEwgprVXwlm-Tzh3nA82kvYuaCZyL0cxq8MT1HIQmNH96PvHY39yRXpoud0RCuD7RblA02oF1DdkWv2za-hfcx656~7XAS5zBwFhYkgB~tfiHVGciZ~g__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+      "toc_kind": "graphical abstract",
+      "toc_source": "https://pubs.acs.org/rss/accacs/asap.xml",
+      "toc_checked": "2026-12-16T05:35:25.066117+00:00",
+      "toc_status": "verified"
     },
     {
       "title": "Visible light promoted desulfurative borylation reaction under batch and continuous-flow conditions",
@@ -1152,7 +1437,10 @@
       "toc_archive_result": "no_archive_match",
       "toc_status": "verified",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-27T15:24:49.886587+00:00"
+      "toc_archive_retry": "2026-12-27T15:24:49.886587+00:00",
+      "toc_backup_scanned": "2026-12-16T05:35:25.315308+00:00",
+      "toc_backup_result": "no_archive_match",
+      "toc_backup_retry": "2026-12-27T17:35:25.315308+00:00"
     },
     {
       "title": "Synthesis of Fused Indolin-3-ones via Pd-Catalyzed Cascade Reaction of Acetonitrile-Tethered Isatins with Arylboronic Acids",
@@ -1346,7 +1634,10 @@
       "toc_archive_result": "no_archive_match",
       "toc_status": "verified",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-24T03:24:49.910193+00:00"
+      "toc_archive_retry": "2026-12-24T03:24:49.910193+00:00",
+      "toc_backup_scanned": "2026-12-16T05:35:25.315262+00:00",
+      "toc_backup_result": "no_archive_match",
+      "toc_backup_retry": "2026-12-24T05:35:25.315262+00:00"
     },
     {
       "title": "Photoinduced Copper-Catalyzed Carboaminoxylation of Alkene-Tethered Aryl Iodides via Radical Process",
@@ -1418,7 +1709,10 @@
       "toc_archive_result": "no_archive_match",
       "toc_status": "verified",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-24T15:24:49.911153+00:00"
+      "toc_archive_retry": "2026-12-24T15:24:49.911153+00:00",
+      "toc_backup_scanned": "2026-12-16T05:35:25.315294+00:00",
+      "toc_backup_result": "no_archive_match",
+      "toc_backup_retry": "2026-12-24T17:35:25.315294+00:00"
     },
     {
       "title": "Photocatalytic Alkylative Formyloxylation of Olefins Enables a Radical Grignard-Type Disconnection",
@@ -2138,7 +2432,10 @@
       "toc_reason": "http_403_challenge",
       "toc_denied_link": "f27a56c6b60c90df7ba7207aeb370106de80a80438ab5e087dce63c7a8428e09",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-27T13:53:34.008688+00:00"
+      "toc_archive_retry": "2026-12-27T13:53:34.008688+00:00",
+      "toc_backup_scanned": "2026-12-16T05:35:25.315342+00:00",
+      "toc_backup_result": "no_archive_match",
+      "toc_backup_retry": "2026-12-29T05:35:25.315342+00:00"
     },
     {
       "title": "Pyridylphosphonium Salts as Versatile Platforms for Pyridine Functionalization: Reaction Pathways and Synthetic Applications",
@@ -2273,7 +2570,10 @@
       "toc_reason": "http_403_challenge",
       "toc_denied_link": "e4ceb095164cbd795b9cd492ac27c36fd8c4f5ec4cad9ba500d061c94b02725e",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-27T13:53:34.305245+00:00"
+      "toc_archive_retry": "2026-12-27T13:53:34.305245+00:00",
+      "toc_backup_scanned": "2026-12-16T05:35:25.315348+00:00",
+      "toc_backup_result": "no_archive_match",
+      "toc_backup_retry": "2026-12-27T17:35:25.315348+00:00"
     },
     {
       "title": "Membrane Electrode Assembly for High-Current-Density 1,4-Butanediol Electrosynthesis from Ethylene and Water",
@@ -3327,7 +3627,10 @@
       "toc_reason": "http_403_challenge",
       "toc_denied_link": "430e6a4fafd958e2139ad93d7122fdc1436d7927b415124933e6a24c8cfd3a6f",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-27T13:53:35.989840+00:00"
+      "toc_archive_retry": "2026-12-27T13:53:35.989840+00:00",
+      "toc_backup_scanned": "2026-12-16T05:35:25.315360+00:00",
+      "toc_backup_result": "no_archive_match",
+      "toc_backup_retry": "2026-12-30T05:35:25.315360+00:00"
     },
     {
       "title": "Copper-Catalyzed Oxidative C(sp3)−H Difunctionalization of Xanthene Derivatives to Construct Triaryl Tertiary Alcohols",
@@ -3544,7 +3847,10 @@
       "toc_reason": "http_403_challenge",
       "toc_denied_link": "f81d6d26b5f0dc0e4f64bfe2aa735103952e026594290679f59ab012abe53daf",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-27T13:53:36.560130+00:00"
+      "toc_archive_retry": "2026-12-27T13:53:36.560130+00:00",
+      "toc_backup_scanned": "2026-12-16T05:35:25.315366+00:00",
+      "toc_backup_result": "no_archive_match",
+      "toc_backup_retry": "2026-12-27T17:35:25.315366+00:00"
     },
     {
       "title": "Some Items of Interest to Process R&D Chemists and Engineers",
@@ -12466,7 +12772,10 @@
       "toc_archive_checked": "2026-12-13T12:43:39.117216+00:00",
       "toc_archive_result": "no_archive_match",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-26T00:43:39.117216+00:00"
+      "toc_archive_retry": "2026-12-26T00:43:39.117216+00:00",
+      "toc_backup_scanned": "2026-12-16T05:35:25.315354+00:00",
+      "toc_backup_result": "no_archive_match",
+      "toc_backup_retry": "2026-12-28T17:35:25.315354+00:00"
     },
     {
       "title": "Outward and Inward Electron Transfer Occur through Distinct Interfacial Electron Transfer Mechanisms for Anaerobic Shewanella oneidensis",

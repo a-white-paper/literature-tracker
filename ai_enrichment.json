@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "model": "Qwen3-4B-Q4_K_M",
   "papers": {
     "10.1021/acs.orglett.6c04080": {
@@ -529,6 +529,27 @@
       "source_fingerprint": "b6c2debb1ccda43aebb342af37e0c912cb02aa3376383c6f5a2d29a377a1085a",
       "model": "Qwen3-4B-Q4_K_M",
       "updated_at": "2026-12-15T09:30:55.534516+00:00"
+    },
+    "10.1002/adsc.70950": {
+      "summary_zh": "本文报道了一种无需催化剂的光化学三组分烷基-羟基烷基化反应，通过直接C(sp³)-H功能化实现烯烃的高效转化。在光照条件下，简单的醚、烷烃、醛和烯烃通过自由基接力反应生成醇类产物，进一步氧化可得酮类化合物，为正式烯烃烷基酰化提供了一种简洁路线。该方法无需预形成自由基前体或外部催化剂，具有广泛的应用前景，尤其在农业杀菌剂发现方面显示出潜力。",
+      "novelty_points": [
+        "开发了一种无需催化剂的光化学三组分烷基-羟基烷基化反应",
+        "通过直接C(sp³)-H功能化实现烯烃的高效转化",
+        "反应无需预形成自由基前体或外部催化剂，操作简便"
+      ],
+      "significance_zh": "该研究提供了一种新颖的光化学反应方法，能够在无需催化剂的情况下实现烯烃的高效转化，生成结构多样的醇类产物，并进一步氧化为酮类化合物，为正式烯烃烷基酰化提供了一种简洁路线。此外，产物表现出广谱的杀菌活性，显示出该三组分平台在农业杀菌剂发现中的潜在应用价值。",
+      "caveats_zh": [
+        "反应条件的具体参数（如光照强度、时间等）未在摘要中明确说明",
+        "产物的杀菌活性数据未提供详细实验方法和对照组信息",
+        "三组分反应的普适性及不同底物的适用范围需进一步验证"
+      ],
+      "title": "Catalyst‐Free Photochemical Three‐Component Alkyl‐Hydroxyalkylation of Alkenes via Direct C(sp3)─H Functionalization",
+      "journal": "Advanced Synthesis & Catalysis",
+      "date": "2026-12-14",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "c1cca0f36699c6ed96a5015575630c0d3b6b7f9845630fe28ef45314a086dfb8",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-16T05:33:52.309977+00:00"
     }
   }
 }
