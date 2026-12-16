@@ -1,11 +1,12 @@
 """TOC regressions based on public feed and publisher structures from December 2026."""
 from datetime import datetime, timezone
 from urllib.parse import parse_qs
+import json
 import unittest
 from unittest.mock import patch
 from urllib.error import HTTPError
 
-from feed_history import crawl_range, history_feed, history_index, issue_feed, issue_query, stream_matches, stream_query
+from feed_history import crawl_range, history_feed, history_index, issue_feed, issue_query, issue_registry, stream_matches, stream_query
 from fetch_toc import extract_toc_for_paper
 from publisher_toc import springer_abstract_images
 
@@ -56,6 +57,24 @@ class HistoricalFeedTests(unittest.TestCase):
         self.assertIn("newerThan", early)
         self.assertNotIn("newerThan", late)
         self.assertNotIn("continuation", early)
+
+    def test_issue_registry(self):
+        """Reject foreign hosts, conflicting DOI bindings and wrong journal paths."""
+        link = "https://pubs.acs.org/jacsat/article/148/46/50331/5468934/All-Visible"
+        other = "10.1021/jacs.6c14547"
+        valid = {"DOI": DOI, "resource": {"primary": {"URL": link}}}
+        with patch("feed_history.urlopen") as fetch:
+            read = fetch.return_value.__enter__.return_value.read
+            for rows, expected in [
+                ([valid], {link: DOI}),
+                ([valid, dict(valid, DOI=other)], {}),
+                ([dict(valid, DOI="10.1021/acs.joc.6c02226")], {}),
+                ([dict(valid, resource={"primary": {"URL": link.replace("pubs.acs.org", "example.org")}})], {}),
+            ]:
+                read.return_value = json.dumps({"message": {"items": rows}}).encode()
+                self.assertEqual(issue_registry({DOI, other, "10.1021/acs.joc.6c02226"}), expected)
+            fetch.side_effect = TimeoutError()
+            self.assertFalse(issue_registry({DOI}))
 
     def test_numbered_issue(self):
         """Bind a numbered article to the registered link, DOI and issue simultaneously."""
