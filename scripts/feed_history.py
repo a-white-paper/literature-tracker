@@ -203,8 +203,8 @@ def stream_query(feed, wanted, now):
     """Choose one public sample per feed near the densest recent missing dates.
 
     Feedly limits newerThan to 31 days. Use at most 30 to allow clock skew.
-    Never page or request authenticated time cursors. Alternate oldest,
-    popular and latest for feeds with only older gaps.
+    For older papers, try the earliest accessible crawl in the last 30 days
+    as well as popular and recent samples. Indexing can lag publication.
     """
     params = {"streamId": "feed/" + feed, "count": MAX_ITEMS, "unreadOnly": "false"}
     floor = now - timedelta(days=30)
@@ -217,7 +217,10 @@ def stream_query(feed, wanted, now):
         if floor.date() <= day <= now.date() - timedelta(days=2):
             days.append(day)
     if not days and now.hour < 12:
-        params["ranked"] = "oldest" if now.day % 2 == 0 else "engagement"
+        if now.day % 2 == 0:
+            params.update(ranked="oldest", newerThan=int(floor.timestamp() * 1000))
+        else:
+            params["ranked"] = "engagement"
     if days:
         # Morning UTC targets the oldest recent gap. Evening UTC focuses
         # on the densest cluster, breaking ties in favor of newer dates.
@@ -272,10 +275,16 @@ def history_index(papers, direct, now=None):
                         continue
                     origin = str(item.get("originId", "")).lower()
                     for doi in wanted:
-                        if doi not in matches and (origin == doi or "/" + doi + "/" in origin):
-                            fragment = str(item.get("content") or item.get("summary") or "")
+                        if doi in matches:
+                            continue
+                        suffix = doi.partition("/")[2]
+                        fragment = str(item.get("content") or item.get("summary") or "")
+                        if suffix in str(item).lower():
                             kinds = re.findall(r"-(gra|blkfxd|toc|ga|fig)-?", fragment, re.I)
-                            print(f"Unresolved stream DOI {doi} images={fragment.count('<img')} slots={kinds[:3]}")
+                            pattern = r"[\w.-]+/(?:[a-z]+/)?(?:article-lookup|article|doi|en)/[\w./-]{1,98}"
+                            paths = re.findall(pattern, origin + " " + str(item.get("alternate", "")).lower())
+                            print(f"Unresolved stream DOI {doi} images={fragment.count('<img')} slots={kinds[:3]} "
+                                  f"path={paths[:2]} type={str(item.get('keywords', ''))[:50]}")
                 if feed.endswith("/currentIssue.xml"):
                     print(f"Issue stream {feed}: {len(items)} entries, {len(set(results) & set(wanted))} matches")
         except (OSError, ValueError, TypeError, KeyError) as exc:

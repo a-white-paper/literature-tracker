@@ -32,7 +32,10 @@ class HistoricalFeedTests(unittest.TestCase):
             query = parse_qs(stream_query(history_feed(DOI), wanted, now))
             self.assertEqual(query.get("ranked", [None])[0], rank)
             self.assertNotIn("continuation", query)
-            self.assertNotIn("newerThan", query)
+            if rank == "oldest":
+                self.assertEqual(int(query["newerThan"][0]), int(now.timestamp() - 30 * 86400) * 1000)
+            else:
+                self.assertNotIn("newerThan", query)
             self.assertNotIn(DOI, str(query))
 
     def test_issue_source(self):
