@@ -15,9 +15,11 @@ echo  4. 从干净的 main 重新核验并推送到新的 GitHub 分支
 echo  5. 退出
 echo  6. 检查开放 PDF 并打开本地核对报告
 echo  7. 生成 Wiley 本机备用图片包（仅保存允许缓存的图片）
+echo  8. 快速核验已有候选的缺图论文，仅补录到本地 papers.json
 echo  也可以把本地 PDF 拖到这个程序上进行离线检查。
-choice /C 1234567 /N /M "请选择 1-7 "
-if errorlevel 8 exit /b 1
+choice /C 12345678 /N /M "请选择 1-8 "
+if errorlevel 9 exit /b 1
+if errorlevel 8 goto indexed
 if errorlevel 7 goto pack
 if errorlevel 6 goto online
 if errorlevel 5 exit /b 0
@@ -25,6 +27,9 @@ if not errorlevel 1 exit /b 1
 set "MODE="
 if errorlevel 4 (set "MODE=--publish") else if errorlevel 3 (set "MODE=--verify") else if errorlevel 2 (set "MODE=--apply")
 "%PY%" scripts\local_toc.py %MODE%
+goto done
+:indexed
+"%PY%" scripts\local_toc.py --indexed-only --apply
 goto done
 :pack
 "%PY%" scripts\toc_pack.py
