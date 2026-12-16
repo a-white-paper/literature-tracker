@@ -127,12 +127,22 @@ def fill_only(papers, rows, checked):
     return result
 
 
-def select_papers(papers, cache, verify, limit, doi):
+def select_papers(papers, cache, verify, limit, doi, indexed_only=False):
     """Select indexed DOIs first, skipping unrelated records when asked for one DOI."""
     chosen = [p for p in papers if bool(p.get("toc_url")) == verify and p.get("doi")
               and (not doi or canonical_doi(p["doi"]) == doi)]
+    if indexed_only:
+        # Filter before limiting. Never fall through to article-page discovery.
+        indexed = []
+        for paper in chosen:
+            key = canonical_doi(paper["doi"])
+            candidate = cache.get(key)
+            if (isinstance(candidate, dict) and candidate.get("source")
+                    and current_evidence(key, candidate) and eligible(candidate.get("image"), key)):
+                indexed.append(paper)
+        return indexed[:limit]
     if not verify:
-        chosen.sort(key=lambda p: p["doi"] not in cache)
+        chosen.sort(key=lambda p: canonical_doi(p["doi"]) not in cache)
     return chosen[:limit]
 
 
@@ -201,9 +211,12 @@ def main():
     mode.add_argument("--verify", action="store_true", help="只检查已有图片")
     mode.add_argument("--apply", action="store_true", help="仅写入本次检查通过的新图片")
     mode.add_argument("--publish", action="store_true", help="核验并推送到新分支，主分支保持不变")
+    parser.add_argument("--indexed-only", action="store_true", help="只核验已有候选图片的缺图论文，跳过文章页")
     parser.add_argument("--doi", help="只检查一个 DOI")
     parser.add_argument("--limit", type=int, default=None, help="最大文献数")
     args = parser.parse_args()
+    if args.indexed_only and args.verify:
+        parser.error("--indexed-only 只能检查缺图论文")
     if args.limit is not None and args.limit < 1:
         parser.error("--limit 必须是正整数")
     doi = canonical_doi(args.doi)
@@ -215,7 +228,7 @@ def main():
     payload = json.loads(original)
     papers = payload["papers"]
     cache = json.loads(INDEX.read_bytes())
-    selected = select_papers(papers, cache, args.verify, args.limit, doi)
+    selected = select_papers(papers, cache, args.verify, args.limit, doi, args.indexed_only)
     rows = run_browser(selected, cache, args.verify) if selected else []
     checked = datetime.now(timezone.utc).isoformat()
     updated = fill_only(papers, rows, checked)

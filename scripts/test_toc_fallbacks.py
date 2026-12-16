@@ -3,6 +3,7 @@ from datetime import datetime, timedelta, timezone
 import unittest
 from unittest.mock import patch
 
+from local_toc import select_papers, inspect_one
 from fetch_toc import backup_batch, collect_backups
 from toc_pack import build_pack, packable, public_lifetime
 
@@ -16,6 +17,28 @@ ALT = "https://europepmc.org/api/fulltextRepo?pmcId=PMC123&fileName=ga.webp"
 
 class FallbackTests(unittest.TestCase):
     """Check both the candidate eligibility rules and the actual write paths."""
+
+    def test_indexed_selection(self):
+        """Filter invalid URLs, old evidence and missing sources before applying a limit."""
+        empty = {"doi": DOI.upper(), "toc_url": ""}
+        other = "10.1002/cmtd.70172"
+        valid = dict(image=URL, source="feed", evidence_version=2)
+        for bad in ({}, dict(valid, evidence_version=1), dict(valid, source=""),
+                    dict(valid, image="https://example.org/img.png")):
+            cache = {DOI: valid, other: bad}
+            papers = [{"doi": other}, PAPER, empty]
+            self.assertEqual(select_papers(papers, cache, False, 1, "", True), [empty])
+            self.assertEqual(select_papers(papers, cache, False, None, other, True), [])
+
+    def test_indexed_denial(self):
+        """A denied image must not trigger a separate article-page request."""
+        record = {"doi": DOI}
+        cache = {DOI: dict(image=URL, source="feed", evidence_version=2)}
+        blocked = set()
+        with patch("local_toc.browser_request", return_value={"status": "blocked"}) as request:
+            inspect_one(record, cache, request, blocked)
+            inspect_one(record, cache, request, blocked)
+            request.assert_called_once_with("image", URL)
 
     def test_public_cache(self):
         """Only a positive public remaining lifetime is valid, with an upper bound."""
