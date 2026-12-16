@@ -460,6 +460,12 @@ def spread_previous_misses(papers):
             paper["toc_archive_retry"] = min(retry, checked + archive_delay(doi, 0)).isoformat()
 
 
+def europe_asset(paper):
+    """Recognize the Europe PMC file service, excluding unrelated paths and domains."""
+    url = urlparse(paper.get("toc_url") or "")
+    return url.netloc == "europepmc.org" and url.path == "/api/fulltextRepo"
+
+
 def enrich_one(index, paper, cache, feed_index, backfill=False, archive_rows=None, archive_error=None, retry_page=False):
     """Return (index, paper) with TOC fields only, preserving prior successes on failure.
 
@@ -467,8 +473,11 @@ def enrich_one(index, paper, cache, feed_index, backfill=False, archive_rows=Non
     supply rows or a search error. New signatures bypass a previous denial delay.
     """
     now = datetime.now(timezone.utc)
+    # XML-only links can expire when PMC finalizes its actual media manifest.
+    legacy = europe_asset(paper) and (paper.get("toc_source") or "").endswith("/fullTextXML")
+    interval = 1 if legacy else RECHECK_DAYS
     if (is_verified_toc(paper) and paper.get("toc_status") == "verified"
-            and paper.get("toc_checked", "") > (now - timedelta(days=RECHECK_DAYS)).isoformat()):
+            and paper.get("toc_checked", "") > (now - timedelta(days=interval)).isoformat()):
         return index, paper
     match = feed_index.get(canonical_doi(paper.get("doi")))
     fingerprint = hashlib.sha256(match[0].encode()).hexdigest() if match else ""
@@ -496,6 +505,15 @@ def enrich_one(index, paper, cache, feed_index, backfill=False, archive_rows=Non
         info["toc_archive_failures"] = failures
         delay = archive_delay(canonical_doi(paper.get("doi")), failures)
         info["toc_archive_retry"] = (now + delay).isoformat()
+    elif (europe_asset(paper) and paper.get("toc_status") == "verified"
+          and info.get("toc_reason") in {"http_404", "http_410", "http_500", "invalid_image_response"}):
+        # Queue one fresh version lookup on the next bounded archive pass.
+        # Further failures retain the normal archive backoff.
+        info["toc_archive_retry"] = now.isoformat()
+    if (europe_asset(paper) and toc_url and toc_url != paper["toc_url"]
+            and info["toc_status"] == "verified" and toc_url != paper.get("toc_backup_url")):
+        enriched.update(toc_previous_url=paper["toc_url"], toc_previous_source=paper.get("toc_source", ""),
+                        toc_previous_reason=paper.get("toc_reason") or "replaced")
     if paper.get("toc_status") != info["toc_status"]:
         print(f"TOC {paper.get('doi')}: {paper.get('toc_status')} -> {info['toc_status']} ({info.get('toc_reason', toc_source)})")
     # If a recheck promotes the independently verified backup, preserve

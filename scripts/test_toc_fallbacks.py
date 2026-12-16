@@ -4,7 +4,7 @@ import unittest
 from unittest.mock import patch
 
 from local_toc import select_papers, inspect_one
-from fetch_toc import backup_batch, collect_backups
+from fetch_toc import backup_batch, collect_backups, backfill_batch, enrich_one
 from toc_pack import build_pack, packable, public_lifetime
 
 DOI = "10.1002/cmtd.70171"
@@ -70,6 +70,39 @@ class FallbackTests(unittest.TestCase):
                 self.assertFalse(build_pack([PAPER])["records"])
             status = "verified"
             self.assertEqual(build_pack([PAPER])["records"][0]["image"], URL)
+
+    def test_archive_format_rotation(self):
+        """Queue a failed XML-era JPG once and promote only a verified replacement."""
+        now = datetime.now(timezone.utc)
+        item = dict(PAPER, toc_url=ALT.replace("webp", "jpg"), toc_status="verified",
+                    toc_source="https://www.ebi.ac.uk/europepmc/webservices/rest/PMC123/fullTextXML",
+                    toc_checked=(now - timedelta(days=2)).isoformat(), toc_archive_retry=(now + timedelta(days=9)).isoformat())
+        item.pop("toc_reason")
+        with patch("fetch_toc.image_access_status", return_value="http_500"), \
+                patch("fetch_toc.archive_graphics") as archive:
+            _, failed = enrich_one(0, item, {}, {})
+            self.assertEqual(failed["toc_url"], item["toc_url"])
+            self.assertEqual(backfill_batch([failed]), {0})
+            archive.assert_not_called()
+            archive.return_value = []
+            _, absent = enrich_one(0, failed, {}, {}, backfill=True, archive_rows=[])
+            self.assertEqual(backfill_batch([absent]), set())
+            _, held = enrich_one(0, absent, {}, {})
+            self.assertEqual(held["toc_archive_retry"], absent["toc_archive_retry"])
+        with patch("fetch_toc.archive_graphics", return_value=[(ALT, "manifest")]), \
+                patch("fetch_toc.image_access_status", side_effect=["http_500", "verified"]):
+            _, fixed = enrich_one(0, failed, {}, {}, backfill=True, archive_rows=[{}])
+            self.assertEqual(fixed["toc_url"], ALT)
+            self.assertEqual(fixed["toc_previous_url"], item["toc_url"])
+            self.assertEqual(fixed["toc_previous_reason"], "http_500")
+            self.assertNotIn("toc_reason", fixed)
+
+    def test_archive_denial(self):
+        """Do not accelerate retries in response to a challenge."""
+        item = dict(PAPER, toc_url=ALT, toc_status="verified", toc_archive_retry="2030-01-01")
+        with patch("fetch_toc.image_access_status", return_value="http_403_challenge"):
+            _, result = enrich_one(0, item, {}, {})
+            self.assertEqual(result["toc_archive_retry"], item["toc_archive_retry"])
 
     def test_rotation(self):
         """Give Wiley priority, then cover other hosts without competing with missing DOIs."""
