@@ -1,15 +1,15 @@
 # Literature Tracker — Weekly Literature Report
 
 **Reporting period:** 2026-12-14 to 2026-12-20
-**Papers in archive for this period:** 22
+**Papers in archive for this period:** 36
 
 ## Research-topic distribution
-- Photocatalysis: 12
-- Boron Chemistry: 5
+- Photocatalysis: 16
+- Boron Chemistry: 8
+- Electrochemistry: 7
+- Skeletal Editing: 4
+- Cu Catalysis: 4
 - Decarboxylative Coupling: 4
-- Skeletal Editing: 3
-- Electrochemistry: 3
-- Cu Catalysis: 2
 - Difluoromethylation: 1
 
 ## Selected papers
@@ -127,7 +127,19 @@ Bicyclo[1.1.1]pentanes (BCPs) are valuable in medicinal chemistry as sp3-rich bi
 
 该方法为不对称催化提供了新的策略，通过亚胺与锰的协同作用，在高温条件下实现高立体选择性的β-烯基化/芳基化反应。该方法具有广泛的底物兼容性和功能团耐受性，同时避免了复杂手性配体的使用，具有重要的合成应用价值，特别是在药物合成领域。
 
-### 7. Driving Closed-Loop Photooxidative Transformations Using Efficient Thiazolothiazole Photocatalysts
+### 7. Dynamic Kinetic Asymmetric 1,2‐Rearrangement Enabled the Construction of Contiguous Stereocenters
+
+- **Journal:** Angewandte Chemie International Edition
+- **Publication date:** 2026-12-15
+- **Relevance score:** 76
+- **Research tags:** Cu Catalysis
+- **DOI:** https://doi.org/10.1002/anie-26-26015
+
+**Publisher / indexed abstract excerpt**
+
+The first example of a dynamic kinetic asymmetric 1,2‐rearrangement for assembling consecutive stereocenters is reported. Specifically, a tailor‐made bisoxazoline ligand enables the highly diastereo‐ and enantioselective benzilic ester rearrangement of racemic α‐substituted vicinal diketones. The unconventional reaction pathway and the origin of the stereochemical outcomes of this transformation are elucidated. ABSTRACT Constructing consecutive chiral centers and developing stereoconvergent strategies starting from racemic substrates represent significant challenges in organic synthesis. Here, we report the first example of a dynamic kinetic asymmetric 1,2‐rearrangement for assembling such stereogenic motifs. Specifically, we achieve the highly diastereo‐ and enantioselective benzilic ester rearrangement of racemic α‐substituted 1,2‐diketones enabled by a tailor‐made bisoxazoline ligand.
+
+### 8. Driving Closed-Loop Photooxidative Transformations Using Efficient Thiazolothiazole Photocatalysts
 
 - **Journal:** ChemRxiv
 - **Publication date:** 2026-12-14
@@ -137,9 +149,9 @@ Bicyclo[1.1.1]pentanes (BCPs) are valuable in medicinal chemistry as sp3-rich bi
 
 **Publisher / indexed abstract excerpt**
 
-Thiazolo(5,4-d)thiazole (TTz) organic derivatives are attractive materials for photochemical applications due to their low-cost, single-reaction-step syntheses, non-halogenated, and high photochemically stable TTz heterobicyclic core. There is a strong effort to expand and develop new photochemically active materials as organic photoredox catalysts to expand the number of available photocatalyst tools, potentially opening new synthetic pathways. Here we demonstrate the ability of a series of highly fluorescent (ΦF = 0.58 – 0.99) dipyridinium TTz2+ photocatalysts to drive the formal addition of potassium organoborates (alkyl-BF3K) to imines with excellent efficiencies (isolated yields ~90%), surprisingly low catalyst loading (0.05-0.2 mol%), and with high photocatalyst turnover numbers (TONmax = 753). This represents a >43% product yield improvement compared to the existing iridium comple
+Thiazolo(5,4-d)thiazole (TTz) organic derivatives are attractive materials for photochemical applications due to their low-cost, single-reaction-step syntheses, non-halogenated, and high photochemically stable TTz heterobicyclic core. There is a strong effort to expand and develop new photochemically active materials as organic photoredox catalysts to expand the number of available photocatalyst tools, potentially opening new synthetic pathways. Here we demonstrate the ability of a series of highly fluorescent (Φ F = 0.58 – 0.99) dipyridinium TTz 2+ photocatalysts to drive the formal addition of potassium organoborates (alkyl-BF 3 K) to imines with excellent efficiencies (isolated yields ~90%), surprisingly low catalyst loading (0.05-0.2 mol%), and with high photocatalyst turnover numbers (TON max = 753). This represents a >43% product yield improvement compared to the existing iridium c
 
-### 8. Divergent peripheral and skeletal editing of azaarenes enabled by ion-pair organophotocatalysis
+### 9. Divergent peripheral and skeletal editing of azaarenes enabled by ion-pair organophotocatalysis
 
 - **Journal:** ChemRxiv
 - **Publication date:** 2026-12-14
@@ -151,7 +163,7 @@ Thiazolo(5,4-d)thiazole (TTz) organic derivatives are attractive materials for p
 
 Herein, we describe an ion-pair organophotocatalytic strategy that enables molecular editing of azaarenes, allowing the divergent synthesis of functionalized quinolines and indoles from the same quinoline precursors. Mechanistically, photoexcitation of the in situ-formed diarylquinolinium phosphate catalyst pair accesses dichotomic solvent-dependent charge-transfer channels, which evolves into a quinolinium and a phosphate radical as key enabling species. Such a radical pair, distinguished by their philicities and redox properties, then operates in concert to orchestrate bidirectional diversification of pharmaceutically relevant azaarenes. In CHCl3, organophotocatalytic peripheral methylation and alkylations of quinolines and other azaarenes proceed efficiently with only a slight excess of MeOH or other (un)functionalized alkanes. By contrast, the same catalytic manifold, under simple so
 
-### 9. Photocatalytic Regioselective Functionalization of Propane and n‐Butane Through Nickel‐Mediated Radical Locking‐and‐Release
+### 10. Photocatalytic Regioselective Functionalization of Propane and n‐Butane Through Nickel‐Mediated Radical Locking‐and‐Release
 
 - **Journal:** Angewandte Chemie International Edition
 - **Publication date:** 2026-12-14
@@ -164,7 +176,19 @@ Herein, we describe an ion-pair organophotocatalytic strategy that enables molec
 
 The merger of hydrogen atom transfer photocatalysis and nickel catalysis enables highly regioselective functionalization of gaseous propane and n -butane. Density functional theory studies reveal that selectivity is determined after hydrogen atom abstraction through a nickel-mediated radical-locking mechanism, where the metal acts as an alkyl radical reservoir, selectively releasing secondary radicals while sequestering primary ones. ABSTRACT Gaseous alkanes constitute the most abundant carbon feedstock, yet their direct utilization in synthesis remains challenging due to their gaseous nature and the inertness of their C(sp 3 )–H bonds. Regioselective functionalization of C 3 and C 4 alkanes, such as propane and n -butane, poses an additional significant challenge. Herein, we report a dual catalysis platform that departs from conventional photocatalytic hydrogen atom transfer (HAT) strat
 
-### 10. Synthesis of Fused Indolin-3-ones via Pd-Catalyzed Cascade Reaction of Acetonitrile-Tethered Isatins with Arylboronic Acids
+### 11. Catalyst‐Free Photochemical Three‐Component Alkyl‐Hydroxyalkylation of Alkenes via Direct C(sp3)─H Functionalization
+
+- **Journal:** Advanced Synthesis & Catalysis
+- **Publication date:** 2026-12-14
+- **Relevance score:** 72
+- **Research tags:** Photocatalysis
+- **DOI:** https://doi.org/10.1002/adsc.70950
+
+**Publisher / indexed abstract excerpt**
+
+A catalyst-free photochemical three-component alkyl-hydroxyalkylation of alkenes is developed through direct C(sp 3 )─H functionalization. Under light irradiation, simple ethers or alkanes, aldehydes, and alkenes undergo a radical relay process, in which alkyl radicals generated via hydrogen atom transfer (HAT) add to alkenes and are subsequently trapped by ketyl radicals, forging two C─C bonds in a single operation. The resulting alcohols can be further oxidized to ketones, providing a concise route to formal alkene alkylacylation. Direct C(sp 3 )─H functionalization provides a streamlined approach to the synthesis of complex molecules from readily available hydrocarbons. However, direct C(sp 3 )─H hydroxyalkylation has largely been limited to two-component coupling with aldehydes. Herein, we report a catalyst-free photochemical three-component alkyl-hydroxyalkylation of alkenes via dir
+
+### 12. Synthesis of Fused Indolin-3-ones via Pd-Catalyzed Cascade Reaction of Acetonitrile-Tethered Isatins with Arylboronic Acids
 
 - **Journal:** The Journal of Organic Chemistry
 - **Publication date:** 2026-12-14
@@ -186,7 +210,7 @@ The merger of hydrogen atom transfer photocatalysis and nickel catalysis enables
 
 该研究提供了一种高效合成融合吲啉-3-酮的新方法，扩展了异苯胺C2羰基的反应性，并为构建新的融合骨架提供了创新途径。该方法具有广泛的应用前景，特别是在生物活性化合物的合成中。
 
-### 11. Palladium‐Catalyzed Three‐Component Coupling of Styrenes With C1 Synthons to Form Gem‐Borylsilyl Alkenes
+### 13. Palladium‐Catalyzed Three‐Component Coupling of Styrenes With C1 Synthons to Form Gem‐Borylsilyl Alkenes
 
 - **Journal:** Angewandte Chemie International Edition
 - **Publication date:** 2026-12-14
@@ -199,7 +223,7 @@ The merger of hydrogen atom transfer photocatalysis and nickel catalysis enables
 
 A Pd-catalyzed three-component gem -borylsilyl olefinative functionalization of styrenes uses borylsilyl dibromomethanes as C 1 synthons. Initiated by single electron transfer, the cascade reaction enables selective C─Br bond activation and the one-step synthesis of multifunctional gem -borylsilyl alkenes with excellent chemo-, regio-, and stereoselectivity. This strategy provides a new synthetic approach to gem -borylsilyl alkenes. ABSTRACT Gem -borylsilyl alkenes are versatile synthetic intermediates for the construction of structurally diverse and functionalized olefins. However, their modular synthesis remains challenging. Herein, we report a palladium-catalyzed three-component coupling of borylsilyl dibromomethanes, styrenes, and nucleophiles for the direct synthesis of multifunctional gem -borylsilyl alkenes. This transformation employs borylsilyl dibromomethanes as versatile C 1 s
 
-### 12. Photoinduced Step-Growth Radical Polymerization via 1,2-Aryl Migration
+### 14. Photoinduced Step-Growth Radical Polymerization via 1,2-Aryl Migration
 
 - **Journal:** Journal of the American Chemical Society
 - **Publication date:** 2026-12-14
@@ -212,7 +236,7 @@ A Pd-catalyzed three-component gem -borylsilyl olefinative functionalization of 
 
 Abstract Radical polymerization represents a powerful strategy for constructing polymeric materials, yet conventional chain-growth mechanisms often limit backbone structural diversity. Step-growth radical polymerization has emerged as a complementary approach that enables the incorporation of functional groups into polymer main chains through efficient radical-based coupling or addition reactions. Despite its versatility, the range of elementary reactions exploited in step-growth radical polymerization remains largely confined to these two modes. Here, we expand this mechanistic scope by reporting a photoinduced step-growth radical polymerization between allylic alcohol-bearing dienes and activated bis(haloalkane)s, which proceeds via a distinctive 1,2-aryl migration pathway. Upon radical addition to the diene, the resulting alkyl radical undergoes a spirocyclization-aryl shift sequence 
 
-### 13. Cage-Confined Enzyme-Mimetic Photocatalysis Enables Reaction-Network Editing for Enantioselective [4 + 2] Photocycloadditions
+### 15. Cage-Confined Enzyme-Mimetic Photocatalysis Enables Reaction-Network Editing for Enantioselective [4 + 2] Photocycloadditions
 
 - **Journal:** Journal of the American Chemical Society
 - **Publication date:** 2026-12-14
@@ -225,7 +249,67 @@ Abstract Radical polymerization represents a powerful strategy for constructing 
 
 Abstract Precise control of excited-state intermediates in visible-light-induced photochemical reactions remains a fundamental challenge in synthetic chemistry. Here, we report an enzyme-mimetic catalytic system based on a chiral photosensitive metal–organic cage (PMOC) that dynamically edits divergent photocycloaddition networks under visible-light irradiation, achieving the first asymmetric [4 + 2] photocycloaddition between pyranones and cinnamates with exceptional chemo-, regio-, diastereo-, and enantioselectivity (up to 98% yield, 98% ee, >20:1 dr). Notably, the regio- and diastereoselectivity of this process are opposite to those of classic thermal [4 + 2] cycloadditions, providing a valuable complementary approach to pyranone transformations. This network editing stems from the cage’s capacity to capture and enrich trace reactive species through host–guest interactions, shifting d
 
-### 14. Photoinduced Copper-Catalyzed Carboaminoxylation of Alkene-Tethered Aryl Iodides via Radical Process
+### 16. A Unified Visible‐Light Photoredox Strategy for the Intramolecular Assembly of Oxindoles and Indolines
+
+- **Journal:** Advanced Synthesis & Catalysis
+- **Publication date:** 2026-12-14
+- **Relevance score:** 68
+- **Research tags:** Photocatalysis
+- **DOI:** https://doi.org/10.1002/adsc.70944
+
+**Publisher / indexed abstract excerpt**
+
+A unified photoredox catalysis platform enables the divergent synthesis of oxindoles and indolines from closely related precursors. By tuning the oxidative cleavable group, the reaction selectively switches between carbamoyl and alkyl‐radical pathways, providing efficient and versatile access to both heterocyclic scaffolds under mild visible‐light conditions with broad functional group tolerance. Oxindoles and indolines are privileged nitrogen‐containing heterocycles widely found in pharmaceuticals and bioactive compounds. Herein, we report an unprecedented and unified photoredox strategy that enables the divergent intramolecular assembly of both scaffolds from closely related precursors. By tuning the oxidatively cleavable group, the reaction pathway can be selectively directed toward carbamoyl radical formation, affording oxindoles, or alkyl‐radical generation, yielding indolines. The 
+
+### 17. Weak Solvation Engineering of Reduction‐Stable Electrolytes for Durable Continuous Lithium‐Mediated Ammonia Electrosynthesis
+
+- **Journal:** Angewandte Chemie International Edition
+- **Publication date:** 2026-12-15
+- **Relevance score:** 66
+- **Research tags:** Electrochemistry
+- **DOI:** https://doi.org/10.1002/anie.1880547
+
+**Publisher / indexed abstract excerpt**
+
+In practical electrolyte environments, strong Li + –solvent interactions stretch solvent C─O bonds and render solvent molecules susceptible to reductive decomposition. Inspired, a weak-coordination solvent strategy is developed to mitigate Li + –solvent coupling, alleviate C─O bond elongation, and substantially improve the reductive stability of electrolyte systems for long-term and effective lithium-mediated ammonia synthesis. ABSTRACT Continuous lithium-mediated nitrogen reduction reaction (Li-NRR), which integrates anodic hydrogen oxidation with cathodic nitrogen fixation, opens a viable pathway for ambient ammonia synthesis. Nevertheless, its long-term and efficient operation remains tremendously challenging due to severe solvent issues including polymerization, volatilization, and reductive decomposition. Here, we fundamentally uncover the intrinsic reductive decomposition mechanism
+
+### 18. Boron‐Stabilized Diradicaloids of Chichibabin and Müller Hydrocarbons and Their Extended Analogues
+
+- **Journal:** Angewandte Chemie International Edition
+- **Publication date:** 2026-12-15
+- **Relevance score:** 66
+- **Research tags:** Boron Chemistry
+- **DOI:** https://doi.org/10.1002/anie.6586813
+
+**Publisher / indexed abstract excerpt**
+
+This study discloses a boron-based strategy for stabilizing the Chichibabin and Müller diradicaloid families. The as-obtained organoboron diradicaloids exhibit remarkable stability and tunable diradical character, and are desirable for elucidating the ability of boron centers to stabilize radical species and the influence of phenylene bridges on the physicochemical properties. ABSTRACT Boron incorporation provides an effective strategy for stabilizing organic open-shell radicals while simultaneously modulating their electronic structures and properties. Herein, we report a series of boron-containing Chichibabin- and Müller-type diradicaloids featuring linearly extended π-conjugated backbones and terminal triarylborane units. Experimental and theoretical studies reveal that elongation of the conjugated bridges progressively weakens the interaction between two spin centers, leading to incr
+
+### 19. Spontaneous Interfacial Dehydrogenation Enables Selective Electrooxidation of 1,2‐Butanediol to 1‐Hydroxy‐2‐butanone
+
+- **Journal:** Angewandte Chemie International Edition
+- **Publication date:** 2026-12-15
+- **Relevance score:** 66
+- **Research tags:** Electrochemistry
+- **DOI:** https://doi.org/10.1002/anie.7675463
+
+**Publisher / indexed abstract excerpt**
+
+A PtPdNi interface triggers spontaneous dehydrogenation of 1,2-butanediol through cooperative secondary C─H/O─H activation and interfacial hydrogen transfer. Under applied potential, continuous electron extraction sustains this process, promotes surface hydrogen removal, and directs regioselective oxidation toward 1-hydroxy-2-butanone, enabling efficient and selective vicinal-diol electrosynthesis. ABSTRACT Selective electrooxidation of 1,2-butanediol (1,2-BDO) to 1-hydroxy-2-butanone (1-HB) offers an attractive strategy for upgrading vicinal diols into value-added α-hydroxy ketones but remains challenged by poor regioselectivity and the rapid base-induced transformation of 1-HB under alkaline conditions. Herein, we report a spontaneous interfacial dehydrogenation process on PtPdNi/NF that proceeds through coupled α-C─H and O─H activation of the secondary alcohol in 1,2-BDO, inducing pro
+
+### 20. Metal Nanocluster Skeletal Editing
+
+- **Journal:** Angewandte Chemie International Edition
+- **Publication date:** 2026-12-15
+- **Relevance score:** 66
+- **Research tags:** Skeletal Editing
+- **DOI:** https://doi.org/10.1002/anie-26-24565
+
+**Publisher / indexed abstract excerpt**
+
+A skeletal editing strategy for metal nanoclusters has been developed, enabling site-specific and reversible exchange of coinage-metal atoms without altering the structural frameworks or other compositions. This strategy offers a new paradigm for rapidly generating structural diversity from existing metal nanocluster scaffolds, with significant value across synthetic chemistry. ABSTRACT Although significant progress has been made in modulating the composition of metal nanoclusters, well-controlled coinage-metal exchange remains a central challenge due to their identical electronic configurations. Herein, we report a skeletal editing strategy of metal nanoclusters, enabling site-specific exchange of coinage-metal atoms without disrupting the structural frameworks or altering other compositions. By leveraging the distinct coordination preferences and dynamic coordination modes of the PNNP-
+
+### 21. Photoinduced Copper-Catalyzed Carboaminoxylation of Alkene-Tethered Aryl Iodides via Radical Process
 
 - **Journal:** The Journal of Organic Chemistry
 - **Publication date:** 2026-12-14
@@ -247,7 +331,19 @@ Abstract Precise control of excited-state intermediates in visible-light-induced
 
 该研究开发了一种新型的铜催化羧氨基化反应，利用可见光驱动和自由基机制，实现了对芳基碘的高效转化。生成的醇氧胺作为多功能中间体，可进一步转化为醇和其他衍生物，为氧杂杂环化合物的合成提供了新的实用方法。该方法具有操作简便、条件温和等优势，具有广泛的应用前景。
 
-### 15. Electrochemical Synthesis of Seleninyl Dibenzoxepines and Downstream Transformation to Dibenzoxepinones
+### 22. Harnessing Light for Nitrene C─H Insertion
+
+- **Journal:** Advanced Synthesis & Catalysis
+- **Publication date:** 2026-12-14
+- **Relevance score:** 66
+- **Research tags:** Photocatalysis
+- **DOI:** https://doi.org/10.1002/adsc.70945
+
+**Publisher / indexed abstract excerpt**
+
+This review highlights advances in photochemical nitrene insertion into C─H bonds. It covers nitrene generation using diverse precursors, UV‐ and visible‐light‐driven strategies, metal‐free and metal‐assisted approaches, and mechanistic pathways involving singlet/triplet nitrenes. Emerging opportunities in sustainable catalysis, asymmetric amination, late‐stage functionalization, and scalable photochemistry are also discussed. Photochemical nitrene insertion into C─H bonds has emerged as a powerful strategy for direct C─N bond construction and the synthesis of structurally diverse nitrogen‐containing molecules. This review provides a comprehensive overview of light‐mediated nitrene generation and its application in C─H amination and amidation. The evolution from early UV‐driven transformations to modern visible‐light‐mediated processes is discussed, with emphasis on diverse nitrene precu
+
+### 23. Electrochemical Synthesis of Seleninyl Dibenzoxepines and Downstream Transformation to Dibenzoxepinones
 
 - **Journal:** The Journal of Organic Chemistry
 - **Publication date:** 2026-12-15
@@ -260,7 +356,7 @@ Abstract Precise control of excited-state intermediates in visible-light-induced
 
 Abstract Dibenzo[ b,f ]oxepines are privileged motifs in medicinal chemistry and functional materials due to their rigid, nonplanar tricyclic architecture. Herein, we report an external catalyst- and oxidant-free electrochemical protocol for the synthesis of seleninyl dibenzo[ b,f ]oxepines via the endo -dig selenocyclization of 2-(aryloxy)aryl alkynes. The oxidation state of the selenium center is selectively controlled by solvent hydration: electrolysis in undried solvent affords seleninyl dibenzo[ b,f ]oxepine directly in a single pot, circumventing the need for a separate postsynthetic oxidation step, whereas anhydrous conditions selectively deliver the corresponding selanyl dibenzo[ b,f ]oxepine. Downstream transformation of the synthesized seleninyl dibenzo[ b,f ]oxepines to dibenzo[ b,f ]oxepin-10(11 H )-ones was also achieved.
 
-### 16. Photocatalytic Alkylative Formyloxylation of Olefins Enables a Radical Grignard-Type Disconnection
+### 24. Photocatalytic Alkylative Formyloxylation of Olefins Enables a Radical Grignard-Type Disconnection
 
 - **Journal:** ChemRxiv
 - **Publication date:** 2026-12-14
@@ -272,80 +368,17 @@ Abstract Dibenzo[ b,f ]oxepines are privileged motifs in medicinal chemistry and
 
 Herein, we report a photocatalytic three-component strategy for the alkylative formyloxylation of styrenes, providing streamlined access to protected secondary alcohols via the simultaneous installation of two orthogonal functional groups across the C=C bond in a single step. This cascade protocol accommodates a broad range of aryl olefins and readily prepared carboxylic acid-derived redox-active esters (RAEs) bearing polar and protic functionalities, with N,N-dimethylformamide (DMF) serving as a formate synthon, thereby enriching the synthetic toolbox with a radical disconnection that enables preparation of compounds otherwise challenging to obtain through conventional Grignard additions to benzaldehydes. The integration of machine learning-driven optimization with continuous flow delivers more resource-efficient and faster reaction conditions, facilitating gram-scale synthesis and unde
 
-### 17. Vacancy‐Enabled Activation of Inert Lattice Oxygen in Scandium‐Based Oxyhydroxide for Efficient 5‐Hydroxymethylfurfural Electrooxidation
-
-- **Journal:** Angewandte Chemie International Edition
-- **Publication date:** 2026-12-14
-- **Relevance score:** 61
-- **Research tags:** Electrochemistry
-- **DOI:** https://doi.org/10.1002/anie.6581211
-- **TOC graphic:** https://onlinelibrary.wiley.com/cms/asset/10b483f4-2bf8-4544-a8aa-c14fbce96280/anie76210-gra-0001-m.png
-
-**Publisher / indexed abstract excerpt**
-
-Oxygen vacancies activate otherwise inert lattice oxygen in γ-ScOOH, creating spatially differentiated sites for substrate adsorption and oxygen activation. This vacancy-mediated synergy redirects HMF oxidation toward a DFF pathway while enabling continuous lattice oxygen regeneration. ABSTRACT Electrooxidation of 5-hydroxymethylfurfural (HMF) into 2,5-furandicarboxylic acid (FDCA) offers a sustainable pathway toward renewable polymer precursors, but conventional adsorbate evolution mechanism (AEM) catalysts suffer from competition between substrate activation and oxygen-species generation at identical catalytic sites. Here, we report a vacancy-enabled lattice oxygen activation strategy that converts intrinsically inert oxyhydroxides into highly active electrocatalysts for HMF oxidation. Using γ-scandium oxyhydroxide (γ-ScOOH) as a model, we demonstrate that oxygen vacancies induce inter
-
-### 18. Visible light promoted desulfurative borylation reaction under batch and continuous-flow conditions
-
-- **Journal:** ChemRxiv
-- **Publication date:** 2026-12-15
-- **Relevance score:** 56
-- **Research tags:** Photocatalysis, Boron Chemistry
-- **DOI:** https://doi.org/10.26434/chemrxiv.15014017/v1
-
-**Publisher / indexed abstract excerpt**
-
-A new visible light promoted continuous-flow method for borylation of aryl sulfides is reported. The reaction proceeds under visible light in presence of isoquinoline as a photocatalyst. The borylation reaction occurs under basic medium (triethyl amine) at rt with moderate to good yields (up to 60%). The reaction conditions were optimized in a batch process at rt with reaction time of 12h, and continuous flow condition with residence time of 90 min.
-
-### 19. Challenges and Opportunities for Redox-Active Polyoxometalates: From Electron Storage to Electrocatalysis and Electrosynthesis
-
-- **Journal:** ACS Central Science
-- **Publication date:** 2026-12-15
-- **Relevance score:** 56
-- **Research tags:** Electrochemistry
-- **DOI:** https://doi.org/10.1021/acscentsci.6c01543
-- **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/acscii/pap/10.1021_acscentsci.6c01543/1/oc6c01543_0006.png?Expires=2147483647&Signature=hstZMDOELyAPsfil~sBssUrDqwh69R~LbjSiwmgXWTqiEl2KhSidODJc5RSQYJbBHAakEBPVHpcwszjVj4E~SjneHr1p-z37hzbm~69TbGeuBd8eqqRRF~8SzxTT8iLOw6WuofkRSCZlSF36R4HIZusTy2zUstMXJIE0229xy8EgcGy6javGti4RVIc2reLZh-~F4sVYGzG4vCZhYS8Fu0L8HKKOuA9sTbIv4Y2c72Ak9Js7YkTmjzKFZgyEtsHs5l63FhFVrhpQLKdc3e9wyg3yhOvzC4z8OzO5mcR5edzlknuDZ3w0ZRFZ9aQbjW9GhM4hhFk0xhOfpa3ps8IQ1Q__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
-
-**Publisher / indexed abstract excerpt**
-
-Abstract Polyoxometalates (POMs) are nanoscale anionic metal oxo clusters based on early, high-valent transition-metal cations. POMs feature reversible (proton-coupled) multielectron redox chemistry without breakdown of the cluster structure, making them attractive building blocks for electron transfer and storage. Despite decades of research, the complex redox chemistry of POMs and the influence of solvents, electrolytes, and other chemical parameters on their electron-transfer behavior are not fully mapped and understood. This molecular-level insight is essential for the rational design of POM-based systems for electrocatalysis, redox-flow batteries, photoelectrochemistry, and electrosynthesis. This Outlook aims to identify key bottlenecks in our understanding of POM redox activity, highlight how these limitations constrain technological development, and propose emerging research direc
-
-### 20. Advances in the Application of Aza‐π‐Allylpalladium Zwitterions Generated In Situ From Methylene Cyclic Carbamates
+### 25. N‐Heterocyclic Carbene/Nickel‐Catalyzed Enantioselective Alkylation of Aldehydes With Secondary Trialkylboron Reagents
 
 - **Journal:** European Journal of Organic Chemistry
-- **Publication date:** 2026-12-14
-- **Relevance score:** 54
-- **Research tags:** Decarboxylative Coupling
-- **DOI:** https://doi.org/10.1002/ejoc.71064
-- **TOC graphic:** https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/3aa71f1c-d0fc-4019-94bc-af649c802a78/ejoc71064-blkfxd-0001-m.png
-
-**Publisher / indexed abstract excerpt**
-
-This review systematically summarizes the research progress on various palladium-catalyzed decarboxylative transformations of methylene cyclic carbamates. These methylene cyclic carbamates readily undergo palladium-catalyzed decarboxylation to generate highly reactive aza- π -allylpalladium zwitterionic intermediates, which can act as either electrophiles or nucleophiles for driving the reactions with diverse partners, enabling the synthesis of a wide variety of nitrogen-containing compounds, especially nitrogen-containing heterocycles. Methylene cyclic carbamates are versatile substrates that readily undergo palladium-catalyzed decarboxylation to generate highly reactive aza- π -allylpalladium zwitterionic intermediates. These intermediates have been successfully utilized in C─C and C─heteroatom bond formations, as well as in the construction of diverse cyclic frameworks. Their broad sy
-
-### 21. Mechanophotocatalysis: Towards a generalisable methodology for solvent-minimised light-driven organic synthesis reactions (thesis data)
-
-- **Journal:** University of St Andrews
-- **Publication date:** 2026-12-19
-- **Relevance score:** 48
-- **Research tags:** Photocatalysis
-- **DOI:** https://doi.org/10.17630/ddaa2777-4f1d-4ec5-94f8-8a028cf803e7
-
-**Publisher / indexed abstract excerpt**
-
-The data files are embargoed until 19/12/2026
-
-### 22. Organobismuth-Mediated Pentafluorosulfanylation of Arylboronates
-
-- **Journal:** ChemRxiv
-- **Publication date:** 2026-12-14
-- **Relevance score:** 48
+- **Publication date:** 2026-12-15
+- **Relevance score:** 62
 - **Research tags:** Boron Chemistry
-- **DOI:** https://doi.org/10.26434/chemrxiv.15013844/v1
+- **DOI:** https://doi.org/10.1002/ejoc.70987
 
 **Publisher / indexed abstract excerpt**
 
-Despite their demonstrated utility in various fields, pentafluorosulfanyl-containing arenes remain difficult to access, as established syntheses rely on de novo oxidative fluorination strategies that limit functional group tolerance. Herein, we report the first direct Caryl–SF5 bond formation achieved by merging radical pentafluorosulfanylation with organobismuth chemistry. This strategy enables formal pentafluorosulfanylation from readily available arylboronates, introducing a long-sought, cross-coupling-like retrosynthetic disconnection for aryl–SF5 synthesis. By circumventing oxidative fluorination, the reaction tolerates functional groups and heteroarenes that are incompatible with existing pentafluorosulfanylation methods. The reaction proceeds on gram scale and enabled the synthesis and comparative in vitro profiling of three drug derivatives, including the first ADME characterizat
+A highly enantioselective Ni-catalyzed alkylation of aldehydes with secondary alkyl organoborons was reported, affording a wide variety of chiral secondary alcohols with high efficiency and selectivity. Herein, we present highly enantioselective nickel-catalyzed alkylation of aldehydes employing secondary alkyl organoboron reagents as nucleophilic coupling partners. This transformation provides a straightforward and efficient route to a wide variety of chiral secondary alcohols with high yields and exceptional enantiomeric excess. The origin of the remarkable stereoselectivity lies in the judicious design of the catalytic system, wherein a bulky C 2 -symmetric N -heterocyclic carbene (NHC) ligand plays a pivotal role in steering the nucleophilic addition with superior chiral induction. The robustness of this protocol is further demonstrated by its broad scope of aldehydes, excellent func
 
 ## Interpretation notes
 
