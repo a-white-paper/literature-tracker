@@ -5,7 +5,7 @@ import unittest
 from unittest.mock import patch
 from urllib.error import HTTPError
 
-from feed_history import history_feed, history_index, issue_feed, stream_matches, stream_query
+from feed_history import crawl_range, history_feed, history_index, issue_feed, issue_query, stream_matches, stream_query
 from fetch_toc import extract_toc_for_paper
 from publisher_toc import springer_abstract_images
 
@@ -37,6 +37,25 @@ class HistoricalFeedTests(unittest.TestCase):
             else:
                 self.assertNotIn("newerThan", query)
             self.assertNotIn(DOI, str(query))
+
+    def test_crawl_range(self):
+        """Invalid tracking dates must not discard valid entries or log article content."""
+        rows = [None, {"crawled": "not a time"}, {"crawled": 10**300}, {"crawled": -1}]
+        self.assertEqual(crawl_range(rows), "unknown")
+        stamps = [int(datetime(2026, 12, n, tzinfo=timezone.utc).timestamp() * 1000) for n in (9, 2)]
+        self.assertEqual(crawl_range(rows + [{"crawled": v} for v in stamps]), "2026-12-02 to 2026-12-09")
+
+    def test_issue_dates(self):
+        """Use different samples for delayed ACS issues without pagination."""
+        feed = issue_feed(DOI)
+        now = datetime(2026, 12, 16, tzinfo=timezone.utc)
+        early = parse_qs(issue_query(feed, now))
+        late = parse_qs(issue_query(feed, now.replace(hour=12)))
+        self.assertEqual(early["streamId"], late["streamId"])
+        self.assertEqual(early["ranked"], ["oldest"])
+        self.assertIn("newerThan", early)
+        self.assertNotIn("newerThan", late)
+        self.assertNotIn("continuation", early)
 
     def test_issue_source(self):
         """An issue copy must match both the journal stream and the article identity."""

@@ -646,7 +646,7 @@ class ACSListingParser(HTMLParser):
 
 
 def fetch_feed(item, *, diagnose=()):
-    """Try configured public feed URLs with bounded timeouts."""
+    """Fetch one journal and return its DOI index. Optionally report unmatched target DOIs."""
     name, (family, primary) = item
     results, visited = {}, set()
     for url in dict.fromkeys([primary, FEED_ALTERNATIVES.get(name)]):
@@ -719,7 +719,7 @@ def fetch_acs_listing(item):
 
 
 def load_feed_index(*, diagnose=()):
-    """Index feeds first, then fill missing DOI links from native ACS listings."""
+    """Index feeds and ACS listings. Pass missing DOIs in diagnose for read-only coverage checks."""
     index = {}
     supplemental = {
         name: ("wiley", f"https://onlinelibrary.wiley.com/feed/{issn}/most-recent")

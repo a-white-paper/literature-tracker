@@ -20,6 +20,8 @@ from publisher_toc import GraphicHTMLParser, NON_ARTICLE, UA, canonical_doi, is_
 STREAM_API = "https://cloud.feedly.com/v3/streams/contents?"
 MAX_BYTES = 3_000_000
 MAX_ITEMS = 50
+# The public stream only accepts newerThan within 31 days. Keep one day for clock skew.
+HISTORY_DAYS = 30
 # DOI journal prefix -> publisher feed code. Only audited entry formats.
 ACS_CODES = {
     "jacs": "jacsat", "acs.orglett": "orlef7", "acs.joc": "joceah",
@@ -202,12 +204,12 @@ def stream_matches(items, feed, wanted):
 def stream_query(feed, wanted, now):
     """Choose one public sample per feed near the densest recent missing dates.
 
-    Feedly limits newerThan to 31 days. Use at most 30 to allow clock skew.
-    For older papers, try the earliest accessible crawl in the last 30 days
-    as well as popular and recent samples. Indexing can lag publication.
+    Use a UTC datetime and a mapping of missing DOI to paper. Return only
+    public feed parameters. An issue date can be much later than the feed
+    crawl, so also cover the earliest accessible slice of the archive.
     """
     params = {"streamId": "feed/" + feed, "count": MAX_ITEMS, "unreadOnly": "false"}
-    floor = now - timedelta(days=30)
+    floor = now - timedelta(days=HISTORY_DAYS)
     days = []
     for paper in wanted.values():
         try:
@@ -217,17 +219,46 @@ def stream_query(feed, wanted, now):
         if floor.date() <= day <= now.date() - timedelta(days=2):
             days.append(day)
     if not days and now.hour < 12:
-        if now.day % 2 == 0:
+        # "oldest" alone can return entries from the first year of the journal.
+        # Alternate a bounded historical sample with the existing popular one.
+        if now.date().toordinal() % 2 == 0:
             params.update(ranked="oldest", newerThan=int(floor.timestamp() * 1000))
         else:
             params["ranked"] = "engagement"
-    if days:
+    elif days:
         # Morning UTC targets the oldest recent gap. Evening UTC focuses
         # on the densest cluster, breaking ties in favor of newer dates.
         target = min(days) if now.hour < 12 else max(sorted(set(days), reverse=True), key=days.count)
         start = datetime.combine(target, datetime.min.time(), timezone.utc)
         params.update(ranked="oldest", newerThan=int(max(start, floor).timestamp() * 1000))
     return urlencode(params)
+
+
+def issue_query(feed, now):
+    """Alternate current and earlier issue samples for a fixed official ACS feed.
+
+    The issue can trail online publication by weeks. Never use the paper's
+    online date as an upper bound, or send individual DOIs to the mirror.
+    """
+    params = {"streamId": "feed/" + feed, "count": MAX_ITEMS, "unreadOnly": "false"}
+    if now.hour < 12:
+        floor = now - timedelta(days=HISTORY_DAYS)
+        params.update(ranked="oldest", newerThan=int(floor.timestamp() * 1000))
+    return urlencode(params)
+
+
+def crawl_range(items):
+    """Return the UTC crawl-date range of a public sample, ignoring malformed dates."""
+    days = []
+    for item in items[:MAX_ITEMS]:
+        stamp = item.get("crawled") if isinstance(item, dict) else None
+        if type(stamp) is not int or stamp <= 0:
+            continue
+        try:
+            days.append(datetime.fromtimestamp(stamp / 1000, timezone.utc).date())
+        except (ValueError, OSError, OverflowError):
+            continue
+    return f"{min(days)} to {max(days)}" if days else "unknown"
 
 
 def history_index(papers, direct, now=None):
@@ -242,6 +273,7 @@ def history_index(papers, direct, now=None):
             if issue := issue_feed(doi):
                 groups.setdefault(issue, {})[doi] = paper
     results = {}
+    moment = now or datetime.now(timezone.utc)
     for index, (feed, wanted) in enumerate(groups.items()):
         # The issue feed can still contain an article after it leaves ASAP.
         wanted = {d: p for d, p in wanted.items() if d not in results}
@@ -249,11 +281,8 @@ def history_index(papers, direct, now=None):
             continue
         if index:
             time.sleep(1)
-        # Issue publication often lags online publication. Sample the latest
-        # issue without applying a misleading online-publication cutoff.
-        query = (urlencode({"streamId": "feed/" + feed, "count": MAX_ITEMS, "unreadOnly": "false"})
-                 if feed.endswith("/currentIssue.xml") else
-                 stream_query(feed, wanted, now or datetime.now(timezone.utc)))
+        query = (issue_query(feed, moment) if feed.endswith("/currentIssue.xml")
+                 else stream_query(feed, wanted, moment))
         try:
             req = Request(STREAM_API + query, headers={"User-Agent": UA, "Accept": "application/json"})
             with urlopen(req, timeout=8) as response:
@@ -264,29 +293,7 @@ def history_index(papers, direct, now=None):
             if isinstance(items, list):
                 matches = stream_matches(items, feed, wanted)
                 results.update(matches)
-                stamps = [x.get("crawled") for x in items if isinstance(x, dict)
-                          and type(x.get("crawled")) is int and 0 < x["crawled"] < 4102444800000]
-                if stamps:
-                    first = datetime.fromtimestamp(min(stamps) / 1000, timezone.utc).date()
-                    last = datetime.fromtimestamp(max(stamps) / 1000, timezone.utc).date()
-                    print(f"History range {feed}: {first} to {last}, {len(items)} entries, {len(matches)} matches")
-                for item in items[:MAX_ITEMS]:
-                    if not isinstance(item, dict):
-                        continue
-                    origin = str(item.get("originId", "")).lower()
-                    for doi in wanted:
-                        if doi in matches:
-                            continue
-                        suffix = doi.partition("/")[2]
-                        fragment = str(item.get("content") or item.get("summary") or "")
-                        if suffix in str(item).lower():
-                            kinds = re.findall(r"-(gra|blkfxd|toc|ga|fig)-?", fragment, re.I)
-                            pattern = r"[\w.-]+/(?:[a-z]+/)?(?:article-lookup|article|doi|en)/[\w./-]{1,98}"
-                            paths = re.findall(pattern, origin + " " + str(item.get("alternate", "")).lower())
-                            print(f"Unresolved stream DOI {doi} images={fragment.count('<img')} slots={kinds[:3]} "
-                                  f"path={paths[:2]} type={str(item.get('keywords', ''))[:50]}")
-                if feed.endswith("/currentIssue.xml"):
-                    print(f"Issue stream {feed}: {len(items)} entries, {len(set(results) & set(wanted))} matches")
+                print(f"History range {feed}: {crawl_range(items)}, {len(items)} entries, {len(matches)} matches")
         except (OSError, ValueError, TypeError, KeyError) as exc:
             print(f"RSS history unavailable for {feed}: {type(exc).__name__} {getattr(exc, 'code', '')}")
             if isinstance(exc, HTTPError) and exc.code in {401, 403, 429}:
