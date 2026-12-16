@@ -324,10 +324,10 @@ def history_index(papers, direct, now=None):
             if issue := issue_feed(doi):
                 groups.setdefault(issue, {})[doi] = paper
     results = {}
+    moment = now or datetime.now(timezone.utc)
     targets = {d for source, group in groups.items() if source.endswith("/currentIssue.xml") for d in group}
     registry = issue_registry(targets, moment)
     print(f"Registered numbered ACS articles: {len(registry)}")
-    moment = now or datetime.now(timezone.utc)
     for index, (feed, wanted) in enumerate(groups.items()):
         # The issue feed can still contain an article after it leaves ASAP.
         wanted = {d: p for d, p in wanted.items() if d not in results}
