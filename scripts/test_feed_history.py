@@ -24,30 +24,16 @@ def example(doi=DOI, link=LINK, image=ASSET):
 class HistoricalFeedTests(unittest.TestCase):
     """Keep journal sources, article links, and asset identities bound together."""
 
-    def test_old_window(self):
-        """Rotate single bounded samples without sending titles, DOIs or future dates."""
-        wanted = {DOI: {"date": "2026-10-01"}, "other": {"date": "2026-10-09"},
-                  "future": {"date": "2027-01-01"}, "bad": {"date": "unknown"}}
-        dates = set()
-        for day in (15, 16):
-            now = datetime(2026, 12, day, tzinfo=timezone.utc)
+    def test_archive_sampling(self):
+        """Sample older feeds without pagination, identifiers or authentication."""
+        wanted = {DOI: {"date": "2026-10-01"}}
+        for day, hour, rank in [(16, 0, "oldest"), (15, 0, "engagement"), (16, 12, None)]:
+            now = datetime(2026, 12, day, hour, tzinfo=timezone.utc)
             query = parse_qs(stream_query(history_feed(DOI), wanted, now))
+            self.assertEqual(query.get("ranked", [None])[0], rank)
+            self.assertNotIn("continuation", query)
             self.assertNotIn("newerThan", query)
             self.assertNotIn(DOI, str(query))
-            self.assertEqual(query["count"], ["50"])
-            stamp = int(query["continuation"][0]) / 1000
-            dates.add(datetime.fromtimestamp(stamp, timezone.utc).date().isoformat())
-            late = stream_query(history_feed(DOI), wanted, now.replace(hour=12))
-            self.assertNotIn("continuation", late)
-        self.assertEqual(dates, {"2026-10-04", "2026-10-12"})
-
-    def test_applied_catalysis(self):
-        """Route only the ACS Applied Catalysis DOI prefix to the aacabd feed."""
-        doi = "10.1021/acsappcat.6c00182"
-        feed = history_feed(doi)
-        self.assertEqual(feed, "https://pubs.acs.org/rss/aacabd/asap.xml")
-        self.assertNotEqual(feed, history_feed("10.1021/acscatal.6c06766"))
-        self.assertFalse(history_feed("10.1021/acsappcat.6c00182.s001"))
 
     def test_issue_source(self):
         """An issue copy must match both the journal stream and the article identity."""

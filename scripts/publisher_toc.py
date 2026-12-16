@@ -98,7 +98,7 @@ ISSUE_FEEDS = {
 ACS_RECOVERY = {
     name + " (" + mode + ")": ("acs", f"https://pubs.acs.org/rss/{code}/{mode}.xml")
     for name, code in {
-        "Macromolecules": "mamobx", "ACS Applied Catalysis": "aacabd",
+        "Macromolecules": "mamobx",
         "J. Phys. Chem. Lett.": "jpclcd", "ACS Materials Au": "amacgu",
         "Polymer Science & Technology": "pstoco", "Chem & Bio Engineering": "cbehb5",
     }.items() for mode in ("asap", "currentIssue")
@@ -645,7 +645,7 @@ class ACSListingParser(HTMLParser):
             self.handle_endtag(tag)
 
 
-def fetch_feed(item):
+def fetch_feed(item, *, diagnose=()):
     """Try configured public feed URLs with bounded timeouts."""
     name, (family, primary) = item
     results, visited = {}, set()
@@ -666,6 +666,14 @@ def fetch_feed(item):
             entries = [node for node in root.iter() if local_name(node.tag) in {"item", "entry"}]
             identifiers = sum(bool(entry_doi(entry)) for entry in entries)
             print(f"Publisher feed {name} ({url}): {len(entries)} entries, {identifiers} DOI identifiers, {len(images)} explicitly identified graphical abstracts")
+            for entry in entries if diagnose else ():
+                doi = entry_doi(entry)
+                if doi in diagnose and doi not in images:
+                    # Count structural evidence without logging titles, signed URLs or content.
+                    parts = [n.text or "" for n in entry if local_name(n.tag) in {"encoded", "description", "content"}]
+                    markup = " ".join(parts)
+                    slots = re.findall(r"-(gra|blkfxd|toc|ga|fig)-?", markup, re.I)
+                    print(f"Unresolved publisher DOI {doi} images={markup.count('<img')} slots={slots[:3]}")
             if images:
                 # The RSC directory has historically advertised HTTP feeds.
                 # Do not trust arbitrary image hosts from an unencrypted feed.
@@ -710,7 +718,7 @@ def fetch_acs_listing(item):
         return {}
 
 
-def load_feed_index():
+def load_feed_index(*, diagnose=()):
     """Index feeds first, then fill missing DOI links from native ACS listings."""
     index = {}
     supplemental = {
@@ -718,7 +726,7 @@ def load_feed_index():
         for name, issn in WILEY_RECOVERY.items()
     }
     with ThreadPoolExecutor(max_workers=4) as executor:
-        for rows in executor.map(fetch_feed, {**FEEDS, **ISSUE_FEEDS, **ACS_RECOVERY, **supplemental}.items()):
+        for rows in executor.map(lambda item: fetch_feed(item, diagnose=diagnose), {**FEEDS, **ISSUE_FEEDS, **ACS_RECOVERY, **supplemental}.items()):
             for doi, record in rows.items():
                 index.setdefault(doi, record)
         feed_count = len(index)

@@ -27,7 +27,7 @@ ACS_CODES = {
     "acs.organomet": "orgnd7", "acsmaterialsau": "amacgu",
     "acsomega": "acsodf", "acs.oprd": "oprdfk", "acs.inorgchem": "inocaj",
     "acs.jpclett": "jpclcd", "acs.macromol": "mamobx",
-    "polymscitech": "pstoco", "cbe": "cbehb5", "acsappcat": "aacabd",
+    "polymscitech": "pstoco", "cbe": "cbehb5",
 }
 WILEY_CODES = {
     "anie": ("15213773", "onlinelibrary.wiley.com", "gra"),
@@ -203,13 +203,12 @@ def stream_query(feed, wanted, now):
     """Choose one public sample per feed near the densest recent missing dates.
 
     Feedly limits newerThan to 31 days. Use at most 30 to allow clock skew.
-    For older gaps, sample a single dated window using the documented
-    "older than" timestamp. Never request a next page or use a login.
+    Never page or request authenticated time cursors. Alternate oldest,
+    popular and latest for feeds with only older gaps.
     """
     params = {"streamId": "feed/" + feed, "count": MAX_ITEMS, "unreadOnly": "false"}
     floor = now - timedelta(days=30)
     days = []
-    older = set()
     for paper in wanted.values():
         try:
             day = date.fromisoformat(paper.get("date", ""))
@@ -217,16 +216,8 @@ def stream_query(feed, wanted, now):
             continue
         if floor.date() <= day <= now.date() - timedelta(days=2):
             days.append(day)
-        elif day < floor.date():
-            older.add(day)
-    if older and not days and now.hour < 12:
-        # Feedly sorts by crawl time. Leave three days for indexing lag,
-        # rotating dates daily rather than always sampling the latest issue.
-        target = sorted(older)[now.date().toordinal() % len(older)]
-        cutoff = datetime.combine(target + timedelta(days=3), datetime.min.time(), timezone.utc)
-        params["continuation"] = int(cutoff.timestamp() * 1000)
-    elif not days and now.hour < 12:
-        params["ranked"] = "engagement"
+    if not days and now.hour < 12:
+        params["ranked"] = "oldest" if now.day % 2 == 0 else "engagement"
     if days:
         # Morning UTC targets the oldest recent gap. Evening UTC focuses
         # on the densest cluster, breaking ties in favor of newer dates.
@@ -270,14 +261,21 @@ def history_index(papers, direct, now=None):
             if isinstance(items, list):
                 matches = stream_matches(items, feed, wanted)
                 results.update(matches)
-                if "continuation=" in query:
-                    # Show whether the server actually honored the historical window.
-                    stamps = [x.get("crawled") for x in items if isinstance(x, dict)
-                              and type(x.get("crawled")) is int]
-                    cutoff = int(query.split("continuation=")[1].split("&")[0])
-                    older = sum(t < cutoff for t in stamps)
-                    print(f"Historical window {feed}: {older}/{len(items)} before cutoff, "
-                          f"{len(matches)} matches")
+                stamps = [x.get("crawled") for x in items if isinstance(x, dict)
+                          and type(x.get("crawled")) is int and 0 < x["crawled"] < 4102444800000]
+                if stamps:
+                    first = datetime.fromtimestamp(min(stamps) / 1000, timezone.utc).date()
+                    last = datetime.fromtimestamp(max(stamps) / 1000, timezone.utc).date()
+                    print(f"History range {feed}: {first} to {last}, {len(items)} entries, {len(matches)} matches")
+                for item in items[:MAX_ITEMS]:
+                    if not isinstance(item, dict):
+                        continue
+                    origin = str(item.get("originId", "")).lower()
+                    for doi in wanted:
+                        if doi not in matches and (origin == doi or "/" + doi + "/" in origin):
+                            fragment = str(item.get("content") or item.get("summary") or "")
+                            kinds = re.findall(r"-(gra|blkfxd|toc|ga|fig)-?", fragment, re.I)
+                            print(f"Unresolved stream DOI {doi} images={fragment.count('<img')} slots={kinds[:3]}")
                 if feed.endswith("/currentIssue.xml"):
                     print(f"Issue stream {feed}: {len(items)} entries, {len(set(results) & set(wanted))} matches")
         except (OSError, ValueError, TypeError, KeyError) as exc:
