@@ -4,7 +4,7 @@ import unittest
 from unittest.mock import patch
 
 from local_toc import select_papers, inspect_one
-from fetch_toc import backup_batch, collect_backups, backfill_batch, enrich_one
+from fetch_toc import backup_batch, collect_backups, backfill_batch, enrich_one, page_retry_batch
 from toc_pack import build_pack, packable, public_lifetime
 
 DOI = "10.1002/cmtd.70171"
@@ -17,6 +17,21 @@ ALT = "https://europepmc.org/api/fulltextRepo?pmcId=PMC123&fileName=ga.webp"
 
 class FallbackTests(unittest.TestCase):
     """Check both the candidate eligibility rules and the actual write paths."""
+
+    def test_spread_denied_publishers(self):
+        """Preserve oldest deadlines per registrant and do not consume the archive budget."""
+        now = datetime(2026, 12, 16, tzinfo=timezone.utc)
+        records = [dict(doi=f"10.26434/chemrxiv.{i}/v1", toc_status="access_denied",
+                        toc_archive_result="no_archive_match",
+                        toc_checked=(now - timedelta(days=4, minutes=20-i)).isoformat())
+                   for i in range(15)]
+        records[12]["doi"] = "10.1021/acs.joc.6c02226"
+        records[13]["doi"] = "10.1002/adsc.70888"
+        records[14]["toc_checked"] = now.isoformat()
+        self.assertEqual(page_retry_batch(records, set(), {}, now), set(range(8)) | {12, 13})
+        self.assertEqual(page_retry_batch(records, set(range(20, 78)), {}, now), {0, 12})
+        self.assertEqual(page_retry_batch(records, set(range(20, 80)), {}, now), set())
+        self.assertEqual(page_retry_batch(records[:12], set(), {}, now), set(range(10)))
 
     def test_indexed_selection(self):
         """Filter invalid URLs, old evidence and missing sources before applying a limit."""

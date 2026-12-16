@@ -1,9 +1,12 @@
 """TOC regressions based on public feed and publisher structures from December 2026."""
+from datetime import datetime, timezone
+from urllib.parse import parse_qs
+import json
 import unittest
 from unittest.mock import patch
 from urllib.error import HTTPError
 
-from feed_history import history_feed, history_index, issue_feed, stream_matches
+from feed_history import crawl_range, history_feed, history_index, issue_feed, issue_query, issue_registry, stream_matches, stream_query
 from fetch_toc import extract_toc_for_paper
 from publisher_toc import springer_abstract_images
 
@@ -21,6 +24,71 @@ def example(doi=DOI, link=LINK, image=ASSET):
 
 class HistoricalFeedTests(unittest.TestCase):
     """Keep journal sources, article links, and asset identities bound together."""
+
+    def test_archive_sampling(self):
+        """Sample older feeds without pagination, identifiers or authentication."""
+        wanted = {DOI: {"date": "2026-10-01"}}
+        for day, hour, rank in [(16, 0, "oldest"), (15, 0, "engagement"), (16, 12, None)]:
+            now = datetime(2026, 12, day, hour, tzinfo=timezone.utc)
+            query = parse_qs(stream_query(history_feed(DOI), wanted, now))
+            self.assertEqual(query.get("ranked", [None])[0], rank)
+            self.assertNotIn("continuation", query)
+            if rank == "oldest":
+                self.assertEqual(int(query["newerThan"][0]), int(now.timestamp() - 30 * 86400) * 1000)
+            else:
+                self.assertNotIn("newerThan", query)
+            self.assertNotIn(DOI, str(query))
+
+    def test_crawl_range(self):
+        """Invalid tracking dates must not discard valid entries or log article content."""
+        rows = [None, {"crawled": "not a time"}, {"crawled": 10**300}, {"crawled": -1}]
+        self.assertEqual(crawl_range(rows), "unknown")
+        stamps = [int(datetime(2026, 12, n, tzinfo=timezone.utc).timestamp() * 1000) for n in (9, 2)]
+        self.assertEqual(crawl_range(rows + [{"crawled": v} for v in stamps]), "2026-12-02 to 2026-12-09")
+
+    def test_issue_dates(self):
+        """Use different samples for delayed ACS issues without pagination."""
+        feed = issue_feed(DOI)
+        now = datetime(2026, 12, 16, tzinfo=timezone.utc)
+        early = parse_qs(issue_query(feed, now))
+        late = parse_qs(issue_query(feed, now.replace(hour=12)))
+        self.assertEqual(early["streamId"], late["streamId"])
+        self.assertEqual(early["ranked"], ["oldest"])
+        self.assertIn("newerThan", early)
+        self.assertNotIn("newerThan", late)
+        self.assertNotIn("continuation", early)
+
+    def test_issue_registry(self):
+        """Reject foreign hosts, conflicting DOI bindings and wrong journal paths."""
+        link = "https://pubs.acs.org/jacsat/article/148/46/50331/5468934/All-Visible"
+        other = "10.1021/jacs.6c14547"
+        valid = {"DOI": DOI, "resource": {"primary": {"URL": link}}}
+        with patch("feed_history.urlopen") as fetch:
+            read = fetch.return_value.__enter__.return_value.read
+            for rows, expected in [
+                ([valid], {link: DOI}),
+                ([valid, dict(valid, DOI=other)], {}),
+                ([dict(valid, DOI="10.1021/acs.joc.6c02226")], {}),
+                ([dict(valid, resource={"primary": {"URL": link.replace("pubs.acs.org", "example.org")}})], {}),
+            ]:
+                read.return_value = json.dumps({"message": {"items": rows}}).encode()
+                self.assertEqual(issue_registry({DOI, other, "10.1021/acs.joc.6c02226"}), expected)
+            fetch.side_effect = TimeoutError()
+            self.assertFalse(issue_registry({DOI}))
+
+    def test_numbered_issue(self):
+        """Bind a numbered article to the registered link, DOI and issue simultaneously."""
+        link = "https://pubs.acs.org/jacsat/article/148/46/50331/5468934/All-Visible"
+        image = ASSET.replace("/pap/", "/148/46/")
+        item = example(link=link, image=image)
+        feed = issue_feed(DOI)
+        item["origin"]["streamId"] = "feed/" + feed
+        good = {link: DOI}
+        self.assertEqual(stream_matches([item], feed, {DOI}, good), {DOI: (image, feed)})
+        self.assertFalse(stream_matches([item], feed, {DOI}))
+        for broken in [image.replace("/46/", "/45/"), image.replace("16934", "16931")]:
+            bad = dict(item, summary={"content": f'<img src="{broken}">'})
+            self.assertFalse(stream_matches([bad], feed, {DOI}, good))
 
     def test_issue_source(self):
         """An issue copy must match both the journal stream and the article identity."""
@@ -80,7 +148,8 @@ class HistoricalFeedTests(unittest.TestCase):
                 item["content"]["content"] = content.split("<br>")[0]
                 self.assertFalse(stream_matches([item], feed, {doi}))
 
-    def test_direct_priority_and_limits(self):
+    @patch("feed_history.issue_registry", return_value={})
+    def test_direct_priority_and_limits(self, registry):
         """Do not fetch resolved papers, override direct feeds or retry rate limits."""
         paper = {"doi": DOI}
         with patch("feed_history.urlopen", side_effect=HTTPError(LINK, 429, "", {}, None)) as read:

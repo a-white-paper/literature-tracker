@@ -565,7 +565,16 @@ def page_retry_batch(papers, backfill, feed_index, now=None):
         if retry_at <= now:
             due.append((retry_at, index))
     limit = min(PAGE_RETRY_LIMIT, max(0, BACKFILL_LIMIT - len(backfill)))
-    return {index for _, index in sorted(due)[:limit]}
+    # Many papers were denied seconds apart by the same publisher. Spread
+    # due retries across DOI registrants before using a second slot for one.
+    # Preserve the oldest deadline within each group and the full budget.
+    counts = Counter()
+    ordered = []
+    for retry_at, index in sorted(due):
+        prefix = canonical_doi(papers[index].get("doi")).partition("/")[0]
+        ordered.append((counts[prefix], retry_at, index))
+        counts[prefix] += 1
+    return {index for _, _, index in sorted(ordered)[:limit]}
 
 
 def backup_batch(papers, limit=BACKUP_LIMIT, now=None):

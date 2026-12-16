@@ -20,6 +20,9 @@ from publisher_toc import GraphicHTMLParser, NON_ARTICLE, UA, canonical_doi, is_
 STREAM_API = "https://cloud.feedly.com/v3/streams/contents?"
 MAX_BYTES = 3_000_000
 MAX_ITEMS = 50
+# The public stream only accepts newerThan within 31 days. Keep one day for clock skew.
+HISTORY_DAYS = 30
+REGISTRY_LIMIT = 30  # Keep the Crossref DOI filter within a single short URL.
 # DOI journal prefix -> publisher feed code. Only audited entry formats.
 ACS_CODES = {
     "jacs": "jacsat", "acs.orglett": "orlef7", "acs.joc": "joceah",
@@ -95,7 +98,47 @@ class ImageTitle(HTMLParser):
             self.alt = dict(attrs).get("alt")
 
 
-def article_graphic(item, feed, wanted):
+def issue_registry(wanted, now=None):
+    """Bind up to 30 unresolved ACS DOIs to their exact registered issue URLs.
+
+    Rotate the requested DOI set by the supplied UTC time. Query Crossref once. Ignore unrequested records,
+    duplicate URLs, and unrecognized hosts. On transport failure the caller
+    can still process the original DOI-bearing feeds.
+    """
+    keys = sorted(d for d in wanted if issue_feed(d))
+    if not keys:
+        return {}
+    if len(keys) > REGISTRY_LIMIT:
+        # Rotate one batch per UTC day so long-lived misses cannot starve later DOIs.
+        today = (now or datetime.now(timezone.utc)).date()
+        start = (today.toordinal() * REGISTRY_LIMIT) % len(keys)
+        keys = (keys[start:] + keys[:start])[:REGISTRY_LIMIT]
+    params = urlencode({"filter": ",".join("doi:" + d for d in keys), "rows": len(keys),
+                        "select": "DOI,resource"})
+    request = Request("https://api.crossref.org/works?" + params,
+                      headers={"User-Agent": UA, "Accept": "application/json"})
+    try:
+        with urlopen(request, timeout=10) as response:
+            data = response.read(MAX_BYTES + 1)
+        if len(data) > MAX_BYTES:
+            raise ValueError("Oversized Crossref metadata")
+        rows = json.loads(data)["message"]["items"]
+        records = {}
+        for row in rows:
+            doi = row["DOI"].lower()
+            url = row.get("resource", {}).get("primary", {}).get("URL", "")
+            if doi not in keys:
+                continue
+            code = ACS_CODES[doi.split("/")[1].rpartition(".")[0]]
+            if re.fullmatch(rf"https://pubs\.acs\.org/{code}/article/\d+/\d+/\d+/\d+/[\w-]+", url):
+                records.setdefault(url, set()).add(doi)
+        return {url: next(iter(ids)) for url, ids in records.items() if len(ids) == 1}
+    except (OSError, ValueError, TypeError, KeyError, AttributeError) as exc:
+        print(f"ACS issue registration unavailable: {type(exc).__name__}")
+        return {}
+
+
+def article_graphic(item, feed, wanted, registry=None):
     """Return a (DOI, image) pair or None for an ambiguous or unrelated entry.
 
     Match originId and the publisher landing link independently. References
@@ -112,10 +155,15 @@ def article_graphic(item, feed, wanted):
         return None
     if page.netloc in {"pubs.acs.org", "pubs.rsc.org"}:
         parts = unquote(page.path).lower().split("/")
-        if (len(parts) < 7 or parts[2:4] != ["article", "doi"]
-                or item.get("originId") != link):
+        if len(parts) < 7 or item.get("originId") != link:
             return None
-        doi = "/".join(parts[4:6])
+        numbered = parts[2:4] != ["article", "doi"]
+        if numbered:
+            doi = (registry or {}).get(link)
+            if not doi or page.netloc != "pubs.acs.org" or feed != issue_feed(doi):
+                return None
+        else:
+            doi = "/".join(parts[4:6])
         if doi not in wanted or feed not in {history_feed(doi), issue_feed(doi)}:
             return None
         if page.netloc == "pubs.acs.org":
@@ -162,6 +210,11 @@ def article_graphic(item, feed, wanted):
                 or not re.fullmatch(r"(?:m_)?" + re.escape(suffix) + r"-ga\.(png|jpg|webp)", path.split("/")[-1])):
             return None
     elif family == "acs":
+        # Numbered issue pages omit the DOI. Require the registered page,
+        # the exact journal/volume/issue path AND an independently embedded DOI.
+        if numbered and not unquote(asset.path).lower().startswith(
+                f"/acs/content_public/journal/{parts[1]}/{parts[3]}/{parts[4]}/{doi.replace('/', '_')}/"):
+            return None
         if (asset.netloc != "acs.silverchair-cdn.com" or not is_acs_feed_graphic(image, doi)
                 or not asset.path.startswith(f"/acs/content_public/journal/{parts[1]}/")):
             return None
@@ -185,12 +238,12 @@ def article_graphic(item, feed, wanted):
     return doi, image
 
 
-def stream_matches(items, feed, wanted):
+def stream_matches(items, feed, wanted, registry=None):
     """Index distinct verified-source candidates, dropping malformed items and conflicts."""
     candidates = {}
     for item in items[:MAX_ITEMS]:
         try:
-            pair = article_graphic(item, feed, wanted)
+            pair = article_graphic(item, feed, wanted, registry)
         except (TypeError, KeyError, ValueError, AttributeError, IndexError):
             continue
         if pair:
@@ -202,12 +255,12 @@ def stream_matches(items, feed, wanted):
 def stream_query(feed, wanted, now):
     """Choose one public sample per feed near the densest recent missing dates.
 
-    Feedly limits newerThan to 31 days. Use at most 30 to allow clock skew.
-    No continuation, credential or pagination is used. Alternate date clusters
-    across scheduled runs. Without recent dates alternate popular and latest.
+    Use a UTC datetime and a mapping of missing DOI to paper. Return only
+    public feed parameters. An issue date can be much later than the feed
+    crawl, so also cover the earliest accessible slice of the archive.
     """
     params = {"streamId": "feed/" + feed, "count": MAX_ITEMS, "unreadOnly": "false"}
-    floor = now - timedelta(days=30)
+    floor = now - timedelta(days=HISTORY_DAYS)
     days = []
     for paper in wanted.values():
         try:
@@ -217,14 +270,46 @@ def stream_query(feed, wanted, now):
         if floor.date() <= day <= now.date() - timedelta(days=2):
             days.append(day)
     if not days and now.hour < 12:
-        params["ranked"] = "engagement"
-    if days:
+        # "oldest" alone can return entries from the first year of the journal.
+        # Alternate a bounded historical sample with the existing popular one.
+        if now.date().toordinal() % 2 == 0:
+            params.update(ranked="oldest", newerThan=int(floor.timestamp() * 1000))
+        else:
+            params["ranked"] = "engagement"
+    elif days:
         # Morning UTC targets the oldest recent gap. Evening UTC focuses
         # on the densest cluster, breaking ties in favor of newer dates.
         target = min(days) if now.hour < 12 else max(sorted(set(days), reverse=True), key=days.count)
         start = datetime.combine(target, datetime.min.time(), timezone.utc)
         params.update(ranked="oldest", newerThan=int(max(start, floor).timestamp() * 1000))
     return urlencode(params)
+
+
+def issue_query(feed, now):
+    """Alternate current and earlier issue samples for a fixed official ACS feed.
+
+    The issue can trail online publication by weeks. Never use the paper's
+    online date as an upper bound, or send individual DOIs to the mirror.
+    """
+    params = {"streamId": "feed/" + feed, "count": MAX_ITEMS, "unreadOnly": "false"}
+    if now.hour < 12:
+        floor = now - timedelta(days=HISTORY_DAYS)
+        params.update(ranked="oldest", newerThan=int(floor.timestamp() * 1000))
+    return urlencode(params)
+
+
+def crawl_range(items):
+    """Return the UTC crawl-date range of a public sample, ignoring malformed dates."""
+    days = []
+    for item in items[:MAX_ITEMS]:
+        stamp = item.get("crawled") if isinstance(item, dict) else None
+        if type(stamp) is not int or stamp <= 0:
+            continue
+        try:
+            days.append(datetime.fromtimestamp(stamp / 1000, timezone.utc).date())
+        except (ValueError, OSError, OverflowError):
+            continue
+    return f"{min(days)} to {max(days)}" if days else "unknown"
 
 
 def history_index(papers, direct, now=None):
@@ -239,6 +324,10 @@ def history_index(papers, direct, now=None):
             if issue := issue_feed(doi):
                 groups.setdefault(issue, {})[doi] = paper
     results = {}
+    moment = now or datetime.now(timezone.utc)
+    targets = {d for source, group in groups.items() if source.endswith("/currentIssue.xml") for d in group}
+    registry = issue_registry(targets, moment)
+    print(f"Registered numbered ACS articles: {len(registry)}")
     for index, (feed, wanted) in enumerate(groups.items()):
         # The issue feed can still contain an article after it leaves ASAP.
         wanted = {d: p for d, p in wanted.items() if d not in results}
@@ -246,11 +335,8 @@ def history_index(papers, direct, now=None):
             continue
         if index:
             time.sleep(1)
-        # Issue publication often lags online publication. Sample the latest
-        # issue without applying a misleading online-publication cutoff.
-        query = (urlencode({"streamId": "feed/" + feed, "count": MAX_ITEMS, "unreadOnly": "false"})
-                 if feed.endswith("/currentIssue.xml") else
-                 stream_query(feed, wanted, now or datetime.now(timezone.utc)))
+        query = (issue_query(feed, moment) if feed.endswith("/currentIssue.xml")
+                 else stream_query(feed, wanted, moment))
         try:
             req = Request(STREAM_API + query, headers={"User-Agent": UA, "Accept": "application/json"})
             with urlopen(req, timeout=8) as response:
@@ -259,9 +345,9 @@ def history_index(papers, direct, now=None):
                 raise ValueError("Oversized feed history")
             items = json.loads(data)["items"]
             if isinstance(items, list):
-                results.update(stream_matches(items, feed, wanted))
-                if feed.endswith("/currentIssue.xml"):
-                    print(f"Issue stream {feed}: {len(items)} entries, {len(set(results) & set(wanted))} matches")
+                matches = stream_matches(items, feed, wanted, registry)
+                results.update(matches)
+                print(f"History range {feed}: {crawl_range(items)}, {len(items)} entries, {len(matches)} matches")
         except (OSError, ValueError, TypeError, KeyError) as exc:
             print(f"RSS history unavailable for {feed}: {type(exc).__name__} {getattr(exc, 'code', '')}")
             if isinstance(exc, HTTPError) and exc.code in {401, 403, 429}:
