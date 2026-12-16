@@ -1,16 +1,16 @@
 # Literature Tracker — Weekly Literature Report
 
 **Reporting period:** 2026-12-14 to 2026-12-20
-**Papers in archive for this period:** 45
+**Papers in archive for this period:** 46
 
 ## Research-topic distribution
-- Photocatalysis: 22
+- Photocatalysis: 23
 - Boron Chemistry: 10
 - Electrochemistry: 8
 - Cu Catalysis: 5
 - Skeletal Editing: 5
 - Decarboxylative Coupling: 4
-- Difluoromethylation: 2
+- Difluoromethylation: 3
 
 ## Selected papers
 
@@ -310,7 +310,7 @@ Abstract An amide-based Ni(II) pincer complex ( 2 ), previously established for 
 
 **Publisher / indexed abstract excerpt**
 
-A unified photoredox catalysis platform enables the divergent synthesis of oxindoles and indolines from closely related precursors. By tuning the oxidative cleavable group, the reaction selectively switches between carbamoyl and alkyl‐radical pathways, providing efficient and versatile access to both heterocyclic scaffolds under mild visible‐light conditions with broad functional group tolerance. Oxindoles and indolines are privileged nitrogen‐containing heterocycles widely found in pharmaceuticals and bioactive compounds. Herein, we report an unprecedented and unified photoredox strategy that enables the divergent intramolecular assembly of both scaffolds from closely related precursors. By tuning the oxidatively cleavable group, the reaction pathway can be selectively directed toward carbamoyl radical formation, affording oxindoles, or alkyl‐radical generation, yielding indolines. The 
+Oxindoles and indolines are privileged nitrogen‐containing heterocycles widely found in pharmaceuticals and bioactive compounds. Herein, we report an unprecedented and unified photoredox strategy that enables the divergent intramolecular assembly of both scaffolds from closely related precursors. By tuning the oxidatively cleavable group, the reaction pathway can be selectively directed toward carbamoyl radical formation, affording oxindoles, or alkyl‐radical generation, yielding indolines. The transformation proceeds via a Giese‐type addition to activated alkenes followed by intramolecular cyclization under mild visible‐light irradiation. The protocol employs inexpensive organic photocatalysts, operates under simple conditions, and exhibits broad functional group tolerance with good efficiency across a diverse substrate scope. Mechanistic studies, including radical trapping, deuterium‐l
 
 ### 20. Weak Solvation Engineering of Reduction‐Stable Electrolytes for Durable Continuous Lithium‐Mediated Ammonia Electrosynthesis
 
