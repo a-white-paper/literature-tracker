@@ -27,7 +27,7 @@ ACS_CODES = {
     "acs.organomet": "orgnd7", "acsmaterialsau": "amacgu",
     "acsomega": "acsodf", "acs.oprd": "oprdfk", "acs.inorgchem": "inocaj",
     "acs.jpclett": "jpclcd", "acs.macromol": "mamobx",
-    "polymscitech": "pstoco", "cbe": "cbehb5",
+    "polymscitech": "pstoco", "cbe": "cbehb5", "acsappcat": "aacabd",
 }
 WILEY_CODES = {
     "anie": ("15213773", "onlinelibrary.wiley.com", "gra"),
@@ -203,12 +203,13 @@ def stream_query(feed, wanted, now):
     """Choose one public sample per feed near the densest recent missing dates.
 
     Feedly limits newerThan to 31 days. Use at most 30 to allow clock skew.
-    No continuation, credential or pagination is used. Alternate date clusters
-    across scheduled runs. Without recent dates alternate popular and latest.
+    For older gaps, sample a single dated window using the documented
+    "older than" timestamp. Never request a next page or use a login.
     """
     params = {"streamId": "feed/" + feed, "count": MAX_ITEMS, "unreadOnly": "false"}
     floor = now - timedelta(days=30)
     days = []
+    older = set()
     for paper in wanted.values():
         try:
             day = date.fromisoformat(paper.get("date", ""))
@@ -216,7 +217,15 @@ def stream_query(feed, wanted, now):
             continue
         if floor.date() <= day <= now.date() - timedelta(days=2):
             days.append(day)
-    if not days and now.hour < 12:
+        elif day < floor.date():
+            older.add(day)
+    if older and not days and now.hour < 12:
+        # Feedly sorts by crawl time. Leave three days for indexing lag,
+        # rotating dates daily rather than always sampling the latest issue.
+        target = sorted(older)[now.date().toordinal() % len(older)]
+        cutoff = datetime.combine(target + timedelta(days=3), datetime.min.time(), timezone.utc)
+        params["continuation"] = int(cutoff.timestamp() * 1000)
+    elif not days and now.hour < 12:
         params["ranked"] = "engagement"
     if days:
         # Morning UTC targets the oldest recent gap. Evening UTC focuses
@@ -259,7 +268,16 @@ def history_index(papers, direct, now=None):
                 raise ValueError("Oversized feed history")
             items = json.loads(data)["items"]
             if isinstance(items, list):
-                results.update(stream_matches(items, feed, wanted))
+                matches = stream_matches(items, feed, wanted)
+                results.update(matches)
+                if "continuation=" in query:
+                    # Show whether the server actually honored the historical window.
+                    stamps = [x.get("crawled") for x in items if isinstance(x, dict)
+                              and type(x.get("crawled")) is int]
+                    cutoff = int(query.split("continuation=")[1].split("&")[0])
+                    older = sum(t < cutoff for t in stamps)
+                    print(f"Historical window {feed}: {older}/{len(items)} before cutoff, "
+                          f"{len(matches)} matches")
                 if feed.endswith("/currentIssue.xml"):
                     print(f"Issue stream {feed}: {len(items)} entries, {len(set(results) & set(wanted))} matches")
         except (OSError, ValueError, TypeError, KeyError) as exc:
