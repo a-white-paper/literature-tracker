@@ -98,10 +98,22 @@ class ImageTitle(HTMLParser):
             self.alt = dict(attrs).get("alt")
 
 
-def issue_registry(wanted, now=None):
+def print_date(row):
+    """Return the exact Crossref issue date or None for partial or malformed dates."""
+    try:
+        parts = row["published-print"]["date-parts"]
+        if len(parts) == 1 and len(parts[0]) == 3 and all(type(n) is int for n in parts[0]):
+            return date(*parts[0])
+    except (KeyError, IndexError, TypeError, ValueError, OverflowError):
+        pass
+    return None
+
+
+def issue_registry(wanted, now=None, *, dates=None):
     """Bind up to 30 unresolved ACS DOIs to their exact registered issue URLs.
 
-    Rotate the requested DOI set by the supplied UTC time. Query Crossref once. Ignore unrequested records,
+    Rotate the requested DOI set by UTC day. Optionally populate dates
+    for unique registered links only. Query Crossref once. Ignore unrequested records,
     duplicate URLs, and unrecognized hosts. On transport failure the caller
     can still process the original DOI-bearing feeds.
     """
@@ -114,7 +126,7 @@ def issue_registry(wanted, now=None):
         start = (today.toordinal() * REGISTRY_LIMIT) % len(keys)
         keys = (keys[start:] + keys[:start])[:REGISTRY_LIMIT]
     params = urlencode({"filter": ",".join("doi:" + d for d in keys), "rows": len(keys),
-                        "select": "DOI,resource"})
+                        "select": "DOI,resource,published-print"})
     request = Request("https://api.crossref.org/works?" + params,
                       headers={"User-Agent": UA, "Accept": "application/json"})
     try:
@@ -124,6 +136,7 @@ def issue_registry(wanted, now=None):
             raise ValueError("Oversized Crossref metadata")
         rows = json.loads(data)["message"]["items"]
         records = {}
+        printed = {}
         for row in rows:
             doi = row["DOI"].lower()
             url = row.get("resource", {}).get("primary", {}).get("URL", "")
@@ -132,7 +145,14 @@ def issue_registry(wanted, now=None):
             code = ACS_CODES[doi.split("/")[1].rpartition(".")[0]]
             if re.fullmatch(rf"https://pubs\.acs\.org/{code}/article/\d+/\d+/\d+/\d+/[\w-]+", url):
                 records.setdefault(url, set()).add(doi)
-        return {url: next(iter(ids)) for url, ids in records.items() if len(ids) == 1}
+                if day := print_date(row):
+                    printed.setdefault(doi, set()).add(day)
+        bound = {url: next(iter(ids)) for url, ids in records.items() if len(ids) == 1}
+        if dates is not None:
+            for doi in bound.values():
+                if len(printed.get(doi, ())) == 1:
+                    dates[doi] = next(iter(printed[doi]))
+        return bound
     except (OSError, ValueError, TypeError, KeyError, AttributeError) as exc:
         print(f"ACS issue registration unavailable: {type(exc).__name__}")
         return {}
@@ -285,16 +305,25 @@ def stream_query(feed, wanted, now):
     return urlencode(params)
 
 
-def issue_query(feed, now):
-    """Alternate current and earlier issue samples for a fixed official ACS feed.
+def issue_query(feed, now, dates=()):
+    """Return a single bounded ACS query for a feed, UTC clock and registered issue dates.
 
-    The issue can trail online publication by weeks. Never use the paper's
-    online date as an upper bound, or send individual DOIs to the mirror.
+    Older online dates can precede a journal issue by weeks. Use the print
+    date only to select a sample, never as evidence for an image.
     """
     params = {"streamId": "feed/" + feed, "count": MAX_ITEMS, "unreadOnly": "false"}
+    floor = now - timedelta(days=HISTORY_DAYS)
+    days = sorted({day for day in dates if floor.date() <= day < now.date()})
     if now.hour < 12:
-        floor = now - timedelta(days=HISTORY_DAYS)
-        params.update(ranked="oldest", newerThan=int(floor.timestamp() * 1000))
+        start = floor
+    elif days:
+        # A journal can post more than 50 papers at once. Aim near the
+        # relevant issue instead of repeatedly sampling the latest issue.
+        day = days[now.date().toordinal() % len(days)]
+        start = datetime.combine(day, datetime.min.time(), timezone.utc)
+    else:
+        return urlencode(params)
+    params.update(ranked="oldest", newerThan=int(max(start, floor).timestamp() * 1000))
     return urlencode(params)
 
 
@@ -326,7 +355,8 @@ def history_index(papers, direct, now=None):
     results = {}
     moment = now or datetime.now(timezone.utc)
     targets = {d for source, group in groups.items() if source.endswith("/currentIssue.xml") for d in group}
-    registry = issue_registry(targets, moment)
+    dates = {}
+    registry = issue_registry(targets, moment, dates=dates)
     print(f"Registered numbered ACS articles: {len(registry)}")
     for index, (feed, wanted) in enumerate(groups.items()):
         # The issue feed can still contain an article after it leaves ASAP.
@@ -335,7 +365,8 @@ def history_index(papers, direct, now=None):
             continue
         if index:
             time.sleep(1)
-        query = (issue_query(feed, moment) if feed.endswith("/currentIssue.xml")
+        query = (issue_query(feed, moment, [dates[d] for d in wanted if d in dates])
+                 if feed.endswith("/currentIssue.xml")
                  else stream_query(feed, wanted, moment))
         try:
             req = Request(STREAM_API + query, headers={"User-Agent": UA, "Accept": "application/json"})
@@ -347,6 +378,12 @@ def history_index(papers, direct, now=None):
             if isinstance(items, list):
                 matches = stream_matches(items, feed, wanted, registry)
                 results.update(matches)
+                if feed.endswith("/currentIssue.xml"):
+                    # Report the sampled volumes without logging signed URLs or article text.
+                    issues = {match[1] for item in items[:MAX_ITEMS] if isinstance(item, dict)
+                              if (match := re.match(r"https://pubs\.acs\.org/\w+/article/(\d+/\d+)/",
+                                                    str(item.get("originId", ""))))}
+                    print(f"ACS issues {feed}: {sorted(issues)}")
                 print(f"History range {feed}: {crawl_range(items)}, {len(items)} entries, {len(matches)} matches")
         except (OSError, ValueError, TypeError, KeyError) as exc:
             print(f"RSS history unavailable for {feed}: {type(exc).__name__} {getattr(exc, 'code', '')}")
