@@ -1,13 +1,13 @@
 # Literature Tracker — Weekly Literature Report
 
 **Reporting period:** 2026-12-14 to 2026-12-20
-**Papers in archive for this period:** 69
+**Papers in archive for this period:** 70
 
 ## Research-topic distribution
 - Photocatalysis: 36
 - Boron Chemistry: 16
 - Electrochemistry: 12
-- Skeletal Editing: 6
+- Skeletal Editing: 7
 - Decarboxylative Coupling: 6
 - Cu Catalysis: 5
 - Difluoromethylation: 3
@@ -139,10 +139,20 @@ Abstract We present a direct oxidative alkyl–alkyl cross-coupling of C(sp 3 )�
 - **Relevance score:** 78
 - **Research tags:** Photocatalysis, Boron Chemistry
 - **DOI:** https://doi.org/10.1002/anie.5938264
+- **TOC graphic:** https://onlinelibrary.wiley.com/cms/asset/b65ba7d1-8ab4-42ba-9b91-b9e4757fd9ed/anie76268-gra-0001-m.png
 
-**Publisher / indexed abstract excerpt**
+**AI-assisted Chinese summary**
 
-A total synthesis of the bridgehead‐amine diterpenoid alkaloid cossonidine is described, featuring a unique “center‐to‐periphery” ring‐construction sequence, double use of the “latency‐exposure” strategy, and the strategic application of borane complexation. Quick generation of the tetrahydroisoquinoline (THIQ) framework, photochemical Giese cyclization, and proximity‐promoted intramolecular Diels–Alder cycloaddition served as key reactions in the synthesis. ABSTRACT A new total synthesis of the diterpenoid alkaloid cossonidine is reported, featuring a “center‐to‐periphery” ring‐assembly strategy and a dual “latency–exposure” tactic. Key reactions include an isochromenylium‐based annulation to forge the tetrahydroisoquinoline core and the N─C6/C14─C20 linkages, a photochemical Giese cyclization to install the strained C10─C20 bond, and a bulky triisopropylsilyl‐assisted intramolecular Di
+本文报道了一种天然产物cossonidine的全合成方法，采用了一种独特的‘中心到外围’环构建策略和双‘潜伏-暴露’策略。关键反应包括通过异色烯基阳离子形成四氢异喹啉核心，光化学Giese环化构建张力键，以及通过 bulky 硅基辅助的分子内Diels-Alder反应生成[2.2.2]辛烷基团。同时，采用硼烷-胺配合物策略克服了桥头胺的碱性、亲核性和极性问题，显著提高了最终五步转化的效率和产物纯度。
+
+**Potential contributions (verify against the full paper)**
+- 采用‘中心到外围’的环构建策略实现复杂结构的高效合成
+- 双‘潜伏-暴露’策略提升关键中间体的转化效率
+- 硼烷-胺配合物策略有效解决桥头胺的化学挑战
+
+**Research significance**
+
+该研究展示了在复杂生物碱合成中，通过策略性使用硼烷-胺配合物可有效克服桥头胺的化学挑战，为类似结构的天然产物合成提供了新思路。同时，该方法在效率和选择性方面均优于传统自由胺路线，具有重要的方法学价值。
 
 ### 9. A Direct, Photomediated, Decarboxylative Copper-Catalyzed C–N Coupling between Bicyclo[1.1.1]pentane Carboxylic Acids and Lactams
 
@@ -185,10 +195,20 @@ Bicyclo[1.1.1]pentanes (BCPs) are valuable in medicinal chemistry as sp3-rich bi
 - **Relevance score:** 76
 - **Research tags:** Skeletal Editing
 - **DOI:** https://doi.org/10.1002/anie-26-23746
+- **TOC graphic:** https://onlinelibrary.wiley.com/cms/asset/98d682ec-1abb-4d22-92bf-4cc009f79b4f/anie76278-gra-0001-m.png
 
-**Publisher / indexed abstract excerpt**
+**AI-assisted Chinese summary**
 
-An 11-step total synthesis of (+)-roussoellatide leverages hidden symmetry, a redox-neutral nickel-catalyzed radical cross-coupling, and biomimetic oxidative ring contraction. Resolution of a key hydrazine adduct provides access to the natural enantiomer while enabling recycling of the undesired antipode. ABSTRACT A concise 11-step total synthesis of roussoellatide is disclosed. This structurally unprecedented marine fungal metabolite, characterized by the unusual linkage of a dichlorinated cyclopentenone and a densely functionalized cyclohexene, was assembled in a highly convergent manner. Strategic recognition of hidden symmetry in the cyclohexenyl domain, combined with a redox-neutral Ni-catalyzed radical cross-coupling (RCC) of a meso -diene with an aromatic fragment, enabled rapid construction of the core skeleton while establishing the relative configuration of all key stereocenter
+该论文报道了一种11步总合成方法，成功合成了(+)-roussoellatide。这种结构独特的海洋真菌代谢物，由一个二氯化环戊烯酮和高度功能化的环己烯异常连接而成。通过隐藏对称性识别、红ox中性镍催化的自由基交叉偶联以及生物模拟的氧化环收缩，高效构建了核心骨架并确定了关键立体中心的相对构型。化学选择性操作如芳香 perchlorination、二酯区分、Julia–Kocienski烯化以及生物模拟氧化环收缩，最终以最少的保护基操作完成合成。简单的肼加成分离进一步获得对映富集产物，并有效回收了不需要的对映异构体。
+
+**Potential contributions (verify against the full paper)**
+- 利用隐藏对称性识别实现高效骨架构建
+- 红ox中性镍催化的自由基交叉偶联克服电子和立体障碍
+- 生物模拟的氧化环收缩完成复杂天然产物合成
+
+**Research significance**
+
+该研究展示了自由基片段偶联在复杂天然产物合成中的强大潜力，通过巧妙的对称性识别和化学选择性操作，实现了对映体富集和高效合成。该方法为类似结构天然产物的合成提供了新思路，特别是在处理电子和立体障碍方面具有重要价值。
 
 ### 12. Synergistic Iminium and Manganese Catalysis: Highly Stereoselective and Modular β-Alkenylation/Arylation of α,β-Unsaturated Aromatic Aldehydes
 
@@ -400,10 +420,20 @@ Abstract Precise control of excited-state intermediates in visible-light-induced
 - **Relevance score:** 68
 - **Research tags:** Photocatalysis
 - **DOI:** https://doi.org/10.1002/chem.71993
+- **TOC graphic:** https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/d8185994-1f53-4ba5-9142-a70acd80edda/chem71993-gra-0001-m.png
 
-**Publisher / indexed abstract excerpt**
+**AI-assisted Chinese summary**
 
-The collective total synthesis of four different types of bisindole alkaloids was achieved based on the iridium-catalyzed reductive bifunctionalization of chiral δ-lactams (11–16 steps). The Aspidosperma alkaloids were synthesized by a key transformation that included the iridium-catalyzed hydrosilylation, Michael addition, and [3+2]-cycloaddition. The Eburnane alkaloids were accessible by the iridium-catalyzed hydrosilylation and a photoredox-catalyzed (3+2) annulation. ABSTRACT The collective total synthesis of the Aspidosperma–Eburnane and Aspidosperma–Aspidosperma bisindole alkaloids based on an iridium-catalyzed reductive bifunctionalization is reported. In the synthesis of the precursor to monomeric Aspidosperma alkaloids, the reductive bifunctionalization of a δ-lactam is used as the key transformation, which includes an iridium-catalyzed hydrosilylation of the amide carbonyl, Mic
+本文报道了一种统一的策略，用于合成四种不同类型的双吲哚生物碱，包括Aspidosperma–Eburnane和Aspidosperma–Aspidosperma双吲哚生物碱。该方法基于铱催化还原双功能化反应，通过关键转化步骤如氢化硅化、迈克尔加成和[3+2]环加成，实现了多种生物碱的协同全合成。该策略适用于Eburnane生物碱的合成，并展示了高效的总合成路径。
+
+**Potential contributions (verify against the full paper)**
+- 开发了一种统一的合成策略，适用于多种双吲哚生物碱的协同全合成。
+- 利用铱催化还原双功能化反应作为关键步骤，实现高效构建复杂分子结构。
+- 结合光催化和氢化硅化反应，为双吲哚生物碱的合成提供了新的方法学贡献。
+
+**Research significance**
+
+该研究通过一种统一的合成策略，成功实现了多种双吲哚生物碱的协同全合成，展示了铱催化和光催化在复杂分子构建中的应用价值。该方法不仅提高了合成效率，还为相关生物碱的合成提供了新的思路和方法学支持。
 
 ## Interpretation notes
 
