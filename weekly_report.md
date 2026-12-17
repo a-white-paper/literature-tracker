@@ -1,15 +1,15 @@
 # Literature Tracker — Weekly Literature Report
 
 **Reporting period:** 2026-12-14 to 2026-12-20
-**Papers in archive for this period:** 64
+**Papers in archive for this period:** 69
 
 ## Research-topic distribution
-- Photocatalysis: 32
-- Boron Chemistry: 15
-- Electrochemistry: 11
+- Photocatalysis: 36
+- Boron Chemistry: 16
+- Electrochemistry: 12
+- Skeletal Editing: 6
 - Decarboxylative Coupling: 6
 - Cu Catalysis: 5
-- Skeletal Editing: 5
 - Difluoromethylation: 3
 
 ## Selected papers
@@ -91,6 +91,7 @@ Abstract Radical-involved organic reactions have become a cornerstone for synthe
 - **Relevance score:** 84
 - **Research tags:** Boron Chemistry
 - **DOI:** https://doi.org/10.1002/anie.8546960
+- **TOC graphic:** https://onlinelibrary.wiley.com/cms/asset/b89423ff-e31a-4b68-bb0d-e19bbe29c5d1/anie76234-gra-0001-m.png
 
 **Publisher / indexed abstract excerpt**
 
@@ -131,7 +132,19 @@ Abstract We present a direct oxidative alkyl–alkyl cross-coupling of C(sp 3 )�
 
 该研究通过溶剂切换实现了同一反应体系下不同产物的生成，为构建多样的环状骨架提供了新的方法学。同时，产物的多种衍生化方式展示了其在有机合成中的广泛用途，为后续的药物开发和材料合成提供了新的思路。
 
-### 8. A Direct, Photomediated, Decarboxylative Copper-Catalyzed C–N Coupling between Bicyclo[1.1.1]pentane Carboxylic Acids and Lactams
+### 8. Total Synthesis of Diterpenoid Alkaloid Cossonidine Featuring a Bridgehead Amine–Borane Complexation Paradigm
+
+- **Journal:** Angewandte Chemie International Edition
+- **Publication date:** 2026-12-16
+- **Relevance score:** 78
+- **Research tags:** Photocatalysis, Boron Chemistry
+- **DOI:** https://doi.org/10.1002/anie.5938264
+
+**Publisher / indexed abstract excerpt**
+
+A total synthesis of the bridgehead‐amine diterpenoid alkaloid cossonidine is described, featuring a unique “center‐to‐periphery” ring‐construction sequence, double use of the “latency‐exposure” strategy, and the strategic application of borane complexation. Quick generation of the tetrahydroisoquinoline (THIQ) framework, photochemical Giese cyclization, and proximity‐promoted intramolecular Diels–Alder cycloaddition served as key reactions in the synthesis. ABSTRACT A new total synthesis of the diterpenoid alkaloid cossonidine is reported, featuring a “center‐to‐periphery” ring‐assembly strategy and a dual “latency–exposure” tactic. Key reactions include an isochromenylium‐based annulation to forge the tetrahydroisoquinoline core and the N─C6/C14─C20 linkages, a photochemical Giese cyclization to install the strained C10─C20 bond, and a bulky triisopropylsilyl‐assisted intramolecular Di
+
+### 9. A Direct, Photomediated, Decarboxylative Copper-Catalyzed C–N Coupling between Bicyclo[1.1.1]pentane Carboxylic Acids and Lactams
 
 - **Journal:** ChemRxiv
 - **Publication date:** 2026-12-14
@@ -143,7 +156,7 @@ Abstract We present a direct oxidative alkyl–alkyl cross-coupling of C(sp 3 )�
 
 Bicyclo[1.1.1]pentanes (BCPs) are valuable in medicinal chemistry as sp3-rich bioisosteres of the phenyl ring, yet methods for their installation into complex molecules remain circuitous. We report a direct, visible-light-driven decarboxylative copper-catalyzed C–N coupling of BCP carboxylic acids with lactams. The transformation proceeds by cooperative copper/iridium photoredox catalysis under mild, air-tolerant conditions using an inexpensive, readily available terminal oxidant, and couples native carboxylic acids, without activated redox auxiliaries or prefunctionalized partners, to a diverse range of lactams. Mechanistically, the reaction is proposed to proceed by photoredox-mediated generation of a bicycloalkyl radical from the carboxylate followed by copper-mediated C–N bond formation. This strategy provides a general, practical entry to nitrogen-functionalized strained hydrocarbon
 
-### 9. Skeletal Editing of Acyclic All-Carbon Quaternary Stereocenters via Nickel-Catalyzed Dyotropic Rearrangement
+### 10. Skeletal Editing of Acyclic All-Carbon Quaternary Stereocenters via Nickel-Catalyzed Dyotropic Rearrangement
 
 - **Journal:** Journal of the American Chemical Society
 - **Publication date:** 2026-12-14
@@ -165,7 +178,19 @@ Bicyclo[1.1.1]pentanes (BCPs) are valuable in medicinal chemistry as sp3-rich bi
 
 该方法为构建无环全碳四级中心提供了新的策略，突破了传统骨架重排对活化基团的依赖，具有广泛的应用前景。该方法在药物化学领域具有重要价值，能够用于合成具有生物活性的药物骨架，如GlyT1抑制剂前体和verapamil类似物。
 
-### 10. Synergistic Iminium and Manganese Catalysis: Highly Stereoselective and Modular β-Alkenylation/Arylation of α,β-Unsaturated Aromatic Aldehydes
+### 11. 11‐Step Synthesis of (+)‐Roussoellatide
+
+- **Journal:** Angewandte Chemie International Edition
+- **Publication date:** 2026-12-17
+- **Relevance score:** 76
+- **Research tags:** Skeletal Editing
+- **DOI:** https://doi.org/10.1002/anie-26-23746
+
+**Publisher / indexed abstract excerpt**
+
+An 11-step total synthesis of (+)-roussoellatide leverages hidden symmetry, a redox-neutral nickel-catalyzed radical cross-coupling, and biomimetic oxidative ring contraction. Resolution of a key hydrazine adduct provides access to the natural enantiomer while enabling recycling of the undesired antipode. ABSTRACT A concise 11-step total synthesis of roussoellatide is disclosed. This structurally unprecedented marine fungal metabolite, characterized by the unusual linkage of a dichlorinated cyclopentenone and a densely functionalized cyclohexene, was assembled in a highly convergent manner. Strategic recognition of hidden symmetry in the cyclohexenyl domain, combined with a redox-neutral Ni-catalyzed radical cross-coupling (RCC) of a meso -diene with an aromatic fragment, enabled rapid construction of the core skeleton while establishing the relative configuration of all key stereocenter
+
+### 12. Synergistic Iminium and Manganese Catalysis: Highly Stereoselective and Modular β-Alkenylation/Arylation of α,β-Unsaturated Aromatic Aldehydes
 
 - **Journal:** Organic Letters
 - **Publication date:** 2026-12-15
@@ -187,7 +212,7 @@ Bicyclo[1.1.1]pentanes (BCPs) are valuable in medicinal chemistry as sp3-rich bi
 
 该方法为不对称催化提供了新的策略，通过亚胺与锰的协同作用，在高温条件下实现高立体选择性的β-烯基化/芳基化反应。该方法具有广泛的底物兼容性和功能团耐受性，同时避免了复杂手性配体的使用，具有重要的合成应用价值，特别是在药物合成领域。
 
-### 11. Dynamic Kinetic Asymmetric 1,2‐Rearrangement Enabled the Construction of Contiguous Stereocenters
+### 13. Dynamic Kinetic Asymmetric 1,2‐Rearrangement Enabled the Construction of Contiguous Stereocenters
 
 - **Journal:** Angewandte Chemie International Edition
 - **Publication date:** 2026-12-15
@@ -200,7 +225,7 @@ Bicyclo[1.1.1]pentanes (BCPs) are valuable in medicinal chemistry as sp3-rich bi
 
 The first example of a dynamic kinetic asymmetric 1,2‐rearrangement for assembling consecutive stereocenters is reported. Specifically, a tailor‐made bisoxazoline ligand enables the highly diastereo‐ and enantioselective benzilic ester rearrangement of racemic α‐substituted vicinal diketones. The unconventional reaction pathway and the origin of the stereochemical outcomes of this transformation are elucidated. ABSTRACT Constructing consecutive chiral centers and developing stereoconvergent strategies starting from racemic substrates represent significant challenges in organic synthesis. Here, we report the first example of a dynamic kinetic asymmetric 1,2‐rearrangement for assembling such stereogenic motifs. Specifically, we achieve the highly diastereo‐ and enantioselective benzilic ester rearrangement of racemic α‐substituted 1,2‐diketones enabled by a tailor‐made bisoxazoline ligand.
 
-### 12. Driving Closed-Loop Photooxidative Transformations Using Efficient Thiazolothiazole Photocatalysts
+### 14. Driving Closed-Loop Photooxidative Transformations Using Efficient Thiazolothiazole Photocatalysts
 
 - **Journal:** ChemRxiv
 - **Publication date:** 2026-12-14
@@ -212,7 +237,7 @@ The first example of a dynamic kinetic asymmetric 1,2‐rearrangement for assemb
 
 Thiazolo(5,4-d)thiazole (TTz) organic derivatives are attractive materials for photochemical applications due to their low-cost, single-reaction-step syntheses, non-halogenated, and high photochemically stable TTz heterobicyclic core. There is a strong effort to expand and develop new photochemically active materials as organic photoredox catalysts to expand the number of available photocatalyst tools, potentially opening new synthetic pathways. Here we demonstrate the ability of a series of highly fluorescent (Φ F = 0.58 – 0.99) dipyridinium TTz 2+ photocatalysts to drive the formal addition of potassium organoborates (alkyl-BF 3 K) to imines with excellent efficiencies (isolated yields ~90%), surprisingly low catalyst loading (0.05-0.2 mol%), and with high photocatalyst turnover numbers (TON max = 753). This represents a >43% product yield improvement compared to the existing iridium c
 
-### 13. Divergent peripheral and skeletal editing of azaarenes enabled by ion-pair organophotocatalysis
+### 15. Divergent peripheral and skeletal editing of azaarenes enabled by ion-pair organophotocatalysis
 
 - **Journal:** ChemRxiv
 - **Publication date:** 2026-12-14
@@ -224,7 +249,7 @@ Thiazolo(5,4-d)thiazole (TTz) organic derivatives are attractive materials for p
 
 Herein, we describe an ion-pair organophotocatalytic strategy that enables molecular editing of azaarenes, allowing the divergent synthesis of functionalized quinolines and indoles from the same quinoline precursors. Mechanistically, photoexcitation of the in situ-formed diarylquinolinium phosphate catalyst pair accesses dichotomic solvent-dependent charge-transfer channels, which evolves into a quinolinium and a phosphate radical as key enabling species. Such a radical pair, distinguished by their philicities and redox properties, then operates in concert to orchestrate bidirectional diversification of pharmaceutically relevant azaarenes. In CHCl3, organophotocatalytic peripheral methylation and alkylations of quinolines and other azaarenes proceed efficiently with only a slight excess of MeOH or other (un)functionalized alkanes. By contrast, the same catalytic manifold, under simple so
 
-### 14. Photocatalytic Regioselective Functionalization of Propane and n‐Butane Through Nickel‐Mediated Radical Locking‐and‐Release
+### 16. Photocatalytic Regioselective Functionalization of Propane and n‐Butane Through Nickel‐Mediated Radical Locking‐and‐Release
 
 - **Journal:** Angewandte Chemie International Edition
 - **Publication date:** 2026-12-14
@@ -237,7 +262,7 @@ Herein, we describe an ion-pair organophotocatalytic strategy that enables molec
 
 The merger of hydrogen atom transfer photocatalysis and nickel catalysis enables highly regioselective functionalization of gaseous propane and n -butane. Density functional theory studies reveal that selectivity is determined after hydrogen atom abstraction through a nickel-mediated radical-locking mechanism, where the metal acts as an alkyl radical reservoir, selectively releasing secondary radicals while sequestering primary ones. ABSTRACT Gaseous alkanes constitute the most abundant carbon feedstock, yet their direct utilization in synthesis remains challenging due to their gaseous nature and the inertness of their C(sp 3 )–H bonds. Regioselective functionalization of C 3 and C 4 alkanes, such as propane and n -butane, poses an additional significant challenge. Herein, we report a dual catalysis platform that departs from conventional photocatalytic hydrogen atom transfer (HAT) strat
 
-### 15. Regioselective Deacetylation of Diverse Peracetylated C -Glycopyranosides by Organoboron Dichlorides (RBCl 2 , R = Ph, n -Hexyl and c -Hexyl)
+### 17. Regioselective Deacetylation of Diverse Peracetylated C -Glycopyranosides by Organoboron Dichlorides (RBCl 2 , R = Ph, n -Hexyl and c -Hexyl)
 
 - **Journal:** The Journal of Organic Chemistry
 - **Publication date:** 2026-12-16
@@ -259,7 +284,7 @@ The merger of hydrogen atom transfer photocatalysis and nickel catalysis enables
 
 该研究通过开发新型有机硼二氯化物，为C-糖苷的区域选择性脱乙酰基反应提供了更高效的催化剂，拓展了该反应的底物范围和应用领域。该方法在合成新型药物和稀有糖类方面展现了良好的实用性，为后续的有机合成提供了新的思路和工具。
 
-### 16. 4-Aminopyridines to 1,3,5-Triazines: Skeletal Editing through Tetratomic Swap from CCCC to CNCN
+### 18. 4-Aminopyridines to 1,3,5-Triazines: Skeletal Editing through Tetratomic Swap from CCCC to CNCN
 
 - **Journal:** Organic Letters
 - **Publication date:** 2026-12-15
@@ -272,7 +297,7 @@ The merger of hydrogen atom transfer photocatalysis and nickel catalysis enables
 
 Abstract Skeletal editing of widely available pyridine via atom replacement has garnered significant recent interest; however, current efforts have been largely confined to single- and dual-atom swaps, with multiatom replacement strategies remaining underdeveloped. Herein, we report an unprecedented four-atom CCCC-to-CNCN transmutation that enables the first synthesis of 1,3,5-triazine from 4-aminopyridine. This transformation leverages the facile defluorination of an NCF 3 -Zincke-type intermediate, representing the seminal application of pyridine N -trifluoromethylation activation in skeletal editing reactions.
 
-### 17. Catalyst‐Free Photochemical Three‐Component Alkyl‐Hydroxyalkylation of Alkenes via Direct C(sp3)─H Functionalization
+### 19. Catalyst‐Free Photochemical Three‐Component Alkyl‐Hydroxyalkylation of Alkenes via Direct C(sp3)─H Functionalization
 
 - **Journal:** Advanced Synthesis & Catalysis
 - **Publication date:** 2026-12-14
@@ -294,7 +319,7 @@ Abstract Skeletal editing of widely available pyridine via atom replacement has 
 
 该研究提供了一种新颖的光化学反应方法，能够在无需催化剂的情况下实现烯烃的高效转化，生成结构多样的醇类产物，并进一步氧化为酮类化合物，为正式烯烃烷基酰化提供了一种简洁路线。此外，产物表现出广谱的杀菌活性，显示出该三组分平台在农业杀菌剂发现中的潜在应用价值。
 
-### 18. Allylic C(sp 3 )−H Arylation Enabled by Photoinduced HAT/Nickel Dual Catalysis in Continuous Flow
+### 20. Allylic C(sp 3 )−H Arylation Enabled by Photoinduced HAT/Nickel Dual Catalysis in Continuous Flow
 
 - **Journal:** ACS Catalysis
 - **Publication date:** 2026-12-16
@@ -307,7 +332,7 @@ Abstract Skeletal editing of widely available pyridine via atom replacement has 
 
 Abstract Direct, site-selective arylation of allylic C(sp 3 )−H bonds is highly desirable yet remains challenging, owing to difficulties in controlling chemo- and regioselectivity. Here, we report a continuous-flow TBADT/nickel dual-catalytic platform for the highly regioselective allylic C(sp 3 )−H arylation of unactivated cyclic alkenes with (hetero)aryl bromides. Whereas batch photochemistry suffers from limited photon penetration and poor scalability, continuous-flow microreactors overcome these photon-transport limitations, shortening an 18 h batch reaction to a 15 min residence time and enabling a 50 mmol-scale synthesis. Operating under redox-neutral conditions, the method exhibits broad functional-group tolerance and is applicable to structurally diverse alkenes and late-stage functionalization of complex bioactive molecules. Mechanistic experiments and DFT calculations indicate 
 
-### 19. Synthesis of Fused Indolin-3-ones via Pd-Catalyzed Cascade Reaction of Acetonitrile-Tethered Isatins with Arylboronic Acids
+### 21. Synthesis of Fused Indolin-3-ones via Pd-Catalyzed Cascade Reaction of Acetonitrile-Tethered Isatins with Arylboronic Acids
 
 - **Journal:** The Journal of Organic Chemistry
 - **Publication date:** 2026-12-14
@@ -329,7 +354,7 @@ Abstract Direct, site-selective arylation of allylic C(sp 3 )−H bonds is highl
 
 该研究提供了一种高效合成融合吲啉-3-酮的新方法，扩展了异苯胺C2羰基的反应性，并为构建新的融合骨架提供了创新途径。该方法具有广泛的应用前景，特别是在生物活性化合物的合成中。
 
-### 20. Palladium‐Catalyzed Three‐Component Coupling of Styrenes With C1 Synthons to Form Gem‐Borylsilyl Alkenes
+### 22. Palladium‐Catalyzed Three‐Component Coupling of Styrenes With C1 Synthons to Form Gem‐Borylsilyl Alkenes
 
 - **Journal:** Angewandte Chemie International Edition
 - **Publication date:** 2026-12-14
@@ -342,7 +367,7 @@ Abstract Direct, site-selective arylation of allylic C(sp 3 )−H bonds is highl
 
 A Pd-catalyzed three-component gem -borylsilyl olefinative functionalization of styrenes uses borylsilyl dibromomethanes as C 1 synthons. Initiated by single electron transfer, the cascade reaction enables selective C─Br bond activation and the one-step synthesis of multifunctional gem -borylsilyl alkenes with excellent chemo-, regio-, and stereoselectivity. This strategy provides a new synthetic approach to gem -borylsilyl alkenes. ABSTRACT Gem -borylsilyl alkenes are versatile synthetic intermediates for the construction of structurally diverse and functionalized olefins. However, their modular synthesis remains challenging. Herein, we report a palladium-catalyzed three-component coupling of borylsilyl dibromomethanes, styrenes, and nucleophiles for the direct synthesis of multifunctional gem -borylsilyl alkenes. This transformation employs borylsilyl dibromomethanes as versatile C 1 s
 
-### 21. Photoinduced Step-Growth Radical Polymerization via 1,2-Aryl Migration
+### 23. Photoinduced Step-Growth Radical Polymerization via 1,2-Aryl Migration
 
 - **Journal:** Journal of the American Chemical Society
 - **Publication date:** 2026-12-14
@@ -355,7 +380,7 @@ A Pd-catalyzed three-component gem -borylsilyl olefinative functionalization of 
 
 Abstract Radical polymerization represents a powerful strategy for constructing polymeric materials, yet conventional chain-growth mechanisms often limit backbone structural diversity. Step-growth radical polymerization has emerged as a complementary approach that enables the incorporation of functional groups into polymer main chains through efficient radical-based coupling or addition reactions. Despite its versatility, the range of elementary reactions exploited in step-growth radical polymerization remains largely confined to these two modes. Here, we expand this mechanistic scope by reporting a photoinduced step-growth radical polymerization between allylic alcohol-bearing dienes and activated bis(haloalkane)s, which proceeds via a distinctive 1,2-aryl migration pathway. Upon radical addition to the diene, the resulting alkyl radical undergoes a spirocyclization-aryl shift sequence 
 
-### 22. Cage-Confined Enzyme-Mimetic Photocatalysis Enables Reaction-Network Editing for Enantioselective [4 + 2] Photocycloadditions
+### 24. Cage-Confined Enzyme-Mimetic Photocatalysis Enables Reaction-Network Editing for Enantioselective [4 + 2] Photocycloadditions
 
 - **Journal:** Journal of the American Chemical Society
 - **Publication date:** 2026-12-14
@@ -368,43 +393,17 @@ Abstract Radical polymerization represents a powerful strategy for constructing 
 
 Abstract Precise control of excited-state intermediates in visible-light-induced photochemical reactions remains a fundamental challenge in synthetic chemistry. Here, we report an enzyme-mimetic catalytic system based on a chiral photosensitive metal–organic cage (PMOC) that dynamically edits divergent photocycloaddition networks under visible-light irradiation, achieving the first asymmetric [4 + 2] photocycloaddition between pyranones and cinnamates with exceptional chemo-, regio-, diastereo-, and enantioselectivity (up to 98% yield, 98% ee, >20:1 dr). Notably, the regio- and diastereoselectivity of this process are opposite to those of classic thermal [4 + 2] cycloadditions, providing a valuable complementary approach to pyranone transformations. This network editing stems from the cage’s capacity to capture and enrich trace reactive species through host–guest interactions, shifting d
 
-### 23. Nickel(II) Pincer Complex Mediated C–O Bond Formation for Aryl Ether Synthesis
+### 25. Development of Unified Approach to Aspidosperma–Eburnane and Aspidosperma–Aspidosperma Bisindole Alkaloids: Collective Total Synthesis of Strempeliopidine, Mekongenine B, Taberyunine E and Conofoline
 
-- **Journal:** ACS Omega
-- **Publication date:** 2026-12-15
-- **Relevance score:** 68
-- **Research tags:** Electrochemistry, Photocatalysis
-- **DOI:** https://doi.org/10.1021/acsomega.6c10636
-- **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c10636/1/ao6c10636_0014.png?Expires=2147483647&Signature=oBY9Jqba0aucP6XVEJyBDUUnF80AlyTfzEHw2vCWKenZ9iFtKDwm2vYjwSfvNoiE--C-GO0cWvQOWa7zlf7xqJaZOGroozs2egCWzvR4FVuysPLuHBJIBeT0Vcuxkr1TKw9Qgwdcxiikp4K2r6c0LewA8ll3ggjzHUQMOp-MduSv~7mOIgZsiRcdhoZR4-rQOivT02tc-iYJ-jO5dTlNCecO5yUu37BLFsZjehCB1P~H0m7~6kkV4xTV6iz6T7hjHbIBuL2Xy6PQ0-VEzYAZC1Hf32kLPJDFL2o5CZWKvLmE2piuTO87p63jpynPS2zKmZcKOMD8PO-0J8X8rOFtOw__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
-
-**Publisher / indexed abstract excerpt**
-
-Abstract An amide-based Ni(II) pincer complex ( 2 ), previously established for C–C and C–N bond formation, is applied here to C–O cross-coupling for the first time. At a loading of only 0.2 mol % in DMSO with lithium hexamethyldisilazide (LiHMDS) at 110 °C for 120 min under argon, complex ( 2 ) converts aryl halides into 50 structurally distinct aryl ethers, with turnover numbers reaching 368 ± 3; 15 representative products were isolated in 48–84% yield. This loading is an order of magnitude below that of comparable nickel and copper systems, which typically require 5 mol %. The electrophiles span the full halide series: aryl chlorides are used throughout, and six ethers are formed from monofluoroarenes, in which the strong C–F bond is the one activated. The reaction is site-selective, functionalizing one C–X bond of a dihaloarene and leaving the second halide intact for further elabora
-
-### 24. A Unified Visible‐Light Photoredox Strategy for the Intramolecular Assembly of Oxindoles and Indolines
-
-- **Journal:** Advanced Synthesis & Catalysis
-- **Publication date:** 2026-12-14
+- **Journal:** Chemistry - A European Journal
+- **Publication date:** 2026-12-16
 - **Relevance score:** 68
 - **Research tags:** Photocatalysis
-- **DOI:** https://doi.org/10.1002/adsc.70944
-- **TOC graphic:** https://advanced.onlinelibrary.wiley.com/cms/asset/8e7dfa0f-71e5-4f80-afa6-5553ff678b68/adsc70944-blkfxd-0001-m.png
+- **DOI:** https://doi.org/10.1002/chem.71993
 
 **Publisher / indexed abstract excerpt**
 
-Oxindoles and indolines are privileged nitrogen‐containing heterocycles widely found in pharmaceuticals and bioactive compounds. Herein, we report an unprecedented and unified photoredox strategy that enables the divergent intramolecular assembly of both scaffolds from closely related precursors. By tuning the oxidatively cleavable group, the reaction pathway can be selectively directed toward carbamoyl radical formation, affording oxindoles, or alkyl‐radical generation, yielding indolines. The transformation proceeds via a Giese‐type addition to activated alkenes followed by intramolecular cyclization under mild visible‐light irradiation. The protocol employs inexpensive organic photocatalysts, operates under simple conditions, and exhibits broad functional group tolerance with good efficiency across a diverse substrate scope. Mechanistic studies, including radical trapping, deuterium‐l
-
-### 25. Correction to “Copper-Photocatalyzed 1,2-Boron Migrative Alkylation of β -Boryl NHPI Esters with Cyclopropanols”
-
-- **Journal:** Organic Letters
-- **Publication date:** 2026-12-16
-- **Relevance score:** 66
-- **Research tags:** Photocatalysis, Boron Chemistry
-- **DOI:** https://doi.org/10.1021/acs.orglett.6c05120
-
-**Publisher / indexed abstract excerpt**
-
-National Natural Science Foundation of China10.13039/50110000180922501109
+The collective total synthesis of four different types of bisindole alkaloids was achieved based on the iridium-catalyzed reductive bifunctionalization of chiral δ-lactams (11–16 steps). The Aspidosperma alkaloids were synthesized by a key transformation that included the iridium-catalyzed hydrosilylation, Michael addition, and [3+2]-cycloaddition. The Eburnane alkaloids were accessible by the iridium-catalyzed hydrosilylation and a photoredox-catalyzed (3+2) annulation. ABSTRACT The collective total synthesis of the Aspidosperma–Eburnane and Aspidosperma–Aspidosperma bisindole alkaloids based on an iridium-catalyzed reductive bifunctionalization is reported. In the synthesis of the precursor to monomeric Aspidosperma alkaloids, the reductive bifunctionalization of a δ-lactam is used as the key transformation, which includes an iridium-catalyzed hydrosilylation of the amide carbonyl, Mic
 
 ## Interpretation notes
 
