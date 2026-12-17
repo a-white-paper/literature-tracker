@@ -58,6 +58,31 @@ class HistoricalFeedTests(unittest.TestCase):
         self.assertNotIn("newerThan", late)
         self.assertNotIn("continuation", early)
 
+    def test_issue_window(self):
+        """Prefer an in-range print date for only the journal with the unresolved DOI."""
+        feed = issue_feed(DOI)
+        moment = datetime(2026, 12, 17, 14, tzinfo=timezone.utc)
+        issue = datetime(2026, 11, 25, tzinfo=timezone.utc)
+        invalid = [moment.date(), moment.replace(month=10).date()]
+        self.assertNotIn("newerThan", parse_qs(issue_query(feed, moment, invalid)))
+        query = parse_qs(issue_query(feed, moment, [issue.date(), *invalid]))
+        self.assertEqual(query["newerThan"], [str(int(issue.timestamp() * 1000))])
+        self.assertNotIn("continuation", query)
+        self.assertEqual(query["count"], ["50"])
+
+    def test_print_date_evidence(self):
+        """Partial, invalid or ambiguous dates cannot displace a usable issue window."""
+        link = "https://pubs.acs.org/jacsat/article/148/46/50331/5468934/All-Visible"
+        valid = {"DOI": DOI, "resource": {"primary": {"URL": link}}}
+        with patch("feed_history.urlopen") as fetch:
+            read = fetch.return_value.__enter__.return_value.read
+            for parts in [[[2026, 11, 25]], [[2026, 11]], [[2026, 2, 31]], None, [[True, 1, 1]]]:
+                row = {**valid, "published-print": {"date-parts": parts}}
+                read.return_value = json.dumps({"message": {"items": [row]}}).encode()
+                dates = {}
+                self.assertEqual(issue_registry({DOI}, dates=dates), {link: DOI})
+                self.assertEqual(dates, {DOI: datetime(2026, 11, 25).date()} if parts == [[2026, 11, 25]] else {})
+
     def test_issue_registry(self):
         """Reject foreign hosts, conflicting DOI bindings and wrong journal paths."""
         link = "https://pubs.acs.org/jacsat/article/148/46/50331/5468934/All-Visible"
