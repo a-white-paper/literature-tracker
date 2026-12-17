@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "model": "Qwen3-4B-Q4_K_M",
   "papers": {
     "10.1021/acs.orglett.6c04080": {
@@ -550,6 +550,69 @@
       "source_fingerprint": "c1cca0f36699c6ed96a5015575630c0d3b6b7f9845630fe28ef45314a086dfb8",
       "model": "Qwen3-4B-Q4_K_M",
       "updated_at": "2026-12-16T05:33:52.309977+00:00"
+    },
+    "10.1021/acs.joc.6c02366": {
+      "summary_zh": "本文报道了一种协同的有机光还原/伯恩斯碱催化体系，用于正式的德梅奥/醛缩合反应合成多取代的环己-2-烯酮。该方法具有广泛的底物范围、温和的反应条件和良好的官能团耐受性。通过简单切换碱为碳酸钠，可选择性地生成1,5-二羰基中间体，克服了传统德梅奥反应中常见的立体和电子限制。该方法的实用性通过克级反应、产物衍生化和雌激素衍生物的后期官能化得到验证。",
+      "novelty_points": [
+        "开发了一种协同的光催化/碱催化体系，实现德梅奥/醛缩合反应的高效合成",
+        "通过切换碱种类选择性生成关键中间体，突破传统反应的立体和电子限制",
+        "展示了该方法在克级反应和官能团耐受性方面的应用价值"
+      ],
+      "significance_zh": "该研究提供了一种高效合成多取代环己-2-烯酮的新方法，具有广泛的底物适用性和温和的反应条件。通过创新的碱切换策略，克服了传统德梅奥反应的局限性，为复杂分子的合成提供了新的思路。该方法在克级反应和官能团耐受性方面的应用进一步证明了其合成实用性。",
+      "caveats_zh": [
+        "摘要未明确说明反应的区域选择性和立体化学控制细节",
+        "未提供关于催化剂回收利用或反应可持续性的信息",
+        "未详细描述中间体的结构鉴定方法和机理验证的实验数据"
+      ],
+      "title": "Synergistic Organophotoredox/Brønsted Base-Catalyzed Formal de Mayo/Aldol Cascade for the Synthesis of Multisubstituted Cyclohex-2-enones",
+      "journal": "The Journal of Organic Chemistry",
+      "date": "2026-12-15",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "0130c63e316ad877151f6f6034bddaf7f5fcbb02584616f42f0cfb45adea05c8",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-17T04:28:26.179835+00:00"
+    },
+    "10.1021/acs.joc.6c01947": {
+      "summary_zh": "本文开发了三种新型有机硼二氯化物（PhBCl₂、n-己基BCl₂和c-己基BCl₂）作为路易斯酸，用于对多种C-糖吡喃糖苷进行区域选择性脱乙酰基反应。与BCl₃相比，这些化合物的有机取代基通过立体和电子效应降低了其脱乙酰基活性。实验表明，这些化合物在底物范围、产率和区域异构体生成方面均优于BCl₃，尤其适用于对乙酰基的6-脱氧C-糖苷和天然C-糖苷。该方法在合成新型SGLT2抑制剂和稀有糖类方面展现了应用价值。",
+      "novelty_points": [
+        "开发了三种新型有机硼二氯化物作为路易斯酸用于区域选择性脱乙酰基反应",
+        "有机取代基通过立体和电子效应影响路易斯酸活性",
+        "在更广的底物范围内实现更高的产率和区域异构体生成"
+      ],
+      "significance_zh": "该研究通过开发新型有机硼二氯化物，为C-糖苷的区域选择性脱乙酰基反应提供了更高效的催化剂，拓展了该反应的底物范围和应用领域。该方法在合成新型药物和稀有糖类方面展现了良好的实用性，为后续的有机合成提供了新的思路和工具。",
+      "caveats_zh": [
+        "有机取代基对路易斯酸活性的影响机制尚需进一步明确",
+        "不同取代基对反应选择性的具体影响仍需系统研究",
+        "实际应用中可能需要优化反应条件以提高效率和选择性"
+      ],
+      "title": "Regioselective Deacetylation of Diverse Peracetylated C -Glycopyranosides by Organoboron Dichlorides (RBCl 2 , R = Ph, n -Hexyl and c -Hexyl)",
+      "journal": "The Journal of Organic Chemistry",
+      "date": "2026-12-16",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "7e61298b7cb65f0f646d7c288624440cadee887c4e40ee6021f0bb922205e80f",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-17T04:30:28.240790+00:00"
+    },
+    "10.1021/acs.joc.6c02295": {
+      "summary_zh": "本文报道了一种新型的2-吡啶基二甲氨基三嗪配体，用于铱催化的高度区域选择性C−H硼化反应，适用于（杂）芳烃的转化。该方法具有广泛的底物范围和良好的官能团耐受性，可高效生成目标硼化产物。此外，该方法还可用于药物相关分子的后期C−H硼化，显示出良好的区域选择性和产率。该协议为复杂生物活性分子的C−H硼化提供了高效且实用的策略。",
+      "novelty_points": [
+        "开发了一种新型的2-吡啶基二甲氨基三嗪配体，用于铱催化的C−H硼化反应。",
+        "该配体实现了对（杂）芳烃的高度区域选择性转化，具有广泛的底物适用性。",
+        "该方法适用于药物相关分子的后期C−H硼化，具有良好的区域选择性和产率。"
+      ],
+      "significance_zh": "该研究提出了一种高效且实用的铱催化的C−H硼化方法，适用于多种（杂）芳烃和复杂生物活性分子的转化。该方法具有广泛的底物适用性和良好的官能团耐受性，为药物开发和有机合成提供了新的工具和策略。",
+      "caveats_zh": [
+        "摘要未明确说明配体的合成方法和反应条件的具体细节。",
+        "未提及该方法在不同溶剂或温度条件下的适用性及稳定性。",
+        "未提供与其他已知C−H硼化方法的性能对比数据。"
+      ],
+      "title": "A 2-Pyridyl-Dimethylamino Triazine Ligand Enables Highly Regio-Selective Ir-Catalyzed C−H Borylation of (Hetero)arenes",
+      "journal": "The Journal of Organic Chemistry",
+      "date": "2026-12-16",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "3fd8e8a95d4ba31796772405c37886bcc80cf4bd8e51cef3f9114229daa56725",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-17T04:32:11.992035+00:00"
     }
   }
 }
