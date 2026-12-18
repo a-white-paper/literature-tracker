@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "model": "Qwen3-4B-Q4_K_M",
   "papers": {
     "10.1021/acs.orglett.6c04080": {
@@ -676,6 +676,69 @@
       "source_fingerprint": "cc6f9e5b075c473dac5dd6f4a29f51620606bea4da23c24fc037d09aa7b7489b",
       "model": "Qwen3-4B-Q4_K_M",
       "updated_at": "2026-12-17T17:41:31.367431+00:00"
+    },
+    "10.1038/s41467-026-80611-8": {
+      "summary_zh": "该研究提出了一种基于光还原催化的策略，实现了芳香族化合物的18F/19F去氟化反应，并通过无痕核素试剂实现了区域选择性的放射性氟化。该方法不仅有助于活体代谢的实时可视化，还简化了前体与产物的分离过程。",
+      "novelty_points": [
+        "开发了一种新的核素试剂策略，实现区域选择性的放射性氟化",
+        "利用光还原催化实现18F/19F在芳香族化合物中的高效去氟化",
+        "提供了一种简便的前体-产物分离方法，提升放射性示踪剂的应用价值"
+      ],
+      "significance_zh": "该研究为活体成像中的放射性示踪剂合成提供了新的方法学支持，通过光还原催化策略实现了高效、选择性的放射性氟化反应，同时简化了前体与产物的分离过程，有助于提升放射性示踪剂在医学成像中的应用效率。",
+      "caveats_zh": [
+        "未明确说明核素试剂的具体化学结构和反应条件",
+        "未提供反应的底物范围和实际应用案例",
+        "未详细描述光还原催化剂的种类和反应机制"
+      ],
+      "title": "Photoredox-catalyzed 18 F/ 19 F-arene deoxyfluorination via traceless nucleofuges",
+      "journal": "Nature Communications",
+      "date": "2026-12-18",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "d04f7f9055b5fccbe8aee27707bd361800f4a9c3496cb6de874db7417d39c315",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-18T03:44:41.620488+00:00"
+    },
+    "10.1038/s41929-026-01666-w": {
+      "summary_zh": "该论文发表在《Nature Catalysis》上，标题为《多铜氧化酶介导的单碳插入用于芳香磺胺的骨架编辑》。文章指出，多铜氧化酶可以用于在芳香磺胺分子中插入单碳原子，从而实现分子骨架的编辑。这一方法为有机合成中的骨架修饰提供了新的策略。",
+      "novelty_points": [
+        "利用多铜氧化酶实现单碳插入，为骨架编辑提供新途径",
+        "该方法适用于芳香磺胺类化合物的修饰",
+        "为有机合成中的碳骨架重构提供了新的酶催化策略"
+      ],
+      "significance_zh": "该研究展示了多铜氧化酶在有机合成中的新应用，通过单碳插入实现分子骨架的编辑，为复杂有机物的合成提供了新的方法学支持。这种酶催化策略可能在药物开发和材料科学中具有重要价值。",
+      "caveats_zh": [
+        "摘要未提供具体实验条件和反应细节",
+        "未说明该方法的底物范围和适用性",
+        "未涉及与其他催化方法的性能对比"
+      ],
+      "title": "Publisher Correction: Multicopper oxidase-mediated single-carbon insertion for skeletal editing of aromatic sulfonamides",
+      "journal": "Nature Catalysis",
+      "date": "2026-12-17",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "a8611b98044859bf380fce8f2aef6c5785801f52694f73855ffc49805b4dcf40",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-18T03:47:09.032294+00:00"
+    },
+    "10.26434/chemrxiv.15014173/v1": {
+      "summary_zh": "该研究提出了一种在不对称有机催化中实现中间水平动力学证明的有界模型，探讨了通过选择性捕获和燃料驱动丢弃在催化剂结合的差向异构中间体上实现的第二检查点。模型展示了ee值的提升，但未实现任何化学实现。研究指出，当前的候选材料在机理上失败，三种新的丢弃机制仅作为可检验的假设存在，未被批准用于合成。研究还探讨了产品回收通道对判别器的影响，并强调了非对称捕获剂的重要性。",
+      "novelty_points": [
+        "提出了一种有界模型，用于分析不对称有机催化中中间水平动力学证明的可行性。",
+        "模型展示了通过选择性捕获和燃料驱动丢弃提升ee值的潜力，但未实现实际化学验证。",
+        "提出三种新的丢弃机制作为可检验的假设，但未被批准用于合成或构建。"
+      ],
+      "significance_zh": "该研究为不对称有机催化中的动力学证明提供了理论框架，探讨了中间水平检查点的可行性，并指出当前技术的局限性。研究强调了模型的可检验性，以及在实际化学实现中面临的挑战。同时，研究揭示了产品回收通道对判别器的影响，为未来研究提供了方向。",
+      "caveats_zh": [
+        "未实现任何化学验证，所有候选材料在机理上均失败。",
+        "提出的三种丢弃机制仅作为可检验的假设，未被批准用于合成。",
+        "模型的判别器依赖于多个参数，需进一步验证其在不同条件下的适用性。"
+      ],
+      "title": "Intermediate-Level Kinetic Proofreading in Asymmetric Organocatalysis: A Bounded Model, Discriminating Signatures, and the Absence of a Demonstrated Chemical Realisation",
+      "journal": "ChemRxiv",
+      "date": "2026-12-17",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "0ceaafaccd08a204f04c5422759dc920f72ca9d8b81f5a1eeaa01ca5000693e1",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-18T03:48:22.120592+00:00"
     }
   }
 }

@@ -1,10 +1,10 @@
 # Literature Tracker — Weekly Literature Report
 
 **Reporting period:** 2026-12-14 to 2026-12-20
-**Papers in archive for this period:** 70
+**Papers in archive for this period:** 71
 
 ## Research-topic distribution
-- Photocatalysis: 36
+- Photocatalysis: 37
 - Boron Chemistry: 16
 - Electrochemistry: 12
 - Skeletal Editing: 7
