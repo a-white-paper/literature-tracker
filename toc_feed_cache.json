@@ -8784,6 +8784,12 @@
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/14397633/most-recent"
   },
+  "10.1002/cbic.70642": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/51991ff9-c097-41c2-a037-8dab106d9e32/cbic70642-blkfxd-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/14397633/most-recent"
+  },
   "10.1002/celc.70352": {
     "evidence_version": 2,
     "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/df305e66-e0c3-4b4f-ad61-202728dbfc92/celc70352-blkfxd-0001-m.png",
@@ -11052,7 +11058,7 @@
   },
   "10.1002/ejoc.70955": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/58633de7-f882-456b-b8ef-22db7cfb1828/ejoc70955-blkfxd-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/aa984a80-027d-4e80-b521-bed354d193cc/ejoc70955-blkfxd-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/10990690/most-recent"
   },
@@ -11565,6 +11571,12 @@
   "10.1002/ejoc.71071": {
     "evidence_version": 2,
     "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/17b2c31b-2a86-44d4-9282-983ac5fb56a0/ejoc71071-blkfxd-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/10990690/most-recent"
+  },
+  "10.1002/ejoc.71072": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/1febfb58-2c35-40f6-a87f-f3cafdb1b134/ejoc71072-blkfxd-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/10990690/most-recent"
   },
@@ -24672,6 +24684,11 @@
     "seen": "2026-12-18",
     "source": "http://feeds.rsc.org/rss/GC"
   },
+  "10.1039/d6gc06128a": {
+    "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/gc/pap/10.1039_d6gc06128a/1/m_d6gc06128a-ga.png?Expires=2147483647&Signature=Mwy7lqHCs1GKyvCMZ01cBYXWrycoUOAl1bx2dz6W6M0FtddYWpQ69Ab2J~XKsts-LCP3Xo22-lJ5pFWKdl3c~VP1G8BbxqREdTCdTbfWlic124bRUjMTXdRYwyqrzx6FwdjzEZj0rmOpx2TENtgsu06B788gEsbxa4wRWLdr6L76QeZndT3PXDa-aZJn8UMATJxpgwnkEfPBpOIFQYRHVyrUJVMcGwaShdMA2BuwVAHXtmWyLEw8cS~m2khPsxNaJ9MqzoZQgIdjwHiKu9-XkudKMIqX-h0DRfDyZIbe6EgSIRexDuSLSdJCge-LmLKovQWeBHbZAatOTwzf1JfmiQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+    "seen": "2026-12-18",
+    "source": "http://feeds.rsc.org/rss/GC"
+  },
   "10.1039/d6gc06199k": {
     "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/gc/pap/10.1039_d6gc06199k/1/m_d6gc06199k-ga.png?Expires=2147483647&Signature=mu8VgIVKqcl4oxX37oAGs0vnlaj28hZm20u6kWZ6FfVKxEBMpU2g3-jAeKO1iYdO8aFxCI4LrkvA91eolFAhwo7td7AqbsGrDkLRU-~HPbHAcVCxvLMFioT2TnUa7Dq-xShNo3HIklmgigWhZgz2g6xZYMmxz5NJwG0JMERXgUTy98iARdsmmeW5s9gf-WX2O~h3zeAjver9ffuWiocOMyrcAQHnkXLFLEwqykQK2ldSfNOQVBeWTdZ-3pRhZQQOBxdczigzi8kJRHzBeG-UZUT0~~FDvlqUyoI0eZbhKqCAjZyBCwRYhEnLmtFGWq1udYRMZJim7ZkPRS-xAt3UdQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
     "seen": "2026-12-15",
@@ -24702,6 +24719,11 @@
     "seen": "2026-12-18",
     "source": "http://feeds.rsc.org/rss/MD"
   },
+  "10.1039/d6md01108j": {
+    "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/md/pap/10.1039_d6md01108j/1/m_d6md01108j-ga.png?Expires=2147483647&Signature=icYFN40wf37mbIWrkQqcKhWga97FpPs4f~7rpl9B~HgnLZsAuDC0LJNvjt8tEyDLS-KYwg4H~VMyzPAS55VHoTDgPAtcljidFItCGsk62CnwmrxkxDm6En-aJbXwtOMlp0WQHKOBiCYeq1Sipu57836MhlNd14zF4TxveY-LvQvIlYnT8p06gfjMhttrWrIqH71gcCMfQdotkO-G2VLs0FeCxQ71SmBrVjNTFRHEDN5lxEMhKM-TFa-dAIU8UOVSEl74Wmlz~f-ArYVSnCDtc-u-acfJ6EKrfbxEHGOke8kTUpvqUBRDYlfMtyfmVbjVK~ilYrEyP1IEU0sFakerWg__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+    "seen": "2026-12-18",
+    "source": "http://feeds.rsc.org/rss/MD"
+  },
   "10.1039/d6ob01231k": {
     "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ob/pap/10.1039_d6ob01231k/1/m_d6ob01231k-ga.png?Expires=2147483647&Signature=5LN-0zYYbgOfA1vCDQ05MbtSkKb4eQY9ODff~xy~sVgHB~~gJXyEVXazL8FAnb~XKHn8u~6EzSA6D9oFghLwi7jtIIs-87O39NlaSc7~LXPbwi5c1yqWhQ2vpn4vduI9DXYLFvwmnDhOKkFN0iWbp2SU1s1aMsuWZbCU~boqAQdYWCddCzB3NfebMzI~wmVneKouGyIHImGvXYxWReGS1KlGzdSBDVhSbf28ZMwbHTqUsIBs7XrH-R7~kOGORcM6BGn5ZK21gGrwn7wr7JIwcOrANQlHsLUwxfjN4DgvMBtZyn~MT17FfKz4muLBG0Y5UExrVK1Ypi7kn-Jllq3sqA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
     "seen": "2026-12-18",
@@ -24720,6 +24742,11 @@
   "10.1039/d6ob01766e": {
     "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ob/pap/10.1039_d6ob01766e/1/m_d6ob01766e-ga.png?Expires=2147483647&Signature=yV594TNF7Kqh6MNebezwD~HUEzbckxk7lvcqkDJZYay56HQ~afTeMy2djFD8fZyCMuo2R4aTlvkO2neSgaL6iGHppph8THdLn9D1TIrxTjY-VZN18o7f3Jp~Q4ivjp7ams1hq-j9~1TCl3dM7P-cg1tr7y0l1vdKlJ70e5pQIyxFSAfxeKyyYG1I~UYIYF4FapZqHIvGKOHQWwT230eXjBWlLJSpSs9Khw-QRrTcMU1uwsJZRJER~y7kEe7y8hghB175L3JaKiMhqynhJr6S2C5w-RwHj~wPvmyZ2qnkYXZ~ejcvezceO0JGTnxosh01I7EG6rxFSWhxM86qKm6SRA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
     "seen": "2026-12-16",
+    "source": "http://feeds.rsc.org/rss/OB"
+  },
+  "10.1039/d6ob01773h": {
+    "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ob/pap/10.1039_d6ob01773h/1/m_d6ob01773h-ga.png?Expires=2147483647&Signature=xgdVd9F7pFQUcLmSxSajM-CT9Q3LE58SYcFEBlJoQyjTpmbT33yeJUNg~qubfnrP8mGS7gxYotjCrhWni5ECojd3Imhxndfa5tV~73Ys1NDYaPtDp9JTup2q8OFuQhMlex-LYtoLcNawRJEdYhERNqzIrZC7pOOf0ul0U7F2KFEWTUGLsW6bzfDmVhR9VhJIwFbPC5eX2UmgUpx~cF2UPq2JDw37unzGAhvhnV-vhu2hdyq2tsznu3yQLcmNOf8Bc8duUeNSvTrdabtTbCvNpfuhshWmTpXZnHSUAGiIplOfTX4UkdQnAsmHDlKQJIbREvUjf7cLXdgHfsgpHSCXDQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+    "seen": "2026-12-18",
     "source": "http://feeds.rsc.org/rss/OB"
   },
   "10.1039/d6ob01824f": {
@@ -24787,6 +24814,11 @@
     "seen": "2026-12-18",
     "source": "http://feeds.rsc.org/rss/RA"
   },
+  "10.1039/d6ra06717d": {
+    "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ra/pap/10.1039_d6ra06717d/1/m_d6ra06717d-ga.png?Expires=2147483647&Signature=umJofrBqX1Vhz-QxaphoSlQMCz84yXM9v4W1KwfjbMjzTJvLvwqsuPOBzv95of~sProPMxEQiEcf16cws~2NzzKSJhh9go3e69LV9kAVw6zwa0CakB4Z4Vzg4bfbdT6Ycsrzd4EQjCLLW1sTaF9ImSqm3Mt8esZWOYIff43WxsA2uxCqueLkLtc10KgUmPfmhy1iY705ZN3~5n6iBTif3qs-uJhNq~AYbFY4XwLuefREgjiYYhms2g2wOiAWnPFtAOuJb2-at--6p2emHz8aJmuUEkrMpQqUu9h-TkZJ0k9cjTKpWLFvkHpFyJkloIvloC9jJHn1H38vgB7BZ89NDg__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+    "seen": "2026-12-18",
+    "source": "http://feeds.rsc.org/rss/RA"
+  },
   "10.1039/d6ra06948g": {
     "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ra/pap/10.1039_d6ra06948g/1/m_d6ra06948g-ga.png?Expires=2147483647&Signature=Fo4io1BREz67yrKlYGJctXh4qZqNNxfwiI88o44CV-yLmH8NryzpRfH4rPPm7CFPJYqO9qptQf0Tf5H7VpTkBjNHRwPMZSkgsQ8MPc0WsWajqI3WTPZSNOdWuQUb8iqPyluDx4bw4WYtHSVPiLiXbSZnRMp0HSgVRgd~xwXp-LineHWBfFMZCshaePZrJwyQo38L0FUDITPYAzby9JV3ly7TDHhxTwqm7mxFE980TMXAEA5t4blU4~Q2vubq9nplb1qi67WpEvsPZ3y6xKeraA2pikIeq1~rKPJvT5yLxROL5rqQS4tP8OYFTp~PA~fwIgyaYYdTX~ufuwhipQXbgg__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
     "seen": "2026-12-16",
@@ -24822,6 +24854,11 @@
     "seen": "2026-12-18",
     "source": "http://feeds.rsc.org/rss/RA"
   },
+  "10.1039/d6ra07531b": {
+    "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ra/pap/10.1039_d6ra07531b/1/m_d6ra07531b-ga.png?Expires=2147483647&Signature=c4xW5OPQSLbMZfjael74zfuH15zkpqd5R0SvfjtvKbCPe26IaDeXp-5A3-Sq77iM4otCaHQfvL6~VGPYNVxNJ6GIiELVJen38Ljv0rjCGBgIhJD9oT0SIzgGii2TckO~~96l6RnRvC5zAYIL1fGRwgObN592b9sL60CdLiPUdOUpDUnTfPedwCv7MYYjHvSauKsvovc9p1mSsVQBKVw-oFU4~SEL3d3Y6oVRBcITXdSQoXeI-JvmtJlVvfuQWtqZo0EnMjLyYQDPn1d-WUyqxYQykrtNPw~Y1DjAZeKxsmV5D23jxYu9aCmhjX94XS9h1KF2DuJlChkhZXkoqCTFug__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+    "seen": "2026-12-18",
+    "source": "http://feeds.rsc.org/rss/RA"
+  },
   "10.1039/d6ra07616e": {
     "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ra/pap/10.1039_d6ra07616e/1/m_d6ra07616e-ga.png?Expires=2147483647&Signature=LhM80snkEobARy54ZW1K9NpSLp6nN4W0UrslVZo5UTm2j7BaZaAX8Ulkbeu~Gv92bC-QbyyFHzQcqxUXkwndEjsiOFZGjrrV-Rz6bnX7l163F~q9m1yWXWTISINnJohKXfpXDxa~XR8WY2JAD6NvXaXSpyT9w4khvDLY9Bsbz6S8LN70naMBUd7chc-lP93wCzpPtyXTgt1dRtxbTwZxEqlhNXLTtfnM8IRGqtPS3CvksTHi~qDEf63jEe6EZ1jHH56bkUig5eIIl6c03dxAiPqknRaMMGnhrVg6wieOGPiNNwTHLoBZBskJDeJbKyWOHfTnP~WMIh3kMPX4Py2pkQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
     "seen": "2026-12-18",
@@ -24829,6 +24866,11 @@
   },
   "10.1039/d6ra07639d": {
     "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ra/pap/10.1039_d6ra07639d/1/m_d6ra07639d-ga.png?Expires=2147483647&Signature=2Hm1KFzfkMA7kpPP3Zoedw-BVq9Q4urYZTxQZ7uEJNhSREveIBbQgjrmmfgHVdU5FPWgh0pr2H4RaNECjiojcu-n6Wxf6SvqKxXshNKmYKRDB-gwpZNTX~NdeS3nCuFJ8kl5CbW-8bZN2h5SoI3bXt~hoOq3HhLBEBCl8DwVTRhQ0V2lYmk5as4wLqIG-tQWknmNP6Sca97rhZCRXOSb33k0sJvEvnOm0SPEa17USGg4aiN83exNP3zTLFjT-Mmcx8jVAJ7RW9jeXXr84tNLeDK6HtKhJH3k0SDvgmmXFbzgMZykkImqVRkeEtZNQThuNYcJu4z8vW6YfKe7Y5rWsA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+    "seen": "2026-12-18",
+    "source": "http://feeds.rsc.org/rss/RA"
+  },
+  "10.1039/d6ra07705f": {
+    "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ra/pap/10.1039_d6ra07705f/1/m_d6ra07705f-ga.png?Expires=2147483647&Signature=dmQ8wdc8oz~mCTGFbDgMiR-AbeXYn5pwRa5lI44t4~eQcbusZz-zYjh-1gDWt6yIVhvLnuhNxJs5KXAgIdozX1X-LLQxPWt4pGFvCAu5DlvshXK2Vt2FQs6ZPWes2Tkoq3pYeQR2O6mRKRlQFuq3N5mefu4cr7WC95mDAaBuU-yD4BUu9qLn2EReGf8rr-xUA9b9dSvFW9yPcf9S0b9b7lJt7Mu9MyEtpMNQoWSAa~zbPcRyXC1Ki1Ct5V3qoL4LcemVYkI8yqRzxXp~cEOkW6wj7ePBACjmYrPnDsFO3wNhHEuJjeOfv3qlVgJIWeKAx13EXlka3QEPuKqDkfW1qA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
     "seen": "2026-12-18",
     "source": "http://feeds.rsc.org/rss/RA"
   },
@@ -24845,6 +24887,11 @@
   "10.1039/d6ra07798f": {
     "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ra/pap/10.1039_d6ra07798f/1/m_d6ra07798f-ga.png?Expires=2147483647&Signature=A8uPNgSakJJl8PLJN5cZsndqaCIGt43hZA4P9Mr7aHZfyGCguTznWh7hOME-EBmunwLWLpFU600NtuJo2OHf--~Xo4-11gDs4WfyB-ZeOAUEUm~~7kSle3BDrRqbjKxNd7NoCjef47P3Om7atosUJgE4bFYT-rSc7vBs80RFKwCnZx0VI-K-XrnquJvSUJNnolW8MmaJe-lmjAY5c102r~PghorUlwkJMErEwqj-GmFV2e7HPNV5~izqkGbdFNdDKSTrQg3dkKwOsNtmNYopO6yAqDRqUzkYi25y3MafCINIMq3tOSYUBta5OcmnsNKvX-WP-Q~nklQ0ZmRgGo~llA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
     "seen": "2026-12-16",
+    "source": "http://feeds.rsc.org/rss/RA"
+  },
+  "10.1039/d6ra07898b": {
+    "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ra/pap/10.1039_d6ra07898b/1/m_d6ra07898b-ga.png?Expires=2147483647&Signature=pUs-Ulos79~69ezgSkM8FWPvX7CPA719Ad2asxx3sejRfsKPlqMfZMIT4XQhx71cnCuf50vXAk8C03gFuGbDQmQNf-rqCYLIkJUQwVBl0DTrmxHkYRHA~1hmUcyf5sLucRpPR7j36bHmb4Glrxc4V9yxZP6LORP~oHJNuq5Qbu7cuXesi7Ct~A3h5FLyxVrk6CTh1mQfhSLGVs9URl4--hTlMNsvYWiFdj88GB-ptHvG3Hbs5FkswDD-PIBENrVl1ioKnw2BHpt60eji9R8yJ08BJboObKodCDqssCSxmgAjS4z-sglidnGa2zmZSmqd~R5UN070NfIIJrMYf~4oSQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+    "seen": "2026-12-18",
     "source": "http://feeds.rsc.org/rss/RA"
   },
   "10.1039/d6ra07996b": {
@@ -24905,6 +24952,11 @@
   "10.1039/d6ra08438a": {
     "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ra/pap/10.1039_d6ra08438a/1/m_d6ra08438a-ga.png?Expires=2147483647&Signature=OcpDDFLCZ4ufYHZvBQwSM3oiI~g7p-aaDalph6MSzMglChYMCxZFe7MA9dIyvNcVYVBAiwTgigY3WuDVnqrDgxvTPmuC0TJj8AIncuSIfQffd4WttE5wF0h918Osi-j37NyGNu80ASVtHT7WCg-4Gq2-gZoP1mDnrTPA3H3oixDTAXvyOpyIW4r6XF3LpAqiPoBr5~YZRFRncQNvJNl4~b73dnlpmkqCIpwnAx2QsbUYjlK57jWIjspLIkpLjxlQeTbqxf3yFV6t2lcNeNfnlDvyhBD5jiAxZUXx8yNm-8GYrZHDMsGPZBC6A9z5UF4Zd0XFtkaJNGebpWQdWAujZw__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
     "seen": "2026-12-15",
+    "source": "http://feeds.rsc.org/rss/RA"
+  },
+  "10.1039/d6ra08468k": {
+    "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ra/pap/10.1039_d6ra08468k/1/m_d6ra08468k-ga.png?Expires=2147483647&Signature=uyesPDywmAUJnuQQ~94f5q5mLP-04kTPdr~3MO2cHqddXzd-zIcrTBhyWkKhoVIgnZs1JBylSx7AVzeg7iEXWL6nv6E2J-uXTtSyeBLjXpxq1EfJlkasfYVBDLHye0sk57ybroqTopyAkF4v55oRPPJ8MArdU2ROtAtBlLd1sDto~oN2z4OSPgh23EEhDwYyfFnrUqJDIdwbFbs9fmAS9CWXpCq3E1HcbiVSvsFMBYq10rnKwzftbRAR7Vnd26vwd7MwWF2OZ6ndcURqklP73ASU0uDCdDIgsTGWGvfZx~koAw1UjD1q8RnAWeCrQaY~dWxOOR3vSoeyhFFyPaTW0w__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+    "seen": "2026-12-18",
     "source": "http://feeds.rsc.org/rss/RA"
   },
   "10.1039/d6ra08472a": {
@@ -25002,6 +25054,11 @@
     "seen": "2026-12-15",
     "source": "http://feeds.rsc.org/rss/RA"
   },
+  "10.1039/d6ra09192j": {
+    "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ra/pap/10.1039_d6ra09192j/1/m_d6ra09192j-ga.png?Expires=2147483647&Signature=gQasn6HnwtvuNA1Q0cPZAdaqFwCo76PvqFu3VmSY2jaq5YA1IPW45oMGyxV7zcEb-a4GlgeCoY3ET0IeWriEGOKSmCIeBRwiEHtXPeOPaVmRInExJY-v6UAJ8PsSpdHjPd3DdwJzc5rIFgqj-geOuwwK-W9m47NKtkhycvXgazbMpwycckRCZBQfJlujz5ac~vox~k~PYsdOR10kJb~ypvOCL0NruIWpOt~cz~75r7oDgxSsJe8n81XKLNEO1fU-YLePg1hi4NI9H~OP93GtmGZu~YLMc8zZZ9LDYe3Flsdq8lWUoFAFVjzMFiC4TgUzMvDY7GoNzlOmxPEceo3ngw__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+    "seen": "2026-12-18",
+    "source": "http://feeds.rsc.org/rss/RA"
+  },
   "10.1039/d6ra09213f": {
     "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ra/pap/10.1039_d6ra09213f/1/m_d6ra09213f-ga.png?Expires=2147483647&Signature=JfNV7~bImM8A1SziPIn0idtu85~IQFr62R8jHUXykakeZn5FAfiO8l1jZ15UBbCfJNBHUWP4MsaDY-7XT~7QXIfqhGZ5b5sTPSRi6lQJUnKqSnQEJNt0uUmtBJb6lauBza4RsVYbWYvcjRWTZ-yNU2XQ-QA1-70huuxYFBwKHQbF4xifKQN7A5wT27Kp30iZmW1QmS4AJUrewbABpuOyywa3Id8AWYoiRJJD~7aaHyRCJ9O1ft8QYgp95FXZtb3PNasq6gQE31~-lga9pANXiJGBodV2DVVfjtMQphSN2PcenvGMsrgekjJeMrRxthIu4O42r4grWHBCeyb5BbHovQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
     "seen": "2026-12-15",
@@ -25037,6 +25094,11 @@
     "seen": "2026-12-15",
     "source": "http://feeds.rsc.org/rss/RA"
   },
+  "10.1039/d6ra09370a": {
+    "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ra/pap/10.1039_d6ra09370a/1/m_d6ra09370a-ga.png?Expires=2147483647&Signature=K5l1uwdGBG0RWI99C4UGP9k9UfD6V88VHAozTyH~os4-yu01~Sb2eoScoma0ugPCzyEfZRfnP4F-MWnEjLc7Sr3IK2NQjqHcJBEhfRZWg2XlFF4uUFv11N7McI~HqJv32PyPxb11I9aCAW6ig8qoxo0DvQOpiELiXW8LUfF~sn7lSL6~~OdfNPPbKz89f0WK-odWiB8~wvDU5dIGqDd8mxN6JBdFMW1pDIIeFF2V90s0A945zFE-EPUf3z~GVwjAN6HrulNKeE5rQkc38ZRjyR8wqgbcdFLaLSI~jVeIzxZHla9OuFHtl~X05wEmrfL9Io9MRr2dH37RvieLurlVzQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+    "seen": "2026-12-18",
+    "source": "http://feeds.rsc.org/rss/RA"
+  },
   "10.1039/d6ra09428g": {
     "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ra/pap/10.1039_d6ra09428g/1/m_d6ra09428g-ga.png?Expires=2147483647&Signature=ywcWAneJXPePdtX~FuVDscTPdYMnTh43EW-GuhsMAUDXB1~KIl0ueLtCT9fh-wjKIRHChwfs0j4rACvQUdTph-Xuo7BvsCY50xb4eabyTvAnkyd-yaU-wSdt~DXrcxzr20pXjzr~xCVdEVX8w4fb0lwNeAUVdZ9P8l8K1ttrpPBIsCAgOLySbpH99ifmfVlKEZmi1t~B2RADnV15IClUaOs-7dflEt8J4u73DZ8XVFqo-1~IHVMOkXVv8EqUQ2DAYkxF-su3gQUWrmnQEyHgVtwkY4f-ikuWjkbGyJcHU1ssRn1z4TzbotaPmHD70Cqu0RJklbBsMSHfMlHfXuBx8A__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
     "seen": "2026-12-16",
@@ -25057,6 +25119,11 @@
     "seen": "2026-12-16",
     "source": "http://feeds.rsc.org/rss/RA"
   },
+  "10.1039/d6ra09469d": {
+    "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ra/pap/10.1039_d6ra09469d/1/m_d6ra09469d-ga.png?Expires=2147483647&Signature=157BJpn-WjEETPjXA7fc82SkR1t-jCQcX-zus4x1InmE7ZhqsFSOPxn~6zwJ3u1fU5mxa~k-T5WtFVQofMI~m42RSxhuJ2Plk9SjmMf8k0~Huvks3VY~p95MY0CvLtLH2uiVvYiacX76hHvEG2X9kZ2BL2tGIAWC2y7ZOIUHiRV5vZWuavBD~-GtgOQnBhN~GHDgAPSlxDY3znycrAvzo~uLWPd79-a-~QVEYZEcTRVU0xulvMg67VceVYvLrfzS-P52MrsQLv74c-PlSm2x8S6MmOtiaGRQNI1m2504MCpJHsM4~nnTmIVs7dJzansoiK6EExuOKKD~CYtPkdJnlw__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+    "seen": "2026-12-18",
+    "source": "http://feeds.rsc.org/rss/RA"
+  },
   "10.1039/d6ra09484h": {
     "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ra/pap/10.1039_d6ra09484h/1/m_d6ra09484h-ga.png?Expires=2147483647&Signature=EJGg7nefF7neWjVkS11d-cNAjrGNj~nO4lSmb2qDuY-prP76sMZjcf4y13TJ7C-HPtLLxlTbekp2fzIYlaVrvsBWaOoKPexu8~Xpw0BdQxyJhhqnrdqTAQ1-UJZAquTHHtGBkLLEhvjovXZNOP0PWc3jvbN1DLahDIvwJl1MaZXa6kaUpuxcwMYQBUBM7miye32wPmW6DdCTZxftHYwG2sr4USzlIR7~tG2BRv-TVwwyIrplcZ86kqe-JyBEztIqQ6FTdpi-myzrazKNYHg7S34Z45T2aP56OxhM5mz2WPPzzuUNVyi8CW1cWFbkNkjNrPbNL96bWbiSbs~WA2LHhQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
     "seen": "2026-12-15",
@@ -25072,6 +25139,11 @@
     "seen": "2026-12-16",
     "source": "http://feeds.rsc.org/rss/RA"
   },
+  "10.1039/d6ra09571b": {
+    "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ra/pap/10.1039_d6ra09571b/1/m_d6ra09571b-ga.png?Expires=2147483647&Signature=KdjR5vuF~G2m0~1E0vMeOntflLYx7hMt29pkmQxx3hZ7WxSzhzYvOjkAN0dPy20RYzv6a7K9DsuYgDXBZOdSuAIyvS22wydQ2bFmBVnql1n1eo~4Dxzhgb1~C0UOu7J6V32Eq1ihC71cWp7yVlEZxsddAgnPxZs3nyyfzcpWMGkaPcP04YJU7RKB4SV7ONumhnmRgb0DXqqLQVkbVrWjvfZVKSfy3QxZzd2GChCaG-WU2gOf2XTgMiUVB5EWJ6Dw5m8LKh-sNMJ~qJE3dOpkmQo1Zbzw4r6NlsabUNyOyhi8SQ1JaAvMvsxBhzg2~ib9g5lA6YaRoeU7EmQNe1k75Q__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+    "seen": "2026-12-18",
+    "source": "http://feeds.rsc.org/rss/RA"
+  },
   "10.1039/d6ra09636k": {
     "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ra/pap/10.1039_d6ra09636k/1/m_d6ra09636k-ga.png?Expires=2147483647&Signature=vTpGaKl6vefKq2DlkUNqWdrV3LYzKb~uOkiT~NFLWQifjpctp0nugBZqprkattT98MAMu7z5rsFqb1vGWGePTOfZTCkTgd7kDV0gNeb4J3s4Lg2DaBeLbtITCeVT3h9Y-6Gd9ObGRBq8ePEeMZ3rTeRbsHseKq0HCCA43eBvgNKW4XRDMbeFHQ6jOxcX4MP8Dswa702BPGqIT~8MQTKKEDy~6ZwoF~RZoPog1tz8YKGWkE0K8wV9GqyV~VRRAly94uJLJrNW060T~hdxVSOy20T4SHrbZB-OGnKUvVW2Kn9joXa7Oi-9KJNwpDY7evzcIJju15T~IzI2JSow91~jXQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
     "seen": "2026-12-18",
@@ -25079,6 +25151,11 @@
   },
   "10.1039/d6ra09683b": {
     "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ra/pap/10.1039_d6ra09683b/1/m_d6ra09683b-ga.png?Expires=2147483647&Signature=FNuVvCK6dTZ54pmrRWh46q4IsqUfOFuDtbA8d2NpIizFvUARN4eOe0YTY-LlxOmTLlmySPtsKLuAaRM2RP2vAIfwf7-C-hlJgDYXom4jV3rSY7LIySFMRkETdNE3R81tWq3Td2FeMHKnykcG3sXnyh659MYQB7~CRU16Iw5vm-xMCKEVJqSQacw4ID24g23AQJ6avrYnOhk6TyS3uUNzd0PnnQBHkEmRhV7KQfEUIhPwFla03zK91sbdZwJD3IyfxfMm0C2FsJhgLJCvOvOYAIoWzDNQg8Xuh7Ad0cH-YJVdKUw0DjObqMCNO4g3heX87XC7l5SwHOejyK64xu0fTg__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+    "seen": "2026-12-18",
+    "source": "http://feeds.rsc.org/rss/RA"
+  },
+  "10.1039/d6ra09710c": {
+    "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ra/pap/10.1039_d6ra09710c/1/m_d6ra09710c-ga.png?Expires=2147483647&Signature=1POPiQnctHsFRfW8bn3jPxWVV5tYr8TE6jZK5IkkQrVO5Hvoqcsvopy73UjX98JnEkkXBb1MEcRyvy7MBhel0wnCv2VocM48huti02wu-O60BdzIFqPeCgjP8UkZCSJhuxhOcMAbKhm4GFEie3Yg7e9UycktVcEYkJHW3INWuCnHUAglUQySb6yW6EXtFdOcjJR4DmdWvVeNFw~-BpD7Qgq~WGHcubwqkiKMROEhzIH5aOTUPM0hYRql97EJT-nu9yDC-aRlSfcwi4k6JWW5nLFBoJf~BuPYBALMqhqnBu8gnAWiPO9B9T-WX0hckwpc-ApLIWXiKPjJ8T78qviJNw__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
     "seen": "2026-12-18",
     "source": "http://feeds.rsc.org/rss/RA"
   },
@@ -25100,6 +25177,11 @@
   "10.1039/d6ra09817g": {
     "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ra/pap/10.1039_d6ra09817g/1/m_d6ra09817g-ga.png?Expires=2147483647&Signature=jhmE8nM6ZRdcq43OLMIRfQ3nO9HlJYn6hP-Io3QxoR1e7Eevxrs62YZ1F6bnpPLS7TW1xe~A6~W10J4D1HgqfXQzsSViyu~XyB39bZ7tz3SbTmZq0khAY0rbZDU8qElVuLffOFEAf4eIoUysB8rbaET0QXXOwvOi6i47umlk4c0k29f8bcR~i9LuVJfr-bk-H9xqXJNA8mX8-hUa0GzgnRLW~Q3gpUG6l9mY4EDYGHiUabkZ4amE1v2xUixw3diOl29SXuzKeqUu5LhhNDJZ40iWYkuDsKlXtoWlJfCz5qA2GK6mD429fcIbEfQStVIv~X8hVg8YTo2lj14bsi5hGw__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
     "seen": "2026-12-16",
+    "source": "http://feeds.rsc.org/rss/RA"
+  },
+  "10.1039/d6ra09820g": {
+    "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ra/pap/10.1039_d6ra09820g/1/m_d6ra09820g-ga.png?Expires=2147483647&Signature=mP28k0jzjoZjgI9sq4CkSv816gahu-l0kQnlxshh6d0LMDLFO7gdPJ~mqRVfmAHhmI0bytrr~0p7ZGQZE554mQ3xgp9N5Z54uQbwziwo9trndXz6dccYMTZuPSOuYOfMPrwN1HGE5k-lKG5-k-28ah9i448Z2DuukZko9EZ0SAVOwlH2kemINDSXiI1QMHFY9AcFq44B0RLqyussA~jQVVBNQFVzfqia66PjzHoU9jK1Y6HnXo2CA2f2wFufQR6-8AT7Y48Fx2b-q64EsQ-gflXmGg9kKGJboeme2jKTDEm3bsbl2O9hEwQqWE~LhF6-1NueCWfSfJ1zkk00fDzLWA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+    "seen": "2026-12-18",
     "source": "http://feeds.rsc.org/rss/RA"
   },
   "10.1039/d6ra09867c": {
@@ -25132,8 +25214,18 @@
     "seen": "2026-12-15",
     "source": "http://feeds.rsc.org/rss/RA"
   },
+  "10.1039/d6ra09990d": {
+    "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ra/pap/10.1039_d6ra09990d/1/m_d6ra09990d-ga.png?Expires=2147483647&Signature=1FZrf6HdgXYhjwcvipKc9sfK06iH3y~-~tuT13nJYQ6I~PQ4focWh7lyI6Jk56WZ6XF73M7Ri2VwUNtecsvMJ~-nrhSZ37idtqLKG5CgPEHa~tpE4qxDC7nFFSBCmimHOz6Pg5ovtimZYpLQm5mZ4iqPcusjJLo8OehjBqrKMTVLfeM~1U-s4fA2tt2vt4IEoAuUUFKgpby3bd2I13MHqdcssg1o1MXXyHb6DP1jPbv4nCNlWBOawBVai3M4o9BVkh1qyG-8FTy461O2EdDgNhdiLmKBI-FSL7rOvF~82mDzDpILQvvgIACFq061rPppERBU4mKXudiuKVHhY~F5lQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+    "seen": "2026-12-18",
+    "source": "http://feeds.rsc.org/rss/RA"
+  },
   "10.1039/d6ra09991b": {
     "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ra/pap/10.1039_d6ra09991b/1/m_d6ra09991b-ga.png?Expires=2147483647&Signature=g7CtXvaeun24mLUXZUK72zrAxEI~jCEBf6gVu~DAOrNENaKalCkTHitGUGu-FdH4Er3rQV~DKh6muo5IKd-FwCjazQnzl4fXp4bdOLLOgbsUwqMjTH46wTvQ-8cfwXIGuOzLeLyVIgbwifZjjhKqAbrnhaLihzL3rR8sWVpDuXiXS6-74KVKaiItCscMb8K5t5JGWxnSobLA14hnE2VWCpiAwRdk7E5DKzNnA0fN8HK5Tj-HeSn3Z3rIHRUY9qJ4XZ7Qe0ne7e0HBaUmKgB0C31QztEV1fDq3D1ayrW1GRd6DdGIBnOPsoOGM84arGEqZ8b6hDlWnprTZLfcL6O~ow__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+    "seen": "2026-12-18",
+    "source": "http://feeds.rsc.org/rss/RA"
+  },
+  "10.1039/d6ra10031g": {
+    "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ra/pap/10.1039_d6ra10031g/1/m_d6ra10031g-ga.png?Expires=2147483647&Signature=SG353NyVQEouEgcxzXrZZaePf59NhSjxfVVu8gYF0oscZsrcObqzgYsh3QieUzgC4C~W9h0DgJR0y1Ol32ZbdFwJqswRaugA~EnsVgdgmaH8hpZaYFvge44a-kjuIDDwyXgj8BHq~4vCZs40JlC6pqX9nQbKC785Oz8CTV15Cx~u2U1uIgDmuVZyLyftmtFK6eZM2JftvV9PhQNXGIZetLubuCa22S1Ejyu9r7gxer~k~R73GZ5xiviNnfiNkFmepzt7tLDphf2QicbcR2-YJ4nJW2M2yVnuc2FNV3bo9Jb7yXsmO-HJ~ljW0TKKS-wcHGGLX0LF8bgRadyBFepNDQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
     "seen": "2026-12-18",
     "source": "http://feeds.rsc.org/rss/RA"
   },
@@ -25142,9 +25234,19 @@
     "seen": "2026-12-16",
     "source": "http://feeds.rsc.org/rss/RA"
   },
+  "10.1039/d6ra10076g": {
+    "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ra/pap/10.1039_d6ra10076g/1/m_d6ra10076g-ga.png?Expires=2147483647&Signature=2pnoOPcLveTSjQW3dLgJ5DrZFsG8p08DvMOs7m2Xsc--WKP9fV~DEnRj8p7sEea-qu7rpiYPUXIsgo3Z0yFfCoQU7zDLcAdnbMJEibxsm~1b5nj26eyYInuGymPJ5OnqMV1Wiv1GwKDg0SAFiWg1Dnl697CTWiL89f7TSCn771Cb~IwCgl4JRk93lZdpNhlxJeG-fAFGF8A38nbfHn3rLPG65WhmYhzcdSbLabzD7Hr0cun1CLjWadveXNejnu~fC~CjEucGoi3BTvUmQeqWydGrELqNcKQ6w9MyK7FzmCrOK2xG76rWm2~uEYQ-6vrrsvQcdggLa5I7EzDXOr6wTw__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+    "seen": "2026-12-18",
+    "source": "http://feeds.rsc.org/rss/RA"
+  },
   "10.1039/d6ra10186k": {
     "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ra/pap/10.1039_d6ra10186k/1/m_d6ra10186k-ga.png?Expires=2147483647&Signature=39zpm1FdZxkfAe8j6Ipw8QY8eDBwHrzywScqY9zdtgBx50Xusxn48MFhwHEasLvdVkXpsQBZr1S5jZFv20qJcJBgcRrrnRph62DEvI4sP9qSEl8A6IsATG2fkr6Brewv~fV0Gg6g2K7Lmlnr2OlurPEAOs9AjlJNa8IStr-wASzm65d2hJTnk3hTluYQPsOgw2pwNlOGGtZePufoOkAXVVBh4vGVUncsVwazXO-Uj~DNFp1c2a8NzfbyVn8Ajp2MkKJQf4SDCHpauZqmULsWrLwbun4Np97zuqywFZTIl0Z9SUh1LT6exkZFk2yh7~pobkYT7tTvNyO2a3Agv~6mVQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
     "seen": "2026-12-16",
+    "source": "http://feeds.rsc.org/rss/RA"
+  },
+  "10.1039/d6ra10191g": {
+    "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ra/pap/10.1039_d6ra10191g/1/m_d6ra10191g-ga.png?Expires=2147483647&Signature=JJvKtGlZ3rcgDiXKt-cJjYnwq-~B5-6fvaO760-99pKQE-vmKTC~D8pfq-s98wQmMyFGQgBI4VV7TzdQzK73YOiBEPtGSVjGFAay0LfIdgQF24GM12JCyGL8jtPyi1y96PsBk42W3uUvEoI65Ch6Hchpp0f6v-8J1XLQJm5~DyibszLg0lcIuInYasKdwH7VdLXa5ZihZoYjTrvJo6W6F8NbKVOT3iElgXoi01DZ~FHqO4iYLmzFKqMpFNA~0ZWSTFAujARFRQacYOqiuGAB6p9dPxOFJvYEgCJALE3W8S~BExX8E2VBscAzfzDxuUPC9qDmR~ZoWqDl5QFKZxOW7Q__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+    "seen": "2026-12-18",
     "source": "http://feeds.rsc.org/rss/RA"
   },
   "10.1039/d6ra10213a": {
@@ -25202,6 +25304,11 @@
     "seen": "2026-12-16",
     "source": "http://feeds.rsc.org/rss/RA"
   },
+  "10.1039/d6ra10444d": {
+    "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ra/pap/10.1039_d6ra10444d/1/m_d6ra10444d-ga.png?Expires=2147483647&Signature=A~p14q4Ix38~YgtJO-8TR25fr-UAHWHOPMeOcd5vwycKxPrZSzYPxUp76Po03EQQIVPRQ8bGUk3Wao8VEe6GLg6bqgzeVv1kROGjPQYDqWxdF0nij4Aew9vUUFpkSoqLxk4qA~UfGkS1dWk0MO5b4bkvpuUQS0CMZAYRlwSTJSepuM7lwBF2pLbUcIczOlBl16NrEWFj0i0Io0g4XmyFF2U2E~RWaT44vunL3eKh0-L03825fw7jjyoFa~VwForbx065olfQKay2qVgbMXn-paCgAAlZK3r2iFENgI7mAKjI9vD6OMo6ZQPyrgp3mbVahTO5tUL4a0Ec89nExJZhAw__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+    "seen": "2026-12-18",
+    "source": "http://feeds.rsc.org/rss/RA"
+  },
   "10.1039/d6ra10445b": {
     "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ra/pap/10.1039_d6ra10445b/1/m_d6ra10445b-ga.png?Expires=2147483647&Signature=K43-Ol6zYYS5b6zffkV5GfeOI~feXDDcoivluh3k13YhjqYpC40vCVj4lbJvbMkOAwR9YWk4iMV7NyYuLpQYYj-Y1ZMFEntixONFdxSKGbU5ogYMAEcuzlXkn6P25b0P8pGnjBa-fvzdDnfTZGQAzUxG5sAEcjj5lnUY9OGRRDcdMK2Hp1CmK2JG0HXALdDkLTcTiDhKCU31Hj7~GEfThUD4D9m3a8dlyEVrHCtD2dFQWA1Nfzi2oO0vxDzkBnws46jJrT7MXMJmaRowuotVxPCDbg2~EFoGdVrHDDuIRcMnWGKRte82ysRlD5-o4agapQk7nmk2o3LjHCLwNQMQ4Q__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
     "seen": "2026-12-18",
@@ -25217,6 +25324,11 @@
     "seen": "2026-12-15",
     "source": "http://feeds.rsc.org/rss/RA"
   },
+  "10.1039/d6ra10653f": {
+    "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ra/pap/10.1039_d6ra10653f/1/m_d6ra10653f-ga.png?Expires=2147483647&Signature=p~k8YK~KODjqy~vHxsM72J4i8nc-DGZzsmCDHNYB-o13y5NG2mLYTQHh9OCL-SwqM9YeNJxVu~ry3ga8BNBL4IRPx1zGwB1qkIZ9RTDVdQF60c6MMNjomu~x1pcMsagVi7gmsqq4bQzHsiE93abGDrh4SxJYxriMDYVN4Pn5A-WM0pN9fyER9wSNswWo2vRyTFpYhh4rA4Is8vZ9eUl~BF2BQ4B7VI8DxNe9wmHfmnAFupT-8kJaD4ghZ2SUTU-Q~UTcDZNXYIFe3Yw3bkDPuu4jZ7lgToLPfnW6y5o7CDbjlGnJHFPJjDjHMlcZgoryTQvY7RjtjhxkbdRZSDJjAA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+    "seen": "2026-12-18",
+    "source": "http://feeds.rsc.org/rss/RA"
+  },
   "10.1039/d6ra10659e": {
     "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ra/pap/10.1039_d6ra10659e/1/m_d6ra10659e-ga.png?Expires=2147483647&Signature=hcb6ImLXsEC1ZlpHQ2jXH~NlTblfZCONuI1E5KMmY~Ieo3G-IxPyO9MLWxS-XwZtnB7jX007co84PwUzOHuzMpLazLxUkWPUeDsaJAUb4MWu8w79OvK9z0vMi3WS2vx2YgFi6QFsWwa5XxBjRMVWLE9Y~cFitou9KHKXCXDXmQuKmLUHEZ6awYVr08l7lHXWnGVvCs4FH6XSVHtTdKObG9alnOQnMK0Rvfq0FJFMhIKn-93nOrBkmk4keNuTAaltgWmZiqj4aiBZSwgmGjoqSaxOXM5inQF0MXNs3K8lJ3tugTRvGbAJOmvQNimy9VnqXjK-jl3W~Ji7PfOXHyMujQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
     "seen": "2026-12-18",
@@ -25230,6 +25342,16 @@
   "10.1039/d6ra10715j": {
     "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ra/pap/10.1039_d6ra10715j/1/m_d6ra10715j-ga.png?Expires=2147483647&Signature=AyF~0vU1BQxZ623TD~P0K0Ys478oiVM1FxzKlCHMgNKdhX4RCwEls2x-B~tchzoGosK9LZolGZKfEY2fc7rsKTXeanIy3olmzvtObR~kjsr9P~ZftTOSjhIiPqnJ6m3HPTvo8s4dRg~AX4f9thDu3wOzGl5BVaIAy-enL01cMI5QjqqdxuiVnJsYk06EVIU0ulMvCKwezgICjWX39GZ-yWfvMuex2dQvgwvRzo1AUqDmryR1bPy83qmaqwn-vTuhgWkI~9B79jM~xAsPkWsye1xEtYOUmIX4vPnB5-UYjO4H6cKVcpmEWVMCeChXHt8fb5LbQi3ucI8j9Ws-GHSZ5w__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
     "seen": "2026-12-16",
+    "source": "http://feeds.rsc.org/rss/RA"
+  },
+  "10.1039/d6ra10717f": {
+    "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ra/pap/10.1039_d6ra10717f/1/m_d6ra10717f-ga.png?Expires=2147483647&Signature=ahcYFJojy23-reSZzsjyz5nxZixAtbRnBIjSxqzN2loUrh9kVz9ebmKbBkWgQrUfyOyNibrUo-0-k~yEb-1H2FWKRCocpfNDSPct~YHDN43PxJjKKL5xgLhpyuNS-oa4VpCCMhfHpZxRJGgHK~UxhY2hWU3vmXwic6ikMafMh7tnzW2COaRZGPNBZj8NLeMJxWRH-9jAFn7bm8vBmYPWz4n3MbzUNeqrpLTI~CJGkISsF9tikQgKIhZXoMHF2EpocT5t1mSyray96apSEruC4WTL0bfwydUb~3CcYW1MwcY7JLfR9T~yZpNoYsLm~lRGx-PfjMJKGMcnxnhgcxmbsQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+    "seen": "2026-12-18",
+    "source": "http://feeds.rsc.org/rss/RA"
+  },
+  "10.1039/d6ra10764h": {
+    "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ra/pap/10.1039_d6ra10764h/1/m_d6ra10764h-ga.png?Expires=2147483647&Signature=5KDJgrdc~QLHbsC4eZ7aCpF2HNDmaY6iB2D~4ot5FFQ-Kzipgc4RR8YRUQfJqldjikepCNT9f~V2lNYV8I347ikUj9rr8rHpLt9Y2V7VrzQcPEKwkj4nX5qH-wcVEKDqPlJ1wcbrYe-wuwldPhRht6HPHqxeZe0-x3xRwpDXFxYLm8ppscMup~LMCE8eptDy6F~i70CKpB04ksRVVZOVAqsOfFATqLhPXzCkuyZZmmAwFK-SJ1CMguMG~OXTFIc3BEEZ38M2YY-48piW6zbscYQYQ9KpwqL2Ek46nsxNAYq2W4UQuJ9In3Sy1ZqzTqDRFjEVYnivep1hzOfYaUddpQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+    "seen": "2026-12-18",
     "source": "http://feeds.rsc.org/rss/RA"
   },
   "10.1039/d6ra10778h": {
@@ -25265,6 +25387,11 @@
   "10.1039/d6ra10919e": {
     "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ra/pap/10.1039_d6ra10919e/1/m_d6ra10919e-ga.png?Expires=2147483647&Signature=Vd-~fqJkIHqdL4nE5ipn6YBBhNfr~L2llE9jqDfxYqywhorfdeB3MpH6G2PzRD-HCG8h2iik6OW6Tb8BvpGC24pceaMND0GmoTqOC4L4R1hf3uaI14IBqHVNEeq85HZwaPduG5ea4vIm4tFTfcSIDIpH2Grd~wcT-DE5mhjnWgZrUCVV1hlc8KIIG4gGow1t-yVgymeXydaxoR93tuE~7IEygRXpJrZ~E2JOKrQ~0Fw1fsnbn5Xa-2q78cWJ7PLkWCfK4tjaiy0gYkzDM~HxZuGyI3MoVmzDatmNCcFIdwGd49jgQNToWfnST3UUAYMtDxlOoEoNP0zlBZggoSlviA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
     "seen": "2026-12-16",
+    "source": "http://feeds.rsc.org/rss/RA"
+  },
+  "10.1039/d6ra10934a": {
+    "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ra/pap/10.1039_d6ra10934a/1/m_d6ra10934a-ga.png?Expires=2147483647&Signature=jCztSI2u-C32OuIx31rcZVnnj3QNPbz3Q2WU8YXeo6~QnqZj~8KG0kPlirWbCgdcTIpYo8JrAZiaEjgPTKwE~WX4g-wmFgkCGnjuUkVxvuKybSYhqinXsslBWHjnX1S9vzq7uS~T~jKoYKCYPdmpZyGrFkyHEyg~UA7Y~iS4aDRETwc0OkHf04jHYpJ-s58EHjfHSqnH6VoqvF0enQsqM4c4z7vkZu20mfu64xxAwwlf8O3d-fmmAkrnNMeVMb3ZslsmzkqNXGU~Y3bzEsdqSnAXf-29zo-e3yHTp5X~7NFGuWjlTfGc6hcJtfcRIMVFPbe8bLfNyQNpVqxgGA42Ew__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+    "seen": "2026-12-18",
     "source": "http://feeds.rsc.org/rss/RA"
   },
   "10.1039/d6ra10954c": {
@@ -25337,6 +25464,11 @@
     "seen": "2026-12-15",
     "source": "http://feeds.rsc.org/rss/RA"
   },
+  "10.1039/d6ra11749j": {
+    "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ra/pap/10.1039_d6ra11749j/1/m_d6ra11749j-ga.png?Expires=2147483647&Signature=MMjJiC~pd-7px~hsOrLTZIO3zTAxPe8Kgfo2TbFfFub1EOowrnpTYyQI1Eaj3UkKlSSxYK1n2LXnW3quRSCxRkF0Q1l~iu8YdTlnNuhm68sLBNhlRESj1FA9Io0m1J9Nv04Cs2Fj5gLYheXarn~S1BmBNRXu--9iZSKbYVopGB6GO4yhqO9bilmYkNQaeuB~hDyri1zDBj0rN0kUFiJU4XycWEynHgwWwE0eus8addQPHMT6eJLxiXk7x8mrirOyv5CjNRGROOGbTNbZHJ9ZWtij7sPzzkaPgAmgP9YaIcJempYnYb3YC~a-OvGSy04bG1aCzzPYok2bwDLvJQfc8g__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+    "seen": "2026-12-18",
+    "source": "http://feeds.rsc.org/rss/RA"
+  },
   "10.1039/d6ra12010e": {
     "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/ra/pap/10.1039_d6ra12010e/1/m_d6ra12010e-ga.png?Expires=2147483647&Signature=LQbofpv~IPFWCiXMC4zYOF-lAjYdqxx4dzgdMrQoVtQyVtJlCn0JOp9eeeU54nJeGYNT5zq8YjV4gr49AqHIlJic3F3cmaHkynSHZDreBjUAUCB8ThFPqwQFtEiv-iicgtdzrZli7j79y8sYqipa1Ghcbft2LiqBtyi0kMhPlPA-wHrWQxtsHMf1NYv0~1pyasc7WXs8OV-UEGw~rGt8GDOCzAoUa2vSXVol8VEtQgG7uTU4NORnhyTmk-xceaYBZP4SOymlsLWIGplHH26HAryhkEsJbfqQ296At4briApooNb7JU4zfIlsUvdz5arZqo0Ja~T7-z4BeUZj830yWg__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
     "seen": "2026-12-18",
@@ -25382,8 +25514,18 @@
     "seen": "2026-12-18",
     "source": "http://feeds.rsc.org/rss/SC"
   },
+  "10.1039/d6sc07812e": {
+    "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/sc/pap/10.1039_d6sc07812e/1/m_d6sc07812e-ga.png?Expires=2147483647&Signature=PZUy7R5IDTCrhi1nzZ1OQZvOIVTyybfXBgyOxHfbdMzAT5dDRzlqM0iPTrC9fFsTk8o7sJnWN7l9g5Qw1C3tdmVaX92S7aKK8Pp6aXGK85D8UBXNfxSh-lVA2Bph3PQyAvB85RqPQB17WE3Rc6GW-GJhmxzKK-vVQfs-Z7cKzLCnpf1FvIWZPM2nUG6lKJsaP8ck0PB4hZid9V37J~k~WCgH35KByLfk3I9aWgP9OaucRyU1~osaY2gvyK7S1IIsCxTOLHGC0~ZycKcYYnojhu36I-RL2fyUR2lVA9eU0xdfdGjGVHFWlY~iAAdS3hJKtGK7De7G1M7tJ3SjP6hUCg__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+    "seen": "2026-12-18",
+    "source": "http://feeds.rsc.org/rss/SC"
+  },
   "10.1039/d6sc07819b": {
     "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/sc/pap/10.1039_d6sc07819b/1/m_d6sc07819b-ga.png?Expires=2147483647&Signature=SfndkV1yzNDCxqGwLt5D0LSc-PgkbyE9rKZzPzgC~ktt9jJY~G4T10vKgEbOuRS3HB~ICJbq6zruwP37pty4JHJQ8dD1Paj4YnvqlPIDgi7SD-0H-d16FASlqwZE639p4rI0zCs9bCbpQtbbe5TlvWPRd7YyzzPFD3b33P2rNHE0qf2YXlJ3YU8vWCaS4LawV8CXl0hCml-xe08h6TGhhKP56fJZEVCCeTIzmm~1zMEmbREFKY68rqZB55WCKfPJmlCnBbfsiFDRw4tohMPb7J-P60~m0l5qxyL8RYVWotapu1hXjqPRjkerAot7dPtBYTTMQvzoUgX1D-xjhZLchQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+    "seen": "2026-12-18",
+    "source": "http://feeds.rsc.org/rss/SC"
+  },
+  "10.1039/d6sc07826e": {
+    "image": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/sc/pap/10.1039_d6sc07826e/1/m_d6sc07826e-ga.png?Expires=2147483647&Signature=tLq2P1Nmemxz2HG06aD8ReCMnqPwrJMLn0JJVs36IZl-r3~TVUkfHYVZr7TgAN8VG-Ojt~JfEktlPqj4k7-opP6RK0mhnHU~w~C16KotNSuW9vaEXofBkm5hoA5d8hJNHQHFbIHyVS1EYAqKyC5FNVG1XsmZhxYidhz8y0FeUUtwfgVKSLZz0SPXG7DJxJYzrG29LbYUh7GMgeSRloPQ7sPrvNzDTo7Ph4tyxovbfr6W5qwPedrex3Z~ZkkBOiPyf5IT6oLXZPbzpNpeEvqCTVVuAYKjyca7RdIeU-YEGg46g3WslrGOXdE6YnFqRBNSxc1Toq-joxOE15AT3kJoxw__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
     "seen": "2026-12-18",
     "source": "http://feeds.rsc.org/rss/SC"
   },
