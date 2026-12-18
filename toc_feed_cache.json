@@ -143,6 +143,12 @@
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/16163028/most-recent"
   },
+  "10.1002/adfm.79099": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/5caad7b8-650f-48ab-8842-0e1ac93ab0af/adfm79099-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/16163028/most-recent"
+  },
   "10.1002/adfm.79157": {
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/30180da8-f774-43be-986b-5312ed2e6272/adfm79157-gra-0001-m.png",
@@ -1343,6 +1349,12 @@
     "seen": "2026-12-17",
     "source": "https://onlinelibrary.wiley.com/feed/16163028/most-recent"
   },
+  "10.1002/adfm.79881": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/c2937d65-16ba-490d-bc7e-b644804ce07e/adfm79881-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/16163028/most-recent"
+  },
   "10.1002/adfm.79907": {
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/bed6f179-3212-4524-be79-f4708e1bd4c5/adfm79907-gra-0001-m.png",
@@ -2081,15 +2093,39 @@
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/16163028/most-recent"
   },
+  "10.1002/adfm.80362": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/fd1ce035-5f1b-4d9b-99db-91315a7c5fc4/adfm80362-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/16163028/most-recent"
+  },
   "10.1002/adfm.80366": {
     "evidence_version": 2,
     "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/056f9f13-102c-4187-825a-66f2c97d1ceb/adfm80366-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/16163028/most-recent"
   },
+  "10.1002/adfm.80367": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/beadc416-6fcd-4f8b-9974-5c07f212adf6/adfm80367-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/16163028/most-recent"
+  },
+  "10.1002/adfm.80368": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/35842080-d494-4342-b809-9083d5d2ac15/adfm80368-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/16163028/most-recent"
+  },
   "10.1002/adsc.70847": {
     "evidence_version": 2,
     "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/923227d9-3804-4ef6-ac17-bf1e09a7cdcb/adsc70847-blkfxd-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/16154169/most-recent"
+  },
+  "10.1002/adsc.70864": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/edd1be69-f2c5-4d2e-8bf0-a80ee9720928/adsc70864-blkfxd-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/16154169/most-recent"
   },
@@ -2208,6 +2244,12 @@
     "source": "https://onlinelibrary.wiley.com/feed/16154169/most-recent",
     "verified": "2026-12-13"
   },
+  "10.1002/adsc.70934": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/db30ecb5-b483-4b08-a702-ce7454dad3a4/adsc70934-blkfxd-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/16154169/most-recent"
+  },
   "10.1002/adsc.70935": {
     "evidence_version": 2,
     "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/c149dea0-09ae-4d5b-90b7-5bba058bc6e2/adsc70935-blkfxd-0001-m.png",
@@ -2229,6 +2271,12 @@
   "10.1002/adsc.70938": {
     "evidence_version": 2,
     "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/ce4063dc-55cd-48f2-ae56-b96352d93016/adsc70938-blkfxd-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/16154169/most-recent"
+  },
+  "10.1002/adsc.70939": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/6540307e-d82c-4660-b522-6e276636c2b3/adsc70939-blkfxd-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/16154169/most-recent"
   },
@@ -2268,6 +2316,18 @@
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/16154169/most-recent"
   },
+  "10.1002/adsc.70947": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/289aceeb-e586-4e4a-a034-6c4ed2a5a92c/adsc70947-blkfxd-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/16154169/most-recent"
+  },
+  "10.1002/adsc.70948": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/0e0fbec7-718f-47c4-a64f-5f700bb9c6a6/adsc70948-blkfxd-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/16154169/most-recent"
+  },
   "10.1002/adsc.70950": {
     "evidence_version": 2,
     "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/eb8feca5-29f9-49ee-870c-502589664d84/adsc70950-blkfxd-0001-m.png",
@@ -2277,6 +2337,12 @@
   "10.1002/adsc.70951": {
     "evidence_version": 2,
     "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/6145ecd7-0695-4a63-980e-7c607d90a366/adsc70951-blkfxd-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/16154169/most-recent"
+  },
+  "10.1002/adsc.70952": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/732582f7-b7fd-4c9d-a87b-bcfa669baecc/adsc70952-blkfxd-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/16154169/most-recent"
   },
@@ -2292,6 +2358,12 @@
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/16154169/most-recent"
   },
+  "10.1002/adsc.70966": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/bca1cfdd-e51a-46a7-9dfa-d1356877bbbd/adsc70966-blkfxd-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/16154169/most-recent"
+  },
   "10.1002/advs.202517520": {
     "evidence_version": 2,
     "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/8329f046-0d4a-4673-8be4-204601de3881/advs77809-gra-0001-m.png",
@@ -2301,6 +2373,18 @@
   "10.1002/advs.202519007": {
     "evidence_version": 2,
     "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/63048ad0-351b-4bbe-887f-9fafecf94739/advs77646-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.202519533": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/4b90fc82-780a-47d0-9f95-355963d458dd/advs77977-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.202520707": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/7253ac85-75db-4926-a175-f9c9e9a8bc79/advs78000-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
   },
@@ -2328,9 +2412,27 @@
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
   },
+  "10.1002/advs.202522344": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/9076babd-9b59-41f9-ac7d-e04f0f3d7127/advs77613-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
   "10.1002/advs.202523466": {
     "evidence_version": 2,
     "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/6c278ed1-727a-4c56-b2fa-269134ca93c9/advs77783-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.202524087": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/b52a503f-89b7-4841-83f7-3e5fbd143d5e/advs77959-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.76969": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/adcdd095-dceb-4460-96f0-b940981bf47b/advs76969-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
   },
@@ -2388,9 +2490,21 @@
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
   },
+  "10.1002/advs.77487": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/84c361d6-d3a0-49fb-bd5f-c4b1ed3a5d80/advs77487-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
   "10.1002/advs.77508": {
     "evidence_version": 2,
     "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/283f1567-9bb5-41ad-b7c7-0b0952a5e9df/advs77508-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.77518": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/04ab152e-796e-4a1a-97ff-fd63ad8f235c/advs77518-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
   },
@@ -2472,6 +2586,18 @@
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
   },
+  "10.1002/advs.77664": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/a3ee935a-4359-4eeb-b7d8-efa4dcd17fd7/advs77664-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.77668": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/9f43a2cd-4f24-4d93-986e-4e0e4f38e631/advs77668-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
   "10.1002/advs.77679": {
     "evidence_version": 2,
     "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/abf0778a-c317-4dc1-8127-561218347f05/advs77679-gra-0001-m.png",
@@ -2520,6 +2646,12 @@
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
   },
+  "10.1002/advs.77710": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/3b04c35e-3504-4ebd-85d5-aa8b54c0ac9b/advs77710-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
   "10.1002/advs.77720": {
     "evidence_version": 2,
     "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/a1cc841a-111b-460c-be34-ec993c5da396/advs77720-gra-0001-m.png",
@@ -2538,6 +2670,12 @@
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
   },
+  "10.1002/advs.77725": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/16ab9fe5-feaf-4de3-9b4c-d289acfbc1ac/advs77725-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
   "10.1002/advs.77730": {
     "evidence_version": 2,
     "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/23bba2df-d8cf-401c-b34d-3b9cfd48b8e5/advs77730-gra-0001-m.png",
@@ -2553,6 +2691,12 @@
   "10.1002/advs.77734": {
     "evidence_version": 2,
     "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/9640b0a1-24bf-4eb6-a6cb-ab3e1b37eca0/advs77734-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.77736": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/03186899-c3b2-499d-9413-70ada17c6eaf/advs77736-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
   },
@@ -2589,6 +2733,12 @@
   "10.1002/advs.77749": {
     "evidence_version": 2,
     "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/63d2c33e-85b7-40dc-b4ff-d976d469aa76/advs77749-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.77750": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/b75b5722-c3c2-414b-af6c-130b861cd7b2/advs77750-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
   },
@@ -2898,6 +3048,12 @@
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
   },
+  "10.1002/advs.77842": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/f5b108d6-bae7-40e5-8c63-f9c4cb35f14d/advs77842-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
   "10.1002/advs.77843": {
     "evidence_version": 2,
     "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/5df27010-3796-446c-83af-a82f087ee7e9/advs77843-gra-0001-m.png",
@@ -2950,6 +3106,12 @@
   "10.1002/advs.77854": {
     "evidence_version": 2,
     "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/1bdbf134-dd6c-4fa0-a4e6-9f4e53ab4ba6/advs77854-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.77855": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/5e984d58-e0d3-4eae-aa75-1ea77662cf3c/advs77855-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
   },
@@ -3014,6 +3176,12 @@
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
   },
+  "10.1002/advs.77878": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/b7bc5ab3-ca6e-46ce-a361-db98ace1eee3/advs77878-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
   "10.1002/advs.77879": {
     "evidence_version": 2,
     "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/2d287425-aa22-4e9b-b82e-69ae734770e8/advs77879-gra-0001-m.png",
@@ -3053,6 +3221,12 @@
   "10.1002/advs.77885": {
     "evidence_version": 2,
     "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/6ae1943d-201a-4de8-9e66-43ca5fed64dd/advs77885-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.77886": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/f1c85848-970f-42a1-b9d9-bbe0730f4ec4/advs77886-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
   },
@@ -3182,6 +3356,12 @@
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
   },
+  "10.1002/advs.77921": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/2c3497ae-653a-4474-a19c-1b9ca14269a4/advs77921-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
   "10.1002/advs.77922": {
     "evidence_version": 2,
     "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/62a50401-8528-4f1f-bd51-7ed85c6e5861/advs77922-gra-0001-m.png",
@@ -3203,6 +3383,12 @@
   "10.1002/advs.77926": {
     "evidence_version": 2,
     "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/54664437-9c9d-43b7-b5b1-49dcdeab8b16/advs77926-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.77929": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/de431e6c-fcf9-4464-b5ff-93d338a7ea39/advs77929-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
   },
@@ -3248,6 +3434,12 @@
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
   },
+  "10.1002/advs.77942": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/ec64d5aa-e558-4abb-8c25-69ca40b578d4/advs77942-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
   "10.1002/advs.77945": {
     "evidence_version": 2,
     "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/237a0695-affb-4d5d-9727-1bd36c394c95/advs77945-gra-0001-m.png",
@@ -3257,6 +3449,12 @@
   "10.1002/advs.77946": {
     "evidence_version": 2,
     "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/9dd6e31d-1f81-4f08-83fc-d09d6fbd32d1/advs77946-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.77948": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/b3a599fa-80cd-43dd-88ee-755faacec887/advs77948-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
   },
@@ -3278,10 +3476,400 @@
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
   },
+  "10.1002/advs.77953": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/21e22f09-13a3-47cd-a493-8532e1043a52/advs77953-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.77956": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/ecd855c8-c139-49c5-b056-2f6e844a2a7e/advs77956-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.77958": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/d6137b53-d954-46df-bf4d-14a9790ed913/advs77958-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.77960": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/b0723e74-1f33-4b11-82cc-b9d56fdc5fe9/advs77960-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.77961": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/84897556-08f9-4f30-a08f-f1e4d208ffe3/advs77961-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.77965": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/8b2036b1-d59b-4730-8ed7-0206cff199d9/advs77965-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.77966": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/02a485b5-74a0-40ee-96ae-da392854fc6c/advs77966-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.77967": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/7a4112a8-5035-41ed-a2de-d7cb24d7623b/advs77967-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.77968": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/630d27aa-24f9-4464-968d-6e8aae240cd1/advs77968-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.77970": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/49014971-8bbc-47ee-bca0-4560b0aa424e/advs77970-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.77972": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/11011e05-3b12-4b61-a900-09f1d942c297/advs77972-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.77974": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/1e59e6c3-5eba-42bd-82a8-bf625b60a6a4/advs77974-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.77975": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/a4f0d0a3-0962-47c9-beae-bf6be1874b06/advs77975-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.77976": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/67300414-8db5-484e-9102-69e780e154e4/advs77976-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.77979": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/4d63e734-31c8-4784-ae65-2db5fbcb7f56/advs77979-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.77980": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/46c8f802-8176-43af-b367-1c01422e1d4e/advs77980-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.77982": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/c52cf620-c404-478d-984e-dca3f676cd27/advs77982-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.77983": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/cb19ed20-6878-446e-a32b-9233b682ac12/advs77983-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.77985": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/4efbc3e4-7c53-45dc-ac30-ea3933f640b2/advs77985-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.77986": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/fc4145a0-6636-41b3-9aba-57522ae22144/advs77986-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.77987": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/6fd2b3e0-cdca-4e06-91e8-40bd15bb58db/advs77987-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.77988": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/782c3f26-c644-4c01-9b8f-6d0b2f8f4ab2/advs77988-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.77991": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/adb96d57-f201-438e-96a4-e46bf34b492e/advs77991-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.77992": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/4f694190-0394-41ad-b9eb-79be13ca6034/advs77992-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.77993": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/428c9718-60a3-4d9e-98ac-5fbed7e0779c/advs77993-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.77996": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/56532368-a507-42f7-9c52-98cab2ba8929/advs77996-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.78001": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/ffa341d7-f27b-48e2-8fa0-5dc39ac4172c/advs78001-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.78002": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/de465754-b2d9-4b9d-87c2-d3aa466ee343/advs78002-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.78005": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/22d512ce-c676-4b30-a7be-69d887f37a04/advs78005-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.78006": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/0f6a9425-0f9b-45b6-b0e1-4ea83fe61da0/advs78006-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.78010": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/a9834d76-b04d-4083-a37e-9fae16019dd8/advs78010-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.78013": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/c37d4065-331f-4e5b-a28f-74e1a3737467/advs78013-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.78015": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/3c636e7d-e5f1-45f9-bca9-b7659d2b4205/advs78015-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.78016": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/dac91d6e-4654-4702-a300-05ae00a0cf5a/advs78016-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.78017": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/36ba66f9-5459-4cda-bc8f-d0110fd426ca/advs78017-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.78018": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/af1d4464-29d3-401c-8636-4e994eee56fa/advs78018-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.78019": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/984b6731-8ec9-4aa1-850a-77c934a89bd7/advs78019-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.78020": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/8e780c84-961d-4128-817b-1e6d6544f1f7/advs78020-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.78021": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/efcc924e-7422-49e8-a477-1566b58ac21c/advs78021-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.78023": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/3a220db3-9a44-4be9-b0d3-8820b168963b/advs78023-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.78024": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/e65c501b-ccf8-4817-b391-62a9f585826b/advs78024-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.78025": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/501cd400-e3a7-4353-9b64-09092ce64615/advs78025-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.78027": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/456bacef-ee45-4676-8ff0-07893967c4e9/advs78027-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.78031": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/d1c3df88-a376-4d21-a3da-f99feaa3ad6a/advs78031-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.78032": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/0d7e0915-90c2-4aaf-8fae-391f6551d462/advs78032-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.78038": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/6c7f9600-b46f-4d2f-9578-0aca963c43ee/advs78038-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.78046": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/e4e82a7e-5e8b-489c-aade-247e9c3a36ca/advs78046-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.78049": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/cb83a943-08f9-42b8-aba8-bd7fbd2adee9/advs78049-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.78051": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/7f5fccba-2943-411f-b3f4-57d83430ec95/advs78051-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.78053": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/63ea007c-7b7f-43aa-a256-3f9c96305903/advs78053-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.78057": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/c3efcbf7-3ea9-40fd-b21c-2df7cca7d101/advs78057-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.78058": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/91ae5ae4-9cc4-416b-bd79-6916ac9decbb/advs78058-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.78059": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/2a7592bf-2204-40cb-a857-b2f83e66b40e/advs78059-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.78070": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/2647e48e-ab92-42b1-abed-cf93d0993de6/advs78070-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.78071": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/4fdab6bb-e771-49b8-8755-fec96b3f6dd1/advs78071-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.78076": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/25a171d3-5c54-4e07-a859-855463888f27/advs78076-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.78083": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/98550c96-6d17-48ad-b6ec-f2d239169be1/advs78083-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.78090": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/9e4ebad6-fd4c-40a8-9376-0677c086ef4e/advs78090-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.78136": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/0e4467de-d353-4404-9611-ff8ea790c4b0/advs78136-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.78155": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/ffc9feec-a719-4c9c-8ade-527d57fa26ab/advs78155-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.78157": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/cc0d1414-3811-49e7-8f19-4454132b0d00/advs78157-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.78166": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/19cb293c-d95a-46f7-bb25-24c104c534f9/advs78166-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.78177": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/3e664583-c88a-4757-93ec-fa3ae0dde979/advs78177-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.78195": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/8469774b-4030-4542-b3b3-b3f8f20c6294/advs78195-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
   "10.1002/advs.78357": {
     "evidence_version": 2,
     "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/e519ea16-4260-4628-a757-8ef58dd9b794/advs78357-gra-0001-m.png",
     "seen": "2026-12-16",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.78420": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/9628af80-bb84-48c5-8d8d-d473dfa4001e/advs78420-gra-0001-m.png",
+    "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
   },
   "10.1002/advs.78565": {
@@ -3533,6 +4121,12 @@
   "10.1002/advs.79112": {
     "evidence_version": 2,
     "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/e9ad5ecc-2fe9-43da-8dd5-6af54ca9f47e/advs79112-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
+  },
+  "10.1002/advs.79114": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/4e6cfc84-33a7-4043-bb83-046ef7de4ee2/advs79114-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent"
   },
@@ -5283,9 +5877,27 @@
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
   },
+  "10.1002/ange-26-23181": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/a1edb476-8151-4de3-908a-9c450e3f7189/ange76213-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
+  },
+  "10.1002/ange-26-23224": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/94dcc881-1312-4771-8509-674926fd309f/ange76228-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
+  },
   "10.1002/ange-26-23229": {
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/11f398e4-4eb1-4f91-b31c-7cc728933e75/ange76245-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
+  },
+  "10.1002/ange-26-23238": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/1d0408b9-1c3c-4f88-88ba-c102bc63469f/ange76237-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
   },
@@ -5337,6 +5949,24 @@
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
   },
+  "10.1002/ange-26-23671": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/7bfe5af8-17f0-479d-a0b6-2f4f1499e0d8/ange76251-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
+  },
+  "10.1002/ange-26-23726": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/9328afd1-c396-445f-83aa-cc24efb7194d/ange76238-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
+  },
+  "10.1002/ange-26-23746": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/348799c3-56b1-47fa-8671-34c7e8875ddd/ange76278-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
+  },
   "10.1002/ange-26-23758": {
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/4d96607e-53ab-4d7a-aa5c-8717a198dce4/ange76106-gra-0001-m.png",
@@ -5346,6 +5976,12 @@
   "10.1002/ange-26-23844": {
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/011bf483-cbea-4518-b2d0-d3c34514dca8/ange76288-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
+  },
+  "10.1002/ange-26-23855": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/d7eb4838-3f28-4066-bfdd-7229ed279dc0/ange76260-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
   },
@@ -5367,9 +6003,27 @@
     "seen": "2026-12-16",
     "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
   },
+  "10.1002/ange-26-24201": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/45a98e42-7858-4dd6-887c-f87f49f9d240/ange76252-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
+  },
   "10.1002/ange-26-24262": {
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/fa0abf1b-e1aa-4799-a280-40d87ecf000f/ange76249-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
+  },
+  "10.1002/ange-26-24284": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/9ff7b563-992f-447f-a8da-bbc041fc1874/ange76263-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
+  },
+  "10.1002/ange-26-24565": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/89dc13b8-316a-4896-a1bc-a58bb0ec9743/ange76223-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
   },
@@ -5401,6 +6055,12 @@
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/563adf58-2032-4d55-8189-13b4374b3335/ange76191-gra-0001-m.png",
     "seen": "2026-12-16",
+    "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
+  },
+  "10.1002/ange-26-25279": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/da9e4e61-5c56-48e4-a73e-9a8efa83cd79/ange76219-gra-0001-m.png",
+    "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
   },
   "10.1002/ange-26-25731": {
@@ -5520,6 +6180,12 @@
   "10.1002/ange.1470781": {
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/2f2379fc-97f0-4201-8368-ac72f548b953/ange75594-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
+  },
+  "10.1002/ange.1619045": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/669fc104-78cc-46a1-b75e-c9f996d78c82/ange76290-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
   },
@@ -5655,6 +6321,12 @@
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
   },
+  "10.1002/ange.2493194": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/72eb1d67-61e2-4f2b-abd6-cc992ca6aeb2/ange76229-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
+  },
   "10.1002/ange.2559656": {
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/9868cff8-4d9f-4b40-ac40-cac8756a5480/ange76081-gra-0001-m.png",
@@ -5737,6 +6409,12 @@
   "10.1002/ange.3139104": {
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/14541bb6-b8c2-4f10-9cbb-6f58f96168c1/ange76053-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
+  },
+  "10.1002/ange.3151357": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/97435e68-fa93-44d6-8e7a-7dfc3acbae51/ange76197-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
   },
@@ -5872,6 +6550,18 @@
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
   },
+  "10.1002/ange.4142604": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/8d50a623-2ff4-422b-89d6-6a18ec6e969b/ange76230-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
+  },
+  "10.1002/ange.4147236": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/26bb2953-3d98-48d7-b5da-889ae1489209/ange76246-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
+  },
   "10.1002/ange.4229714": {
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/e80b8701-0dbe-4f2f-a17f-5896f2ae1dfa/ange76118-gra-0001-m.png",
@@ -5927,6 +6617,12 @@
     "seen": "2026-12-17",
     "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
   },
+  "10.1002/ange.4588285": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/39c076e4-f290-457e-beec-26879fadcf8b/ange76242-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
+  },
   "10.1002/ange.4598413": {
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/aada4b1b-23ec-422e-89f1-b7c216e18edc/ange75537-gra-0001-m.png",
@@ -5942,6 +6638,12 @@
   "10.1002/ange.4624585": {
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/abd0184c-8cec-440c-bd40-6682c616dc5a/ange75575-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
+  },
+  "10.1002/ange.4649970": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/3f8322b6-574f-42ea-bb06-444e4b4a35da/ange76211-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
   },
@@ -5999,6 +6701,12 @@
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
   },
+  "10.1002/ange.4984745": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/e715ae91-e731-45ce-8ae4-802e24d38084/ange76267-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
+  },
   "10.1002/ange.5008545": {
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/b367edc9-1ce3-432e-9eaa-3aca1c9a629a/ange75592-gra-0001-m.png",
@@ -6009,6 +6717,12 @@
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/7439c2a0-b834-431d-8d15-2d2745019d0a/ange76066-gra-0001-m.png",
     "seen": "2026-12-15",
+    "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
+  },
+  "10.1002/ange.5087334": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/60ac3ddd-780d-4e9d-a57b-1cc58f495c62/ange76269-gra-0001-m.png",
+    "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
   },
   "10.1002/ange.5090463": {
@@ -6047,6 +6761,12 @@
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
   },
+  "10.1002/ange.5498356": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/36797784-be7c-4403-b2d2-e5c164f49119/ange76256-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
+  },
   "10.1002/ange.5622088": {
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/890b851f-819d-43b1-a495-ac12f12d32f2/ange76163-gra-0001-m.png",
@@ -6074,6 +6794,12 @@
   "10.1002/ange.5704460": {
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/ddd89663-3ad5-4914-b322-c36a18414a6f/ange76222-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
+  },
+  "10.1002/ange.5724827": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/d37e526d-3d6e-41c6-af1a-1ac04b4e59c2/ange76224-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
   },
@@ -6107,9 +6833,21 @@
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
   },
+  "10.1002/ange.5987828": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/93de8b21-9971-4f80-b9eb-602e15781553/ange76160-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
+  },
   "10.1002/ange.6060934": {
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/7dc0f311-1711-4f38-8e08-70d804cbc1ca/ange75603-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
+  },
+  "10.1002/ange.6104899": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/2b374bbe-f32a-42df-a390-724699f8c638/ange76294-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
   },
@@ -6122,6 +6860,12 @@
   "10.1002/ange.6287191": {
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/bbe2ff47-7f18-4554-84d8-f9f8feef3536/ange76170-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
+  },
+  "10.1002/ange.6322798": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/b36850f1-708d-40db-ac28-6c91b190fcdc/ange76169-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
   },
@@ -6152,6 +6896,12 @@
   "10.1002/ange.6581211": {
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/3564ad74-4da9-4ed7-b71a-decc702a2e4b/ange76210-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
+  },
+  "10.1002/ange.6771655": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/9271ae9c-4824-49fd-9be6-ce65d4f67bb7/ange76261-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
   },
@@ -6200,6 +6950,12 @@
   "10.1002/ange.7220105": {
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/8a01ae29-f5ae-4d9c-8b72-104ec7c91363/ange76218-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
+  },
+  "10.1002/ange.7306390": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/d671f345-823f-4aa0-b79f-ff21efb4ce75/ange76235-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
   },
@@ -6284,6 +7040,12 @@
   "10.1002/ange.7702158": {
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/b17f1ece-1ef3-41f0-bdf2-3108eedce6aa/ange75596-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
+  },
+  "10.1002/ange.7709097": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/4b8b8c32-b706-4d1a-a783-dd1987e74819/ange76254-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent"
   },
@@ -7255,6 +8017,12 @@
     "seen": "2026-12-15",
     "source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent"
   },
+  "10.1002/anie.2971489": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/68b35881-6cdb-4f43-ba9a-a9d90fd41f7b/anie76221-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent"
+  },
   "10.1002/anie.3010655": {
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/876c5e28-d9be-4c84-a306-6c2f6303817e/anie75710-gra-0001-m.png",
@@ -7499,6 +8267,12 @@
   "10.1002/anie.4133117": {
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/b74bcbea-9216-488b-a847-f6e35fed1a99/anie75692-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent"
+  },
+  "10.1002/anie.4142604": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/65e4942a-afb4-48ce-a8cf-f113c939b47d/anie76230-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent"
   },
@@ -7926,6 +8700,12 @@
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/c4d90374-740c-4ddb-aa97-2da9e421d370/anie75603-gra-0001-m.png",
     "seen": "2026-12-15",
+    "source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent"
+  },
+  "10.1002/anie.6104899": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/1cbcf03e-ca49-4303-af83-65285e12f5c5/anie76294-gra-0001-m.png",
+    "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/15213773/most-recent"
   },
   "10.1002/anie.6121408": {
@@ -9252,15 +10032,33 @@
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/26379368/most-recent"
   },
+  "10.1002/cey2.70377": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/976793f1-3014-4c1e-b753-32faa43b6f28/cey270377-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/26379368/most-recent"
+  },
   "10.1002/cey2.70378": {
     "evidence_version": 2,
     "image": "https://enviromicro-journals.onlinelibrary.wiley.com/cms/asset/676cc1f2-fb56-4be5-80c1-91268b8cc4d3/cey270378-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/26379368/most-recent"
   },
+  "10.1002/cey2.70379": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/8e837d0c-24e0-44ea-892b-1917ecf2923c/cey270379-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/26379368/most-recent"
+  },
   "10.1002/cey2.70389": {
     "evidence_version": 2,
     "image": "https://enviromicro-journals.onlinelibrary.wiley.com/cms/asset/d85f7634-74d4-4f9b-a10b-3349eedd23a9/cey270389-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/26379368/most-recent"
+  },
+  "10.1002/cey2.70394": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/5689e285-1f50-4b6f-968f-93e5cc72b66a/cey270394-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/26379368/most-recent"
   },
@@ -9955,7 +10753,7 @@
   },
   "10.1002/chem.71993": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/d8185994-1f53-4ba5-9142-a70acd80edda/chem71993-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/22cc201c-3011-404f-b66c-687971d270d4/chem71993-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
@@ -10376,6 +11174,12 @@
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/1864564X/most-recent"
   },
+  "10.1002/cssc.71258": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/9937ca79-b6b1-47a3-aaef-0f6962a8a723/cssc71258-blkfxd-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/1864564X/most-recent"
+  },
   "10.1002/cssc.71259": {
     "evidence_version": 2,
     "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/ce9f219b-1c7b-4bf2-a953-e5f039c5e99e/cssc71259-blkfxd-0001-m.png",
@@ -10421,6 +11225,12 @@
   "10.1002/cssc.71287": {
     "evidence_version": 2,
     "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/7f988b4e-e37e-4ce5-9fde-4dcd16718ed5/cssc71287-blkfxd-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/1864564X/most-recent"
+  },
+  "10.1002/cssc.71291": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/d104a5a1-be45-4ab7-99cc-fea91384b08d/cssc71291-blkfxd-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/1864564X/most-recent"
   },
@@ -10524,6 +11334,12 @@
   "10.1002/cssc.71315": {
     "evidence_version": 2,
     "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/ccee6fff-5f0c-40c5-ab90-5dacf8990ff0/cssc71315-blkfxd-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/1864564X/most-recent"
+  },
+  "10.1002/cssc.71324": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/90e2ece1-7f93-45cc-8aff-ea373fde282f/cssc71324-blkfxd-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/1864564X/most-recent"
   },
@@ -10971,6 +11787,24 @@
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/28359399/most-recent"
   },
+  "10.1002/ece2.70207": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/83082e83-7406-4845-83bb-45fe878f2ecf/ece270207-toc-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/28359399/most-recent"
+  },
+  "10.1002/ece2.70209": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/9a1e25f2-27cd-40e6-8d2c-93e684df2eaa/ece270209-toc-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/28359399/most-recent"
+  },
+  "10.1002/ece2.70210": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/6210aa02-8285-4f55-a317-87903cc152e0/ece270210-toc-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/28359399/most-recent"
+  },
   "10.1002/ece2.70211": {
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/86e8fc24-ed1a-4a3d-a363-aacf104605a7/ece270211-toc-0001-m.png",
@@ -10980,6 +11814,12 @@
   "10.1002/ece2.70213": {
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/e663f42c-c0ea-42a7-8b85-90032b2cc1fc/ece270213-toc-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/28359399/most-recent"
+  },
+  "10.1002/ece2.70214": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/c6ef3726-a217-4791-b9bd-376c17ae4eb6/ece270214-toc-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/28359399/most-recent"
   },
@@ -11580,6 +12420,12 @@
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/10990690/most-recent"
   },
+  "10.1002/slct.202505227": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/bc90a482-baf3-429b-b679-fa274127563a/slct75457-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
+  },
   "10.1002/slct.74252": {
     "evidence_version": 2,
     "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/493a686d-8836-4b6f-8700-408fbf663869/slct74252-gra-0001-m.png",
@@ -11594,7 +12440,7 @@
   },
   "10.1002/slct.74975": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/e10fa1f1-328c-434b-949f-faf89194aca5/slct74975-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/3e61fb78-7333-44af-8ecd-16a429b320be/slct74975-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
@@ -11661,6 +12507,12 @@
   "10.1002/slct.75178": {
     "evidence_version": 2,
     "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/4f9f3cb8-34bb-43c9-9cba-78c94845fc84/slct75178-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
+  },
+  "10.1002/slct.75182": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/9c0f7a3b-c619-4a58-83f6-029528ae723d/slct75182-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
@@ -11848,6 +12700,12 @@
   "10.1002/slct.75275": {
     "evidence_version": 2,
     "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/30ab2fa5-0485-4acb-b2cf-0f3c74516fc6/slct75275-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
+  },
+  "10.1002/slct.75276": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/2ee8db3c-2a54-41c3-ad30-289611f5e83c/slct75276-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
@@ -12057,7 +12915,7 @@
   },
   "10.1002/slct.75318": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/01150b33-2f75-4d9d-b347-5866ed9ea798/slct75318-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/bed63272-bfe1-4fd7-9185-983f7776fa85/slct75318-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
@@ -12075,7 +12933,7 @@
   },
   "10.1002/slct.75321": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/f00885d8-d23e-43c6-a1dd-006074ce5a00/slct75321-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/b0b89b67-8823-4317-a0c0-523d9226bd04/slct75321-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
@@ -12130,6 +12988,12 @@
   "10.1002/slct.75330": {
     "evidence_version": 2,
     "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/4bb5fb36-bd4d-4c58-8302-44b465f2dce2/slct75330-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
+  },
+  "10.1002/slct.75331": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/04d8a989-85cd-431a-9e51-ffa0755ec7ee/slct75331-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
@@ -12408,7 +13272,7 @@
   },
   "10.1002/slct.75378": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/2c45bebc-bba9-439c-a95d-65804107f1f3/slct75378-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/599da8b6-dc16-44f7-950e-d95c7e7ad7de/slct75378-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
@@ -12424,9 +13288,15 @@
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
+  "10.1002/slct.75382": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/da32886b-29f0-401d-a665-b5068d31b579/slct75382-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
+  },
   "10.1002/slct.75383": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/ae2620be-d42b-4192-a20c-923acf1bf0c7/slct75383-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/7aacab53-52d1-4fd0-aaf0-e7ca71250bfe/slct75383-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
@@ -12475,7 +13345,7 @@
   },
   "10.1002/slct.75391": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/1b0fb7a0-bf98-4c55-a9c6-ac6e6d8f84a0/slct75391-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/332d4465-4cb0-47a6-9482-c0a2a98e4e45/slct75391-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
@@ -12529,7 +13399,7 @@
   },
   "10.1002/slct.75402": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/648c1a5e-329a-4d8b-8535-085df6007e06/slct75402-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/1976f67b-9a47-441c-adca-b8abb549a95d/slct75402-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
@@ -12553,13 +13423,13 @@
   },
   "10.1002/slct.75406": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/962a584d-f7b0-4d22-952c-b8bf24a7c656/slct75406-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/250c0eaf-35da-455c-a20b-6d181b68fc2e/slct75406-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
   "10.1002/slct.75407": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/fb92190c-eebc-43a3-98a4-bd5f2e26d647/slct75407-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/47c6d7c4-a4f9-4416-922a-2e6a21d84aa7/slct75407-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
@@ -12577,7 +13447,7 @@
   },
   "10.1002/slct.75412": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/608d0ec1-65f3-448c-aaf8-cf291530e1a1/slct75412-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/db522975-7741-4237-b62d-42a49fb51f89/slct75412-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
@@ -12589,7 +13459,13 @@
   },
   "10.1002/slct.75415": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/1d25258e-3e46-4730-a282-ce455558e878/slct75415-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/73d01946-4a94-4ee9-8690-741e5dcbb5dd/slct75415-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
+  },
+  "10.1002/slct.75416": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/2d8391d7-3d28-4635-a720-e8ad1d01af14/slct75416-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
@@ -12619,7 +13495,7 @@
   },
   "10.1002/slct.75423": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/62e10804-c98d-47c8-a54f-5ac9357fc27f/slct75423-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/1324982e-1462-446d-9d2c-cbc2e5e94ebc/slct75423-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
@@ -12655,13 +13531,13 @@
   },
   "10.1002/slct.75430": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/5c412641-c37e-4572-a4c0-6c89c5f34eba/slct75430-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/ad0358a3-fcac-425e-8cd5-de56b56d429c/slct75430-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
   "10.1002/slct.75431": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/e93d9946-6019-4a49-9a47-a9abd4536469/slct75431-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/fe3d3f2b-64cd-4c36-ab56-20801c8f269a/slct75431-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
@@ -12679,7 +13555,7 @@
   },
   "10.1002/slct.75434": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/39511860-c0b8-4693-a7a2-7584c1194b7d/slct75434-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/49e757f4-ffab-402f-af3f-8046a104dbbb/slct75434-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
@@ -12691,7 +13567,7 @@
   },
   "10.1002/slct.75436": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/338dac7f-886c-4b3c-9548-aa4865b3ff5d/slct75436-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/a31446db-4b4a-4580-a567-01e8c46a0f75/slct75436-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
@@ -12703,31 +13579,31 @@
   },
   "10.1002/slct.75438": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/6daf2821-6577-47fc-b618-c704885640e5/slct75438-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/eee64fcd-66e6-4c7f-9214-7d8384334bb2/slct75438-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
   "10.1002/slct.75440": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/4b11e751-9639-43cd-a769-3c542556455a/slct75440-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/fb7c9194-244d-4a93-b1b9-f98010fffaf1/slct75440-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
   "10.1002/slct.75441": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/6a1106af-f0d5-4518-b51b-6f0b2355b40f/slct75441-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/af568a26-e2dd-4ff2-b818-3fc3abde8080/slct75441-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
   "10.1002/slct.75442": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/4814e746-560d-494e-bab7-9dec8bc3950e/slct75442-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/33c76365-e6ea-4453-9870-65e220ffa017/slct75442-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
   "10.1002/slct.75443": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/433c31a7-b7e4-405d-8e3b-3face993a4dd/slct75443-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/baf788a9-c6a0-4fb3-a296-ff8f5627cb1e/slct75443-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
@@ -12739,31 +13615,37 @@
   },
   "10.1002/slct.75445": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/8b5456fe-3e0a-4b11-9d2e-0a905aec2ce3/slct75445-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/4a0f55ed-0a2a-43ac-802c-783c9ea69b47/slct75445-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
   "10.1002/slct.75446": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/1eef3a37-adda-408d-a371-0419d35b2d2e/slct75446-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/2a9ca1e9-c314-4566-bfe7-aeebfb4fde54/slct75446-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
   "10.1002/slct.75447": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/67f8b597-492d-4229-a4c3-ba987a0f9a1f/slct75447-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/004f8d87-478f-4608-83f6-ef37f9737d00/slct75447-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
   "10.1002/slct.75448": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/ac27a4e0-4dd0-4f15-9860-dfe0dbb9c0ec/slct75448-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/c0dc9431-4a92-462e-ba69-4308154ae452/slct75448-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
+  },
+  "10.1002/slct.75449": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/8f05f99c-7138-4cfd-ac78-63e067c576b5/slct75449-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
   "10.1002/slct.75450": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/98ffa6cc-6155-4d29-9cfd-81091a5f8e0f/slct75450-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/9faacab6-4b3d-4b22-a1a4-2ea1edbe1189/slct75450-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
@@ -12775,19 +13657,19 @@
   },
   "10.1002/slct.75453": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/129c3234-19d8-4ddf-b857-fde12d541fc7/slct75453-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/783f1b08-284a-4073-9f9e-c6fe35e59434/slct75453-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
   "10.1002/slct.75454": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/ee719551-9969-4e27-ae92-d5cb617c6682/slct75454-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/d091085b-e431-4d69-b2be-e230002ce3ad/slct75454-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
   "10.1002/slct.75456": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/27ab8969-3f9a-4af9-a084-d8f52182f53b/slct75456-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/df67b1c1-017b-43e9-895d-57dbd6365e5a/slct75456-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
@@ -12799,163 +13681,361 @@
   },
   "10.1002/slct.75460": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/db3c7f7f-d8e2-4992-b4c2-28730f7f3dfe/slct75460-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/91b0c47b-8f69-4f5d-b48c-3e14726a6f77/slct75460-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
+  },
+  "10.1002/slct.75461": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/87c20c0a-0b4e-4afd-b012-d72acc8d81ed/slct75461-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
   "10.1002/slct.75463": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/4974fa73-12bd-4d92-8928-7ad88f33f86b/slct75463-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/63de5b00-c96e-42b6-b7aa-518ca3e08839/slct75463-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
   "10.1002/slct.75464": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/8bec5466-aa1d-4060-a368-64a62e1dd4f1/slct75464-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/4b11d480-e328-4f4c-8f9b-f62960af653c/slct75464-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
   "10.1002/slct.75465": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/c7ca603e-6e0d-4a08-9787-bea683eb0a79/slct75465-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/3e876456-2e1e-422e-abb6-cd01a99d59e9/slct75465-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
   "10.1002/slct.75466": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/40a79ba4-31d5-4ea4-81f2-5ba32048f4b1/slct75466-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/654fec5b-d4f2-4145-867f-59128a899fe7/slct75466-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
   "10.1002/slct.75467": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/17e0567b-d098-4521-bc3b-4583a8612bea/slct75467-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/4f47cd3b-d6c2-42e5-bd22-1a900003225c/slct75467-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
   "10.1002/slct.75468": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/d2d87e8e-eacc-488e-aa6d-5bc23e07db6f/slct75468-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/93cf3d36-8a59-4adc-af80-b25a0c43c3c9/slct75468-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
   "10.1002/slct.75470": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/47b2c4e0-29d3-4226-b2a3-d1bbb72feb53/slct75470-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/7e5913b6-0245-423d-a7b4-8580ca289dc3/slct75470-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
   "10.1002/slct.75471": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/9c24c81d-e564-4f18-826d-56620f43628d/slct75471-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/351d8605-bdd8-4806-8620-c6b5bf5f10e2/slct75471-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
   "10.1002/slct.75472": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/c9b317e1-3c42-459a-ab65-df19fc6d967c/slct75472-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/a96f8136-7166-4f2e-94cb-e6d2187c4856/slct75472-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
   "10.1002/slct.75473": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/66e1d8b4-e600-4f55-8d6d-374309eade6e/slct75473-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/d13f42a8-3d40-4ba8-951b-df0d2f60eec4/slct75473-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
   "10.1002/slct.75474": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/c72e64c5-4790-45a0-b0ab-6a59e812e411/slct75474-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/52b89def-43dd-4716-82eb-28e9079c09ce/slct75474-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
   "10.1002/slct.75476": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/6095c9f5-f0b7-4761-bf61-bbdeefdf9a9b/slct75476-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/62d0c82c-033e-40cf-8860-d37e14831484/slct75476-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
   "10.1002/slct.75477": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/b0434c49-9d0e-4e1f-b69c-2a71f56353a6/slct75477-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/cb5193f5-8666-419b-972b-bf7bdc7cecb9/slct75477-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
   "10.1002/slct.75478": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/cafe3192-d43a-4c9d-b95f-1cd4760c6f56/slct75478-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/6b3eeed3-6ffc-4787-b71b-4c81309644ff/slct75478-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
+  },
+  "10.1002/slct.75479": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/e6d236cd-3ded-42e4-9578-3e44b45a0a10/slct75479-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
   "10.1002/slct.75480": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/83e2b547-ad61-47e9-8872-c3f9326963f7/slct75480-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/f99024a3-bbde-4df8-9bbe-282bf794fd34/slct75480-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
   "10.1002/slct.75482": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/3f5ffdfc-7b0c-4301-a4ba-f93ee9b84cac/slct75482-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/6d3ee1f9-110d-471f-9a42-e668112caa86/slct75482-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
+  },
+  "10.1002/slct.75483": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/9cd503e7-be64-4334-ab34-2fe494bc0313/slct75483-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
   "10.1002/slct.75484": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/8de0b3a7-0409-4847-b705-2eb0a2467b45/slct75484-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/79584eaa-f174-4d1c-ab06-2596984ed9e3/slct75484-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
+  },
+  "10.1002/slct.75485": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/dae62073-3558-427f-b3c8-dca5f4f662ef/slct75485-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
   "10.1002/slct.75486": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/3d68cc7c-e5ce-4ef4-8ddd-0a712407c624/slct75486-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/7232d2df-b660-474f-8f7d-a180e0a9b2ea/slct75486-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
   "10.1002/slct.75488": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/72282695-f7f3-4d04-a184-12de6e3a81e5/slct75488-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/44177813-5510-479e-8a88-a5b20eac16e5/slct75488-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
+  },
+  "10.1002/slct.75491": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/ef2f1e8a-63a3-49cc-94e1-5ee2f540348d/slct75491-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
   "10.1002/slct.75492": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/5849a39e-1be6-409e-a41b-b3697178a67a/slct75492-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/b69a6c3e-6be8-4482-bf8d-2b4c60595e35/slct75492-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
+  },
+  "10.1002/slct.75493": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/39dca3d1-e8c0-487c-9d57-05f1af1778fd/slct75493-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
+  },
+  "10.1002/slct.75494": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/1f0140d5-7463-465a-9f76-35d0ac002aa2/slct75494-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
   "10.1002/slct.75499": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/cd9a2ef6-2772-4772-b71e-e84fe5a12154/slct75499-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/d3bb0906-bd76-40e6-b1c5-72e2ce3ee51e/slct75499-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
   "10.1002/slct.75500": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/77748ff7-1bf1-4bf1-b2ec-349fcb48cfba/slct75500-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/62d99c9a-8f7c-4895-bebd-624e0a0e98ca/slct75500-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
+  },
+  "10.1002/slct.75501": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/c673a6ad-4e11-40c4-aefc-fe925cc9bca8/slct75501-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
+  },
+  "10.1002/slct.75502": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/25db346d-2ac0-4581-ab6d-3b2ee139779a/slct75502-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
+  },
+  "10.1002/slct.75504": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/cccc2dd5-76de-44d7-9320-e41549d802be/slct75504-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
+  },
+  "10.1002/slct.75505": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/7e60dbd1-6b8d-49bf-938c-1516b2bf9d46/slct75505-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
   "10.1002/slct.75506": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/a690b108-4268-4e4a-901c-36d12ffca4fa/slct75506-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/ebff3ef2-5bc7-4001-98ec-5d3754d5e4a8/slct75506-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
   "10.1002/slct.75507": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/60a99f16-e917-4457-9ba3-a1e52739e102/slct75507-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/22636534-9a3a-4cd9-93ec-f3e3fc033bf9/slct75507-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
   "10.1002/slct.75509": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/0a44ef9f-d632-4d34-9e3a-f1b4f205a236/slct75509-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/7699352f-a55b-4c14-a363-c6ef65c480a8/slct75509-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
+  },
+  "10.1002/slct.75510": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/af6c230b-cb5e-4e5a-9156-e0402d7105e6/slct75510-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
+  },
+  "10.1002/slct.75511": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/c436c2d4-c982-456e-821a-3fa84b71323d/slct75511-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
+  },
+  "10.1002/slct.75512": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/0392dc25-68e2-4aa3-a50d-b2bae2e76c18/slct75512-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
+  },
+  "10.1002/slct.75514": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/4dd6d9b7-556a-42f4-a8a2-c16490963bee/slct75514-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
+  },
+  "10.1002/slct.75516": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/78b74914-12cc-4265-9c08-f2933573b239/slct75516-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
+  },
+  "10.1002/slct.75518": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/a5b7bc5e-cb3c-4bbd-9e3b-9a7ca7e242c2/slct75518-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
+  },
+  "10.1002/slct.75519": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/4ef78264-c864-40ed-bbd8-1900d196b0d7/slct75519-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
+  },
+  "10.1002/slct.75520": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/49f6a981-0555-4bc2-a232-b4fbce347dc1/slct75520-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
+  },
+  "10.1002/slct.75521": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/a09c42a2-6ba5-4ce6-a824-11a2f91176b3/slct75521-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
   "10.1002/slct.75522": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/17f05050-f024-4fb1-96ee-55077896ef0f/slct75522-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/9f011af3-246c-47af-8e38-3af403a8e526/slct75522-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
+  },
+  "10.1002/slct.75525": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/9eb2fd9e-2586-4ac0-9663-dd30c45e9fc3/slct75525-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
+  },
+  "10.1002/slct.75526": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/f531aee3-f0ce-4e9c-8622-b3697ddc1713/slct75526-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
+  },
+  "10.1002/slct.75529": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/36dd888e-f343-4ed8-82de-5dcb13f47e93/slct75529-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
+  },
+  "10.1002/slct.75531": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/1858155a-279e-4870-8de0-b271ff74f57e/slct75531-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
+  },
+  "10.1002/slct.75534": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/44eed4e8-0a2a-4ec9-adbb-196a64bb560d/slct75534-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
+  },
+  "10.1002/slct.75535": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/ad7c293e-34be-4805-b8d3-0ed8614c91b3/slct75535-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
+  },
+  "10.1002/slct.75536": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/83cb0da8-2bdd-4cd0-9cae-94dfd4265ef1/slct75536-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
+  },
+  "10.1002/slct.75538": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/86625097-cef7-4e40-ab29-fcae49eb2574/slct75538-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
+  },
+  "10.1002/slct.75541": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/96c63457-4099-43bc-8f00-773484ee50f4/slct75541-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
+  },
+  "10.1002/slct.75543": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/9a5ca867-b358-4105-90fa-e094f0ffa354/slct75543-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
+  },
+  "10.1002/slct.75544": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/04941504-0fb8-432c-bb57-566a5bfcaeb2/slct75544-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
+  },
+  "10.1002/slct.75561": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/bdd437e9-17bb-49d1-9835-47268bf9522b/slct75561-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
+  },
+  "10.1002/slct.75564": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/f6b1726b-dc8f-4a14-9217-5e4061e17bf9/slct75564-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23656549/most-recent"
   },
@@ -14905,6 +15985,12 @@
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/16136829/most-recent"
   },
+  "10.1002/smll.76825": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/09d20341-ceed-4587-a9b6-0dd9a70d5089/smll76825-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/16136829/most-recent"
+  },
   "10.1002/smll.76830": {
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/69bf68b7-d382-4780-a965-9105bc3e8454/smll76830-gra-0001-m.png",
@@ -14944,6 +16030,12 @@
   "10.1002/smll.76954": {
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/2aa45685-9d2c-4dee-a466-026c81022802/smll76954-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/16136829/most-recent"
+  },
+  "10.1002/smll.76956": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/ad5ab37f-872e-4558-a862-d3a166d4c983/smll76956-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/16136829/most-recent"
   },
@@ -15253,6 +16345,12 @@
     "seen": "2026-12-15",
     "source": "https://onlinelibrary.wiley.com/feed/16136829/most-recent"
   },
+  "10.1002/smll.77131": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/03517c91-0372-4877-ae61-877cbfacad0e/smll77131-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/16136829/most-recent"
+  },
   "10.1002/smll.77133": {
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/2b387e89-2509-4500-abd2-dc7c75338efe/smll77133-gra-0001-m.png",
@@ -15379,6 +16477,12 @@
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/16136829/most-recent"
   },
+  "10.1002/smll.77166": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/95cbc6e2-2a7b-49a7-99eb-6831300ab012/smll77166-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/16136829/most-recent"
+  },
   "10.1002/smll.77167": {
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/c42af6d4-83a9-4e7d-8d5a-c67e1f78833d/smll77167-gra-0001-m.png",
@@ -15463,6 +16567,12 @@
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/16136829/most-recent"
   },
+  "10.1002/smll.77186": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/db3fc7a7-618c-4fed-9a2f-16d54f059b6c/smll77186-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/16136829/most-recent"
+  },
   "10.1002/smll.77187": {
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/8366023d-913e-426f-b9af-02939d7f8ccb/smll77187-gra-0001-m.png",
@@ -15487,9 +16597,57 @@
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/16136829/most-recent"
   },
+  "10.1002/smll.77210": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/971a12ba-df75-4bac-bc2f-488ab7eb4a01/smll77210-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/16136829/most-recent"
+  },
+  "10.1002/smll.77211": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/c099f2e8-238e-4d29-a50a-e3acbf82c4c4/smll77211-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/16136829/most-recent"
+  },
   "10.1002/smll.77212": {
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/180ac2a1-0a73-4ddf-b819-6bd8d4c40cd8/smll77212-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/16136829/most-recent"
+  },
+  "10.1002/smll.77213": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/a491b60e-8327-4d40-a45a-33a0c139a862/smll77213-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/16136829/most-recent"
+  },
+  "10.1002/smll.77215": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/ca7daf39-f5cb-4418-9bfa-77cc7068f4d4/smll77215-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/16136829/most-recent"
+  },
+  "10.1002/smll.77224": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/8ee9ca29-40e2-44fc-b212-a21a7cde65f1/smll77224-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/16136829/most-recent"
+  },
+  "10.1002/smll.77226": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/2532d7bb-b33b-4fd8-bd95-3d0c4c536e01/smll77226-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/16136829/most-recent"
+  },
+  "10.1002/smll.77231": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/a26fea3f-b011-4999-a9b8-b5c8b394c115/smll77231-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/16136829/most-recent"
+  },
+  "10.1002/smll.77237": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/35e65ee6-fdbf-4f89-8a93-be814e227779/smll77237-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/16136829/most-recent"
   },
@@ -15499,9 +16657,69 @@
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/16136829/most-recent"
   },
+  "10.1002/smll.77240": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/b80873ac-560e-474b-b9c9-65e0c52b0322/smll77240-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/16136829/most-recent"
+  },
+  "10.1002/smll.77242": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/81a0d05d-b39d-4e91-8935-55474a61cc22/smll77242-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/16136829/most-recent"
+  },
+  "10.1002/smll.77244": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/f10f37f5-2e46-4a3e-b0da-5caf4a755dc5/smll77244-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/16136829/most-recent"
+  },
+  "10.1002/smll.77245": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/bffe4124-2941-4ba6-b743-1b6539478d69/smll77245-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/16136829/most-recent"
+  },
   "10.1002/smll.77247": {
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/00658fc7-1519-4c87-9d10-6023f5308f18/smll77247-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/16136829/most-recent"
+  },
+  "10.1002/smll.77249": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/6e3e2668-a227-42aa-a092-5437c4c9cfdf/smll77249-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/16136829/most-recent"
+  },
+  "10.1002/smll.77251": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/18fe5e55-5669-4f56-bd2c-aa03b05eba71/smll77251-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/16136829/most-recent"
+  },
+  "10.1002/smll.77253": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/5981d17f-1ae6-4cb8-9a9c-d94d6ea954c8/smll77253-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/16136829/most-recent"
+  },
+  "10.1002/smll.77254": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/c45ee2f9-b7ac-4659-9ab3-fdaf245eebb4/smll77254-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/16136829/most-recent"
+  },
+  "10.1002/smll.77303": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/06798d9b-a9f0-47d3-8711-5358b59d2cb1/smll77303-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/16136829/most-recent"
+  },
+  "10.1002/smll.77320": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/392db3c9-f8c5-413f-ac99-437657df9fe5/smll77320-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/16136829/most-recent"
   },
@@ -16192,6 +17410,18 @@
   "10.1002/smtd.71312": {
     "evidence_version": 2,
     "image": "https://onlinelibrary.wiley.com/cms/asset/7f5547db-1746-49b9-ac4f-7daf072e92b7/smtd71312-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23669608/most-recent"
+  },
+  "10.1002/smtd.71314": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/58c5e790-7988-44d3-9a03-9d89c9b06b13/smtd71314-gra-0001-m.png",
+    "seen": "2026-12-18",
+    "source": "https://onlinelibrary.wiley.com/feed/23669608/most-recent"
+  },
+  "10.1002/smtd.71316": {
+    "evidence_version": 2,
+    "image": "https://onlinelibrary.wiley.com/cms/asset/c4a52c08-3828-4b94-a777-5ad972b36ab9/smtd71316-gra-0001-m.png",
     "seen": "2026-12-18",
     "source": "https://onlinelibrary.wiley.com/feed/23669608/most-recent"
   },

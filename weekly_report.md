@@ -1,15 +1,15 @@
 # Literature Tracker — Weekly Literature Report
 
 **Reporting period:** 2026-12-14 to 2026-12-20
-**Papers in archive for this period:** 71
+**Papers in archive for this period:** 90
 
 ## Research-topic distribution
-- Photocatalysis: 37
-- Boron Chemistry: 16
-- Electrochemistry: 12
-- Skeletal Editing: 7
-- Decarboxylative Coupling: 6
-- Cu Catalysis: 5
+- Photocatalysis: 51
+- Boron Chemistry: 20
+- Electrochemistry: 16
+- Decarboxylative Coupling: 9
+- Skeletal Editing: 8
+- Cu Catalysis: 6
 - Difluoromethylation: 3
 
 ## Selected papers
@@ -27,7 +27,19 @@
 
 Abstract Chiral sulfilimines are functional molecules with synthetic and biological interests. The catalytic asymmetric synthesis of sulfilimines bearing contiguous stereocenters remains a formidable challenge. Reported herein is synergistic photoredox and copper catalysis that enables asymmetric oxy-sulfilimination of olefins via a distonic radical cation intermediate. This protocol establishes a general platform for the direct construction of chiral β , β-difluoromethyl sulfilimines bearing contiguous carbon and sulfur stereocenters. This method accommodates a broad spectrum of difluoroalkenes and sulfenamide substrates and proves amenable to the late-stage functionalization of complex pharmaceutical scaffolds with high regio-, diastereo-, and enantioselectivity. The catalytic system proceeds through a sequential single-electron oxidation, nucleophilic addition, and radical interceptio
 
-### 2. Synergistic Organophotoredox/Brønsted Base-Catalyzed Formal de Mayo/Aldol Cascade for the Synthesis of Multisubstituted Cyclohex-2-enones
+### 2. Access to alkylthianthrenium salts for challenging O -, N - and C - alkylation
+
+- **Journal:** Nature Chemistry
+- **Publication date:** 2026-12-16
+- **Relevance score:** 90
+- **Research tags:** Photocatalysis
+- **DOI:** https://doi.org/10.1038/s41557-026-02323-2
+
+**Publisher / indexed abstract excerpt**
+
+Organothianthrenium chemistry can diversify functionally complex molecules and give access to reactivity not currently covered by other electrophiles. Both aryl and alkenyl functionalizations are available through thianthrenation, but methods to access complex alkylthianthrenium (alkyl-TT+) salts are lacking. As such, the synthetic utility of alkyl-TT+ salts to address desirable but challenging cross-coupling reactivity has not been probed. Here we report access to diverse alkyl-TT+ salts from abundant carboxylic acids, for primary, secondary and even tertiary alkyl groups. We then leverage the synthetically useful redox reactivity of thianthrenium salts and demonstrate modular O-, N- and C-alkylation reactions, including tertiary-secondary C(sp3)-C(sp3) cross-coupling reaction and oxygen alkylation with fully substituted carbon atoms. The redox and stereoelectronic properties of the thi
+
+### 3. Synergistic Organophotoredox/Brønsted Base-Catalyzed Formal de Mayo/Aldol Cascade for the Synthesis of Multisubstituted Cyclohex-2-enones
 
 - **Journal:** The Journal of Organic Chemistry
 - **Publication date:** 2026-12-15
@@ -49,7 +61,41 @@ Abstract Chiral sulfilimines are functional molecules with synthetic and biologi
 
 该研究提供了一种高效合成多取代环己-2-烯酮的新方法，具有广泛的底物适用性和温和的反应条件。通过创新的碱切换策略，克服了传统德梅奥反应的局限性，为复杂分子的合成提供了新的思路。该方法在克级反应和官能团耐受性方面的应用进一步证明了其合成实用性。
 
-### 3. Visible Light-Mediated 1,2,5-Functionalization of Unactivated Alkenes via Cyano Migration and C(sp 3 )–H Functionalization
+### 4. Mechanoredox synthesis of fused azaarene–coumarins through tandem radical arylation and oxidative lactonization
+
+- **Journal:** Green Chemistry
+- **Publication date:** 2026-12-17
+- **Relevance score:** 88
+- **Research tags:** Photocatalysis, Boron Chemistry
+- **DOI:** https://doi.org/10.1039/d6gc06128a
+- **TOC graphic:** https://rscj.silverchair-cdn.com/rscj/content_public/journal/gc/pap/10.1039_d6gc06128a/1/m_d6gc06128a-ga.png?Expires=2147483647&Signature=Mwy7lqHCs1GKyvCMZ01cBYXWrycoUOAl1bx2dz6W6M0FtddYWpQ69Ab2J~XKsts-LCP3Xo22-lJ5pFWKdl3c~VP1G8BbxqREdTCdTbfWlic124bRUjMTXdRYwyqrzx6FwdjzEZj0rmOpx2TENtgsu06B788gEsbxa4wRWLdr6L76QeZndT3PXDa-aZJn8UMATJxpgwnkEfPBpOIFQYRHVyrUJVMcGwaShdMA2BuwVAHXtmWyLEw8cS~m2khPsxNaJ9MqzoZQgIdjwHiKu9-XkudKMIqX-h0DRfDyZIbe6EgSIRexDuSLSdJCge-LmLKovQWeBHbZAatOTwzf1JfmiQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
+
+**Publisher / indexed abstract excerpt**
+
+Mechanoredox catalysis has emerged as a strategy for promoting radical transformations under sustainable and solvent-minimized conditions; however, its application to tandem bond-forming cascades for the direct construction of complex heterocyclic architectures remains largely unexplored. Herein, we report recoverable and reusable BaTiO 3 -mediated piezoelectric activation using a mechanoredox platform that enables the conversion of readily available niacin or azaarene carboxylic acids and aryl boronic acids into fused azaarene–coumarin frameworks through sequential C–C and C–O bond formation. Under vibratory shaker milling conditions, piezoelectric activation of BaTiO 3 promotes persulfate-mediated single-electron transfer to trigger oxidative deborylation of aryl boronic acids and generate aryl radicals, which facilitates Minisci-type C–H functionalization on azaarene carboxylic acids.
+
+### 5. Photoredox-Catalyzed Activation of C(sp3)–H Acids and Total Synthesis of (±)-Hyperolactone C
+
+- **Journal:** uO Research (University of Ottawa)
+- **Publication date:** 2026-12-15
+- **Relevance score:** 88
+- **Research tags:** Photocatalysis, Cu Catalysis
+- **DOI:** https://doi.org/10.20381/ruor-32460
+
+**AI-assisted Chinese summary**
+
+该研究开发了一种光还原催化平台，用于激活1,3-二羰基化合物中的C(sp³)-H键，并应用于天然产物合成。通过光还原催化剂、碱、氢原子转移催化剂和铈配合物的组合，实现了对不同反应路径的控制。研究揭示了金属离子和反离子在调控自由基生成中的作用，并展示了光化学策略在复杂分子合成中的应用。此外，还开发了多种催化方法，包括铜催化的氧化环化和钴催化的脱氢环化，用于构建含烯烃的螺环结构。
+
+**Potential contributions (verify against the full paper)**
+- 开发了光还原催化平台，实现对1,3-二羰基化合物中C(sp³)-H键的可控激活。
+- 通过铈配合物和非铈条件，实现了互补的自由基反应路径控制。
+- 结合光化学策略与过渡金属催化，拓展了复杂分子合成的多样性。
+
+**Research significance**
+
+该研究展示了光还原催化在控制自由基生成和调控反应路径中的重要性，为复杂分子合成提供了新的方法学。通过光化学与过渡金属催化的结合，成功开发了多种合成策略，如铜催化的氧化环化和钴催化的脱氢环化，进一步拓展了天然产物合成的可行性。研究还揭示了金属离子和反离子在调控自由基反应中的作用，为未来开发不对称催化提供了理论基础。
+
+### 6. Visible Light-Mediated 1,2,5-Functionalization of Unactivated Alkenes via Cyano Migration and C(sp 3 )–H Functionalization
 
 - **Journal:** Organic Letters
 - **Publication date:** 2026-12-14
@@ -71,7 +117,7 @@ Abstract Chiral sulfilimines are functional molecules with synthetic and biologi
 
 该方法为非天然氨基酸和肽的高效合成提供了新途径，通过可见光催化实现了复杂功能化反应，具有温和条件和广泛兼容性，对生物分子合成具有潜在价值。
 
-### 4. Synergistic Photoredox/Chiral Brønsted Acid Catalysis Enables Enantioselective Radical Access to Inherently Chiral Azaheterocycles
+### 7. Synergistic Photoredox/Chiral Brønsted Acid Catalysis Enables Enantioselective Radical Access to Inherently Chiral Azaheterocycles
 
 - **Journal:** ACS Catalysis
 - **Publication date:** 2026-12-16
@@ -84,7 +130,7 @@ Abstract Chiral sulfilimines are functional molecules with synthetic and biologi
 
 Abstract Radical-involved organic reactions have become a cornerstone for synthesizing high-value targets. However, asymmetric radical additions remain challenging due to the high reactivity of radical intermediates, and their application in the construction of inherent chirality has not yet been achieved. Herein, by employing saddle-shaped nonaromatic tribenzo[ b , d , f ]azocines as radical acceptors, we disclose an asymmetric synthesis of inherently chiral azaheterocycles via an electron donor−acceptor (EDA) complex-mediated Minisci-type reaction. This approach features a distinct reactivity mode that enables dynamic kinetic resolution (DKR) of racemic tribenzo[ b , d , f ]azocines and asymmetric radical addition in one synthetic step, affording inherently chiral azaheterocycles bearing two contiguous chiral centers in good yields with high enantioselectivity and diastereoselectivity 
 
-### 5. Ball‐Milling‐Accelerated Catalytic Amide Coupling Between Carboxylic Acids and Amines
+### 8. Ball‐Milling‐Accelerated Catalytic Amide Coupling Between Carboxylic Acids and Amines
 
 - **Journal:** Angewandte Chemie International Edition
 - **Publication date:** 2026-12-15
@@ -97,7 +143,7 @@ Abstract Radical-involved organic reactions have become a cornerstone for synthe
 
 We have developed the first catalytic ball‐milling protocol for the formation of amide bonds, which overcomes the common drawbacks of solution‐based protocols. Using organoboron catalysis, a broad range of amides can be synthesized within an hour at room temperature using minimal amounts of solvents. ABSTRACT The first catalytic ball‐milling protocol for amide coupling between carboxylic acids and amines is described. Organoboron‐catalyzed amide coupling reactions were dramatically accelerated using ball‐milling, enabling the synthesis of a wide range of amides within an hour at room temperature. Notably, this method does not require stoichiometric coupling reagents, high temperature, bases, pre‐functionalization of carboxylic acids, or potentially toxic metal catalysts, offering clear advantages over previously reported solution‐based and mechanochemical amidation strategies. The synthe
 
-### 6. Oxidative Alkyl–Alkyl Cross-Coupling of C(sp 3 )–H Bonds with Carboxylic Acids Enabled by Nickel/Photoredox Catalysis
+### 9. Oxidative Alkyl–Alkyl Cross-Coupling of C(sp 3 )–H Bonds with Carboxylic Acids Enabled by Nickel/Photoredox Catalysis
 
 - **Journal:** Organic Letters
 - **Publication date:** 2026-12-14
@@ -110,7 +156,7 @@ We have developed the first catalytic ball‐milling protocol for the formation 
 
 Abstract We present a direct oxidative alkyl–alkyl cross-coupling of C(sp 3 )–H bonds with carboxylic acids by the synergistic merger of peroxide photosensitization and nickel catalysis. This method provides an unprecedented solution for C(sp 3 )–C(sp 3 ) bond formation via radical–radical cross-coupling. This oxidative alkyl–alkyl cross-coupling features a broad substrate scope with good functional group compatibility and offers a straightforward and practical platform for the construction of valuable C(sp 3 )-rich motifs and late-stage functionalization of biologically relevant molecules.
 
-### 7. Solvent-Switchable Rh(III)-Catalyzed Divergent Annulation of Aryl Imidates with Itaconimides: Access to Isoquinoline Spiro-Succinimides and Succinimide-Substituted Isoindoles
+### 10. Solvent-Switchable Rh(III)-Catalyzed Divergent Annulation of Aryl Imidates with Itaconimides: Access to Isoquinoline Spiro-Succinimides and Succinimide-Substituted Isoindoles
 
 - **Journal:** Organic Letters
 - **Publication date:** 2026-12-14
@@ -132,7 +178,29 @@ Abstract We present a direct oxidative alkyl–alkyl cross-coupling of C(sp 3 )�
 
 该研究通过溶剂切换实现了同一反应体系下不同产物的生成，为构建多样的环状骨架提供了新的方法学。同时，产物的多种衍生化方式展示了其在有机合成中的广泛用途，为后续的药物开发和材料合成提供了新的思路。
 
-### 8. Total Synthesis of Diterpenoid Alkaloid Cossonidine Featuring a Bridgehead Amine–Borane Complexation Paradigm
+### 11. Simple and General Access to Vinyl Radicals from Alkenyl Boron Compounds
+
+- **Journal:** Organic Letters
+- **Publication date:** 2026-12-18
+- **Relevance score:** 80
+- **Research tags:** Photocatalysis, Boron Chemistry
+- **DOI:** https://doi.org/10.1021/acs.orglett.6c04954
+- **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/orlef7/pap/10.1021_acs.orglett.6c04954/1/ol6c04954_0005.svg?Expires=2147483647&Signature=3N-sYl0W2O2mjTSirusn-8rPxeL52hv0SgLPrFsbaDNz2Q4mm917Lg1fyXv7xH9s3vne-bp8yceUmylDrmIXSxWi7EZGfwpM-SXcuqwCnTW1flL0w96LA4Pb76FH6MNG2mfYt8cFfz6vuQOb90Uhm02WIjB8GsRYuV4yCGK5cfqRXZxGA4~WV5pCbbYxImaQTkRQuFEi6iOVKbeJ4yGjSGODvmSiCRMnjMEAw1g97mXvOMuOfs~AGL8EtDarl7DLUwi9WKVqYU4wreVzNebyltG23K6o8kSvgHBiATWOoCIlb2LLXeXvpOdBQrKn9uvA3uq6~NDTa-9VLRPD4zYGAA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
+
+**AI-assisted Chinese summary**
+
+本文报道了一种简便且通用的方法，通过脱硼烷偶联将烯丙基硼化合物转化为乙烯自由基，进而用于合成丰富的sp³碳骨架。该方法结合了Giese偶联和光还原催化，可将广泛可用的硼酸酯和酸转化为有价值的中间体，并在烯丙基二硼化物的区域选择性上表现出与现有方法的不同之处。该反应还被整合到一种模块化的两步合成中，用于合成具有药理相关性的螺环化合物。
+
+**Potential contributions (verify against the full paper)**
+- 开发了一种通过脱硼烷偶联生成乙烯自由基的新方法
+- 结合Giese偶联和光还原催化实现高效转化硼酸酯和酸
+- 在烯丙基二硼化物的区域选择性上表现出与现有方法的不同
+
+**Research significance**
+
+该方法为乙烯自由基的合成提供了新的途径，拓展了自由基化学在有机合成中的应用范围。通过光还原催化和Giese偶联的协同作用，实现了对硼酸酯和酸的高效转化，生成丰富的sp³碳骨架，为药物分子的合成提供了新的模块化策略。
+
+### 12. Total Synthesis of Diterpenoid Alkaloid Cossonidine Featuring a Bridgehead Amine–Borane Complexation Paradigm
 
 - **Journal:** Angewandte Chemie International Edition
 - **Publication date:** 2026-12-16
@@ -154,7 +222,7 @@ Abstract We present a direct oxidative alkyl–alkyl cross-coupling of C(sp 3 )�
 
 该研究展示了在复杂生物碱合成中，通过策略性使用硼烷-胺配合物可有效克服桥头胺的化学挑战，为类似结构的天然产物合成提供了新思路。同时，该方法在效率和选择性方面均优于传统自由胺路线，具有重要的方法学价值。
 
-### 9. A Direct, Photomediated, Decarboxylative Copper-Catalyzed C–N Coupling between Bicyclo[1.1.1]pentane Carboxylic Acids and Lactams
+### 13. A Direct, Photomediated, Decarboxylative Copper-Catalyzed C–N Coupling between Bicyclo[1.1.1]pentane Carboxylic Acids and Lactams
 
 - **Journal:** ChemRxiv
 - **Publication date:** 2026-12-14
@@ -166,7 +234,7 @@ Abstract We present a direct oxidative alkyl–alkyl cross-coupling of C(sp 3 )�
 
 Bicyclo[1.1.1]pentanes (BCPs) are valuable in medicinal chemistry as sp3-rich bioisosteres of the phenyl ring, yet methods for their installation into complex molecules remain circuitous. We report a direct, visible-light-driven decarboxylative copper-catalyzed C–N coupling of BCP carboxylic acids with lactams. The transformation proceeds by cooperative copper/iridium photoredox catalysis under mild, air-tolerant conditions using an inexpensive, readily available terminal oxidant, and couples native carboxylic acids, without activated redox auxiliaries or prefunctionalized partners, to a diverse range of lactams. Mechanistically, the reaction is proposed to proceed by photoredox-mediated generation of a bicycloalkyl radical from the carboxylate followed by copper-mediated C–N bond formation. This strategy provides a general, practical entry to nitrogen-functionalized strained hydrocarbon
 
-### 10. Skeletal Editing of Acyclic All-Carbon Quaternary Stereocenters via Nickel-Catalyzed Dyotropic Rearrangement
+### 14. Skeletal Editing of Acyclic All-Carbon Quaternary Stereocenters via Nickel-Catalyzed Dyotropic Rearrangement
 
 - **Journal:** Journal of the American Chemical Society
 - **Publication date:** 2026-12-14
@@ -188,7 +256,7 @@ Bicyclo[1.1.1]pentanes (BCPs) are valuable in medicinal chemistry as sp3-rich bi
 
 该方法为构建无环全碳四级中心提供了新的策略，突破了传统骨架重排对活化基团的依赖，具有广泛的应用前景。该方法在药物化学领域具有重要价值，能够用于合成具有生物活性的药物骨架，如GlyT1抑制剂前体和verapamil类似物。
 
-### 11. 11‐Step Synthesis of (+)‐Roussoellatide
+### 15. 11‐Step Synthesis of (+)‐Roussoellatide
 
 - **Journal:** Angewandte Chemie International Edition
 - **Publication date:** 2026-12-17
@@ -210,7 +278,29 @@ Bicyclo[1.1.1]pentanes (BCPs) are valuable in medicinal chemistry as sp3-rich bi
 
 该研究展示了自由基片段偶联在复杂天然产物合成中的强大潜力，通过巧妙的对称性识别和化学选择性操作，实现了对映体富集和高效合成。该方法为类似结构天然产物的合成提供了新思路，特别是在处理电子和立体障碍方面具有重要价值。
 
-### 12. Synergistic Iminium and Manganese Catalysis: Highly Stereoselective and Modular β-Alkenylation/Arylation of α,β-Unsaturated Aromatic Aldehydes
+### 16. α,β-Dibromohydrocinnamic Acid as a General Brominating Reagent
+
+- **Journal:** Organic Letters
+- **Publication date:** 2026-12-17
+- **Relevance score:** 76
+- **Research tags:** Decarboxylative Coupling
+- **DOI:** https://doi.org/10.1021/acs.orglett.6c05089
+- **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/orlef7/pap/10.1021_acs.orglett.6c05089/1/ol6c05089_0005.svg?Expires=2147483647&Signature=IeRhKJ1-GVtPUrxWCL57pPlp4kW0uLWyk0xOtCS6va20c3BswmRqrmmllR2IshJKlBMVUeI-NQYpPb7G179fkt30kniY3NqEklMM0oYEk5trbX7WX1Id5ftPFdov5Rugi8r5YXOnFEr6v5q4xqN7wB3QT6gLw5xBhiILFI2vPAIt0Zz9A2TgxjHC5cWCEa1Z1CuvbY1OIWKNTOqZg-KNbIYe09Y2ZvN1MJU97TL2qK2UDSkTjRK4tDcykTLmu0wzR8Rmh1XWuigJ2p9gNQyeUoDhR09lLMCOdsAnhuAeP9Tt5K9agyDiTD8uxynYDgwmZiopIWcB1AQmHty0gEt4Yg__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
+
+**AI-assisted Chinese summary**
+
+本文报道了一种名为α,β-二溴水杨酸（DBCA）的通用溴化试剂，其在温和加热条件下释放溴原子，可实现多种反应，包括酮的α-溴化、芳烃和杂芳烃的C-H溴化、烯烃、炔烃和全烯的1,2-二溴化，以及多种其他转化。该试剂无需催化剂、光激发、添加剂或避光，操作简便。
+
+**Potential contributions (verify against the full paper)**
+- DBCA作为一种通用溴化试剂，无需催化剂或特殊条件即可实现多种反应。
+- DBCA在温和加热条件下释放Br₂，具有良好的稳定性和经济性。
+- DBCA可实现多种复杂反应，包括脱羧溴化、溴乳化、半-pinacol重排等。
+
+**Research significance**
+
+该研究展示了一种高效、简便且经济的溴化试剂，适用于多种有机反应，拓宽了溴化反应的应用范围。DBCA的稳定性和温和反应条件降低了实验难度，为有机合成提供了新的方法学支持。
+
+### 17. Synergistic Iminium and Manganese Catalysis: Highly Stereoselective and Modular β-Alkenylation/Arylation of α,β-Unsaturated Aromatic Aldehydes
 
 - **Journal:** Organic Letters
 - **Publication date:** 2026-12-15
@@ -232,7 +322,7 @@ Bicyclo[1.1.1]pentanes (BCPs) are valuable in medicinal chemistry as sp3-rich bi
 
 该方法为不对称催化提供了新的策略，通过亚胺与锰的协同作用，在高温条件下实现高立体选择性的β-烯基化/芳基化反应。该方法具有广泛的底物兼容性和功能团耐受性，同时避免了复杂手性配体的使用，具有重要的合成应用价值，特别是在药物合成领域。
 
-### 13. Dynamic Kinetic Asymmetric 1,2‐Rearrangement Enabled the Construction of Contiguous Stereocenters
+### 18. Dynamic Kinetic Asymmetric 1,2‐Rearrangement Enabled the Construction of Contiguous Stereocenters
 
 - **Journal:** Angewandte Chemie International Edition
 - **Publication date:** 2026-12-15
@@ -245,7 +335,7 @@ Bicyclo[1.1.1]pentanes (BCPs) are valuable in medicinal chemistry as sp3-rich bi
 
 The first example of a dynamic kinetic asymmetric 1,2‐rearrangement for assembling consecutive stereocenters is reported. Specifically, a tailor‐made bisoxazoline ligand enables the highly diastereo‐ and enantioselective benzilic ester rearrangement of racemic α‐substituted vicinal diketones. The unconventional reaction pathway and the origin of the stereochemical outcomes of this transformation are elucidated. ABSTRACT Constructing consecutive chiral centers and developing stereoconvergent strategies starting from racemic substrates represent significant challenges in organic synthesis. Here, we report the first example of a dynamic kinetic asymmetric 1,2‐rearrangement for assembling such stereogenic motifs. Specifically, we achieve the highly diastereo‐ and enantioselective benzilic ester rearrangement of racemic α‐substituted 1,2‐diketones enabled by a tailor‐made bisoxazoline ligand.
 
-### 14. Driving Closed-Loop Photooxidative Transformations Using Efficient Thiazolothiazole Photocatalysts
+### 19. Driving Closed-Loop Photooxidative Transformations Using Efficient Thiazolothiazole Photocatalysts
 
 - **Journal:** ChemRxiv
 - **Publication date:** 2026-12-14
@@ -257,7 +347,7 @@ The first example of a dynamic kinetic asymmetric 1,2‐rearrangement for assemb
 
 Thiazolo(5,4-d)thiazole (TTz) organic derivatives are attractive materials for photochemical applications due to their low-cost, single-reaction-step syntheses, non-halogenated, and high photochemically stable TTz heterobicyclic core. There is a strong effort to expand and develop new photochemically active materials as organic photoredox catalysts to expand the number of available photocatalyst tools, potentially opening new synthetic pathways. Here we demonstrate the ability of a series of highly fluorescent (Φ F = 0.58 – 0.99) dipyridinium TTz 2+ photocatalysts to drive the formal addition of potassium organoborates (alkyl-BF 3 K) to imines with excellent efficiencies (isolated yields ~90%), surprisingly low catalyst loading (0.05-0.2 mol%), and with high photocatalyst turnover numbers (TON max = 753). This represents a >43% product yield improvement compared to the existing iridium c
 
-### 15. Divergent peripheral and skeletal editing of azaarenes enabled by ion-pair organophotocatalysis
+### 20. Divergent peripheral and skeletal editing of azaarenes enabled by ion-pair organophotocatalysis
 
 - **Journal:** ChemRxiv
 - **Publication date:** 2026-12-14
@@ -269,7 +359,7 @@ Thiazolo(5,4-d)thiazole (TTz) organic derivatives are attractive materials for p
 
 Herein, we describe an ion-pair organophotocatalytic strategy that enables molecular editing of azaarenes, allowing the divergent synthesis of functionalized quinolines and indoles from the same quinoline precursors. Mechanistically, photoexcitation of the in situ-formed diarylquinolinium phosphate catalyst pair accesses dichotomic solvent-dependent charge-transfer channels, which evolves into a quinolinium and a phosphate radical as key enabling species. Such a radical pair, distinguished by their philicities and redox properties, then operates in concert to orchestrate bidirectional diversification of pharmaceutically relevant azaarenes. In CHCl3, organophotocatalytic peripheral methylation and alkylations of quinolines and other azaarenes proceed efficiently with only a slight excess of MeOH or other (un)functionalized alkanes. By contrast, the same catalytic manifold, under simple so
 
-### 16. Photocatalytic Regioselective Functionalization of Propane and n‐Butane Through Nickel‐Mediated Radical Locking‐and‐Release
+### 21. Photocatalytic Regioselective Functionalization of Propane and n‐Butane Through Nickel‐Mediated Radical Locking‐and‐Release
 
 - **Journal:** Angewandte Chemie International Edition
 - **Publication date:** 2026-12-14
@@ -282,7 +372,7 @@ Herein, we describe an ion-pair organophotocatalytic strategy that enables molec
 
 The merger of hydrogen atom transfer photocatalysis and nickel catalysis enables highly regioselective functionalization of gaseous propane and n -butane. Density functional theory studies reveal that selectivity is determined after hydrogen atom abstraction through a nickel-mediated radical-locking mechanism, where the metal acts as an alkyl radical reservoir, selectively releasing secondary radicals while sequestering primary ones. ABSTRACT Gaseous alkanes constitute the most abundant carbon feedstock, yet their direct utilization in synthesis remains challenging due to their gaseous nature and the inertness of their C(sp 3 )–H bonds. Regioselective functionalization of C 3 and C 4 alkanes, such as propane and n -butane, poses an additional significant challenge. Herein, we report a dual catalysis platform that departs from conventional photocatalytic hydrogen atom transfer (HAT) strat
 
-### 17. Regioselective Deacetylation of Diverse Peracetylated C -Glycopyranosides by Organoboron Dichlorides (RBCl 2 , R = Ph, n -Hexyl and c -Hexyl)
+### 22. Regioselective Deacetylation of Diverse Peracetylated C -Glycopyranosides by Organoboron Dichlorides (RBCl 2 , R = Ph, n -Hexyl and c -Hexyl)
 
 - **Journal:** The Journal of Organic Chemistry
 - **Publication date:** 2026-12-16
@@ -304,7 +394,7 @@ The merger of hydrogen atom transfer photocatalysis and nickel catalysis enables
 
 该研究通过开发新型有机硼二氯化物，为C-糖苷的区域选择性脱乙酰基反应提供了更高效的催化剂，拓展了该反应的底物范围和应用领域。该方法在合成新型药物和稀有糖类方面展现了良好的实用性，为后续的有机合成提供了新的思路和工具。
 
-### 18. 4-Aminopyridines to 1,3,5-Triazines: Skeletal Editing through Tetratomic Swap from CCCC to CNCN
+### 23. 4-Aminopyridines to 1,3,5-Triazines: Skeletal Editing through Tetratomic Swap from CCCC to CNCN
 
 - **Journal:** Organic Letters
 - **Publication date:** 2026-12-15
@@ -317,7 +407,7 @@ The merger of hydrogen atom transfer photocatalysis and nickel catalysis enables
 
 Abstract Skeletal editing of widely available pyridine via atom replacement has garnered significant recent interest; however, current efforts have been largely confined to single- and dual-atom swaps, with multiatom replacement strategies remaining underdeveloped. Herein, we report an unprecedented four-atom CCCC-to-CNCN transmutation that enables the first synthesis of 1,3,5-triazine from 4-aminopyridine. This transformation leverages the facile defluorination of an NCF 3 -Zincke-type intermediate, representing the seminal application of pyridine N -trifluoromethylation activation in skeletal editing reactions.
 
-### 19. Catalyst‐Free Photochemical Three‐Component Alkyl‐Hydroxyalkylation of Alkenes via Direct C(sp3)─H Functionalization
+### 24. Catalyst‐Free Photochemical Three‐Component Alkyl‐Hydroxyalkylation of Alkenes via Direct C(sp3)─H Functionalization
 
 - **Journal:** Advanced Synthesis & Catalysis
 - **Publication date:** 2026-12-14
@@ -339,7 +429,7 @@ Abstract Skeletal editing of widely available pyridine via atom replacement has 
 
 该研究提供了一种新颖的光化学反应方法，能够在无需催化剂的情况下实现烯烃的高效转化，生成结构多样的醇类产物，并进一步氧化为酮类化合物，为正式烯烃烷基酰化提供了一种简洁路线。此外，产物表现出广谱的杀菌活性，显示出该三组分平台在农业杀菌剂发现中的潜在应用价值。
 
-### 20. Allylic C(sp 3 )−H Arylation Enabled by Photoinduced HAT/Nickel Dual Catalysis in Continuous Flow
+### 25. Allylic C(sp 3 )−H Arylation Enabled by Photoinduced HAT/Nickel Dual Catalysis in Continuous Flow
 
 - **Journal:** ACS Catalysis
 - **Publication date:** 2026-12-16
@@ -351,89 +441,6 @@ Abstract Skeletal editing of widely available pyridine via atom replacement has 
 **Publisher / indexed abstract excerpt**
 
 Abstract Direct, site-selective arylation of allylic C(sp 3 )−H bonds is highly desirable yet remains challenging, owing to difficulties in controlling chemo- and regioselectivity. Here, we report a continuous-flow TBADT/nickel dual-catalytic platform for the highly regioselective allylic C(sp 3 )−H arylation of unactivated cyclic alkenes with (hetero)aryl bromides. Whereas batch photochemistry suffers from limited photon penetration and poor scalability, continuous-flow microreactors overcome these photon-transport limitations, shortening an 18 h batch reaction to a 15 min residence time and enabling a 50 mmol-scale synthesis. Operating under redox-neutral conditions, the method exhibits broad functional-group tolerance and is applicable to structurally diverse alkenes and late-stage functionalization of complex bioactive molecules. Mechanistic experiments and DFT calculations indicate 
-
-### 21. Synthesis of Fused Indolin-3-ones via Pd-Catalyzed Cascade Reaction of Acetonitrile-Tethered Isatins with Arylboronic Acids
-
-- **Journal:** The Journal of Organic Chemistry
-- **Publication date:** 2026-12-14
-- **Relevance score:** 70
-- **Research tags:** Boron Chemistry
-- **DOI:** https://doi.org/10.1021/acs.joc.6c01850
-- **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/joceah/pap/10.1021_acs.joc.6c01850/1/jo-2026-018504_0008.png?Expires=2147483647&Signature=lm7ILOYIj5qfBrSNlsTP6RzWRXh5G8PlQIrJLeLbTZ91NqlNEIhXBGZ86dNRmOBFu8E0lWUdgqBIybFHL3JtMXD-2A9~XyWLstFclmpKpk5~n6LiT~aCKvdnSOiqZ3uUexe-oIJFXMY8LkQcGnzqVNUdYshdgo0azhUgMANVL-UTYFiNUqXt~RSSy4XDEQyZgM~QhZ6blot-PeEeMFfgB9ZcTiTr4Ebl3sq8rNNKF~deH9M9A3uj0448e4dnYkP7dv~CguQmA8HHcZartwBWC2edkkZ3h4mpiHW95qi9-ww2lxjJtUzfp-WclMOsF3WtJMIsbb8rhatsATszHEPyHA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
-
-**AI-assisted Chinese summary**
-
-本文报道了一种钯催化的串联反应，用于高效合成结构新颖的融合吲啉-3-酮。该方法通过定制的N-氰甲基异苯胺衍生物与简单的芳基硼酸反应，生成多种融合吲啉-3-酮产物，具有广泛的底物适用性和良好的官能团兼容性。反应机制涉及芳基钯物种对硝基的亲核加成，随后发生分子内环化和脱水。
-
-**Potential contributions (verify against the full paper)**
-- 开发了一种钯催化的串联反应策略，用于合成结构新颖的融合吲啉-3-酮
-- 该方法具有广泛的底物适用性和良好的官能团兼容性
-- 揭示了反应机制，包括亲核加成、环化和脱水步骤
-
-**Research significance**
-
-该研究提供了一种高效合成融合吲啉-3-酮的新方法，扩展了异苯胺C2羰基的反应性，并为构建新的融合骨架提供了创新途径。该方法具有广泛的应用前景，特别是在生物活性化合物的合成中。
-
-### 22. Palladium‐Catalyzed Three‐Component Coupling of Styrenes With C1 Synthons to Form Gem‐Borylsilyl Alkenes
-
-- **Journal:** Angewandte Chemie International Edition
-- **Publication date:** 2026-12-14
-- **Relevance score:** 70
-- **Research tags:** Boron Chemistry
-- **DOI:** https://doi.org/10.1002/anie.9031756
-- **TOC graphic:** https://onlinelibrary.wiley.com/cms/asset/e01ec2a0-8d29-4434-86d8-4a71bd9f3db3/anie76131-gra-0001-m.png
-
-**Publisher / indexed abstract excerpt**
-
-A Pd-catalyzed three-component gem -borylsilyl olefinative functionalization of styrenes uses borylsilyl dibromomethanes as C 1 synthons. Initiated by single electron transfer, the cascade reaction enables selective C─Br bond activation and the one-step synthesis of multifunctional gem -borylsilyl alkenes with excellent chemo-, regio-, and stereoselectivity. This strategy provides a new synthetic approach to gem -borylsilyl alkenes. ABSTRACT Gem -borylsilyl alkenes are versatile synthetic intermediates for the construction of structurally diverse and functionalized olefins. However, their modular synthesis remains challenging. Herein, we report a palladium-catalyzed three-component coupling of borylsilyl dibromomethanes, styrenes, and nucleophiles for the direct synthesis of multifunctional gem -borylsilyl alkenes. This transformation employs borylsilyl dibromomethanes as versatile C 1 s
-
-### 23. Photoinduced Step-Growth Radical Polymerization via 1,2-Aryl Migration
-
-- **Journal:** Journal of the American Chemical Society
-- **Publication date:** 2026-12-14
-- **Relevance score:** 70
-- **Research tags:** Photocatalysis
-- **DOI:** https://doi.org/10.1021/jacs.6c17703
-- **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c17703/1/ja6c17703_0008.png?Expires=2147483647&Signature=qTKfBNquQWqIXoIi3IeyJel-JaGeRqMzNZnCgAD6po~G8QqsWAcQw1nYrYAJc8L8mrX1~hc1Lej2HK1sOKfcXvZ0pyzHCR8G2lHKhvxIpsU~xHd6VdDnJ2Qct-w8mgp59EktA151z4zqtGtWN5vjhdU8922lYOtudzNPlEUZdSua0EkerMRp7V7BYS8k68NiOuY919z9vA~2fSjSO-NCya5vJUfnA7tm0o770XYjuB88r68bzXqiWg66h3gXil2aCXCfbP73WtxYqhljvEyIs110F0brZjbLxwb-q5aWa5u07lCfCgYHeTf6IOQgMMUn58CNPobx0H7YX0kexOjGcQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
-
-**Publisher / indexed abstract excerpt**
-
-Abstract Radical polymerization represents a powerful strategy for constructing polymeric materials, yet conventional chain-growth mechanisms often limit backbone structural diversity. Step-growth radical polymerization has emerged as a complementary approach that enables the incorporation of functional groups into polymer main chains through efficient radical-based coupling or addition reactions. Despite its versatility, the range of elementary reactions exploited in step-growth radical polymerization remains largely confined to these two modes. Here, we expand this mechanistic scope by reporting a photoinduced step-growth radical polymerization between allylic alcohol-bearing dienes and activated bis(haloalkane)s, which proceeds via a distinctive 1,2-aryl migration pathway. Upon radical addition to the diene, the resulting alkyl radical undergoes a spirocyclization-aryl shift sequence 
-
-### 24. Cage-Confined Enzyme-Mimetic Photocatalysis Enables Reaction-Network Editing for Enantioselective [4 + 2] Photocycloadditions
-
-- **Journal:** Journal of the American Chemical Society
-- **Publication date:** 2026-12-14
-- **Relevance score:** 70
-- **Research tags:** Photocatalysis
-- **DOI:** https://doi.org/10.1021/jacs.6c21012
-- **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c21012/1/ja6c21012_0006.svg?Expires=2147483647&Signature=0zJu90q2PK83f2iTz~KB4BS709Rpy674PoauseYV7TFmrGcqHNXPzFerh0iV71gFC8Z-5iIC4k9rGnatyf6hkPA8YoI0SAKtL5bldB4pqaDNFMMieSo3BCRpxYpm5-LnNLBg12uTi4y~FTvAnm2oV2zSnTFFCeJa4iKiy3S5t0ITXE9UMPuRWqsRefvKNOEs40tJX~94ZbXfdc8H2Qo6Aw7XiLHdvljTitSYXUgxu-pK97Q0eztS8QEqDX~j70709vt-G7vWRa3XqVs3O0dle8fTTOpdWdXE~u-N1vTUyZg6UXvX57EQIlKeQn0YFTYpdNZym-LPT7NSULh37rn00Q__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
-
-**Publisher / indexed abstract excerpt**
-
-Abstract Precise control of excited-state intermediates in visible-light-induced photochemical reactions remains a fundamental challenge in synthetic chemistry. Here, we report an enzyme-mimetic catalytic system based on a chiral photosensitive metal–organic cage (PMOC) that dynamically edits divergent photocycloaddition networks under visible-light irradiation, achieving the first asymmetric [4 + 2] photocycloaddition between pyranones and cinnamates with exceptional chemo-, regio-, diastereo-, and enantioselectivity (up to 98% yield, 98% ee, >20:1 dr). Notably, the regio- and diastereoselectivity of this process are opposite to those of classic thermal [4 + 2] cycloadditions, providing a valuable complementary approach to pyranone transformations. This network editing stems from the cage’s capacity to capture and enrich trace reactive species through host–guest interactions, shifting d
-
-### 25. Development of Unified Approach to Aspidosperma–Eburnane and Aspidosperma–Aspidosperma Bisindole Alkaloids: Collective Total Synthesis of Strempeliopidine, Mekongenine B, Taberyunine E and Conofoline
-
-- **Journal:** Chemistry - A European Journal
-- **Publication date:** 2026-12-16
-- **Relevance score:** 68
-- **Research tags:** Photocatalysis
-- **DOI:** https://doi.org/10.1002/chem.71993
-- **TOC graphic:** https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/d8185994-1f53-4ba5-9142-a70acd80edda/chem71993-gra-0001-m.png
-
-**AI-assisted Chinese summary**
-
-本文报道了一种统一的策略，用于合成四种不同类型的双吲哚生物碱，包括Aspidosperma–Eburnane和Aspidosperma–Aspidosperma双吲哚生物碱。该方法基于铱催化还原双功能化反应，通过关键转化步骤如氢化硅化、迈克尔加成和[3+2]环加成，实现了多种生物碱的协同全合成。该策略适用于Eburnane生物碱的合成，并展示了高效的总合成路径。
-
-**Potential contributions (verify against the full paper)**
-- 开发了一种统一的合成策略，适用于多种双吲哚生物碱的协同全合成。
-- 利用铱催化还原双功能化反应作为关键步骤，实现高效构建复杂分子结构。
-- 结合光催化和氢化硅化反应，为双吲哚生物碱的合成提供了新的方法学贡献。
-
-**Research significance**
-
-该研究通过一种统一的合成策略，成功实现了多种双吲哚生物碱的协同全合成，展示了铱催化和光催化在复杂分子构建中的应用价值。该方法不仅提高了合成效率，还为相关生物碱的合成提供了新的思路和方法学支持。
 
 ## Interpretation notes
 
