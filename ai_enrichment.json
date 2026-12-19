@@ -886,6 +886,69 @@
       "source_fingerprint": "767ed51b98de5b67972b9958bd19c8eff53f6675e9a04812436824f7d93f5ced",
       "model": "Qwen3-4B-Q4_K_M",
       "updated_at": "2026-12-19T03:43:47.104754+00:00"
+    },
+    "10.1021/acscatal.6c08281": {
+      "summary_zh": "该研究开发了一种光还原/钴双催化策略，实现从糖基和易得N-亲核试剂在温和条件下合成α/β-2-脱氧-N-糖苷。通过光还原/钴催化体系，实现了对C-N键的立体选择性构建，并揭示了亲核试剂依赖的反应路径。该方法具有广泛的底物适用性，为糖化学中的N-糖苷合成提供了新的方法学工具。",
+      "novelty_points": [
+        "提出光还原/钴双催化体系用于N-糖苷的立体选择性合成",
+        "揭示亲核试剂依赖的反应路径差异，实现α/β产物的立体控制",
+        "通过机制研究阐明不同亲核试剂对反应路径的调控作用"
+      ],
+      "significance_zh": "该研究为糖化学中的N-糖苷合成提供了新的方法学工具，通过光还原/钴双催化体系实现了对C-N键的立体选择性构建。该策略具有广泛的底物适用性，能够有效控制产物的立体构型，为合成复杂糖苷类化合物提供了新的思路。",
+      "caveats_zh": [
+        "不同亲核试剂对反应路径的具体影响机制需要进一步验证",
+        "反应条件对产物立体构型的控制效果需通过更多实验确认",
+        "该方法在实际应用中的底物范围和反应效率仍需进一步评估"
+      ],
+      "title": "N -Nucleophile-Controlled α/β-Selective N -Glycosylation of Glycals via Photoredox/Cobalt Dual Catalysis",
+      "journal": "ACS Catalysis",
+      "date": "2026-12-17",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "e421854855a0a6fea0dabea14b52be4711ce4bd1e6754d9deeb6c9cee0d20ee7",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-19T16:32:18.659021+00:00"
+    },
+    "10.1021/acsomega.6c09797": {
+      "summary_zh": "本文探讨了NHC结构特征对α,β-不饱和酯不对称硼化反应的立体选择性影响。研究发现，紧凑且非手性的N1位取代基可显著提升反应效率，其中甲基取代的NHC催化剂在温和条件下可实现高达95%的产率和98%的对映体过量。结果表明，通过细微的立体电子调控可提升手性NHC-铜催化体系的性能。",
+      "novelty_points": [
+        "发现紧凑非手性取代基在NHC-铜催化中可显著提升不对称诱导效率",
+        "甲基取代的NHC催化剂在温和条件下实现高产率和高对映体过量",
+        "揭示了手性NHC-铜催化体系中立体电子调控的潜在价值"
+      ],
+      "significance_zh": "本研究通过系统调控NHC结构，揭示了手性催化剂在不对称硼化反应中的关键作用，为开发高效、低成本的不对称合成方法提供了新思路。研究结果表明，通过优化催化剂结构可显著提升反应效率和立体选择性，对相关领域具有重要指导意义。",
+      "caveats_zh": [
+        "实验条件和催化剂结构的优化细节需进一步验证",
+        "对映体过量的测定方法和反应机理尚未完全明确",
+        "其他取代基的立体效应和催化性能仍需系统评估"
+      ],
+      "title": "Small is Efficient: Exploring the Impact of NHC Structural Features on the Enantioselective Borylation of α,β-Unsaturated Esters",
+      "journal": "ACS Omega",
+      "date": "2026-12-19",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "212dabc7bfcdfbc32828c23e5383e63ab00c05d023e3ee7e80c52b60e7449744",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-19T16:33:08.997426+00:00"
+    },
+    "10.1021/acs.orglett.6c04972": {
+      "summary_zh": "该研究提出了一种以六氟异丙醇（HFIP）为促进剂的策略，用于光化学构建德瓦吡啶酮。传统方法中，吡啶酮光异构化生成德瓦异构体效率低，主要因竞争性二聚化和德瓦产物热不稳定。本文通过HFIP作为氢键供体，加速了所需的4π电环化反应，提升德瓦产物产率。该策略解决了长期存在的化学选择性问题，可能适用于其他具有类似选择性挑战的光化学反应。",
+      "novelty_points": [
+        "利用HFIP作为氢键供体促进光化学反应，提高德瓦产物产率",
+        "通过温和的LED照射实现高效催化，克服传统方法的热不稳定问题",
+        "提供了一种解决光化学反应中化学选择性问题的通用策略"
+      ],
+      "significance_zh": "该研究开发了一种新的光化学策略，通过HFIP的协同作用显著提高了德瓦吡啶酮的合成效率，解决了传统方法中因二聚化和热不稳定导致的低产率问题。该方法具有潜在的广泛应用价值，可能为其他光化学反应提供新的解决思路。",
+      "caveats_zh": [
+        "HFIP的促进机制及与其他光化学反应的兼容性尚需进一步验证",
+        "该策略在不同光照条件下的稳定性及反应适用范围有待进一步研究",
+        "德瓦产物的热稳定性可能受其他反应条件影响，需在实际应用中进一步评估"
+      ],
+      "title": "A Hexafluoroisopropanol-Promoted Strategy for the Photochemical Construction of Dewar Pyridones",
+      "journal": "Organic Letters",
+      "date": "2026-12-18",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "571d44589f8f49c7de1c6931d663d77ad9907a84b3ba7e7a5fe0221d2ec7e015",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-19T16:33:57.649713+00:00"
     }
   }
 }
