@@ -268,6 +268,120 @@
       "toc_page_failures": 2
     },
     {
+      "title": "Polymeric electron donor-acceptor complex-catalysis",
+      "doi": "10.1038/s41467-026-80604-7",
+      "journal": "Nature Communications",
+      "date": "2026-12-20",
+      "authors": [
+        "Anthony J. Fernandes",
+        "Harry Lecomte",
+        "Michel G. Metzger",
+        "Quentin Ordan",
+        "Maximilian Horn",
+        "Natalie Banerji",
+        "K. N. Houk",
+        "Dmitry Katayev"
+      ],
+      "url": "https://doi.org/10.1038/s41467-026-80604-7",
+      "abstract": "Nature Communications, Published online: 20 December 2026; doi:10.1038/s41467-026-80604-7 Electron donor–acceptor complexes offer a photocatalyst-free route to radical chemistry but are often limited by weak substrate dependent interactions. Here, the authors report a polymer-based EDA catalyst that enables visible light aromatic nitration with broad functional-group tolerance and late-stage functionalization.",
+      "abstract_source": "publisher feed summary",
+      "discovery_source": "https://www.nature.com/ncomms.rss",
+      "publication_date_source": "publisher feed date",
+      "tags": [
+        "Photocatalysis"
+      ],
+      "relevance": 54,
+      "added_at": "2026-12-20",
+      "corresponding_authors": [],
+      "corresponding_affiliations": [],
+      "corresponding_source": "",
+      "title_zh": "",
+      "corresponding_affiliations_zh": [],
+      "translation_version": 3,
+      "toc_url": "",
+      "toc_kind": "",
+      "toc_source": "",
+      "toc_checked": "2026-12-20T16:49:26.067056+00:00",
+      "toc_archive_checked": "2026-12-20T16:49:26.067076+00:00",
+      "toc_archive_result": "no_archive_match",
+      "toc_status": "not_found",
+      "toc_archive_failures": 0,
+      "toc_archive_retry": "2027-01-02T04:49:26.067056+00:00"
+    },
+    {
+      "title": "Asymmetric Synthesis of Leucine-Rich Repeat Kinase 2 Inhibitor MK-1468",
+      "doi": "10.1021/acs.orglett.6c04894",
+      "journal": "Organic Letters",
+      "date": "2026-12-19",
+      "authors": [
+        "Gao Shang, Chunrui Sun, Michael Ardolino, Yong-Li Zhong, Zhiguo Jake Song, Tetsuji Itoh, Cayetana Zarate, Ning Gao, Tianxiang Wang, Honggui Ouyang, Guiquan Liu, Guangxin Shao, Huangguang Zhang, Lushi Tan, Matthew L. Maddess, Jingjun Yin, and Hongming Li"
+      ],
+      "url": "https://doi.org/10.1021/acs.orglett.6c04894",
+      "abstract": "Abstract MK-1468 is a potent, selective leucine-rich repeat kinase 2 (LRRK2) inhibitor under development as a potential disease-modifying therapy for Parkinson’s disease. We developed a convergent and asymmetric synthesis suitable for kilogram-scale preparation. The route combines enzymatic resolution of a cyclopropanyl ester and desymmetrizing hydrolytic opening of a meso -epoxide with a polymeric cobalt–salen catalyst to establish chirality in two key fragments. A stereoselective Sn(OTf) 2 -mediated Strecker/Bruylants sequence constructs the quaternary amine center, while palladium-catalyzed decarboxylative coupling, selective isoquinoline formation, and one-pot LiCl-mediated demethylation/sulfonylation streamline assembly of the core. A late-stage Pd-catalyzed C–N coupling and crystallization-based purifications provide MK-1468 in scalable yields to support early clinical studies.",
+      "abstract_source": "publisher feed summary",
+      "discovery_source": "https://pubs.acs.org/rss/orlef7/asap.xml",
+      "publication_date_source": "publisher feed date",
+      "tags": [
+        "Decarboxylative Coupling"
+      ],
+      "relevance": 72,
+      "added_at": "2026-12-20",
+      "corresponding_authors": [
+        "Chunrui Sun",
+        "Hongming Li"
+      ],
+      "corresponding_affiliations": [
+        "Merck & Co., Inc., Rahway, NJ, USA (United States), United States"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "",
+      "corresponding_affiliations_zh": [
+        "默沙东公司,新泽西州拉韦市，美国"
+      ],
+      "translation_version": 3,
+      "toc_url": "https://acs.silverchair-cdn.com/acs/content_public/journal/orlef7/pap/10.1021_acs.orglett.6c04894/1/ol6c04894_0010.svg?Expires=2147483647&Signature=Bcd8CedeSG894YXscT7ESoQBd8Qq6TM3dmjV2VgPYMkIX6OogEwNo5pWrGZy41S8w4T5T1ln~lnkmzfWZ4DWGA-SFiT~Bo8LClh8b5iGbAcMt59whsK~JPVFNSe9sJ-1ao5yk88Mw~UbIQKX3dxI3aZ2Sz-ro8fPp9me57b9AeKzLNlcLsZ1QciS6zDFU1a4EXdwT2ZMt~3KQ4qkFWrtqo5n8A5HUZKJQy~9~~OP2y-gNN7CMkXWoTkDVvxnzGxpyOdNalxuXslhhiNNcU0JBxEsM~QIbN~x9QbVS7HJlD9EXCQVJAc9IZdHRfIMgHFuY5msEoAFunLFpXZXjPy6ag__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+      "toc_kind": "graphical abstract",
+      "toc_source": "https://pubs.acs.org/rss/orlef7/asap.xml",
+      "toc_checked": "2026-12-20T16:49:26.067250+00:00",
+      "toc_status": "verified"
+    },
+    {
+      "title": "Metal-Free Direct Amination of para -Quinone Methides or Phenols into para -Aminophenols or Anilines",
+      "doi": "10.1021/acs.orglett.6c04904",
+      "journal": "Organic Letters",
+      "date": "2026-12-19",
+      "authors": [
+        "Qiurou Yu, Yuxi Wang, Jiaping Feng, and Weiyin Yi"
+      ],
+      "url": "https://doi.org/10.1021/acs.orglett.6c04904",
+      "abstract": "Abstract A para -aminophenol or aniline unit exhibits tremendous potential in pharmaceuticals and materials. Currently, two novel strategies for the efficient construction of para -aminophenols or anilines from the reaction of para -quinone methides or various phenols with arylsulfonyl hydroxylamine have been developed, in which both approaches proceeded smoothly without the need for an electrochemical strategy, special reagents, or metal catalysts. The investigation of substrate scope fully demonstrated that, to some extent, two paths to construct para -aminophenols, especially sterically hindered para -aminophenols, had a high degree of complementarity. The methods feature broad substrate scope, readily available starting materials, mild conditions, short reaction time, high efficacy, operational simplicity, perfect regional selectivity. Mechanistic studies revealed that Path 1 proceeded via an ionic pathway, and the migration ability of group around an aza-Hock rearrangement as the key step to access para -aminophenols or anilines might depend mainly on the intrinsic properties of the migrated groups and was independent of which group it belonged to.",
+      "abstract_source": "publisher feed summary",
+      "discovery_source": "https://pubs.acs.org/rss/orlef7/asap.xml",
+      "publication_date_source": "publisher feed date",
+      "tags": [
+        "Electrochemistry"
+      ],
+      "relevance": 70,
+      "added_at": "2026-12-20",
+      "corresponding_authors": [
+        "Weiyin Yi"
+      ],
+      "corresponding_affiliations": [
+        "Shanghai Institute of Technology, China"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "",
+      "corresponding_affiliations_zh": [
+        "Shanghai Institute of Technology，中国"
+      ],
+      "translation_version": 3,
+      "toc_url": "https://acs.silverchair-cdn.com/acs/content_public/journal/orlef7/pap/10.1021_acs.orglett.6c04904/1/ol6c04904_0006.svg?Expires=2147483647&Signature=iIS7g4-vYeEu2TNZe89LjrBR472k4ZLp84ySwQ0ycmBnG42ORQIgAFFVeHyunsESkdezilL8FeBKYyUqIzamOn0pOk~CYOB-5ZkB-BIZYe3M6yHc-~k3t4MQrU9b8FVtRqM38Xdi3jYRoR1j3K4n7uGvFyE4Q0r-DFuiGBgUqV10lROdA1Wwz-tUF7e1aICii0jn74H203lvkrpGFWrGISoCwpGIcAltTByEvnwWWJj~y7WO2EhMHTc69fE2hqCUTEo2AlI9eHpv-XK0HIcbLx9PTzeG2EyKjZjC6ll8UblRIkC-ijAIW3tGeY1MZKhtGo4TwE~sOEMZ413UDT7I8g__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+      "toc_kind": "graphical abstract",
+      "toc_source": "https://pubs.acs.org/rss/orlef7/asap.xml",
+      "toc_checked": "2026-12-20T16:49:26.067519+00:00",
+      "toc_status": "verified"
+    },
+    {
       "title": "Small is Efficient: Exploring the Impact of NHC Structural Features on the Enantioselective Borylation of α,β-Unsaturated Esters",
       "doi": "10.1021/acsomega.6c09797",
       "journal": "ACS Omega",
@@ -286,17 +400,105 @@
       ],
       "relevance": 62,
       "added_at": "2026-12-19",
-      "corresponding_authors": [],
-      "corresponding_affiliations": [],
-      "corresponding_source": "",
+      "corresponding_authors": [
+        "András M. Kotschy"
+      ],
+      "corresponding_affiliations": [
+        "Servier (France), France"
+      ],
+      "corresponding_source": "openalex_explicit",
       "title_zh": "小而高效:探索NHC结构特征对α,β-不饱和酯对映选择性硼化的影响",
-      "corresponding_affiliations_zh": [],
+      "corresponding_affiliations_zh": [
+        "Servier (France)，法国"
+      ],
       "translation_version": 3,
       "toc_url": "https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c09797/1/ao6c09797_0008.png?Expires=2147483647&Signature=KtsfKYGb~KPDVGe9GUjNFUUrxAdJfkBRyLGOILC5luh7v61W8GrwvAZNxUGSPdHNcMKcaBkPFrQkgAA-~bFdDcrdt63CSMWxTEUeaH97jUke4fXiho3llaswFKNRcw7guT~4O6oU8yZ6jhF29oV7TtITABR-lPA9gQassMGYwaMlb1aCzUQzmcbTxw3X~A3oW750wqco-jG~pFC-AjtlXTyiNYhXSBpoMVysY3aCEeAS1e1yopW1IGWbi3YtgADUkYcJwf67ysXMbehNH1wo4w796qskRk8ylu83vGPxUSfCB-f4q8XjUtOc3bYn3MeiymxK9WQdk9rJcBTyj~7duA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
       "toc_kind": "graphical abstract",
       "toc_source": "https://pubs.acs.org/rss/acsodf/asap.xml",
       "toc_checked": "2026-12-19T16:34:44.500757+00:00",
       "toc_status": "verified"
+    },
+    {
+      "title": "Modular Synthesis of Trisubstituted Allylamines via Iron-Catalyzed Transfer Hydroalumination of Propargylamines",
+      "doi": "10.1021/jacs.6c21974",
+      "journal": "Journal of the American Chemical Society",
+      "date": "2026-12-19",
+      "authors": [
+        "Mu-Han Guan, Jun Lv, Peng He, Xi-Dan Zhang, Wen-Tao Li, and Shou-Fei Zhu"
+      ],
+      "url": "https://doi.org/10.1021/jacs.6c21974",
+      "abstract": "Abstract Polysubstituted allylamines are structural motifs in pharmaceuticals, agrochemicals, and natural products. Catalytic transfer hydroalumination of propargylamines offers an attractive route to these structures, but simultaneous control of regio- and stereoselectivity remains challenging. Here, we report an iron-catalyzed transfer hydroalumination of propargylamines using triethylaluminum, which proceeds with cis -addition and high γ-regioselectivity across a broad range of substrates. By combining the Mannich reaction to form propargylamines and downstream functionalizations of alkenylaluminum products, this protocol enables modular access to allylamine drugs and related products from readily available aldehydes, alkynes, amines, and triethylaluminum. Mechanistic studies support a ligand-to-ligand hydrogen-transfer pathway mediated by an iron-ethyl species. The ligand-defined reaction pocket governs regioselectivity through differences in catalyst distortion, while the open-shell electronic structure gives rise to spin-dependent hydrogen-transfer pathways.",
+      "abstract_source": "publisher feed summary",
+      "discovery_source": "https://pubs.acs.org/rss/jacsat/asap.xml",
+      "publication_date_source": "publisher feed date",
+      "tags": [
+        "Fe Catalysis"
+      ],
+      "relevance": 58,
+      "added_at": "2026-12-20",
+      "corresponding_authors": [
+        "Shou‐Fei Zhu"
+      ],
+      "corresponding_affiliations": [
+        "Nankai University, China"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "",
+      "corresponding_affiliations_zh": [
+        "南开大学，中国"
+      ],
+      "translation_version": 3,
+      "toc_url": "https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c21974/1/ja6c21974_0008.png?Expires=2147483647&Signature=GC8WnQQeMNfdfzTlKjUcYBUhVGB7LFQUOLOoCPCyA927UJY8rlsY4sioLBVkgD~YBxJwq71iKUrs47UAz5Xwlyv0HPY~oYw5jzLM0KnBxCfgiHNdc2y1ZPE-7bw-AMBX-SZIM3WZ1XO5UxYup863IrUrTRu5-mWgmGNNnbI16tVTmcuuw3caRIUNi5PirWUgYSB2HwAb2MwNlr9YdBP43KnP203AFv~GkzuWcy2MY4YfUr0vg6yQjnBWIgNeC3ZHC9A~bQ-1w-wfdTxAWAgFBD3UdPnv-0a~~YqSi6afZ5--hxmxv1ovF6KWzssDJj8exj7BZNTTegChIHy3byKMJw__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+      "toc_kind": "graphical abstract",
+      "toc_source": "https://pubs.acs.org/rss/jacsat/asap.xml",
+      "toc_checked": "2026-12-20T16:49:26.076033+00:00",
+      "toc_status": "verified"
+    },
+    {
+      "title": "Conjugated Polymer‐Microbe Interactions Trigger Regulatory Reprogramming for Enhanced Bioelectrocatalysis",
+      "doi": "10.1002/advs.77927",
+      "journal": "Advanced Science",
+      "date": "2026-12-19",
+      "authors": [
+        "David Ohayon, Yuanmei Liang, Zexuan Wang, Jee Loon Foo, Glenn Quek, Samantha R. McCuskey, Zhongxin Chen, Matthew Wook Chang, Guillermo C. Bazan"
+      ],
+      "url": "https://doi.org/10.1002/advs.77927",
+      "abstract": "Conjugated polymer-supported bioelectrochemical systems are shown to enhance microbial electrosynthesis by triggering coordinated electrochemical, transcriptional, post-transcriptional (sRNA), metabolic, and protein-level responses. Integrated multi-omics and electrochemical analyses reveal selective physiological remodeling associated with improved interfacial electron transfer, providing a strategy for engineering more efficient bioelectrocatalytic systems. ABSTRACT Abiotic redox-active materials are increasingly used to interface with electroactive microorganisms, yet their influence on cellular regulation remains poorly understood. Here, Shewanella oneidensis MR-1 was coupled with the electron-transporting conjugated polymer poly(benzodifurandione) (PBFDO) to examine how material interfaces reshape inward extracellular electron transfer (EET). PBFDO-coated carbon electrodes enhanced electron uptake and fumarate reduction, producing over two orders of magnitude higher current density and up to a twelvefold increase in succinate production than polymer-free controls. Integrated electrochemical, transcriptomic, metabolomic, and protein analyses reveal coordinated physiological remodeling associated with the polymer-supported interface rather than passive conductivity alone. PBFDO exposure is associated with transcriptional enrichment of genes linked to the Mtr-CymA electron-transfer conduit, energy metabolism, and biofilm formation. Metabolomics revealed altered intracellular redox and metabolite profiles consistent with enhanced fumarate respiration, alongside elevated NADH/NAD + and ATP/ADP ratios indicative of altered cellular redox and energetic states. Beyond transcriptional regulation, polymer-responsive small RNAs (sRNAs) revealed a post-transcriptional regulatory layer linked to the biohybrid interface. Delivery of individual sRNAs into control cells partially recapitulated the polymer-induced phenotype, increasing current output up to threefold while altering intracellular redox balance. These findings establish sRNA-mediated regulation as a previously unrecognized mechanism linking biohybrid interfaces to enhanced microbial electrosynthesis.",
+      "abstract_source": "publisher feed summary",
+      "discovery_source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent",
+      "publication_date_source": "publisher feed date",
+      "tags": [
+        "Electrochemistry"
+      ],
+      "relevance": 56,
+      "added_at": "2026-12-20",
+      "corresponding_authors": [
+        "Matthew Wook Chang",
+        "Guillermo Carlos Bazan"
+      ],
+      "corresponding_affiliations": [
+        "National University of Singapore, Singapore",
+        "Nanyang Technological University, Singapore",
+        "Institute for Digital Molecular Analytics and Science, Singapore",
+        "Institute for Functional Intelligent Materials, Singapore"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "",
+      "corresponding_affiliations_zh": [
+        "国立大学，新加坡",
+        "南洋理工大学，新加坡",
+        "Institute for Digital Molecular Analytics and Science，新加坡",
+        "Institute for Functional Intelligent Materials，新加坡"
+      ],
+      "translation_version": 3,
+      "toc_url": "https://advanced.onlinelibrary.wiley.com/cms/asset/d7fa79e9-22ec-41fa-947f-01ef76916e9d/advs77927-gra-0001-m.png",
+      "toc_kind": "graphical abstract",
+      "toc_source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent",
+      "toc_checked": "2026-12-20T16:49:26.155319+00:00",
+      "toc_status": "verified",
+      "toc_backup_scanned": "2026-12-20T16:51:31.649989+00:00",
+      "toc_backup_result": "failed",
+      "toc_backup_retry": "2026-12-23T16:51:31.649989+00:00"
     },
     {
       "title": "Mechanophotocatalysis: Towards a generalisable methodology for solvent-minimised light-driven organic synthesis reactions (thesis data)",
@@ -338,6 +540,53 @@
       "toc_page_failures": 2
     },
     {
+      "title": "Endowing Flexibility of Alveolar Type II Cells to Recapitulate Development From Lung Bud to Alveoli",
+      "doi": "10.1002/advs.77773",
+      "journal": "Advanced Science",
+      "date": "2026-12-19",
+      "authors": [
+        "Hongqian Ma, Yuxin Zhang, Lujia Sun, Hong Jiang, Fan Li, Wenming Liu, Shenao Zhou, Mengting Wang, Weijian Huang, Xu Zhou, Caiyang Chen, Qiuqiu Zhang, Xiaoyan Jin, Feihan Yan, Hongping Wu, Yonghong Yin, Xinling Wang, Hexin Yan, Weifeng Yu"
+      ],
+      "url": "https://doi.org/10.1002/advs.77773",
+      "abstract": "Adult human alveolar type 2 cells are chemically reprogrammed into expandable alveolar progenitor‐like cells that acquire bud tip‐like features during expansion and form organoids that mature into alveolar‐like structures. These organoids model influenza A virus infection and innate immune responses in vitro, while transplanted cells engraft, differentiate into AT2 and AT1 lineages, and improve pulmonary function after lung injury. ABSTRACT Alveolar type 2 (AT2) cells, which originate from bud tip progenitors during lung development, maintain pulmonary homeostasis through surfactant secretion and regenerative capacity, yet their plasticity has been challenging to model in vitro, limiting their applications in disease modeling and regenerative therapy. Here, a chemically defined reprogramming strategy is developed that enables efficient conversion of adult human AT2 cells into a highly expandable alveolar progenitor‐like state that, at late passages, closely resembles primitive lung bud tip epithelium. These progenitor cells robustly self‐organize into three‐dimensional alveolar progenitor‐like organoids (APLOs), which can be further efficiently differentiated into mature alveolar‐like organoids (ALOs). In vitro, ALOs serve as a physiologically relevant platform for modeling influenza A virus (IAV) infection and mounting innate immune responses characterized by interferon signaling, thereby enabling mechanistic studies of viral pathogenesis and host defense. In vivo, following intratracheal transplantation into lung‐injured mice, APLO‐derived cells exhibit stable engraftment and differentiate into alveolar epithelial lineages, leading to improvement in pulmonary function. In summary, this study establishes an adult‐derived, expandable alveolar progenitor platform generated through chemical reprogramming that recapitulates key aspects of alveolar development, disease modeling, and regenerative potential.",
+      "abstract_source": "publisher feed summary",
+      "discovery_source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent",
+      "publication_date_source": "publisher feed date",
+      "tags": [
+        "Skeletal Editing"
+      ],
+      "relevance": 48,
+      "added_at": "2026-12-20",
+      "corresponding_authors": [
+        "Xinling Wang",
+        "He‐Xin Yan",
+        "Weifeng Yu"
+      ],
+      "corresponding_affiliations": [
+        "Shanghai Medical College of Fudan University, China",
+        "Fudan University, China",
+        "Shanghai Jiao Tong University, China",
+        "Renji Hospital, China"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "",
+      "corresponding_affiliations_zh": [
+        "Shanghai Medical College of Fudan University，中国",
+        "复旦大学，中国",
+        "上海交通大学，中国",
+        "Renji Hospital，中国"
+      ],
+      "translation_version": 3,
+      "toc_url": "https://advanced.onlinelibrary.wiley.com/cms/asset/9c2f3f64-540b-4de2-88ad-26503bfe5fb5/advs77773-gra-0001-m.png",
+      "toc_kind": "graphical abstract",
+      "toc_source": "https://onlinelibrary.wiley.com/feed/21983844/most-recent",
+      "toc_checked": "2026-12-20T16:49:26.156964+00:00",
+      "toc_status": "verified",
+      "toc_backup_scanned": "2026-12-20T16:50:47.734886+00:00",
+      "toc_backup_result": "failed",
+      "toc_backup_retry": "2026-12-23T16:50:47.734886+00:00"
+    },
+    {
       "title": "Enantioselective Construction of α‐Amino Ketones From Carboxylic Acids via Metallaphotoredox Catalysis",
       "doi": "10.1002/anie.8507771",
       "journal": "Angewandte Chemie International Edition",
@@ -356,11 +605,19 @@
       ],
       "relevance": 98,
       "added_at": "2026-12-19",
-      "corresponding_authors": [],
-      "corresponding_affiliations": [],
-      "corresponding_source": "",
+      "corresponding_authors": [
+        "Jin Gen Deng"
+      ],
+      "corresponding_affiliations": [
+        "University of Science and Technology of China, China",
+        "Anhui University of Science and Technology, China"
+      ],
+      "corresponding_source": "openalex_explicit",
       "title_zh": "通过金属光氧化还原催化从羧酸中对映选择性构建α-氨基酮",
-      "corresponding_affiliations_zh": [],
+      "corresponding_affiliations_zh": [
+        "中国科学技术大学，中国",
+        "Anhui University of Science and Technology，中国"
+      ],
       "translation_version": 3,
       "toc_url": "",
       "toc_kind": "",
@@ -411,6 +668,47 @@
       "toc_source": "https://pubs.acs.org/rss/orlef7/asap.xml",
       "toc_checked": "2026-12-18T17:26:36.333179+00:00",
       "toc_status": "verified"
+    },
+    {
+      "title": "18 F-Labeling of Aryl Iodides/Bromides via Sequential Organocatalytic Borylation/Copper-Mediated Radiofluorination",
+      "doi": "10.1021/acs.joc.6c02185",
+      "journal": "The Journal of Organic Chemistry",
+      "date": "2026-12-18",
+      "authors": [
+        "Abdias N. Noel, Taylor E. Spiller, Karsten Donabauer, Jason A. Witek, Allen F. Brooks, Peter J. H. Scott, and Melanie S. Sanford"
+      ],
+      "url": "https://doi.org/10.1021/acs.joc.6c02185",
+      "abstract": "Abstract This report describes the 18 F-labeling of aryl halides via sequential 4-phenylpyridine-catalyzed borylation telescoped to copper-mediated radiofluorination. This method provides a straightforward route from readily available and stable aryl halide precursors to diverse aryl- 18 F products. It offers complementary substrate scope to a related Pd-catalyzed method, showing enhanced compatibility with ortho-substituted aryl iodide substrates including a protected 6-iodo-DOPA derivative, while avoiding the need to remove class 2B impurities like Pd from radiolabeled products.",
+      "abstract_source": "publisher feed summary",
+      "discovery_source": "https://pubs.acs.org/rss/joceah/asap.xml",
+      "publication_date_source": "publisher feed date",
+      "tags": [
+        "Cu Catalysis",
+        "Boron Chemistry"
+      ],
+      "relevance": 72,
+      "added_at": "2026-12-20",
+      "corresponding_authors": [
+        "Peter J. H. Scott",
+        "Melanie Sarah Sanford"
+      ],
+      "corresponding_affiliations": [
+        "University of Michigan, United States"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "",
+      "corresponding_affiliations_zh": [
+        "University of Michigan，美国"
+      ],
+      "translation_version": 3,
+      "toc_url": "https://acs.silverchair-cdn.com/acs/content_public/journal/joceah/pap/10.1021_acs.joc.6c02185/1/jo-2026-02185w_0005.png?Expires=2147483647&Signature=iGUjpEJrIIeQMpCzqBHZ1TiH74zM46bQQe7rPig1TQGJo53EykbK62OPuhBIftIGeqQpP2sf~a45jANshqNIWPJ0pqjoJ7kotK-8JEbaM3bmeuDLkh-oB~PW2rfA9kkxwEtPBX54cV1~YebZawX~X1iyltWerLeiYdz1G3Kwbtha4GvxakR1rjtxtJV99pYsvAaNaZcWf6ZQqjzv7r7t3ltpaw5GmYNx2wT1dgi-sthgmGGVUVQSJahjB2fOLu6~fCfVD2eofwj1T3atM-RW~griZoSNDa~Vm8aaFbsUf3zumhbgwUWYcF1Tl0mmiJAxDbxLjg2nc4-tYTakFNRUeQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+      "toc_kind": "graphical abstract",
+      "toc_source": "https://pubs.acs.org/rss/joceah/asap.xml",
+      "toc_checked": "2026-12-20T16:49:26.177915+00:00",
+      "toc_status": "verified",
+      "toc_backup_scanned": "2026-12-20T16:51:31.650028+00:00",
+      "toc_backup_result": "no_archive_match",
+      "toc_backup_retry": "2027-01-03T16:51:31.650028+00:00"
     },
     {
       "title": "Dual Ni/Photoredox-Catalyzed Reductive Homocoupling Reaction of Heteroaryl (Pseudo)halides",
@@ -619,7 +917,10 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://pubs.acs.org/rss/orlef7/asap.xml",
       "toc_checked": "2026-12-18T17:26:37.127402+00:00",
-      "toc_status": "verified"
+      "toc_status": "verified",
+      "toc_backup_scanned": "2026-12-20T16:51:31.650112+00:00",
+      "toc_backup_result": "no_archive_match",
+      "toc_backup_retry": "2027-01-03T16:51:31.650112+00:00"
     },
     {
       "title": "A Hexafluoroisopropanol-Promoted Strategy for the Photochemical Construction of Dewar Pyridones",
@@ -656,6 +957,56 @@
       "toc_source": "https://pubs.acs.org/rss/orlef7/asap.xml",
       "toc_checked": "2026-12-19T16:34:44.514350+00:00",
       "toc_status": "verified"
+    },
+    {
+      "title": "Scale-Up of a Heterogeneous, Decarboxylative C(sp 2 )–C(sp 3 ) Coupling Using a Recirculating Flow Photoreactor",
+      "doi": "10.1021/acs.oprd.6c00419",
+      "journal": "Organic Process Research & Development",
+      "date": "2026-12-18",
+      "authors": [
+        "Michael T. Findlay",
+        "Florian Lukas",
+        "Maël Moreau",
+        "Pablo Gabriel",
+        "Wenjie Zhu",
+        "Jutta Polenk",
+        "Simon Allmendinger",
+        "Markus Furegati"
+      ],
+      "url": "https://doi.org/10.1021/acs.oprd.6c00419",
+      "abstract": "Photocatalytic transformations remain challenging to translate to process-relevant scales, particularly when heterogeneous catalysts and reagents impose additional constraints on photon delivery and solids handling. Here, we report the optimization and scale-up of a decarboxylative C(sp2)–C(sp3) coupling using graphitic carbon nitride (gCN) as a heterogeneous semiconductor photocatalyst. High-throughput experimentation was combined with reactor engineering and quantitative photon-flux characterization to develop a scalable process. A recirculating flow photoreactor proved particularly effective for handling the heterogeneous reaction mixture, as high circulation rates ensured excellent mixing and prevented sedimentation. Photon delivery was quantified by actinometry across reactor scales to characterize the irradiation conditions and assess the available photon input during scale-up. The optimized process was demonstrated on 100 g of substrate, reaching full conversion after 44 h and affording the desired product in 70% yield. These results demonstrate the potential of recirculating flow as a practical strategy for scaling heterogeneous photocatalytic transformations.",
+      "abstract_source": "OpenAlex",
+      "discovery_source": "https://pubs.acs.org/rss/oprdfk/asap.xml",
+      "publication_date_source": "publisher feed date",
+      "tags": [
+        "Photocatalysis",
+        "Decarboxylative Coupling"
+      ],
+      "relevance": 57,
+      "added_at": "2026-12-19",
+      "corresponding_authors": [
+        "Benjamin R. Martin",
+        "Timothy Noël"
+      ],
+      "corresponding_affiliations": [
+        "Novartis (Switzerland), Switzerland",
+        "University of Amsterdam, Netherlands"
+      ],
+      "corresponding_source": "openalex_explicit",
+      "title_zh": "使用循环流光反应器放大异质脱羧C(sp 2 )–C(sp 3 )偶联反应",
+      "corresponding_affiliations_zh": [
+        "4、诺华公司(瑞士)，瑞士",
+        "阿姆斯特丹大学，荷兰"
+      ],
+      "translation_version": 3,
+      "toc_url": "https://acs.silverchair-cdn.com/acs/content_public/journal/oprdfk/pap/10.1021_acs.oprd.6c00419/1/op6c00419_0008.png?Expires=2147483647&Signature=wq~cy89amEQCXQDPz06nKsENPGRTWzbpqLIKuBp8SQjK7cMbBdp5f9PZiE6oz9MqvJPUEkGy90fb5GE7e~Ij~FHYDrNoJVR7f~gDtV6PuvMVFgujmsr7OspvmuZglmk5STuT22aP79aelkC2risznrSdF94Oc4MTDT-eafzF-XKmaDb~h2fYvlsQRm~bOKbRzO9antd~DP5-EaHqVV4f9oEwTd~92wCaaLxowJzQOzmLsR0YsJE0hpbyJ3n7rIgdjQEeJz4JH4SQHSeg0g-ljS~fjZzz6kh6R9T1U~Y-n7E9tm8Sd4K1LzLwOuJ~TqfcUIKUuckFaR2WKnhXOt2~rw__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
+      "toc_kind": "graphical abstract",
+      "toc_source": "https://pubs.acs.org/rss/oprdfk/asap.xml",
+      "toc_checked": "2026-12-19T16:34:44.679702+00:00",
+      "toc_status": "verified",
+      "toc_backup_scanned": "2026-12-20T16:51:31.650071+00:00",
+      "toc_backup_result": "no_archive_match",
+      "toc_backup_retry": "2026-12-29T16:51:31.650071+00:00"
     },
     {
       "title": "Photoredox-catalyzed 18 F/ 19 F-arene deoxyfluorination via traceless nucleofuges",
@@ -799,7 +1150,7 @@
       ],
       "url": "https://doi.org/10.26434/chemrxiv.15014379/v1",
       "abstract": "Metalloenzymes exploit the redox versatility of their metal cofactors to orchestrate radical generation and subsequent transformations. Expanding the modes of radical generation while retaining the intrinsic reactivity of metal cofactors offers opportunities for new-to-nature biocatalysis. Here we harness the latent photoreactivity of heme to repurpose native cytochrome c, a biological electron-transfer protein, for visiblelight-driven decarboxylative oxidation of carboxylic acids. This transformation provides access to diverse carbonyl compounds under aerobic aqueous conditions without an exogenous photocatalyst, metal substitution or protein engineering. Experimental and computational investigations support a catalytic model in which ligand-to-metal charge transfer (LMCT) simultaneously generates a ligand-derived radical and a reduced iron center, which subsequently engage in sequential radical–metal interactions to accomplish oxidative transformations. By coupling abiological photoactivation with the intrinsic oxidative reactivity of heme, this work illustrates a strategy for radical–metal cooperative biocatalysis that exploits the complementary excited-state and redox reactivities of native metal cofactors.",
-      "abstract_source": "publisher feed summary",
+      "abstract_source": "OpenAlex",
       "discovery_source": "https://chemrxiv.org/action/showFeed?type=latest&format=rss",
       "publication_date_source": "publisher feed date",
       "tags": [
@@ -881,46 +1232,6 @@
       "toc_page_failures": 1,
       "toc_archive_failures": 0,
       "toc_archive_retry": "2026-12-26T05:26:38.243722+00:00"
-    },
-    {
-      "title": "Scale-Up of a Heterogeneous, Decarboxylative C(sp 2 )–C(sp 3 ) Coupling Using a Recirculating Flow Photoreactor",
-      "doi": "10.1021/acs.oprd.6c00419",
-      "journal": "Organic Process Research & Development",
-      "date": "2026-12-18",
-      "authors": [
-        "Michael T. Findlay, Florian Lukas, Maël Moreau, Pablo Gabriel, Wenjie Zhu, Jutta Polenk, Simon Allmendinger, Markus Furegati, Benjamin Martin, and Timothy Noël"
-      ],
-      "url": "https://doi.org/10.1021/acs.oprd.6c00419",
-      "abstract": "Abstract Photocatalytic transformations remain challenging to translate to process-relevant scales, particularly when heterogeneous catalysts and reagents impose additional constraints on photon delivery and solids handling. Here, we report the optimization and scale-up of a decarboxylative C(sp 2 )–C(sp 3 ) coupling using graphitic carbon nitride (gCN) as a heterogeneous semiconductor photocatalyst. High-throughput experimentation was combined with reactor engineering and quantitative photon-flux characterization to develop a scalable process. A recirculating flow photoreactor proved particularly effective for handling the heterogeneous reaction mixture, as high circulation rates ensured excellent mixing and prevented sedimentation. Photon delivery was quantified by actinometry across reactor scales to characterize the irradiation conditions and assess the available photon input during scale-up. The optimized process was demonstrated on 100 g of substrate, reaching full conversion after 44 h and affording the desired product in 70% yield. These results demonstrate the potential of recirculating flow as a practical strategy for scaling heterogeneous photocatalytic transformations.",
-      "abstract_source": "publisher feed summary",
-      "discovery_source": "https://pubs.acs.org/rss/oprdfk/asap.xml",
-      "publication_date_source": "publisher feed date",
-      "tags": [
-        "Photocatalysis",
-        "Decarboxylative Coupling"
-      ],
-      "relevance": 51,
-      "added_at": "2026-12-19",
-      "corresponding_authors": [
-        "Benjamin R. Martin",
-        "Timothy Noël"
-      ],
-      "corresponding_affiliations": [
-        "Novartis (Switzerland), Switzerland",
-        "University of Amsterdam, Netherlands"
-      ],
-      "corresponding_source": "openalex_explicit",
-      "title_zh": "使用循环流光反应器放大异质脱羧C(sp 2 )–C(sp 3 )偶联反应",
-      "corresponding_affiliations_zh": [
-        "4、诺华公司(瑞士)，瑞士",
-        "阿姆斯特丹大学，荷兰"
-      ],
-      "translation_version": 3,
-      "toc_url": "https://acs.silverchair-cdn.com/acs/content_public/journal/oprdfk/pap/10.1021_acs.oprd.6c00419/1/op6c00419_0008.png?Expires=2147483647&Signature=wq~cy89amEQCXQDPz06nKsENPGRTWzbpqLIKuBp8SQjK7cMbBdp5f9PZiE6oz9MqvJPUEkGy90fb5GE7e~Ij~FHYDrNoJVR7f~gDtV6PuvMVFgujmsr7OspvmuZglmk5STuT22aP79aelkC2risznrSdF94Oc4MTDT-eafzF-XKmaDb~h2fYvlsQRm~bOKbRzO9antd~DP5-EaHqVV4f9oEwTd~92wCaaLxowJzQOzmLsR0YsJE0hpbyJ3n7rIgdjQEeJz4JH4SQHSeg0g-ljS~fjZzz6kh6R9T1U~Y-n7E9tm8Sd4K1LzLwOuJ~TqfcUIKUuckFaR2WKnhXOt2~rw__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
-      "toc_kind": "graphical abstract",
-      "toc_source": "https://pubs.acs.org/rss/oprdfk/asap.xml",
-      "toc_checked": "2026-12-19T16:34:44.679702+00:00",
-      "toc_status": "verified"
     },
     {
       "title": "Photocatalytic cancer therapy (PCCT): definition, mechanism, and design strategies",
@@ -1476,14 +1787,17 @@
       "relevance": 58,
       "added_at": "2026-12-18",
       "corresponding_authors": [
+        "Marina A. Petrukhina",
         "Birgit Esser"
       ],
       "corresponding_affiliations": [
+        "University at Albany, State University of New York, United States",
         "Universität Ulm, Germany"
       ],
-      "corresponding_source": "last_author_fallback",
+      "corresponding_source": "openalex_explicit",
       "title_zh": "空间拥挤的反芳香性[ n ]环二苯并戊烯及其自由基阴离子和双阴离子",
       "corresponding_affiliations_zh": [
+        "University at Albany, State University of New York，美国",
         "乌尔姆大学，德国"
       ],
       "translation_version": 3,
@@ -1864,15 +2178,15 @@
       "toc_url": "",
       "toc_kind": "",
       "toc_source": "",
-      "toc_checked": "2026-12-17T04:32:54.562565+00:00",
+      "toc_checked": "2026-12-20T16:49:26.183922+00:00",
       "toc_archive_checked": "2026-12-17T04:32:54.562602+00:00",
       "toc_archive_result": "no_archive_match",
+      "toc_status": "access_denied",
+      "toc_archive_failures": 0,
+      "toc_archive_retry": "2026-12-25T04:32:54.562565+00:00",
       "toc_reason": "http_403_challenge",
       "toc_failure_stage": "article_page",
-      "toc_status": "access_denied",
-      "toc_page_failures": 1,
-      "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-25T04:32:54.562565+00:00"
+      "toc_page_failures": 2
     },
     {
       "title": "A 2-Pyridyl-Dimethylamino Triazine Ligand Enables Highly Regio-Selective Ir-Catalyzed C−H Borylation of (Hetero)arenes",
@@ -2975,7 +3289,10 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://pubs.acs.org/rss/oprdfk/asap.xml",
       "toc_checked": "2026-12-16T05:35:24.986904+00:00",
-      "toc_status": "verified"
+      "toc_status": "verified",
+      "toc_backup_scanned": "2026-12-20T16:51:31.650077+00:00",
+      "toc_backup_result": "no_archive_match",
+      "toc_backup_retry": "2026-12-29T04:51:31.650077+00:00"
     },
     {
       "title": "Photocatalytic C─H Functionalization in the Presence of Carbon Dioxide",
@@ -4680,8 +4997,11 @@
       "toc_url": "https://acs.silverchair-cdn.com/acs/content_public/journal/orlef7/pap/10.1021_acs.orglett.6c04080/1/ol6c04080_0007.svg?Expires=2147483647&Signature=zoRHRxEhK0JBKEqIKtvRXgtmsDaH-tqgs4I7onZtlGhP6dtU-kJNUXyEFMnT~oJjPws~aofRBYQwJ9IldHWz0BUjsz1gj28kw5b1qQFzO3jsH-bDxCZWQWKU1BadR17UZZpi0QZ95yPrjEkb-rT~jx~JOYgXkhKJiVHzHVL7sAUP7qNvZcCs5Z9ZHXtrO4HfefYCVHC9-iK3Ys2ZFzQVqAQZGQQOUNg7v0yetDWPUmABi-RbqMYu6Hyb~vi3-a8ieV~wkGuz0o258VfhWvRmNBRtc1ER76YJqb-n6rwbpTecEJ4x0mK975w4~yT1DWySez4GvmVW0OmmItv4pvzBZg__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
       "toc_kind": "graphical abstract",
       "toc_source": "https://pubs.acs.org/rss/orlef7/asap.xml",
-      "toc_checked": "2026-12-13T11:18:06.421707+00:00",
-      "toc_status": "verified"
+      "toc_checked": "2026-12-20T16:49:26.188522+00:00",
+      "toc_status": "verified",
+      "toc_backup_scanned": "2026-12-20T16:51:31.650098+00:00",
+      "toc_backup_result": "no_archive_match",
+      "toc_backup_retry": "2026-12-29T04:51:31.650098+00:00"
     },
     {
       "title": "Structurally Diverse 6‐Amino‐2,3‐naphthalimides: Synthesis, Solvatochromic Properties, and Utility in Cellular Imaging",
@@ -4717,7 +5037,7 @@
       "toc_url": "https://europepmc.org/api/fulltextRepo?pmcId=PMC13863333&type=FILE&fileName=CHEM-32-e71892-g012.webp&mimeType=image%2Fwebp&version=1",
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13863333.1/PMC13863333.1.xml",
-      "toc_checked": "2026-12-13T13:53:32.871830+00:00",
+      "toc_checked": "2026-12-20T16:49:26.214585+00:00",
       "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T13:53:32.900472+00:00",
       "toc_archive_result": "matched",
@@ -4805,7 +5125,7 @@
       "toc_url": "https://europepmc.org/api/fulltextRepo?pmcId=PMC13863336&type=FILE&fileName=CHEM-32-e71884-g008.webp&mimeType=image%2Fwebp&version=1",
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13863336.1/PMC13863336.1.xml",
-      "toc_checked": "2026-12-13T13:53:33.428029+00:00",
+      "toc_checked": "2026-12-20T16:49:26.298258+00:00",
       "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T13:53:33.454846+00:00",
       "toc_archive_result": "matched",
@@ -5047,7 +5367,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://pubs.acs.org/rss/orlef7/asap.xml",
       "abstract_source": "OpenAlex",
-      "toc_checked": "2026-12-13T11:18:06.457089+00:00",
+      "toc_checked": "2026-12-20T16:49:26.482197+00:00",
       "toc_status": "verified"
     },
     {
@@ -5281,7 +5601,7 @@
       "toc_url": "https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c18639/1/ja6c18639_0006.png?Expires=2147483647&Signature=jjPhNZFZO5cNt9fQ9iUm8K8WVMve990R0DPJk0LCy2Qscoo-5QivyYg5196A6SH~bvPVPkI~YTrr2SUTqJdTofV7ec1QAyYda-AtKDjx9G9ItzRc5qajD1gn~j2foX6-FFZpQwvAwU0z6TR6TTKUST4cflJeDsXbxahtgO32qRl6890BpBJV1aWHStozYWy5yS9OUpyXZfj2kljh7yAPtEJQziqVM85IoxKbHlwL-VtWR3pB7QsJm-Kweda2EP~TOVgwrBtLaXTFLqTbnIhJIkzlBfZKqYCurURyTg2wXe~pYLVTIhgQfNauAjZnXCye-QZYhwy94Q8RCw~RIyBJUg__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
       "toc_kind": "graphical abstract",
       "toc_source": "https://pubs.acs.org/rss/jacsat/asap.xml",
-      "toc_checked": "2026-12-13T11:18:06.543328+00:00",
+      "toc_checked": "2026-12-20T16:49:26.572195+00:00",
       "toc_status": "verified"
     },
     {
@@ -5319,7 +5639,7 @@
       "toc_url": "https://acs.silverchair-cdn.com/acs/content_public/journal/joceah/pap/10.1021_acs.joc.6c02000/1/jo-2026-020009_0009.png?Expires=2147483647&Signature=UtxlDOLqI6WNSElcjCrOh2KT-~aqQLnWxKfmd4OHYvsLhrstpPSX~5wS2JaEBRYSCRIDk3rB~fvRXh3YLW8iaHQJ252zLrfO8bVR6pjoW3LPkXdZNQ7QMp6Fa5OCkghzcBpywnE76U1hIbNKzp6drRYzJ4YocC9VpvMDuBi~vziTFSmyKCEVEwscnZ4ZeOPny7e~jLD~tXON7zq2Hz6xv66RseUhzdW9VwKFsqVE2EYEadWw5rcOsOf6F2~exzhacLTBlyUvBc~SpeZ7EJMg88de8M0hFaAgq3BtWI21uwQQrQhKr3EDUUj7zMFeTqK011~XfyYY2fioTimDXD0wfA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
       "toc_kind": "graphical abstract",
       "toc_source": "https://pubs.acs.org/rss/joceah/asap.xml",
-      "toc_checked": "2026-12-13T11:18:06.543905+00:00",
+      "toc_checked": "2026-12-20T16:49:26.704100+00:00",
       "toc_status": "verified",
       "toc_backup_scanned": "2026-12-20T03:30:55.678417+00:00",
       "toc_backup_result": "no_archive_match",
@@ -5361,7 +5681,7 @@
       "toc_url": "https://acs.silverchair-cdn.com/acs/content_public/journal/orlef7/pap/10.1021_acs.orglett.6c04971/1/ol6c04971_0008.svg?Expires=2147483647&Signature=OPWSKXVEGDszyZzdISLyxKDQ8Em2vw8V-PJEfprhus2s3hFnBu4XbkP6f-CaStUpN~g25~qhhzjTmeW2Va3jkgD5BHpYnoNwmJ5Du-HSmaEKp~tRCecp44V~HTWRmU29pf5jv9RwqRGeeZOW1sQTfiTTkBGvjxaGPqVOtYB12-Dv48Bo55cij3f0S4FP~P0b943doR5yK17v7z51pRq4R2W929N9w7c-5r4zn609UsJR9VZ1LB-Hx0bsH6y6ExCI3SgNmq8xHhlp6z7DUdECJ-UTBLbFsPSWjeFgZdrNtw7Rm54VCO1qX9xu0ex5JyzwICMxyvUs6yW2ofQA9O5tDA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
       "toc_kind": "graphical abstract",
       "toc_source": "https://pubs.acs.org/rss/orlef7/asap.xml",
-      "toc_checked": "2026-12-13T11:18:06.544335+00:00",
+      "toc_checked": "2026-12-20T16:49:26.773487+00:00",
       "toc_status": "verified"
     },
     {
@@ -5397,7 +5717,7 @@
       "toc_url": "https://acs.silverchair-cdn.com/acs/content_public/journal/joceah/pap/10.1021_acs.joc.6c02556/1/jo-2026-02556c_0007.svg?Expires=2147483647&Signature=rAsWUfWiG5am2s862QDmb4sWbsTCG5CgyeTxKE8cqEOjzQlTi-o~C8tzM5fhqBAQ-2ji0x3yEch935X6vXzMQgyfkih7xThROvg~mmTpZYVcFdC3luTAVyv3yOcKBKqE79XmQwmrBs3LmjnAk2vr3LdtRJjMUWdRllEIIwr~6qMqxxEmKUwg9b~n3GB1VD9I-w-aGy1in1d8FFZzSeWiAxJ10pmjycIQ4jvEtzI9Pb3c95bJkYo-OPZSwQWRJIS5WmOFV1xCiYaCD2DOVU95yi916yh~eLD~2RTEykZKAx~DhpAIIA-TSPkItv6gcNp5FyPXEfLGa6txHenluiSPXA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
       "toc_kind": "graphical abstract",
       "toc_source": "https://pubs.acs.org/rss/joceah/asap.xml",
-      "toc_checked": "2026-12-13T11:18:06.562201+00:00",
+      "toc_checked": "2026-12-20T16:49:26.853333+00:00",
       "toc_status": "verified",
       "toc_backup_scanned": "2026-12-20T03:30:55.678491+00:00",
       "toc_backup_result": "no_archive_match",
@@ -5573,7 +5893,7 @@
       "toc_url": "https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c17152/1/ja6c17152_0010.png?Expires=2147483647&Signature=B4cw4yTWje-xiXlIsU7oMrLKhJaWNUS7w5iMKgx78hauGa2ocD5xoOmnuNE8LKPyYdfapP8P3zNteq9oqv~ayBannvnYcH5BZ5zv0j4W03CqAkSrIt4cTbBFGJmNtNklqPIlT628kVUP9QAnjzS8UkyDph64RG1gfyx8x29kjC7TPUnGakntMeBYx2ZKCeY9gMpzFYvXOb0cI5Pcq4xYmUlg9UfRxbO0PaUMh6WR0iMzob~knbZDX8RSte6hWdq4dZ2h1QA1KrVdH9jG5qQZGWjz1YSigSxCpo3qsdEDfWas~09aifTMjYTXP72jiWQ8~MtGzsTF4Zccr6xiaAn6bQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
       "toc_kind": "graphical abstract",
       "toc_source": "https://pubs.acs.org/rss/jacsat/asap.xml",
-      "toc_checked": "2026-12-13T11:18:06.688400+00:00",
+      "toc_checked": "2026-12-20T16:49:26.983707+00:00",
       "toc_status": "verified"
     },
     {
@@ -5608,7 +5928,7 @@
       "toc_url": "https://acs.silverchair-cdn.com/acs/content_public/journal/joceah/pap/10.1021_acs.joc.6c01770/1/jo-2026-01770q_0007.png?Expires=2147483647&Signature=DIuCUkvs2fBPOzDsqrgwozUUjU-k3WZOT6OAmmN8erRUbH6AvYDpYVf~QWrmIwNZPtDAEX5gvUMsqH2DGKM-XixJ4ui7Tv1~Y5qDmPUmOdNsbLMf9r0mRDqcBQYvSLZv4q232~UJso38TSCP45MTiPR-uYu1n6un~3vAv2iwGgnbd~Pso2JFEDZ~ZS3XFWRhbYRyDR8uSb9Mk6d1MKoTEFUi6pLUILlEC6dAW7ke3gTdkt2OkbOWLbv-C8vd11NNZwwwtgxiKHPNG2s1Cu21uBpBQkvTc-tyiavFv7K2ltqINKkonCUFqtHND2m9CJoWUSV5nYShd3jfwVNPNBocyQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
       "toc_kind": "graphical abstract",
       "toc_source": "https://pubs.acs.org/rss/joceah/asap.xml",
-      "toc_checked": "2026-12-13T11:18:06.693053+00:00",
+      "toc_checked": "2026-12-20T16:49:27.059058+00:00",
       "toc_status": "verified",
       "toc_backup_scanned": "2026-12-19T16:34:47.714846+00:00",
       "toc_backup_result": "no_archive_match",
@@ -5644,7 +5964,7 @@
       "toc_url": "https://rscj.silverchair-cdn.com/rscj/content_public/journal/sc/pap/10.1039_d6sc07851f/1/m_d6sc07851f-ga.png?Expires=2147483647&Signature=Me2t6Tp8gi0j9xFoxUXjf7qWp-POkWaiCJkM9Fhbz8Emj12lRLqXeEdUOmCbHy8yKEOp~FkimljH3358D2ddRujhcBoaSPppYBHLlaSOVt1QY4~BgE-7Txs7VhO5suRB9bPre5UquieJavtOEi7OdLjLjxt767bxeRQkGxJRIP2EQD0~dBkc4We~vycYi587Y9xzCaFkRu2QVWwqm9bKpuqPr1tPBSEn-0WBr9id15P2v-4iyp0gqLBShqd4jfFKccB10hLQdDHvHHiMpDW3lK4kibFwGjblRqN4kqg8oVNMUluGkaN2oM8f67IUb9LjU1sGsNCRGw6Ysv3qQkASZw__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA",
       "toc_kind": "graphical abstract",
       "toc_source": "http://feeds.rsc.org/rss/SC",
-      "toc_checked": "2026-12-13T11:18:06.712074+00:00",
+      "toc_checked": "2026-12-20T16:49:27.164587+00:00",
       "toc_status": "verified",
       "toc_backup_url": "https://europepmc.org/api/fulltextRepo?pmcId=PMC13857546&type=FILE&fileName=d6sc07851f-ga.webp&mimeType=image%2Fwebp&version=1",
       "toc_backup_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13857546.1/PMC13857546.1.xml",
@@ -6751,7 +7071,7 @@
       "toc_url": "https://europepmc.org/api/fulltextRepo?pmcId=PMC13616376&type=FILE&fileName=ADVS-13-e77851-g003.webp&mimeType=image%2Fwebp&version=2",
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13616376.2/PMC13616376.2.xml",
-      "toc_checked": "2026-12-13T13:53:36.656111+00:00",
+      "toc_checked": "2026-12-20T16:49:27.300128+00:00",
       "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T13:53:36.684765+00:00",
       "toc_archive_result": "matched",
@@ -6887,7 +7207,7 @@
       "toc_source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent",
       "abstract_source": "OpenAlex",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00",
+      "toc_checked": "2026-12-20T16:49:27.672220+00:00",
       "toc_backup_scanned": "2026-12-16T03:24:50.152705+00:00",
       "toc_backup_result": "no_archive_match",
       "toc_backup_retry": "2026-12-24T15:24:50.152705+00:00"
@@ -7170,7 +7490,7 @@
       "toc_url": "https://europepmc.org/api/fulltextRepo?pmcId=PMC13842826&type=FILE&fileName=ANIE-65-e3165931-g003.webp&mimeType=image%2Fwebp&version=1",
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13842826.1/PMC13842826.1.xml",
-      "toc_checked": "2026-12-13T13:53:37.805211+00:00",
+      "toc_checked": "2026-12-20T16:49:27.880668+00:00",
       "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T13:53:37.831772+00:00",
       "toc_archive_result": "matched",
@@ -7218,7 +7538,7 @@
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13843839.1/PMC13843839.1.xml",
       "abstract_source": "OpenAlex",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00"
+      "toc_checked": "2026-12-20T16:49:28.319291+00:00"
     },
     {
       "title": "Oxidovanadium(IV) Sulfate-Catalyzed Visible-Light Acylation of N -Heterocycles",
@@ -7437,7 +7757,7 @@
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13841660.1/PMC13841660.1.xml",
       "abstract_source": "OpenAlex",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00"
+      "toc_checked": "2026-12-20T16:49:28.343560+00:00"
     },
     {
       "title": "Stereochemical Transfer in Nickel-Catalyzed Radical C–S Coupling",
@@ -7509,7 +7829,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://onlinelibrary.wiley.com/feed/16147065/most-recent",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00",
+      "toc_checked": "2026-12-20T16:49:28.520224+00:00",
       "toc_backup_scanned": "2026-12-17T14:23:39.090656+00:00",
       "toc_backup_result": "no_archive_match",
       "toc_backup_retry": "2026-12-25T02:23:39.090656+00:00"
@@ -7735,7 +8055,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://onlinelibrary.wiley.com/feed/16154169/most-recent",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00",
+      "toc_checked": "2026-12-20T16:49:28.643749+00:00",
       "toc_backup_scanned": "2026-12-15T00:22:18.572410+00:00",
       "toc_backup_result": "no_archive_match",
       "toc_backup_retry": "2026-12-24T12:22:18.572410+00:00"
@@ -7777,7 +8097,7 @@
       "toc_url": "https://ars.els-cdn.com/content/image/1-s2.0-S2468823126008370-ga1.jpg",
       "toc_kind": "graphical abstract",
       "toc_source": "https://api.crossref.org/works/10.1016%2Fj.mcat.2026.116542",
-      "toc_checked": "2026-12-13T14:13:27.991401+00:00",
+      "toc_checked": "2026-12-20T16:49:28.783673+00:00",
       "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T13:19:50.468729+00:00",
       "toc_archive_result": "no_archive_match",
@@ -7923,7 +8243,10 @@
       "toc_archive_checked": "2026-12-13T13:19:51.238662+00:00",
       "toc_archive_result": "no_archive_match",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-27T13:19:51.238645+00:00"
+      "toc_archive_retry": "2026-12-27T13:19:51.238645+00:00",
+      "toc_backup_scanned": "2026-12-20T16:51:31.650091+00:00",
+      "toc_backup_result": "no_archive_match",
+      "toc_backup_retry": "2026-12-27T16:51:31.650091+00:00"
     },
     {
       "title": "Controllable formal homologation of electron-deficient alkenes via a sew-and-cut strategy",
@@ -7999,7 +8322,7 @@
       "toc_url": "https://ars.els-cdn.com/content/image/1-s2.0-S2451929426004134-ga1.jpg",
       "toc_kind": "graphical abstract",
       "toc_source": "https://api.crossref.org/works/10.1016%2Fj.chempr.2026.103347",
-      "toc_checked": "2026-12-13T14:13:27.991401+00:00",
+      "toc_checked": "2026-12-20T16:49:28.919986+00:00",
       "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T13:19:51.459209+00:00",
       "toc_archive_result": "no_archive_match",
@@ -8086,7 +8409,7 @@
       "toc_url": "https://ars.els-cdn.com/content/image/1-s2.0-S092151072600872X-ga1.jpg",
       "toc_kind": "graphical abstract",
       "toc_source": "https://api.crossref.org/works/10.1016%2Fj.mseb.2026.120045",
-      "toc_checked": "2026-12-13T14:13:27.991401+00:00",
+      "toc_checked": "2026-12-20T16:49:29.028616+00:00",
       "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T13:19:52.409109+00:00",
       "toc_archive_result": "no_archive_match",
@@ -8178,7 +8501,10 @@
       "toc_archive_checked": "2026-12-13T13:19:53.798206+00:00",
       "toc_archive_result": "no_archive_match",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-27T13:19:53.798185+00:00"
+      "toc_archive_retry": "2026-12-27T13:19:53.798185+00:00",
+      "toc_backup_scanned": "2026-12-20T16:51:31.650054+00:00",
+      "toc_backup_result": "no_archive_match",
+      "toc_backup_retry": "2026-12-29T16:51:31.650054+00:00"
     },
     {
       "title": "Unlocking Li/Mg‐Based Photochemical Nitration Platforms for Anticancer Drug Discovery",
@@ -8222,7 +8548,7 @@
       "toc_url": "https://europepmc.org/api/fulltextRepo?pmcId=PMC13613189&type=FILE&fileName=ADVS-13-e77873-g004.webp&mimeType=image%2Fwebp&version=2",
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13613189.2/PMC13613189.2.xml",
-      "toc_checked": "2026-12-13T13:19:54.232803+00:00",
+      "toc_checked": "2026-12-20T16:49:29.105784+00:00",
       "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T13:19:54.247046+00:00",
       "toc_archive_result": "matched",
@@ -8417,7 +8743,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://onlinelibrary.wiley.com/feed/16154169/most-recent",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00",
+      "toc_checked": "2026-12-20T16:49:29.849617+00:00",
       "toc_backup_scanned": "2026-12-15T00:22:18.572419+00:00",
       "toc_backup_result": "no_archive_match",
       "toc_backup_retry": "2026-12-26T12:22:18.572419+00:00"
@@ -8541,18 +8867,15 @@
       "toc_url": "https://advanced.onlinelibrary.wiley.com/cms/asset/dd7e428c-9302-4298-aea3-061dc150552e/adsc70931-blkfxd-0001-m.png",
       "toc_kind": "graphical abstract",
       "toc_source": "https://onlinelibrary.wiley.com/feed/16154169/most-recent",
-      "toc_checked": "2026-12-17T14:23:32.935389+00:00",
-      "toc_status": "previously_verified",
+      "toc_checked": "2026-12-20T16:49:29.948490+00:00",
+      "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T13:19:56.598190+00:00",
       "toc_archive_result": "no_archive_match",
       "toc_archive_failures": 0,
       "toc_archive_retry": "2026-12-27T13:19:56.581489+00:00",
       "toc_backup_scanned": "2026-12-15T00:22:18.572427+00:00",
       "toc_backup_result": "no_archive_match",
-      "toc_backup_retry": "2026-12-27T00:22:18.572427+00:00",
-      "toc_reason": "http_403_challenge",
-      "toc_failure_stage": "image",
-      "toc_denied_link": "207e1f47025ea2f7eaec6a005bba13d64293884c0764a573fb11345f61b781d6"
+      "toc_backup_retry": "2026-12-27T00:22:18.572427+00:00"
     },
     {
       "title": "Catalytic Enantioselective Synthesis of Vinyl‐ and Fluoroalkyl‐Substituted Cyclopropanes and Cyclopropenes",
@@ -8726,7 +9049,7 @@
       "toc_url": "https://ars.els-cdn.com/content/image/1-s2.0-S2666386426006016-ga1.jpg",
       "toc_kind": "graphical abstract",
       "toc_source": "https://api.crossref.org/works/10.1016%2Fj.xcrp.2026.103695",
-      "toc_checked": "2026-12-13T14:13:27.991401+00:00",
+      "toc_checked": "2026-12-20T16:49:30.061179+00:00",
       "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T13:19:56.633583+00:00",
       "toc_archive_result": "no_archive_match",
@@ -8771,7 +9094,7 @@
       "toc_url": "https://ars.els-cdn.com/content/image/1-s2.0-S2468025726002967-ga1.jpg",
       "toc_kind": "graphical abstract",
       "toc_source": "https://api.crossref.org/works/10.1016%2Fj.gee.2026.12.002",
-      "toc_checked": "2026-12-13T14:13:27.991401+00:00",
+      "toc_checked": "2026-12-20T16:49:30.062074+00:00",
       "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T13:19:56.650161+00:00",
       "toc_archive_result": "no_archive_match",
@@ -8827,16 +9150,16 @@
       "toc_url": "",
       "toc_kind": "",
       "toc_source": "",
-      "toc_checked": "2026-12-17T14:23:32.978489+00:00",
+      "toc_checked": "2026-12-20T16:49:30.154440+00:00",
       "toc_archive_checked": "2026-12-17T14:23:32.978504+00:00",
       "toc_archive_result": "no_archive_match",
-      "toc_reason": "http_403_challenge",
-      "toc_failure_stage": "article_page",
       "toc_status": "access_denied",
-      "toc_page_failures": 1,
       "toc_archive_failures": 0,
       "toc_archive_retry": "2026-12-27T14:23:32.978489+00:00",
-      "abstract_source": "OpenAlex"
+      "abstract_source": "OpenAlex",
+      "toc_reason": "http_403_challenge",
+      "toc_failure_stage": "article_page",
+      "toc_page_failures": 2
     },
     {
       "title": "Co–Mabiq Photocatalyzed Acylation of Styrenes via Visible-Light-Induced Homolysis",
@@ -9049,7 +9372,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://onlinelibrary.wiley.com/feed/10990690/most-recent",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00",
+      "toc_checked": "2026-12-20T16:49:30.161659+00:00",
       "toc_backup_scanned": "2026-12-18T03:49:20.440632+00:00",
       "toc_backup_result": "no_archive_match",
       "toc_backup_retry": "2026-12-29T03:49:20.440632+00:00"
@@ -9280,7 +9603,7 @@
       "toc_url": "https://onlinelibrary.wiley.com/cms/asset/e36e4ce8-86b8-4631-9076-8899dcbeed1c/aoc70698-toc-0001-m.png",
       "toc_kind": "graphical abstract",
       "toc_source": "https://onlinelibrary.wiley.com/feed/10990739/most-recent",
-      "toc_checked": "2026-12-13T14:13:27.991401+00:00",
+      "toc_checked": "2026-12-20T16:49:30.273752+00:00",
       "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T13:19:58.408811+00:00",
       "toc_archive_result": "no_archive_match",
@@ -9323,7 +9646,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://onlinelibrary.wiley.com/feed/10990690/most-recent",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00",
+      "toc_checked": "2026-12-20T16:49:30.371486+00:00",
       "toc_backup_scanned": "2026-12-18T17:26:57.119263+00:00",
       "toc_backup_result": "no_archive_match",
       "toc_backup_retry": "2027-01-01T17:26:57.119263+00:00"
@@ -9367,18 +9690,15 @@
       "toc_url": "https://onlinelibrary.wiley.com/cms/asset/741c9a93-c963-46c4-a775-e910a6168843/cjoc70866-toc-0001-m.png",
       "toc_kind": "graphical abstract",
       "toc_source": "https://onlinelibrary.wiley.com/feed/16147065/most-recent",
-      "toc_checked": "2026-12-20T03:30:52.891960+00:00",
-      "toc_status": "previously_verified",
+      "toc_checked": "2026-12-20T16:49:30.375512+00:00",
+      "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T13:19:58.451268+00:00",
       "toc_archive_result": "no_archive_match",
       "toc_archive_failures": 0,
       "toc_archive_retry": "2026-12-27T13:19:58.437709+00:00",
       "toc_backup_scanned": "2026-12-17T14:23:39.090673+00:00",
       "toc_backup_result": "no_archive_match",
-      "toc_backup_retry": "2026-12-30T02:23:39.090673+00:00",
-      "toc_reason": "http_403_challenge",
-      "toc_failure_stage": "image",
-      "toc_denied_link": "ef56d1cb9068d026c0c6b11f4f536492a1a88cc4d5056ef9e3f829ac00ac5f2b"
+      "toc_backup_retry": "2026-12-30T02:23:39.090673+00:00"
     },
     {
       "title": "Decarboxylative Chlorination of Cinnamic and Acetylenic Acids Enabled by a Vanadium‐Dependent Chloroperoxidase",
@@ -9412,7 +9732,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13817313.1/PMC13817313.1.xml",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00"
+      "toc_checked": "2026-12-20T16:49:30.471922+00:00"
     },
     {
       "title": "Photoredox/ Cobaloxime‐Tethered PMO Dual‐Catalyzed Hydrogen‐Evolution Cross‐Couplings: C─H Amination of Arenes",
@@ -9668,7 +9988,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://onlinelibrary.wiley.com/feed/21935815/most-recent",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00",
+      "toc_checked": "2026-12-20T16:49:30.500232+00:00",
       "toc_backup_scanned": "2026-12-15T09:32:16.075671+00:00",
       "toc_backup_result": "no_archive_match",
       "toc_backup_retry": "2026-12-23T21:32:16.075671+00:00"
@@ -9709,7 +10029,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://onlinelibrary.wiley.com/feed/21935815/most-recent",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00",
+      "toc_checked": "2026-12-20T16:49:30.738651+00:00",
       "toc_backup_scanned": "2026-12-15T09:32:16.075709+00:00",
       "toc_backup_result": "no_archive_match",
       "toc_backup_retry": "2026-12-27T21:32:16.075709+00:00"
@@ -9964,7 +10284,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://onlinelibrary.wiley.com/feed/21935815/most-recent",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00",
+      "toc_checked": "2026-12-20T16:49:30.831083+00:00",
       "toc_backup_scanned": "2026-12-15T09:32:16.075690+00:00",
       "toc_backup_result": "no_archive_match",
       "toc_backup_retry": "2026-12-24T09:32:16.075690+00:00"
@@ -10010,7 +10330,7 @@
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13819127.1/PMC13819127.1.xml",
       "abstract_source": "OpenAlex",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00"
+      "toc_checked": "2026-12-20T16:49:30.862507+00:00"
     },
     {
       "title": "The Same Ketyl Radical Shows Different Spin Densities in Different Enzymes",
@@ -10080,7 +10400,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13650929.2/PMC13650929.2.xml",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00"
+      "toc_checked": "2026-12-20T16:49:30.893298+00:00"
     },
     {
       "title": "Photocontraction of Thietane Dioxides: A Modular Route to Functionalized Cyclopropanes",
@@ -10163,7 +10483,7 @@
       "toc_source": "https://link.springer.com/article/10.1007/s44371-026-01077-7",
       "abstract_source": "OpenAlex",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:10:56.376575+00:00",
+      "toc_checked": "2026-12-20T16:49:30.974012+00:00",
       "toc_backup_scanned": "2026-12-19T03:45:43.608636+00:00",
       "toc_backup_result": "no_archive_match",
       "toc_backup_retry": "2027-01-01T03:45:43.608636+00:00"
@@ -10215,7 +10535,7 @@
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13817885.1/PMC13817885.1.xml",
       "abstract_source": "OpenAlex",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00"
+      "toc_checked": "2026-12-20T16:49:31.074037+00:00"
     },
     {
       "title": "Programmable Skeletal Editing of Pyridines Into Regiodefined N ‐Alkyl Pyrazoles",
@@ -10303,7 +10623,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://pubs.acs.org/rss/jacsat/currentIssue.xml",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00",
+      "toc_checked": "2026-12-20T16:49:31.139166+00:00",
       "toc_backup_url": "https://europepmc.org/api/fulltextRepo?pmcId=PMC13858673&type=FILE&fileName=ja6c20847_0010.webp&mimeType=image%2Fwebp&version=1",
       "toc_backup_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13858673.1/PMC13858673.1.xml",
       "toc_backup_checked": "2026-12-14"
@@ -10355,7 +10675,7 @@
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13817621.1/PMC13817621.1.xml",
       "abstract_source": "OpenAlex",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00"
+      "toc_checked": "2026-12-20T16:49:31.229811+00:00"
     },
     {
       "title": "Recent advances of 4CzIPN in visible-light-mediated ring-formation reactions towards N -heterocycles",
@@ -10391,7 +10711,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13741300.2/PMC13741300.2.xml",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00"
+      "toc_checked": "2026-12-20T16:49:31.335940+00:00"
     },
     {
       "title": "From Small to Medium Rings: Generalizable Ring Expansion of Cycloalkenols via Chloroferrate Photocatalysis",
@@ -10773,7 +11093,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://onlinelibrary.wiley.com/feed/10990690/most-recent",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00",
+      "toc_checked": "2026-12-20T16:49:31.411589+00:00",
       "toc_backup_scanned": "2026-12-18T03:49:20.440593+00:00",
       "toc_backup_result": "no_archive_match",
       "toc_backup_retry": "2026-12-29T15:49:20.440593+00:00"
@@ -10901,7 +11221,7 @@
       "toc_source": "https://onlinelibrary.wiley.com/feed/10990690/most-recent",
       "abstract_source": "OpenAlex",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00",
+      "toc_checked": "2026-12-20T16:49:31.514538+00:00",
       "toc_backup_scanned": "2026-12-18T03:49:20.440562+00:00",
       "toc_backup_result": "no_archive_match",
       "toc_backup_retry": "2026-12-28T15:49:20.440562+00:00"
@@ -11157,7 +11477,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://pubs.acs.org/rss/jacsat/currentIssue.xml",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00",
+      "toc_checked": "2026-12-20T16:49:31.646270+00:00",
       "toc_backup_url": "https://europepmc.org/api/fulltextRepo?pmcId=PMC13858000&type=FILE&fileName=ja6c17049_0008.webp&mimeType=image%2Fwebp&version=1",
       "toc_backup_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13858000.1/PMC13858000.1.xml",
       "toc_backup_checked": "2026-12-14"
@@ -11243,7 +11563,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://pubs.acs.org/rss/accacs/currentIssue.xml",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00"
+      "toc_checked": "2026-12-20T16:49:31.714308+00:00"
     },
     {
       "title": "Fe-Photocatalyzed Alkenylation and Alkynylation of α-Heteroatom Radicals from Carboxylic Acids and Unsaturated Sulfones",
@@ -11414,7 +11734,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://onlinelibrary.wiley.com/feed/15280691/most-recent",
       "abstract_source": "OpenAlex",
-      "toc_checked": "2026-12-13T14:13:27.991401+00:00",
+      "toc_checked": "2026-12-20T16:49:31.733606+00:00",
       "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T13:11:22.600472+00:00",
       "toc_archive_result": "no_archive_match",
@@ -11462,18 +11782,15 @@
       "toc_url": "https://onlinelibrary.wiley.com/cms/asset/e329db1f-b095-4da7-a150-d735079a49f9/cjoc70861-toc-0001-m.png",
       "toc_kind": "graphical abstract",
       "toc_source": "https://onlinelibrary.wiley.com/feed/16147065/most-recent",
-      "toc_checked": "2026-12-20T03:30:52.948245+00:00",
-      "toc_status": "previously_verified",
+      "toc_checked": "2026-12-20T16:49:31.837039+00:00",
+      "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T13:11:22.759482+00:00",
       "toc_archive_result": "no_archive_match",
       "toc_archive_failures": 0,
       "toc_archive_retry": "2026-12-27T13:11:22.742787+00:00",
       "toc_backup_scanned": "2026-12-17T14:23:39.090664+00:00",
       "toc_backup_result": "no_archive_match",
-      "toc_backup_retry": "2026-12-28T14:23:39.090664+00:00",
-      "toc_reason": "http_403_challenge",
-      "toc_failure_stage": "image",
-      "toc_denied_link": "b44a7a7e2cbba8a4fb26d4d4b9ed7ffeadf30579b4b1e9842bbd816fdb794cf8"
+      "toc_backup_retry": "2026-12-28T14:23:39.090664+00:00"
     },
     {
       "title": "Thiophenol‐Catalyzed Anti ‐Markovnikov Coupling of α ‐Methylene‐ γ ‐Butenolides Under Visible Light: Total Synthesis of Aucklappalide A",
@@ -12021,7 +12338,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://onlinelibrary.wiley.com/feed/10990690/most-recent",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00",
+      "toc_checked": "2026-12-20T16:49:31.880951+00:00",
       "toc_backup_scanned": "2026-12-17T17:42:30.692546+00:00",
       "toc_backup_result": "no_archive_match",
       "toc_backup_retry": "2026-12-29T17:42:30.692546+00:00"
@@ -12140,7 +12457,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://onlinelibrary.wiley.com/feed/10990690/most-recent",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00",
+      "toc_checked": "2026-12-20T16:49:31.986075+00:00",
       "toc_backup_scanned": "2026-12-18T03:49:20.440523+00:00",
       "toc_backup_result": "no_archive_match",
       "toc_backup_retry": "2026-12-27T03:49:20.440523+00:00"
@@ -12282,7 +12599,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://pubs.acs.org/rss/accacs/currentIssue.xml",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00"
+      "toc_checked": "2026-12-20T16:49:32.021620+00:00"
     },
     {
       "title": "Recent Advances in the Preparation and Application of Sultams (2017–2026)",
@@ -12318,7 +12635,7 @@
       "toc_url": "https://onlinelibrary.wiley.com/cms/asset/6fe00dec-cd78-4b00-8b91-8cddbc18924e/tcr70275-blkfxd-0001-m.png",
       "toc_kind": "graphical abstract",
       "toc_source": "https://onlinelibrary.wiley.com/feed/15280691/most-recent",
-      "toc_checked": "2026-12-13T14:13:27.991401+00:00",
+      "toc_checked": "2026-12-20T16:49:32.099242+00:00",
       "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T13:11:25.534355+00:00",
       "toc_archive_result": "no_archive_match",
@@ -12364,7 +12681,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://onlinelibrary.wiley.com/feed/16147065/most-recent",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00",
+      "toc_checked": "2026-12-20T16:49:32.127073+00:00",
       "toc_backup_scanned": "2026-12-17T14:23:39.090639+00:00",
       "toc_backup_result": "no_archive_match",
       "toc_backup_retry": "2026-12-25T14:23:39.090639+00:00"
@@ -12452,7 +12769,7 @@
       "toc_url": "https://ars.els-cdn.com/content/image/1-s2.0-S2451929426004110-ga1.jpg",
       "toc_kind": "graphical abstract",
       "toc_source": "https://api.crossref.org/works/10.1016%2Fj.chempr.2026.103345",
-      "toc_checked": "2026-12-13T14:13:27.991401+00:00",
+      "toc_checked": "2026-12-20T16:49:32.213658+00:00",
       "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T13:11:25.960404+00:00",
       "toc_archive_result": "no_archive_match",
@@ -12535,7 +12852,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://pubs.acs.org/rss/achre4/currentIssue.xml",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00",
+      "toc_checked": "2026-12-20T16:49:32.272943+00:00",
       "toc_backup_scanned": "2026-12-19T16:34:47.714781+00:00",
       "toc_backup_result": "no_archive_match",
       "toc_backup_retry": "2027-01-01T16:34:47.714781+00:00"
@@ -12629,7 +12946,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13641191.2/PMC13641191.2.xml",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00"
+      "toc_checked": "2026-12-20T16:49:32.328703+00:00"
     },
     {
       "title": "Standalone photoactive chiral copper complexes for light-driven asymmetric organic transformations",
@@ -12748,7 +13065,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13643850.2/PMC13643850.2.xml",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00"
+      "toc_checked": "2026-12-20T16:49:32.359252+00:00"
     },
     {
       "title": "Accessing Stable Pyridinium Nanohoops with Low-Lying LUMOs by Pyridine-Directed C – H Activation",
@@ -12911,7 +13228,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13775516.1/PMC13775516.1.xml",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00",
+      "toc_checked": "2026-12-20T16:49:32.661344+00:00",
       "abstract_source": "OpenAlex"
     },
     {
@@ -12995,7 +13312,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://pubs.acs.org/rss/accacs/currentIssue.xml",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00"
+      "toc_checked": "2026-12-20T16:49:32.943532+00:00"
     },
     {
       "title": "Photoredox‐Catalyzed Dearomative Spirocyclization of Biaryl Ynones With Fluoroalkyl Carboxylic Anhydrides to Access Fluoroalkylated Spiro[5.5]trienones",
@@ -13091,7 +13408,10 @@
       "toc_archive_checked": "2026-12-13T13:11:28.126621+00:00",
       "toc_archive_result": "no_archive_match",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-27T13:11:28.126593+00:00"
+      "toc_archive_retry": "2026-12-27T13:11:28.126593+00:00",
+      "toc_backup_scanned": "2026-12-20T16:51:31.650105+00:00",
+      "toc_backup_result": "no_archive_match",
+      "toc_backup_retry": "2026-12-31T16:51:31.650105+00:00"
     },
     {
       "title": "Expanding the Scope of LMCT Photocatalysis: Alkene Functionalization via Chlorine-Radical-Mediated Relay Processes",
@@ -13295,7 +13615,7 @@
       "toc_url": "https://europepmc.org/api/fulltextRepo?pmcId=PMC13778442&type=FILE&fileName=TCR-26-e70219-g087.webp&mimeType=image%2Fwebp&version=1",
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13778442.1/PMC13778442.1.xml",
-      "toc_checked": "2026-12-13T13:11:29.064043+00:00",
+      "toc_checked": "2026-12-20T16:49:33.050072+00:00",
       "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T13:11:29.064070+00:00",
       "toc_archive_result": "matched",
@@ -13394,7 +13714,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://link.springer.com/article/10.1007/s44442-026-00130-5",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:11:05.549214+00:00",
+      "toc_checked": "2026-12-20T16:49:33.050372+00:00",
       "toc_backup_scanned": "2026-12-19T03:45:43.608653+00:00",
       "toc_backup_result": "no_archive_match",
       "toc_backup_retry": "2026-12-27T15:45:43.608653+00:00"
@@ -13475,7 +13795,7 @@
       "toc_url": "https://europepmc.org/api/fulltextRepo?pmcId=PMC13822600&type=FILE&fileName=jp6c05204_0013.webp&mimeType=image%2Fwebp&version=1",
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13822600.1/PMC13822600.1.xml",
-      "toc_checked": "2026-12-13T14:13:27.991401+00:00",
+      "toc_checked": "2026-12-20T16:49:33.148457+00:00",
       "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T14:13:27.991401+00:00",
       "toc_archive_result": "matched",
@@ -13950,7 +14270,7 @@
       "toc_url": "https://europepmc.org/api/fulltextRepo?pmcId=PMC13822787&type=FILE&fileName=ol6c04382_0008.webp&mimeType=image%2Fwebp&version=1",
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13822787.1/PMC13822787.1.xml",
-      "toc_checked": "2026-12-13T14:13:27.991401+00:00",
+      "toc_checked": "2026-12-20T16:49:33.222209+00:00",
       "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T14:13:27.991401+00:00",
       "toc_archive_result": "matched",
@@ -13990,7 +14310,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13822586.1/PMC13822586.1.xml",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00"
+      "toc_checked": "2026-12-20T16:49:33.622807+00:00"
     },
     {
       "title": "Highly β-Selective Synthesis of 2-Deoxy N- and C-Glycosides via Photoredox/Cobalt Catalysis: Total Synthesis of Streptcytosine G",
@@ -14071,15 +14391,15 @@
       "toc_url": "",
       "toc_kind": "",
       "toc_source": "",
-      "toc_checked": "2026-12-18T17:26:40.849361+00:00",
+      "toc_checked": "2026-12-20T16:49:33.930044+00:00",
       "toc_status": "access_denied",
-      "toc_archive_checked": "2026-12-13T12:43:30.455941+00:00",
+      "toc_archive_checked": "2026-12-20T16:49:33.930073+00:00",
       "toc_archive_result": "no_archive_match",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-20T12:43:30.455941+00:00",
+      "toc_archive_retry": "2026-12-27T16:49:33.930044+00:00",
       "toc_reason": "http_403_challenge",
       "toc_failure_stage": "article_page",
-      "toc_page_failures": 2
+      "toc_page_failures": 3
     },
     {
       "title": "Controlled Synthesis of Starburst A-π-D Architectured PDI/NDI Conjugated Polymers for High-Efficiency Photocatalytic Oxygen Evolution",
@@ -14285,13 +14605,15 @@
       "toc_url": "",
       "toc_kind": "",
       "toc_source": "",
-      "toc_checked": "2026-12-13T13:11:31.846303+00:00",
+      "toc_checked": "2026-12-20T16:49:34.095504+00:00",
       "toc_status": "access_denied",
-      "toc_archive_checked": "2026-12-13T13:11:31.846314+00:00",
+      "toc_archive_checked": "2026-12-20T16:49:34.095514+00:00",
       "toc_archive_result": "no_archive_match",
-      "toc_reason": "http_403_challenge",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-20T13:11:31.846314+00:00"
+      "toc_archive_retry": "2026-12-27T16:49:34.095504+00:00",
+      "toc_reason": "http_403_challenge",
+      "toc_failure_stage": "article_page",
+      "toc_page_failures": 1
     },
     {
       "title": "Beyond porosity: emerging design principles in photocatalytic polymers for organic synthesis",
@@ -14712,7 +15034,7 @@
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13794188.1/PMC13794188.1.xml",
       "abstract_source": "OpenAlex",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00"
+      "toc_checked": "2026-12-20T16:49:34.461197+00:00"
     },
     {
       "title": "Mechanistic Insights into CO2 Photoreduction to HCOOH on BH- and NH-Modified g-C3N4-Based Photocatalysts",
@@ -14753,7 +15075,7 @@
       "toc_url": "https://europepmc.org/api/fulltextRepo?pmcId=PMC13810628&type=FILE&fileName=ao6c09052_0008.webp&mimeType=image%2Fwebp&version=1",
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13810628.1/PMC13810628.1.xml",
-      "toc_checked": "2026-12-13T14:13:27.991401+00:00",
+      "toc_checked": "2026-12-20T16:49:34.576558+00:00",
       "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T14:13:27.991401+00:00",
       "toc_archive_result": "matched",
@@ -14797,7 +15119,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://pubs.acs.org/rss/jaaucr/currentIssue.xml",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00",
+      "toc_checked": "2026-12-20T16:49:34.641199+00:00",
       "toc_backup_url": "https://europepmc.org/api/fulltextRepo?pmcId=PMC13798336&type=FILE&fileName=au6c00852_0007.webp&mimeType=image%2Fwebp&version=1",
       "toc_backup_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13798336.1/PMC13798336.1.xml",
       "toc_backup_checked": "2026-12-14"
@@ -14983,7 +15305,7 @@
       "toc_url": "https://europepmc.org/api/fulltextRepo?pmcId=PMC13822354&type=FILE&fileName=ja6c14724_0011.webp&mimeType=image%2Fwebp&version=1",
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13822354.1/PMC13822354.1.xml",
-      "toc_checked": "2026-12-13T14:13:27.991401+00:00",
+      "toc_checked": "2026-12-20T16:49:34.717015+00:00",
       "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T14:13:27.991401+00:00",
       "toc_archive_result": "matched",
@@ -15299,7 +15621,10 @@
       "toc_archive_checked": "2026-12-13T12:43:36.965514+00:00",
       "toc_archive_result": "no_archive_match",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-22T12:43:36.965514+00:00"
+      "toc_archive_retry": "2026-12-22T12:43:36.965514+00:00",
+      "toc_backup_scanned": "2026-12-20T16:51:31.650063+00:00",
+      "toc_backup_result": "no_archive_match",
+      "toc_backup_retry": "2026-12-29T16:51:31.650063+00:00"
     },
     {
       "title": "Transition Metal‐Free C(sp 2 )─Ge Bond Construction and Downstream Functionalization",
@@ -15380,7 +15705,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://onlinelibrary.wiley.com/feed/10990690/most-recent",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00",
+      "toc_checked": "2026-12-20T16:49:34.880709+00:00",
       "toc_backup_scanned": "2026-12-17T17:42:30.692556+00:00",
       "toc_backup_result": "no_archive_match",
       "toc_backup_retry": "2026-12-31T17:42:30.692556+00:00"
@@ -15821,7 +16146,7 @@
       "toc_url": "https://europepmc.org/api/fulltextRepo?pmcId=PMC13786953&type=FILE&fileName=ao6c08389_0007.webp&mimeType=image%2Fwebp&version=1",
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13786953.1/PMC13786953.1.xml",
-      "toc_checked": "2026-12-13T14:13:27.991401+00:00",
+      "toc_checked": "2026-12-20T16:49:35.015865+00:00",
       "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T14:13:27.991401+00:00",
       "toc_archive_result": "matched",
@@ -15951,7 +16276,7 @@
       "toc_url": "https://europepmc.org/api/fulltextRepo?pmcId=PMC13795116&type=FILE&fileName=ol6c04033_0005.webp&mimeType=image%2Fwebp&version=1",
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13795116.1/PMC13795116.1.xml",
-      "toc_checked": "2026-12-13T14:13:27.991401+00:00",
+      "toc_checked": "2026-12-20T16:49:35.016670+00:00",
       "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T14:13:27.991401+00:00",
       "toc_archive_result": "matched",
@@ -16042,7 +16367,7 @@
       "toc_url": "https://europepmc.org/api/fulltextRepo?pmcId=PMC13787000&type=FILE&fileName=ao6c07675_0011.webp&mimeType=image%2Fwebp&version=1",
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13787000.1/PMC13787000.1.xml",
-      "toc_checked": "2026-12-13T14:13:27.991401+00:00",
+      "toc_checked": "2026-12-20T16:49:35.483959+00:00",
       "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T14:13:27.991401+00:00",
       "toc_archive_result": "matched",
@@ -16122,7 +16447,7 @@
       "toc_url": "https://europepmc.org/api/fulltextRepo?pmcId=PMC13795112&type=FILE&fileName=ol6c04461_0008.webp&mimeType=image%2Fwebp&version=1",
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13795112.1/PMC13795112.1.xml",
-      "toc_checked": "2026-12-13T14:13:27.991401+00:00",
+      "toc_checked": "2026-12-20T16:49:35.915094+00:00",
       "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T14:13:27.991401+00:00",
       "toc_archive_result": "matched",
@@ -16303,7 +16628,7 @@
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13735793.1/PMC13735793.1.xml",
       "abstract_source": "OpenAlex",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00"
+      "toc_checked": "2026-12-20T16:49:35.927930+00:00"
     },
     {
       "title": "Quantum Dot Visible‐Light Photocatalysis Programs CO 2 for Hydrocarboxylation and Carbonylation Reactions",
@@ -16536,7 +16861,7 @@
       "toc_url": "https://europepmc.org/api/fulltextRepo?pmcId=PMC13842831&type=FILE&fileName=ANIE-65-e8657432-g005.webp&mimeType=image%2Fwebp&version=1",
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13842831.1/PMC13842831.1.xml",
-      "toc_checked": "2026-12-13T12:43:41.421054+00:00",
+      "toc_checked": "2026-12-20T16:49:36.050595+00:00",
       "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T12:43:41.448219+00:00",
       "toc_archive_result": "matched",
@@ -16714,7 +17039,7 @@
       "toc_url": "https://europepmc.org/api/fulltextRepo?pmcId=PMC13787309&type=FILE&fileName=ja6c15991_0005.webp&mimeType=image%2Fwebp&version=1",
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13787309.1/PMC13787309.1.xml",
-      "toc_checked": "2026-12-13T14:13:27.991401+00:00",
+      "toc_checked": "2026-12-20T16:49:36.183404+00:00",
       "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T14:13:27.991401+00:00",
       "toc_archive_result": "matched",
@@ -16753,7 +17078,7 @@
       "toc_url": "https://europepmc.org/api/fulltextRepo?pmcId=PMC13842825&type=FILE&fileName=ANIE-65-e2259010-g010.webp&mimeType=image%2Fwebp&version=1",
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13842825.1/PMC13842825.1.xml",
-      "toc_checked": "2026-12-13T12:43:43.106302+00:00",
+      "toc_checked": "2026-12-20T16:49:36.409995+00:00",
       "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T12:43:43.131975+00:00",
       "toc_archive_result": "matched",
@@ -16804,7 +17129,7 @@
       "toc_url": "https://www.beilstein-journals.org/bjoc/content/figures/1860-5397-22-126-graphical-abstract.svg?max-width=637&background=FFFFFF",
       "toc_kind": "graphical abstract",
       "toc_source": "previous archive",
-      "toc_checked": "2026-12-13T11:18:07.158346+00:00",
+      "toc_checked": "2026-12-20T16:49:36.493263+00:00",
       "toc_status": "verified"
     },
     {
@@ -16926,7 +17251,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13787327.1/PMC13787327.1.xml",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00"
+      "toc_checked": "2026-12-20T16:49:36.723238+00:00"
     },
     {
       "title": "Harnessing Entropy for Switchable Radical Cyclization Cascades",
@@ -17048,7 +17373,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00",
+      "toc_checked": "2026-12-20T16:49:37.371752+00:00",
       "toc_backup_scanned": "2026-12-17T04:33:03.428071+00:00",
       "toc_backup_result": "no_archive_match",
       "toc_backup_retry": "2026-12-30T04:33:03.428071+00:00"
@@ -17145,7 +17470,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13731085.1/PMC13731085.1.xml",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00"
+      "toc_checked": "2026-12-20T16:49:37.514209+00:00"
     },
     {
       "title": "Divergent Reactivity toward Decarboxylative Protonation or Oxidation via Single-Component Organocatalysis",
@@ -17226,7 +17551,7 @@
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13742121.1/PMC13742121.1.xml",
       "abstract_source": "OpenAlex",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00"
+      "toc_checked": "2026-12-20T16:49:37.606418+00:00"
     },
     {
       "title": "Sustainable dual cobalt/photoredox catalysis for the selective synthesis of highly functionalized isoquinolones",
@@ -17399,7 +17724,7 @@
       "toc_url": "https://europepmc.org/api/fulltextRepo?pmcId=PMC13776764&type=FILE&fileName=ol6c04193_0009.webp&mimeType=image%2Fwebp&version=1",
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13776764.1/PMC13776764.1.xml",
-      "toc_checked": "2026-12-13T14:13:27.991401+00:00",
+      "toc_checked": "2026-12-20T16:49:37.986939+00:00",
       "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T14:13:27.991401+00:00",
       "toc_archive_result": "matched",
@@ -17442,7 +17767,7 @@
       "toc_url": "https://europepmc.org/api/fulltextRepo?pmcId=PMC13786295&type=FILE&fileName=ao6c08890_0007.webp&mimeType=image%2Fwebp&version=1",
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13786295.1/PMC13786295.1.xml",
-      "toc_checked": "2026-12-13T14:13:27.991401+00:00",
+      "toc_checked": "2026-12-20T16:49:38.978486+00:00",
       "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T14:13:27.991401+00:00",
       "toc_archive_result": "matched",
@@ -17532,7 +17857,7 @@
       "toc_url": "https://ars.els-cdn.com/content/image/1-s2.0-S2667109326002770-ga1.jpg",
       "toc_kind": "graphical abstract",
       "toc_source": "https://api.crossref.org/works/10.1016%2Fj.checat.2026.101925",
-      "toc_checked": "2026-12-13T14:13:27.991401+00:00",
+      "toc_checked": "2026-12-20T16:49:39.194503+00:00",
       "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T12:40:43.365995+00:00",
       "toc_archive_result": "no_archive_match",
@@ -17576,7 +17901,7 @@
       "toc_url": "https://ars.els-cdn.com/content/image/1-s2.0-S2468823126007297-ga1.jpg",
       "toc_kind": "graphical abstract",
       "toc_source": "https://api.crossref.org/works/10.1016%2Fj.mcat.2026.116434",
-      "toc_checked": "2026-12-13T14:13:27.991401+00:00",
+      "toc_checked": "2026-12-20T16:49:39.230761+00:00",
       "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T12:40:44.640652+00:00",
       "toc_archive_result": "no_archive_match",
@@ -17623,7 +17948,7 @@
       "toc_url": "https://onlinelibrary.wiley.com/cms/asset/3e97ba8f-6e29-4239-af23-57e388ca441a/cey270367-gra-0001-m.png",
       "toc_kind": "graphical abstract",
       "toc_source": "https://onlinelibrary.wiley.com/feed/26379368/most-recent",
-      "toc_checked": "2026-12-13T14:13:27.991401+00:00",
+      "toc_checked": "2026-12-20T16:49:39.316863+00:00",
       "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T12:40:44.777611+00:00",
       "toc_archive_result": "no_archive_match",
@@ -17710,7 +18035,7 @@
       "toc_url": "https://europepmc.org/api/fulltextRepo?pmcId=PMC13784048&type=FILE&fileName=ar6c00618_0016.webp&mimeType=image%2Fwebp&version=1",
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13784048.1/PMC13784048.1.xml",
-      "toc_checked": "2026-12-13T14:13:27.991401+00:00",
+      "toc_checked": "2026-12-20T16:49:39.458058+00:00",
       "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T14:13:27.991401+00:00",
       "toc_archive_result": "matched",
@@ -17797,7 +18122,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://onlinelibrary.wiley.com/feed/15213757/most-recent",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00",
+      "toc_checked": "2026-12-20T16:49:39.697393+00:00",
       "toc_backup_scanned": "2026-12-16T03:24:50.152693+00:00",
       "toc_backup_result": "no_archive_match",
       "toc_backup_retry": "2026-12-27T15:24:50.152693+00:00"
@@ -18241,7 +18566,7 @@
       "toc_url": "https://www.beilstein-journals.org/bjoc/content/figures/1860-5397-22-123-graphical-abstract.svg?max-width=637&background=FFFFFF",
       "toc_kind": "graphical abstract",
       "toc_source": "previous archive",
-      "toc_checked": "2026-12-13T11:18:07.176260+00:00",
+      "toc_checked": "2026-12-20T16:49:39.827850+00:00",
       "toc_status": "verified"
     },
     {
@@ -18410,7 +18735,7 @@
       "toc_url": "https://europepmc.org/api/fulltextRepo?pmcId=PMC13750071&type=FILE&fileName=ol6c04313_0006.webp&mimeType=image%2Fwebp&version=1",
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13750071.1/PMC13750071.1.xml",
-      "toc_checked": "2026-12-13T14:13:27.991401+00:00",
+      "toc_checked": "2026-12-20T16:49:40.820144+00:00",
       "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T14:13:27.991401+00:00",
       "toc_archive_result": "matched",
@@ -18555,7 +18880,7 @@
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13824986.1/PMC13824986.1.xml",
       "abstract_source": "OpenAlex",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00"
+      "toc_checked": "2026-12-20T16:49:41.057452+00:00"
     },
     {
       "title": "Anionic Photocatalyst as Excited-State Super-Reductants in Organic Synthesis",
@@ -18590,7 +18915,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://pubs.acs.org/rss/accacs/currentIssue.xml",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00"
+      "toc_checked": "2026-12-20T16:49:41.097239+00:00"
     },
     {
       "title": "Constructive chemical discovery through autonomous reasoning and experiment",
@@ -18634,13 +18959,15 @@
       "toc_url": "",
       "toc_kind": "",
       "toc_source": "",
-      "toc_checked": "2026-12-13T12:40:48.787490+00:00",
+      "toc_checked": "2026-12-20T16:49:41.225209+00:00",
       "toc_status": "access_denied",
       "toc_archive_checked": "2026-12-13T12:40:48.787509+00:00",
       "toc_archive_result": "no_archive_match",
-      "toc_reason": "http_403_challenge",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-27T00:40:48.787509+00:00"
+      "toc_archive_retry": "2026-12-27T00:40:48.787509+00:00",
+      "toc_reason": "http_403_challenge",
+      "toc_failure_stage": "article_page",
+      "toc_page_failures": 2
     },
     {
       "title": "Electrode Architectures in Biophotoelectrochemical Systems for Sustainable Energy and Environmental Applications",
@@ -18676,7 +19003,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13717573.1/PMC13717573.1.xml",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00"
+      "toc_checked": "2026-12-20T16:49:41.303185+00:00"
     },
     {
       "title": "Infection-osteogenesis crosstalk on TiO2 nanotube surfaces: mechanisms and synergistic design strategies",
@@ -18806,7 +19133,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13761208.1/PMC13761208.1.xml",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00"
+      "toc_checked": "2026-12-20T16:49:41.504181+00:00"
     },
     {
       "title": "Diazonium Salts: Applications in Modern Bond Formations and Classical Named Reactions",
@@ -18880,13 +19207,15 @@
       "toc_url": "",
       "toc_kind": "",
       "toc_source": "",
-      "toc_checked": "2026-12-13T12:40:49.725670+00:00",
+      "toc_checked": "2026-12-20T16:49:41.729658+00:00",
       "toc_status": "access_denied",
       "toc_archive_checked": "2026-12-13T12:40:49.725706+00:00",
       "toc_archive_result": "no_archive_match",
-      "toc_reason": "http_403_challenge",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-21T12:40:49.725706+00:00"
+      "toc_archive_retry": "2026-12-21T12:40:49.725706+00:00",
+      "toc_reason": "http_403_challenge",
+      "toc_failure_stage": "article_page",
+      "toc_page_failures": 2
     },
     {
       "title": "Photocatalyst‐Free Trifluoromethylation of Indolizines Through an Electron Donor–Acceptor Complex",
@@ -18928,13 +19257,15 @@
       "toc_url": "",
       "toc_kind": "",
       "toc_source": "",
-      "toc_checked": "2026-12-13T12:40:49.779381+00:00",
+      "toc_checked": "2026-12-20T16:49:41.735055+00:00",
       "toc_status": "access_denied",
       "toc_archive_checked": "2026-12-13T12:40:49.779405+00:00",
       "toc_archive_result": "no_archive_match",
-      "toc_reason": "http_403_challenge",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-21T12:40:49.779405+00:00"
+      "toc_archive_retry": "2026-12-21T12:40:49.779405+00:00",
+      "toc_reason": "http_403_challenge",
+      "toc_failure_stage": "article_page",
+      "toc_page_failures": 2
     },
     {
       "title": "Photocatalytic synthesis of α-aminoalcohols from alkenes and free amines",
@@ -19030,7 +19361,10 @@
       "toc_archive_checked": "2026-12-13T12:40:50.985192+00:00",
       "toc_archive_result": "no_archive_match",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-27T12:40:50.985171+00:00"
+      "toc_archive_retry": "2026-12-27T12:40:50.985171+00:00",
+      "toc_backup_scanned": "2026-12-20T16:51:31.650084+00:00",
+      "toc_backup_result": "no_archive_match",
+      "toc_backup_retry": "2027-01-03T04:51:31.650084+00:00"
     },
     {
       "title": "Tacticity Engineering: Decoupling Bond-Formation from Stereochemical Control in the Design of Poly(Vinyl Ethers)",
@@ -19066,13 +19400,15 @@
       "toc_url": "",
       "toc_kind": "",
       "toc_source": "",
-      "toc_checked": "2026-12-13T12:40:51.029596+00:00",
+      "toc_checked": "2026-12-20T16:49:41.893218+00:00",
       "toc_status": "access_denied",
       "toc_archive_checked": "2026-12-13T12:40:51.029640+00:00",
       "toc_archive_result": "no_archive_match",
-      "toc_reason": "http_403_challenge",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-23T12:40:51.029640+00:00"
+      "toc_archive_retry": "2026-12-23T12:40:51.029640+00:00",
+      "toc_reason": "http_403_challenge",
+      "toc_failure_stage": "article_page",
+      "toc_page_failures": 2
     },
     {
       "title": "Sustainable and Scalable Electrochemical Decarboxylative Cyanation of an Amino Acid Using KCN as Both Cyanide Source and Base",
@@ -19106,14 +19442,16 @@
       "toc_url": "",
       "toc_kind": "",
       "toc_source": "",
-      "toc_checked": "2026-12-13T12:40:51.041018+00:00",
+      "toc_checked": "2026-12-20T16:49:42.200010+00:00",
       "toc_status": "access_denied",
       "toc_archive_checked": "2026-12-13T12:40:51.041042+00:00",
       "toc_archive_result": "no_archive_match",
-      "toc_reason": "http_403_challenge",
       "toc_archive_failures": 0,
       "toc_archive_retry": "2026-12-25T12:40:51.041042+00:00",
-      "toc_published_doi": "10.1039/d6re00528d"
+      "toc_published_doi": "10.1039/d6re00528d",
+      "toc_reason": "http_403_challenge",
+      "toc_failure_stage": "article_page",
+      "toc_page_failures": 2
     },
     {
       "title": "Redox‐Neutral C(sp3)─H Alkenylation via Photocatalyzed Tandem Hydrogen Atom Transfer and Downstream Oxidative Radical Polar Crossover",
@@ -19191,13 +19529,15 @@
       "toc_url": "",
       "toc_kind": "",
       "toc_source": "",
-      "toc_checked": "2026-12-13T12:40:51.741710+00:00",
+      "toc_checked": "2026-12-20T16:49:42.281379+00:00",
       "toc_status": "access_denied",
       "toc_archive_checked": "2026-12-13T12:40:51.741739+00:00",
       "toc_archive_result": "no_archive_match",
-      "toc_reason": "http_403_challenge",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-25T00:40:51.741739+00:00"
+      "toc_archive_retry": "2026-12-25T00:40:51.741739+00:00",
+      "toc_reason": "http_403_challenge",
+      "toc_failure_stage": "article_page",
+      "toc_page_failures": 2
     },
     {
       "title": "Sustainable Electron Donor‐Acceptor Complex‐Mediated Decarboxylative C─C Coupling of Cinnamic Acids",
@@ -19231,13 +19571,15 @@
       "toc_url": "",
       "toc_kind": "",
       "toc_source": "",
-      "toc_checked": "2026-12-13T12:40:51.769425+00:00",
+      "toc_checked": "2026-12-20T16:49:42.357559+00:00",
       "toc_status": "access_denied",
-      "toc_archive_checked": "2026-12-13T12:40:51.769453+00:00",
+      "toc_archive_checked": "2026-12-20T16:49:42.357593+00:00",
       "toc_archive_result": "no_archive_match",
-      "toc_reason": "http_403_challenge",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-20T12:40:51.769453+00:00"
+      "toc_archive_retry": "2026-12-27T16:49:42.357559+00:00",
+      "toc_reason": "http_403_challenge",
+      "toc_failure_stage": "article_page",
+      "toc_page_failures": 1
     },
     {
       "title": "Stereoselective N-Glycosylation by Iron-Catalyzed Cross-Coupling of Glycosyl Phosphates",
@@ -19314,13 +19656,15 @@
       "toc_url": "",
       "toc_kind": "",
       "toc_source": "",
-      "toc_checked": "2026-12-13T12:40:52.198828+00:00",
+      "toc_checked": "2026-12-20T16:49:42.578042+00:00",
       "toc_status": "access_denied",
       "toc_archive_checked": "2026-12-13T12:40:52.198875+00:00",
       "toc_archive_result": "no_archive_match",
-      "toc_reason": "http_403_challenge",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-24T00:40:52.198875+00:00"
+      "toc_archive_retry": "2026-12-24T00:40:52.198875+00:00",
+      "toc_reason": "http_403_challenge",
+      "toc_failure_stage": "article_page",
+      "toc_page_failures": 2
     },
     {
       "title": "Catalyst Control Over Alkoxyl Radical Reactivity by Electronically Tuned Titanium Photocatalysis",
@@ -19431,13 +19775,15 @@
       "toc_url": "",
       "toc_kind": "",
       "toc_source": "",
-      "toc_checked": "2026-12-13T12:40:52.662681+00:00",
+      "toc_checked": "2026-12-20T16:49:42.603441+00:00",
       "toc_status": "access_denied",
-      "toc_archive_checked": "2026-12-13T12:40:52.662705+00:00",
+      "toc_archive_checked": "2026-12-20T16:49:42.603458+00:00",
       "toc_archive_result": "no_archive_match",
-      "toc_reason": "http_403_challenge",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-20T12:40:52.662705+00:00"
+      "toc_archive_retry": "2026-12-27T16:49:42.603441+00:00",
+      "toc_reason": "http_403_challenge",
+      "toc_failure_stage": "article_page",
+      "toc_page_failures": 1
     },
     {
       "title": "Data-Driven Investigation of Asymmetric Photo-Organocatalyzed Alkylation of Indoles",
@@ -19567,13 +19913,15 @@
       "toc_url": "",
       "toc_kind": "",
       "toc_source": "",
-      "toc_checked": "2026-12-13T12:40:54.028786+00:00",
+      "toc_checked": "2026-12-20T16:49:42.613232+00:00",
       "toc_status": "access_denied",
       "toc_archive_checked": "2026-12-13T12:40:54.028810+00:00",
       "toc_archive_result": "no_explicit_graphic",
-      "toc_reason": "http_403_challenge",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-26T00:40:54.028810+00:00"
+      "toc_archive_retry": "2026-12-26T00:40:54.028810+00:00",
+      "toc_reason": "http_403_challenge",
+      "toc_failure_stage": "article_page",
+      "toc_page_failures": 2
     },
     {
       "title": "Palladium‐Catalyzed Radical Annulation of α‐Iodo‐ gem ‐Diborylalkanes with Alkenes: A Facile Approach to Semisaturated Cyclic Scaffolds",
@@ -19753,7 +20101,7 @@
       "toc_url": "https://ars.els-cdn.com/content/image/1-s2.0-S221133982600078X-ga1.jpg",
       "toc_kind": "graphical abstract",
       "toc_source": "https://api.crossref.org/works/10.1016%2Fj.coche.2026.101302",
-      "toc_checked": "2026-12-13T14:13:27.991401+00:00",
+      "toc_checked": "2026-12-20T16:49:42.703827+00:00",
       "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T12:40:55.228645+00:00",
       "toc_archive_result": "no_archive_match",
@@ -19931,7 +20279,7 @@
       "toc_url": "https://europepmc.org/api/fulltextRepo?pmcId=PMC13750077&type=FILE&fileName=ol6c04309_0005.webp&mimeType=image%2Fwebp&version=1",
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13750077.1/PMC13750077.1.xml",
-      "toc_checked": "2026-12-13T14:13:27.991401+00:00",
+      "toc_checked": "2026-12-20T16:49:42.747237+00:00",
       "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T14:13:27.991401+00:00",
       "toc_archive_result": "matched",
@@ -19970,7 +20318,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13821772.1/PMC13821772.1.xml",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00"
+      "toc_checked": "2026-12-20T16:49:42.805442+00:00"
     },
     {
       "title": "Direct α ‐C(sp 3 )─H Alkylation and Arylation of Ethers Enabled by Carbon Nitride/Nickel Metallaphotoredox Catalysis",
@@ -20009,7 +20357,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13693888.1/PMC13693888.1.xml",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00"
+      "toc_checked": "2026-12-20T16:49:42.913292+00:00"
     },
     {
       "title": "Dual‐Electrode Catalytic Engineering for Sustainable C─C Bond Construction via Paired Electrochemical α‐Alkylation of Nitriles",
@@ -20215,7 +20563,7 @@
       "toc_url": "https://europepmc.org/api/fulltextRepo?pmcId=PMC13760652&type=FILE&fileName=mg6c00178_0010.webp&mimeType=image%2Fwebp&version=1",
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13760652.1/PMC13760652.1.xml",
-      "toc_checked": "2026-12-13T14:13:27.991401+00:00",
+      "toc_checked": "2026-12-20T16:49:42.984165+00:00",
       "toc_status": "verified",
       "toc_archive_checked": "2026-12-13T14:13:27.991401+00:00",
       "toc_archive_result": "matched",
@@ -20301,7 +20649,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13795092.1/PMC13795092.1.xml",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00"
+      "toc_checked": "2026-12-20T16:49:43.051064+00:00"
     },
     {
       "title": "Direct C(sp3)–H/C(sp2)–F Cross-Coupling of Methylpyridines with Aryl Fluorides",
@@ -20553,7 +20901,7 @@
       "toc_url": "https://europepmc.org/api/fulltextRepo?pmcId=PMC13750068&type=FILE&fileName=ol6c03914_0008.webp&mimeType=image%2Fwebp&version=1",
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13750068.1/PMC13750068.1.xml",
-      "toc_checked": "2026-12-13T14:13:27.991401+00:00",
+      "toc_checked": "2026-12-20T16:49:43.095990+00:00",
       "toc_archive_checked": "2026-12-13T14:13:27.991401+00:00",
       "toc_archive_result": "matched",
       "toc_status": "verified",
@@ -20738,7 +21086,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13741844.1/PMC13741844.1.xml",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00"
+      "toc_checked": "2026-12-20T16:49:43.263379+00:00"
     },
     {
       "title": "Photochemical Regiodivergent Functionalization of Quinolines with Aryl Ketones",
@@ -20779,7 +21127,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13690971.1/PMC13690971.1.xml",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00"
+      "toc_checked": "2026-12-20T16:49:43.264061+00:00"
     },
     {
       "title": "Copper-Catalyzed Asymmetric Remote ε-Arylation/Cyclization of Yne-Indole Esters with 5-Aminopyrazoles toward Polycyclic Fused Seven-Membered Azaheterocycles",
@@ -20858,7 +21206,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13854735.1/PMC13854735.1.xml",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00"
+      "toc_checked": "2026-12-20T16:49:43.395135+00:00"
     },
     {
       "title": "Automated DNA-Encoded Library Synthesis on Magnetic Anion Exchange Resin",
@@ -20932,7 +21280,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13795084.1/PMC13795084.1.xml",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00"
+      "toc_checked": "2026-12-20T16:49:43.452971+00:00"
     },
     {
       "title": "Photocatalytic decarboxylative carbamoylation/cyclization of N-Homoallyl and N-Allyl aldehyde hydrazones: access to carboxamide-functionalized tetrahydropyridazines and dihydropyrazoles",
@@ -20972,7 +21320,7 @@
       "toc_url": "https://ars.els-cdn.com/content/image/1-s2.0-S246882312600708X-ga1.jpg",
       "toc_kind": "graphical abstract",
       "toc_source": "https://api.crossref.org/works/10.1016%2Fj.mcat.2026.116413",
-      "toc_checked": "2026-12-13T14:13:27.991401+00:00",
+      "toc_checked": "2026-12-20T16:49:43.518437+00:00",
       "toc_archive_checked": "2026-12-13T11:19:09.242123+00:00",
       "toc_archive_result": "no_archive_match",
       "toc_status": "verified",
@@ -21065,15 +21413,15 @@
       "toc_url": "",
       "toc_kind": "",
       "toc_source": "",
-      "toc_checked": "2026-12-16T20:48:52.719768+00:00",
-      "toc_archive_checked": "2026-12-13T11:19:09.578581+00:00",
+      "toc_checked": "2026-12-20T16:49:43.559961+00:00",
+      "toc_archive_checked": "2026-12-20T16:49:43.559983+00:00",
       "toc_archive_result": "no_explicit_graphic",
       "toc_status": "access_denied",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-20T11:19:09.578581+00:00",
+      "toc_archive_retry": "2026-12-27T16:49:43.559961+00:00",
       "toc_reason": "http_403_challenge",
       "toc_failure_stage": "article_page",
-      "toc_page_failures": 2
+      "toc_page_failures": 3
     },
     {
       "title": "An open-source electrosynthesis platform for reaction screening enables a nickel-catalyzed electroreductive aryl cyanation",
@@ -21196,15 +21544,15 @@
       "toc_url": "",
       "toc_kind": "",
       "toc_source": "",
-      "toc_checked": "2026-12-18T17:26:44.116766+00:00",
-      "toc_archive_checked": "2026-12-13T11:20:09.783570+00:00",
+      "toc_checked": "2026-12-20T16:49:43.577447+00:00",
+      "toc_archive_checked": "2026-12-20T16:49:43.577465+00:00",
       "toc_archive_result": "no_archive_match",
       "toc_status": "access_denied",
       "toc_archive_failures": 0,
-      "toc_archive_retry": "2026-12-20T11:20:09.783570+00:00",
+      "toc_archive_retry": "2026-12-27T16:49:43.577447+00:00",
       "toc_reason": "http_403_challenge",
       "toc_failure_stage": "article_page",
-      "toc_page_failures": 2
+      "toc_page_failures": 3
     },
     {
       "title": "Visible‐Light‐Promoted Radical Tetrafluoroethylation/Cyclization of N ‐Alkenyl Indoles: Access to Tetrafluoroethylated Pyrrolo[1,2‐ a ]indoles",
@@ -21683,7 +22031,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13676991.1/PMC13676991.1.xml",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00"
+      "toc_checked": "2026-12-20T16:49:43.644774+00:00"
     },
     {
       "title": "An Olefination that Installs Three Functional Handles",
@@ -21718,7 +22066,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://pubs.acs.org/rss/jaaucr/currentIssue.xml",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00",
+      "toc_checked": "2026-12-20T16:49:43.704751+00:00",
       "toc_backup_url": "https://europepmc.org/api/fulltextRepo?pmcId=PMC13798334&type=FILE&fileName=au6c01263_0008.webp&mimeType=image%2Fwebp&version=1",
       "toc_backup_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13798334.1/PMC13798334.1.xml",
       "toc_backup_checked": "2026-12-14"
@@ -22421,7 +22769,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13795073.1/PMC13795073.1.xml",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00"
+      "toc_checked": "2026-12-20T16:49:43.821605+00:00"
     },
     {
       "title": "Nickel-Catalyzed Thiolative Cyclization of Cyclic Enynones under Visible-Light Irradiation: An Easy Access to 9-Sulfenyl-2,3-dihydrophenanthren-4(1 H )-ones",
@@ -22455,7 +22803,7 @@
       "toc_url": "https://europepmc.org/api/fulltextRepo?pmcId=PMC13717645&type=FILE&fileName=ao6c07949_0008.webp&mimeType=image%2Fwebp&version=1",
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13717645.1/PMC13717645.1.xml",
-      "toc_checked": "2026-12-13T14:13:27.991401+00:00",
+      "toc_checked": "2026-12-20T16:49:43.852096+00:00",
       "toc_archive_checked": "2026-12-13T14:13:27.991401+00:00",
       "toc_archive_result": "matched",
       "toc_status": "verified",
@@ -22666,7 +23014,7 @@
       "toc_url": "https://europepmc.org/api/fulltextRepo?pmcId=PMC13692743&type=FILE&fileName=bg6c00157_0008.webp&mimeType=image%2Fwebp&version=1",
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13692743.1/PMC13692743.1.xml",
-      "toc_checked": "2026-12-13T14:13:27.991401+00:00",
+      "toc_checked": "2026-12-20T16:49:43.994272+00:00",
       "toc_archive_checked": "2026-12-13T14:13:27.991401+00:00",
       "toc_archive_result": "matched",
       "toc_status": "verified",
@@ -22764,7 +23112,7 @@
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13735226.1/PMC13735226.1.xml",
       "abstract_source": "OpenAlex",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00"
+      "toc_checked": "2026-12-20T16:49:43.996935+00:00"
     },
     {
       "title": "μ-Oxo-Bridged Iodine(III) Reagents Enable Catalyst- and Light-Free Fluoro(halo)methyl Radical Generation",
@@ -22890,7 +23238,7 @@
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13633106.1/PMC13633106.1.xml",
       "abstract_source": "OpenAlex",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00"
+      "toc_checked": "2026-12-20T16:49:44.179004+00:00"
     },
     {
       "title": "Wireless Bipolar Electrochemistry for Organic Electrosynthesis: Principles, Mechanistic Insights, and Emerging Autonomous Systems",
@@ -22970,7 +23318,7 @@
       "toc_url": "https://europepmc.org/api/fulltextRepo?pmcId=PMC13689817&type=FILE&fileName=ar6c00516_0008.webp&mimeType=image%2Fwebp&version=1",
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13689817.1/PMC13689817.1.xml",
-      "toc_checked": "2026-12-13T14:13:27.991401+00:00",
+      "toc_checked": "2026-12-20T16:49:44.227985+00:00",
       "toc_archive_checked": "2026-12-13T14:13:27.991401+00:00",
       "toc_archive_result": "matched",
       "toc_status": "verified",
@@ -23015,7 +23363,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13749234.1/PMC13749234.1.xml",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00"
+      "toc_checked": "2026-12-20T16:49:44.411932+00:00"
     },
     {
       "title": "Supporting-electrolyte-free electrosynthesis of hydroquinone in solid polymer electrolyte electrolyzers",
@@ -23147,7 +23495,7 @@
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13599698.1/PMC13599698.1.xml",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00"
+      "toc_checked": "2026-12-20T16:49:44.491298+00:00"
     },
     {
       "title": "Iron-Catalyzed Defluorinative Alkylation for Accessing Cyclic Acetal– gem -Difluoroalkenes",
@@ -23182,7 +23530,7 @@
       "toc_url": "https://europepmc.org/api/fulltextRepo?pmcId=PMC13640427&type=FILE&fileName=ol6c03239_0004.webp&mimeType=image%2Fwebp&version=1",
       "toc_kind": "graphical abstract",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13640427.1/PMC13640427.1.xml",
-      "toc_checked": "2026-12-13T14:13:27.991401+00:00",
+      "toc_checked": "2026-12-20T16:49:44.565582+00:00",
       "toc_archive_checked": "2026-12-13T14:13:27.991401+00:00",
       "toc_archive_result": "matched",
       "toc_status": "verified",
@@ -23240,7 +23588,7 @@
       "publication_date_source": "pubmed_verified",
       "toc_source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13775507.1/PMC13775507.1.xml",
       "toc_status": "verified",
-      "toc_checked": "2026-12-13T11:00:53.710137+00:00"
+      "toc_checked": "2026-12-20T16:49:44.566188+00:00"
     }
   ]
 }

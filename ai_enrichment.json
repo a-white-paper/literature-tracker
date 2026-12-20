@@ -1012,6 +1012,111 @@
       "source_fingerprint": "84f7f09cfdf2364f23cd4a63288efe2576a197897a8a70b9606974c4dc880da0",
       "model": "Qwen3-4B-Q4_K_M",
       "updated_at": "2026-12-20T03:30:05.858660+00:00"
+    },
+    "10.1021/acs.orglett.6c04894": {
+      "summary_zh": "该研究报道了一种不对称合成方法，用于制备潜在用于帕金森病治疗的LRRK2抑制剂MK-1468。该方法结合了酶解、不对称水解和聚合钴-salen催化剂，建立了两个关键片段的立体化学。通过立体选择性的Sn(OTf)₂介导的Strecker/Bruylants序列构建四元胺中心，并利用钯催化脱羧偶联、选择性异喹啉形成和一步法LiCl介导的脱甲基/磺酰化反应组装核心。最终通过钯催化C–N偶联和结晶纯化获得可扩展的高产率产物，以支持早期临床研究。",
+      "novelty_points": [
+        "开发了一种收敛不对称合成路线，适用于千克级制备",
+        "利用聚合钴–salen催化剂实现不对称水解开环建立立体化学",
+        "结合立体选择性Sn(OTf)₂介导的Strecker/Bruylants序列与钯催化偶联构建核心结构"
+      ],
+      "significance_zh": "该研究成功实现了MK-1468的高效不对称合成，为后续大规模制备和临床研究提供了技术支持。通过创新的催化剂和反应条件，有效建立了关键片段的立体化学，为类似药物的合成提供了新思路。",
+      "caveats_zh": [
+        "摘要未明确说明催化剂的具体作用机制",
+        "未提供合成过程中各步骤的详细反应条件",
+        "未说明最终产物的纯度和表征数据"
+      ],
+      "title": "Asymmetric Synthesis of Leucine-Rich Repeat Kinase 2 Inhibitor MK-1468",
+      "journal": "Organic Letters",
+      "date": "2026-12-19",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "d1dabb82e0efa0a14777d56c72f609f049d525f503370bae5522a9d13f773329",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-20T16:45:11.465225+00:00"
+    },
+    "10.1021/acs.joc.6c02185": {
+      "summary_zh": "该研究报道了一种通过连续有机催化硼化和铜介导的放射性氟化，将芳基碘化物/溴化物标记为18F的方法。该方法提供了一条从易得且稳定的芳基卤化物前体到多种芳基-18F产物的简便路线。与一种相关的钯催化方法相比，该方法具有更广泛的底物适用性，尤其适用于邻位取代的芳基碘化物，包括一种保护的6-碘-DOPA衍生物，并避免了需要去除如钯类2B杂质的问题。",
+      "novelty_points": [
+        "采用4-苯基吡啶作为催化剂实现连续硼化和氟化步骤",
+        "提供更广泛的芳基卤化物底物适用性，尤其适用于邻位取代的芳基碘化物",
+        "避免了传统方法中需要去除钯类杂质的步骤"
+      ],
+      "significance_zh": "该方法为放射性药物合成提供了一种高效且稳定的路线，能够有效标记多种芳基卤化物，尤其适用于邻位取代的芳基碘化物。该方法在避免钯类杂质的同时，提高了底物适用范围，具有重要的应用价值。",
+      "caveats_zh": [
+        "未明确说明反应条件的具体参数和优化过程",
+        "未提供关于18F标记产物的生物分布或药效学数据",
+        "未详细说明催化剂4-苯基吡啶的回收利用或稳定性测试"
+      ],
+      "title": "18 F-Labeling of Aryl Iodides/Bromides via Sequential Organocatalytic Borylation/Copper-Mediated Radiofluorination",
+      "journal": "The Journal of Organic Chemistry",
+      "date": "2026-12-18",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "03dced47a999a75d63310f046687ced7fc3f5adc12f64b1e9df988778647d752",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-20T16:46:00.539062+00:00"
+    },
+    "10.1021/acs.orglett.6c04904": {
+      "summary_zh": "该论文报道了一种无需金属的直接胺化方法，用于将对-醌甲基或多种酚类化合物转化为对-氨基苯酚或苯胺。两种新策略通过与芳基磺酰羟胺反应，高效构建目标产物，无需电化学策略、特殊试剂或金属催化剂。反应条件温和，底物范围广，操作简便，具有高区域选择性。机理研究表明，路径1通过离子途径进行，关键步骤中的迁移能力取决于迁移基团的内在性质。",
+      "novelty_points": [
+        "开发了无需金属催化剂的直接胺化方法，适用于对-氨基苯酚和苯胺的合成",
+        "两种策略在底物范围上具有互补性，尤其适用于立体阻碍的对-氨基苯酚",
+        "反应条件温和，操作简便，具有高区域选择性和高效性"
+      ],
+      "significance_zh": "该研究提供了一种高效、环保的合成对-氨基苯酚和苯胺的方法，突破了传统金属催化体系的限制，拓宽了反应的底物范围，尤其在立体阻碍底物的应用上具有重要价值。该方法具有广泛的应用前景，可能推动相关药物和材料领域的进一步发展。",
+      "caveats_zh": [
+        "摘要未明确说明具体反应条件的细节，如温度、溶剂等",
+        "两种策略的互补性可能依赖于特定底物，需进一步实验验证",
+        "机理研究中关于迁移能力的结论需结合更多实验数据支持"
+      ],
+      "title": "Metal-Free Direct Amination of para -Quinone Methides or Phenols into para -Aminophenols or Anilines",
+      "journal": "Organic Letters",
+      "date": "2026-12-19",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "9fce59f0099952981c3e5483cbd8651a824ea12cf32130a574dc931083f5cf0d",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-20T16:46:51.493102+00:00"
+    },
+    "10.1021/jacs.6c21974": {
+      "summary_zh": "该研究报道了一种利用铁催化转移氢铝化反应，从丙炔胺合成三取代烯胺的模块化方法。该反应在三乙基铝存在下，实现cis-加成和高γ位选择性，适用于多种底物。通过结合曼尼希反应生成丙炔胺，并对烯基铝产物进行后处理，实现了从易得的醛、炔、胺和三乙基铝合成烯胺药物及相关产物。机理研究表明，反应通过铁-乙基物种介导的配体到配体氢转移路径进行。",
+      "novelty_points": [
+        "铁催化转移氢铝化反应实现丙炔胺高效转化为三取代烯胺",
+        "通过曼尼希反应与后处理步骤结合，实现模块化合成路径",
+        "反应中配体定义的反应口袋控制区域选择性，开放壳层电子结构影响氢转移路径"
+      ],
+      "significance_zh": "该方法为合成药物和天然产物中的关键结构提供了高效、模块化的合成策略，利用铁催化和氢铝化反应实现了高选择性和广泛底物适用性，为复杂分子的构建提供了新思路。",
+      "caveats_zh": [
+        "反应条件和催化剂用量对选择性可能有影响，需进一步验证",
+        "机理中涉及的开放壳层电子结构对反应路径的具体影响尚需深入研究",
+        "不同底物的反应活性和选择性可能存在差异，需通过实验进一步确认"
+      ],
+      "title": "Modular Synthesis of Trisubstituted Allylamines via Iron-Catalyzed Transfer Hydroalumination of Propargylamines",
+      "journal": "Journal of the American Chemical Society",
+      "date": "2026-12-19",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "663d23cb7f6c2265ca545d34df0ded0c36542d02362772effb8248a291847032",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-20T16:47:41.727724+00:00"
+    },
+    "10.1002/advs.77927": {
+      "summary_zh": "该研究展示了一种共轭聚合物-微生物相互作用如何通过触发协调的电化学、转录、后转录（sRNA）、代谢和蛋白质水平反应，增强生物电催化。通过整合多组学和电化学分析，发现聚合物支持界面与改善的界面电子转移相关的选择性生理重塑，为设计更高效的生物电催化系统提供了策略。研究还揭示了聚合物诱导的sRNA调控机制在增强微生物电合成中的作用。",
+      "novelty_points": [
+        "发现共轭聚合物界面能触发微生物的多层级生理重塑，包括转录、后转录和代谢调节。",
+        "揭示sRNA介导的调控机制是连接生物杂合界面与增强微生物电合成的未被识别的途径。",
+        "展示聚合物支持界面能显著提升电子传递效率和代谢产物生成，优于传统电极材料。"
+      ],
+      "significance_zh": "该研究为生物电催化系统的设计提供了新的方法学思路，揭示了材料界面如何通过调控微生物的多层级生理过程来增强电合成效率。通过整合多组学数据，研究不仅阐明了生物与材料界面的相互作用机制，还为开发更高效的生物电催化应用提供了理论基础和实验依据。",
+      "caveats_zh": [
+        "研究中使用的微生物菌株（Shewanella oneidensis MR-1）可能限制结果的普适性。",
+        "sRNA调控机制的具体作用靶点和调控网络仍需进一步验证。",
+        "实验中使用的共轭聚合物（PBFDO）的长期稳定性和生物相容性需进一步评估。"
+      ],
+      "title": "Conjugated Polymer‐Microbe Interactions Trigger Regulatory Reprogramming for Enhanced Bioelectrocatalysis",
+      "journal": "Advanced Science",
+      "date": "2026-12-19",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "da9045b2a64a4782f5b1078518636d6384716913a9299610c7b145a36ad00de1",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-20T16:48:42.156119+00:00"
     }
   }
 }

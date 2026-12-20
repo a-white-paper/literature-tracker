@@ -1,16 +1,17 @@
 # Literature Tracker — Weekly Literature Report
 
 **Reporting period:** 2026-12-14 to 2026-12-20
-**Papers in archive for this period:** 100
+**Papers in archive for this period:** 107
 
 ## Research-topic distribution
-- Photocatalysis: 58
-- Boron Chemistry: 22
-- Electrochemistry: 16
-- Decarboxylative Coupling: 11
-- Cu Catalysis: 8
-- Skeletal Editing: 8
+- Photocatalysis: 59
+- Boron Chemistry: 23
+- Electrochemistry: 18
+- Decarboxylative Coupling: 12
+- Cu Catalysis: 9
+- Skeletal Editing: 9
 - Difluoromethylation: 3
+- Fe Catalysis: 1
 
 ## Selected papers
 
@@ -397,49 +398,49 @@ Herein, we describe an ion-pair organophotocatalytic strategy that enables molec
 
 The merger of hydrogen atom transfer photocatalysis and nickel catalysis enables highly regioselective functionalization of gaseous propane and n -butane. Density functional theory studies reveal that selectivity is determined after hydrogen atom abstraction through a nickel-mediated radical-locking mechanism, where the metal acts as an alkyl radical reservoir, selectively releasing secondary radicals while sequestering primary ones. ABSTRACT Gaseous alkanes constitute the most abundant carbon feedstock, yet their direct utilization in synthesis remains challenging due to their gaseous nature and the inertness of their C(sp 3 )–H bonds. Regioselective functionalization of C 3 and C 4 alkanes, such as propane and n -butane, poses an additional significant challenge. Herein, we report a dual catalysis platform that departs from conventional photocatalytic hydrogen atom transfer (HAT) strat
 
-### 24. N -Nucleophile-Controlled α/β-Selective N -Glycosylation of Glycals via Photoredox/Cobalt Dual Catalysis
+### 24. Asymmetric Synthesis of Leucine-Rich Repeat Kinase 2 Inhibitor MK-1468
 
-- **Journal:** ACS Catalysis
-- **Publication date:** 2026-12-17
+- **Journal:** Organic Letters
+- **Publication date:** 2026-12-19
 - **Relevance score:** 72
-- **Research tags:** Photocatalysis
-- **DOI:** https://doi.org/10.1021/acscatal.6c08281
-- **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/accacs/pap/10.1021_acscatal.6c08281/1/cs-2026-082816_0007.png?Expires=2147483647&Signature=DqMIhwt5mMbNsMUuufcYzsiZs1fiiGsQy3uT1FwhCjWfSaM0v7cTEHpAPXfggt77nnQBQVPrTdel3gD-SbQ2PfzH95vPjCI0z8ujAHjUCbSGoz-WSNK8doLC3VQL0BBNK~IAd0XuRMMG3cW-TF1Bl308oQfCNjDNw1YQx4Vn9nPHKKGTFZ-LcHUZuT0DqqkaAcly1gIwGF7SqlmI1dL9oe-Qqu1SAI7hzsxVwR2UhwyjGa2INgiUydJ5RWwzEOthJECO1OGQbvYGP3FqTm76lD0XmIqpW3EO9ic-uzvk4v4PJZ~VXqI-RMfmmdU4JDX9G4SAnl02Y9~SAMdtCF1QdA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
+- **Research tags:** Decarboxylative Coupling
+- **DOI:** https://doi.org/10.1021/acs.orglett.6c04894
+- **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/orlef7/pap/10.1021_acs.orglett.6c04894/1/ol6c04894_0010.svg?Expires=2147483647&Signature=Bcd8CedeSG894YXscT7ESoQBd8Qq6TM3dmjV2VgPYMkIX6OogEwNo5pWrGZy41S8w4T5T1ln~lnkmzfWZ4DWGA-SFiT~Bo8LClh8b5iGbAcMt59whsK~JPVFNSe9sJ-1ao5yk88Mw~UbIQKX3dxI3aZ2Sz-ro8fPp9me57b9AeKzLNlcLsZ1QciS6zDFU1a4EXdwT2ZMt~3KQ4qkFWrtqo5n8A5HUZKJQy~9~~OP2y-gNN7CMkXWoTkDVvxnzGxpyOdNalxuXslhhiNNcU0JBxEsM~QIbN~x9QbVS7HJlD9EXCQVJAc9IZdHRfIMgHFuY5msEoAFunLFpXZXjPy6ag__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
 
 **AI-assisted Chinese summary**
 
-该研究开发了一种光还原/钴双催化策略，实现从糖基和易得N-亲核试剂在温和条件下合成α/β-2-脱氧-N-糖苷。通过光还原/钴催化体系，实现了对C-N键的立体选择性构建，并揭示了亲核试剂依赖的反应路径。该方法具有广泛的底物适用性，为糖化学中的N-糖苷合成提供了新的方法学工具。
+该研究报道了一种不对称合成方法，用于制备潜在用于帕金森病治疗的LRRK2抑制剂MK-1468。该方法结合了酶解、不对称水解和聚合钴-salen催化剂，建立了两个关键片段的立体化学。通过立体选择性的Sn(OTf)₂介导的Strecker/Bruylants序列构建四元胺中心，并利用钯催化脱羧偶联、选择性异喹啉形成和一步法LiCl介导的脱甲基/磺酰化反应组装核心。最终通过钯催化C–N偶联和结晶纯化获得可扩展的高产率产物，以支持早期临床研究。
 
 **Potential contributions (verify against the full paper)**
-- 提出光还原/钴双催化体系用于N-糖苷的立体选择性合成
-- 揭示亲核试剂依赖的反应路径差异，实现α/β产物的立体控制
-- 通过机制研究阐明不同亲核试剂对反应路径的调控作用
+- 开发了一种收敛不对称合成路线，适用于千克级制备
+- 利用聚合钴–salen催化剂实现不对称水解开环建立立体化学
+- 结合立体选择性Sn(OTf)₂介导的Strecker/Bruylants序列与钯催化偶联构建核心结构
 
 **Research significance**
 
-该研究为糖化学中的N-糖苷合成提供了新的方法学工具，通过光还原/钴双催化体系实现了对C-N键的立体选择性构建。该策略具有广泛的底物适用性，能够有效控制产物的立体构型，为合成复杂糖苷类化合物提供了新的思路。
+该研究成功实现了MK-1468的高效不对称合成，为后续大规模制备和临床研究提供了技术支持。通过创新的催化剂和反应条件，有效建立了关键片段的立体化学，为类似药物的合成提供了新思路。
 
-### 25. Regioselective Deacetylation of Diverse Peracetylated C -Glycopyranosides by Organoboron Dichlorides (RBCl 2 , R = Ph, n -Hexyl and c -Hexyl)
+### 25. 18 F-Labeling of Aryl Iodides/Bromides via Sequential Organocatalytic Borylation/Copper-Mediated Radiofluorination
 
 - **Journal:** The Journal of Organic Chemistry
-- **Publication date:** 2026-12-16
+- **Publication date:** 2026-12-18
 - **Relevance score:** 72
-- **Research tags:** Boron Chemistry
-- **DOI:** https://doi.org/10.1021/acs.joc.6c01947
-- **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/joceah/pap/10.1021_acs.joc.6c01947/1/jo-2026-01947w_0012.svg?Expires=2147483647&Signature=Art~s~ro7IeG4sR0cvyxq~GBQXm8oJQYaQkOOgzpZX1Y5mcBCtMx9EflgZe7suzglxRWlEGSTor2VQVreDMl2Xn6wedeKoecBW4-NVhG~vqyy3IjR92rMle3UgG81jjZzSbESpTBwuSxYvkdDaN17fHPlSe2ZLUWA0AzWvs7CH1NKaZDgujZriTpkZqGdguT15NIBo4KBoAq9OYvQtYX4FDA0EYF1IF1d6UZMpsgC-cNhyMjxYjQumFVy4zSTBcR-edYUnuXDLhzZ~A4674CYbf5xBjkNNi5dHujPALA0Pfy2Vkwr6xtERul-FAe~3sUTqbOCKi6W~LINYwvGwK4kQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
+- **Research tags:** Cu Catalysis, Boron Chemistry
+- **DOI:** https://doi.org/10.1021/acs.joc.6c02185
+- **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/joceah/pap/10.1021_acs.joc.6c02185/1/jo-2026-02185w_0005.png?Expires=2147483647&Signature=iGUjpEJrIIeQMpCzqBHZ1TiH74zM46bQQe7rPig1TQGJo53EykbK62OPuhBIftIGeqQpP2sf~a45jANshqNIWPJ0pqjoJ7kotK-8JEbaM3bmeuDLkh-oB~PW2rfA9kkxwEtPBX54cV1~YebZawX~X1iyltWerLeiYdz1G3Kwbtha4GvxakR1rjtxtJV99pYsvAaNaZcWf6ZQqjzv7r7t3ltpaw5GmYNx2wT1dgi-sthgmGGVUVQSJahjB2fOLu6~fCfVD2eofwj1T3atM-RW~griZoSNDa~Vm8aaFbsUf3zumhbgwUWYcF1Tl0mmiJAxDbxLjg2nc4-tYTakFNRUeQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
 
 **AI-assisted Chinese summary**
 
-本文开发了三种新型有机硼二氯化物（PhBCl₂、n-己基BCl₂和c-己基BCl₂）作为路易斯酸，用于对多种C-糖吡喃糖苷进行区域选择性脱乙酰基反应。与BCl₃相比，这些化合物的有机取代基通过立体和电子效应降低了其脱乙酰基活性。实验表明，这些化合物在底物范围、产率和区域异构体生成方面均优于BCl₃，尤其适用于对乙酰基的6-脱氧C-糖苷和天然C-糖苷。该方法在合成新型SGLT2抑制剂和稀有糖类方面展现了应用价值。
+该研究报道了一种通过连续有机催化硼化和铜介导的放射性氟化，将芳基碘化物/溴化物标记为18F的方法。该方法提供了一条从易得且稳定的芳基卤化物前体到多种芳基-18F产物的简便路线。与一种相关的钯催化方法相比，该方法具有更广泛的底物适用性，尤其适用于邻位取代的芳基碘化物，包括一种保护的6-碘-DOPA衍生物，并避免了需要去除如钯类2B杂质的问题。
 
 **Potential contributions (verify against the full paper)**
-- 开发了三种新型有机硼二氯化物作为路易斯酸用于区域选择性脱乙酰基反应
-- 有机取代基通过立体和电子效应影响路易斯酸活性
-- 在更广的底物范围内实现更高的产率和区域异构体生成
+- 采用4-苯基吡啶作为催化剂实现连续硼化和氟化步骤
+- 提供更广泛的芳基卤化物底物适用性，尤其适用于邻位取代的芳基碘化物
+- 避免了传统方法中需要去除钯类杂质的步骤
 
 **Research significance**
 
-该研究通过开发新型有机硼二氯化物，为C-糖苷的区域选择性脱乙酰基反应提供了更高效的催化剂，拓展了该反应的底物范围和应用领域。该方法在合成新型药物和稀有糖类方面展现了良好的实用性，为后续的有机合成提供了新的思路和工具。
+该方法为放射性药物合成提供了一种高效且稳定的路线，能够有效标记多种芳基卤化物，尤其适用于邻位取代的芳基碘化物。该方法在避免钯类杂质的同时，提高了底物适用范围，具有重要的应用价值。
 
 ## Interpretation notes
 
