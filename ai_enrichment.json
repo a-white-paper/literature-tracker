@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "model": "Qwen3-4B-Q4_K_M",
   "papers": {
     "10.1021/acs.orglett.6c04080": {
@@ -949,6 +949,69 @@
       "source_fingerprint": "571d44589f8f49c7de1c6931d663d77ad9907a84b3ba7e7a5fe0221d2ec7e015",
       "model": "Qwen3-4B-Q4_K_M",
       "updated_at": "2026-12-19T16:33:57.649713+00:00"
+    },
+    "10.1021/acscatal.6c06241": {
+      "summary_zh": "该研究提出了一种极性编程的应变释放光催化策略，实现了未活化的乙烯丙烯（VCPs）与电子缺乏的烯烃进行正式的[3+2]环加成反应。通过蓝光照射，甲磺酰自由基与VCP反应，引发应变释放环开，生成稳定的亲核同烯基自由基。该方法可兼容多种α取代基，包括硫、硒、氧、硼和芳基衍生基团，以及未取代的VCPs。反应范围涵盖多种电子缺乏的烯烃，如丙烯酸酯、α-氨基丙烯酸酯、乙烯磺酮、富马酸酯、电子缺乏的苯乙烯和杂芳香烯烃。共分离出32种功能化的环戊烷衍生物，产率高达88%。",
+      "novelty_points": [
+        "提出极性编程应变释放光催化策略，使未活化的VCPs成为三碳组分参与自由基环加成",
+        "开发了适用于多种α取代基的通用反应条件，包括硫、硒、氧、硼和芳基衍生基团",
+        "拓展了电子缺乏烯烃的反应范围，涵盖多种功能化烯烃类化合物"
+      ],
+      "significance_zh": "该研究为VCPs的光催化环加成反应提供了新的设计原则，通过应变释放机制实现了未活化VCPs的高效转化。该策略突破了传统依赖活化环丙烷的限制，拓展了反应物的适用范围，为开发新型光催化反应提供了方法学参考。",
+      "caveats_zh": [
+        "未明确说明具体光照条件参数对反应效率的影响",
+        "未提供不同α取代基对反应选择性的定量分析数据",
+        "未详细说明反应中自由基中间体的动态平衡机制"
+      ],
+      "title": "Polarity-Programmed Strain-Release Photocatalysis Enables Formal [3 + 2] Cycloadditions of Unactivated Vinylcyclopropanes with Acceptor Alkenes",
+      "journal": "ACS Catalysis",
+      "date": "2026-12-17",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "52ad8c5fe5da7bc1d9e69d193e1e9d66a9d4f0440ca09f417b6a17d48d77e873",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-20T03:28:30.717024+00:00"
+    },
+    "10.1021/acs.orglett.6c04764": {
+      "summary_zh": "该研究报道了一种通过桥接大小调控实现双苯乙烯衍生物光环化反应的新型方法。通过调控桥接结构，可生成二苯并[ghi]菲衍生物，其中包含两个硼基团。产物表现出接近100%的光致发光效率和可逆的多级氧化还原活性，能够形成π共轭的自由基负离子和EPR沉默的喹啉二负离子。",
+      "novelty_points": [
+        "通过桥接大小调控实现双苯乙烯衍生物的光环化反应",
+        "生成具有高发光效率和氧化还原活性的二硼基苯并[ghi]菲衍生物",
+        "产物可形成π共轭的自由基负离子和EPR沉默的喹啉二负离子"
+      ],
+      "significance_zh": "该研究开发了一种新型的光化学反应方法，能够通过调控桥接结构生成具有优异光学和电化学性质的多环芳香烃衍生物。产物表现出高发光效率和可逆的氧化还原活性，为开发新型光电子材料和储能器件提供了新的思路。",
+      "caveats_zh": [
+        "产物的光致发光效率和氧化还原活性的具体数值需要进一步实验验证",
+        "产物的结构和性质是否完全由桥接大小调控决定尚需进一步研究",
+        "产物的EPR沉默特性是否与具体分子结构有关仍需深入探讨"
+      ],
+      "title": "Bridge-Size-Gated Divergent Photocyclization of BMes 2 /NMe 2 -Decorated Bis-stilbenes: From Diphenanthrenes to a Highly Emissive and Redox-Active Bis(boryl) Benzo[ ghi ]perylene",
+      "journal": "Organic Letters",
+      "date": "2026-12-18",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "d144ce2574b006d247ff670e779f0a5e733a48111e478302416c97750f977c3d",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-20T03:29:21.171725+00:00"
+    },
+    "10.1039/d6cc05664d": {
+      "summary_zh": "该研究开发了一种由N,P共掺杂碳支持的铜催化剂催化的方法，实现四氢喹啉的连续C3,C6位功能化和芳香化反应，生成C3卤代C6氮杂喹啉。该方法在一步反应中可高效转化多种四氢喹啉和芳基叠氮盐，具有良好的官能团耐受性，并支持催化剂多次重复使用。机理研究表明存在可逆的C8碘化中间体。",
+      "novelty_points": [
+        "利用N,P共掺杂碳支持的铜催化剂实现高效催化",
+        "开发了连续C3,C6位功能化与芳香化的协同反应体系",
+        "揭示了反应过程中可逆的C8碘化中间体形成机制"
+      ],
+      "significance_zh": "该研究展示了铜催化剂在复杂功能化反应中的高效催化性能，为构建多官能团转化体系提供了新思路。通过N,P共掺杂碳支持技术，实现了催化剂的高分散性和稳定性，同时揭示了反应中间体的形成机制，为后续催化剂设计和反应机理研究提供了理论基础。",
+      "caveats_zh": [
+        "反应条件和底物范围需通过完整论文确认",
+        "催化剂重复使用性能的具体衰减机制尚不明确",
+        "中间体可逆性对反应路径的影响需要进一步验证"
+      ],
+      "title": "Cascade C3,6-difunctionalization and aromatization of tetrahydroquinolines enabled by N,P-codoped carbon supported copper",
+      "journal": "Chemical Communications",
+      "date": "2026-12-15",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "84f7f09cfdf2364f23cd4a63288efe2576a197897a8a70b9606974c4dc880da0",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-20T03:30:05.858660+00:00"
     }
   }
 }
