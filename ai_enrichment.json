@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "model": "Qwen3-4B-Q4_K_M",
   "papers": {
     "10.1021/acs.orglett.6c04080": {
@@ -1117,6 +1117,69 @@
       "source_fingerprint": "da9045b2a64a4782f5b1078518636d6384716913a9299610c7b145a36ad00de1",
       "model": "Qwen3-4B-Q4_K_M",
       "updated_at": "2026-12-20T16:48:42.156119+00:00"
+    },
+    "10.1038/s41467-026-80604-7": {
+      "summary_zh": "该研究提出了一种基于聚合物的电子供体-受体复合物催化剂，实现了可见光条件下芳香硝化反应，并表现出对多种官能团的耐受性以及后期功能化能力。该催化剂无需光催化剂，为 radical chemistry 提供了一种新的途径。",
+      "novelty_points": [
+        "开发了一种无需光催化剂的电子供体-受体复合物催化剂",
+        "实现了可见光条件下芳香硝化反应的高效催化",
+        "展现出对多种官能团的广泛耐受性及后期功能化能力"
+      ],
+      "significance_zh": "该研究为光化学反应提供了一种新的催化剂设计思路，通过聚合物基电子供体-受体复合物实现了无需光催化剂的 radical chemistry 应用，具有潜在的工业应用价值。",
+      "caveats_zh": [
+        "催化剂的具体作用机制尚不明确",
+        "反应条件的优化及适用范围仍需进一步验证",
+        "对复杂底物的催化性能尚未全面评估"
+      ],
+      "title": "Polymeric electron donor-acceptor complex-catalysis",
+      "journal": "Nature Communications",
+      "date": "2026-12-20",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "76794b3a0243dffcb7f544a313b977d62a201b849c4ac880fbe376bb842dfa78",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-21T03:47:17.878484+00:00"
+    },
+    "10.1002/advs.77773": {
+      "summary_zh": "该研究通过化学重编程将成人人类肺泡Ⅱ型细胞转化为可扩展的肺泡前体细胞，这些细胞在扩增后期表现出类似原始肺芽尖上皮的特征，并能自组织形成三维肺泡前体样类器官（APLOs），进一步分化为成熟肺泡样类器官（ALOs）。在体外，ALOs可作为生理相关平台模拟甲型流感病毒感染和先天免疫反应，而在体内，移植后能稳定定植并分化为肺泡上皮细胞，改善肺功能。",
+      "novelty_points": [
+        "开发了一种化学定义的重编程策略，将成人肺泡Ⅱ型细胞转化为可扩展的肺泡前体样细胞",
+        "生成的类器官能模拟肺泡发育、病毒感染及免疫反应，具有生理相关性",
+        "移植后细胞可稳定定植并分化为肺泡上皮细胞，改善肺功能"
+      ],
+      "significance_zh": "该研究建立了一种基于化学重编程的成人来源肺泡前体细胞平台，成功再现了肺泡发育、疾病建模和再生潜力的关键方面。通过体内外实验验证了该平台在模拟病毒感染、免疫反应及再生治疗中的应用价值，为肺部疾病研究和再生医学提供了新的工具和方法。",
+      "caveats_zh": [
+        "摘要未明确说明化学重编程的具体试剂或反应条件",
+        "体内外实验的转化效率及长期稳定性需进一步验证",
+        "类器官的分化能力及功能恢复的机制尚需深入研究"
+      ],
+      "title": "Endowing Flexibility of Alveolar Type II Cells to Recapitulate Development From Lung Bud to Alveoli",
+      "journal": "Advanced Science",
+      "date": "2026-12-19",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "3a3c73473b7cf9ef8e8c6281883b410cfd80e4f218e0e67dae5db46cab8f4112",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-21T03:48:15.556262+00:00"
+    },
+    "10.1021/acs.oprd.6c00419": {
+      "summary_zh": "该研究优化并放大了一种使用石墨碳氮化物（gCN）作为异相光催化剂的脱羧偶联反应，通过高通量实验与反应器工程结合，开发出可扩展的工艺。采用循环流光反应器有效处理异相反应混合物，高循环速率确保良好混合并防止沉淀。通过光子通量定量分析，确定了不同反应器规模下的照射条件。优化后的工艺在100克底物上实现44小时完全转化，产率70%。结果表明循环流策略在放大异相光催化反应中具有潜力。",
+      "novelty_points": [
+        "开发了适用于异相光催化反应的循环流反应器，有效解决混合与沉淀问题",
+        "通过光子通量定量分析，建立了不同反应器规模下的光照条件评估方法",
+        "实现了从实验室规模到100克规模的工艺放大，产率高达70%"
+      ],
+      "significance_zh": "该研究展示了循环流光反应器在异相光催化反应放大中的有效性，通过高通量实验与反应器工程结合，成功实现了从实验室到工业规模的转化。优化后的工艺在100克底物上达到70%的产率，证明了该策略在实际应用中的可行性，为光催化反应的工业化提供了新思路。",
+      "caveats_zh": [
+        "光子通量的定量分析方法可能未完全覆盖所有反应条件的影响因素",
+        "循环流反应器的规模化应用可能需要进一步验证其长期稳定性",
+        "70%的产率是否在更大规模下保持一致仍需进一步实验验证"
+      ],
+      "title": "Scale-Up of a Heterogeneous, Decarboxylative C(sp 2 )–C(sp 3 ) Coupling Using a Recirculating Flow Photoreactor",
+      "journal": "Organic Process Research & Development",
+      "date": "2026-12-18",
+      "abstract_source": "OpenAlex",
+      "source_fingerprint": "a07603c73e52ee2ad4a996ef75f56a2d485ffa167419c3e3c0fd4c9e5b270d69",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-21T03:51:02.095685+00:00"
     }
   }
 }
