@@ -1180,6 +1180,90 @@
       "source_fingerprint": "a07603c73e52ee2ad4a996ef75f56a2d485ffa167419c3e3c0fd4c9e5b270d69",
       "model": "Qwen3-4B-Q4_K_M",
       "updated_at": "2026-12-21T03:51:02.095685+00:00"
+    },
+    "10.26434/chemrxiv.15006559/v2": {
+      "summary_zh": "该研究提出了一种基于光催化的方法，通过红ox反转实现芳基硼酸转化为芳基自由基。利用光响应的二芳基碘𬭩盐作为中间体，结合Eosin Y光催化剂，实现碳-碘键断裂生成芳基自由基。该方法具有广泛的官能团耐受性，适用于多种芳基硼酸和氮杂环化合物，并展示了溶剂HFIP在反应中的关键作用。",
+      "novelty_points": [
+        "开发了基于光催化和红ox反转的新型芳基自由基生成策略",
+        "通过共价活化将难以氧化的芳基硼酸转化为光响应的二芳基碘𬭩盐",
+        "揭示了溶剂HFIP在调控反应活性和光催化剂反应中的关键作用"
+      ],
+      "significance_zh": "该研究为芳基自由基的生成提供了一种温和、高效且具有广泛官能团耐受性的新方法，拓展了光催化在有机合成中的应用范围，特别是在复杂生物活性分子的后期修饰方面具有重要价值。",
+      "caveats_zh": [
+        "光催化剂Eosin Y的具体作用机制和反应条件仍需进一步验证",
+        "溶剂HFIP的分子作用机制及对反应路径的具体影响尚不明确",
+        "该方法在不同反应条件下的稳定性和可重复性需通过实验进一步确认"
+      ],
+      "title": "Redox Inversion Enables Organophotocatalytic Generation of Aryl Radicals from Aryl Boronic Acids",
+      "journal": "ChemRxiv",
+      "date": "2026-12-21",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "c9c979583585365f4360ed243c8dfb8ff37aa657879e098532328ff33fc7e134",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-21T20:48:05.348062+00:00"
+    },
+    "10.1021/acscatal.6c07996": {
+      "summary_zh": "该研究提出了一种基于motif的从头设计策略，用于构建依赖FMN的光酶，实现对映选择性的互分子自由基烷基化反应。通过将保守的FMN相关motif整合到RFdiffusion生成的骨架中，并结合序列设计和筛选，开发出具有催化活性的蛋白质。实验结果显示，所设计的光酶在可见光驱动下可实现高达92%的产率和99%的对映过量，尽管其结构较短且与OYE3有33.3–37.1%的序列相似性。光谱和自由基捕获研究支持FMN依赖的光活化过程涉及碳中心自由基中间体。",
+      "novelty_points": [
+        "提出基于motif的从头设计策略，整合保守的FMN相关motif到蛋白质骨架中",
+        "开发出具有催化活性的FMN依赖光酶，实现对映选择性的互分子自由基烷基化",
+        "通过序列设计和筛选获得高催化效率的蛋白质，产率和对映过量均达较高水平"
+      ],
+      "significance_zh": "该研究展示了通过motif-scaffolded de novo设计策略构建高效光酶的潜力，为可见光驱动的不对称合成提供了新方法。所开发的光酶在催化效率和对映选择性方面表现出色，为光生物催化在有机合成中的应用提供了重要参考。",
+      "caveats_zh": [
+        "所设计光酶与OYE3的序列相似性可能影响其催化机制的准确性",
+        "短结构可能影响其在复杂反应条件下的稳定性或催化效率",
+        "光谱和自由基捕获研究结果需结合实验验证以确认其对催化过程的解释"
+      ],
+      "title": "Motif-Scaffolded De Novo Design of FMN-Dependent Photoenzymes for Enantioselective Intermolecular Radical Alkylation",
+      "journal": "ACS Catalysis",
+      "date": "2026-12-19",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "68dd2fb688649726f8b9c8429c29f8f39f0b4cc819485464bd08816b1aa8a562",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-21T20:48:41.454554+00:00"
+    },
+    "10.26434/chemrxiv.15014570/v1": {
+      "summary_zh": "该研究提出了一种简便的超分子策略，利用α-凯根多金属氧簇（POMs）的光还原活性和超亲水性，使非离子性纤维素醚在水中的光响应性得以实现。通过比较不同结构的POMs，发现其与纤维素醚的超亲水性结合能力随负电荷密度增加而减弱。光还原循环通过紫外光诱导还原和大气氧再氧化，实现POMs电荷的可逆调控，从而在POM/纤维素醚体系中实现粘度和凝胶-溶剂转变。光还原还导致POM诱导的纤维素聚合物交联减弱和介观结构失序。所得光响应性POM/纤维素醚水凝胶表现出自修复、可注射、可重塑和光图案化能力。",
+      "novelty_points": [
+        "利用POMs的光还原活性和超亲水性实现非离子性纤维素醚在水中的光响应性",
+        "通过光还原循环调控POMs电荷，实现纤维素醚结合与未结合状态的可逆切换",
+        "光还原过程导致POM诱导的纤维素聚合物交联减弱和介观结构失序"
+      ],
+      "significance_zh": "该研究为非离子性软材料赋予光响应性提供了一种通用设计原则，无需共价修饰。通过光响应性POM/纤维素醚体系，实现了粘度、凝胶-溶剂转变以及自修复、可注射等特性，拓展了光响应材料在软物质领域的应用潜力。",
+      "caveats_zh": [
+        "POMs与纤维素醚的超亲水性结合能力随负电荷密度增加而减弱的具体机制尚需进一步验证",
+        "光还原过程中POMs诱导的纤维素聚合物交联减弱的分子机制尚未明确",
+        "光响应性POM/纤维素醚水凝胶的长期稳定性及生物相容性需进一步评估"
+      ],
+      "title": "Light-Controlled Superchaotropic Binding: Polyoxometalates Impart Photoresponsivity to Cellulose Ethers in Water",
+      "journal": "ChemRxiv",
+      "date": "2026-12-21",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "542f8b63c9e66ca80c03b10b7efef81bf7a1829ca7e25aeeeeee8e2d6cdec63b",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-21T20:49:23.482774+00:00"
+    },
+    "10.26434/chemrxiv.15014515/v1": {
+      "summary_zh": "该论文探讨了基于viologens（如4,4’-双吡啶inium）的表面功能化方法，用于分子电子学应用。研究重点在于利用viologens的电化学和光化学性质，开发电致变色器件、分子机器和有机电池。通过构建吸附分子层和化学键合策略，实现了动态系统和分子junctions的构建，以研究电荷传输机制。研究在电流整流、导电开关和记忆设备等领域展现出应用前景。",
+      "novelty_points": [
+        "提出基于viologens的表面功能化策略，用于分子电子学应用。",
+        "开发了吸附分子层和化学键合策略，以增强分子层的稳定性与可控性。",
+        "探索了viologens基红ox活性分子层在电流整流、导电开关和记忆设备中的潜在应用。"
+      ],
+      "significance_zh": "该研究为分子电子学领域提供了新的材料基础和方法学支持，通过利用viologens的电化学和光化学特性，开发了具有潜在应用价值的分子层结构。研究不仅揭示了电荷传输机制，还为未来在电流整流、导电开关和记忆设备等领域的应用提供了理论和技术基础。",
+      "caveats_zh": [
+        "摘要未明确说明具体实验条件或分子层的稳定性数据。",
+        "未提及viologens在实际器件中的长期性能或环境稳定性。",
+        "未提供与其他红ox活性分子层的性能对比数据。"
+      ],
+      "title": "Surface Functionalization with Redox-active Molecular Layers based on Viologens: Towards Applications in Molecular Electronics",
+      "journal": "ChemRxiv",
+      "date": "2026-12-21",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "97f04620900c21f958a0879d68f90bfa2a105892f2d72b5bfb570d2604d80f2b",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-21T20:49:53.411691+00:00"
     }
   }
 }
