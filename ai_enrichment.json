@@ -1327,6 +1327,48 @@
       "source_fingerprint": "cf39368afc4ac7a64f3a46bc7cef0a98633f59a41229148fa5c1b7957360e3ff",
       "model": "Qwen3-4B-Q4_K_M",
       "updated_at": "2026-12-22T05:21:16.630708+00:00"
+    },
+    "10.1002/anie.5465706": {
+      "summary_zh": "该研究报道了一种铁催化法，通过Zincke亚胺中间体实现吡啶的区域选择性酰胺化，成功合成C3位酰胺化的吡啶衍生物，包括C2、C3、C4及二取代产物。该方法具有广泛的官能团耐受性，并能通过一步法从吡啶直接合成目标产物。机理和计算研究显示，高自旋的Fe(III)–酰亚胺自由基是关键的酰胺化物种。",
+      "novelty_points": [
+        "利用Zincke亚胺中间体实现吡啶的区域选择性酰胺化",
+        "铁催化体系在吡啶功能化中的高选择性和广泛官能团耐受性",
+        "通过一步法直接从吡啶合成目标产物，简化合成流程"
+      ],
+      "significance_zh": "该方法为吡啶的精准区域选择性功能化提供了新的催化策略，具有广泛的应用前景。铁催化体系的使用降低了成本并提高了反应的可持续性，而一步法的流程简化了合成操作，对药物合成和材料科学具有重要意义。",
+      "caveats_zh": [
+        "反应条件和催化剂配比的具体参数未在摘要中明确说明",
+        "Zincke亚胺中间体的生成和稳定机制尚需进一步验证",
+        "不同取代基吡啶的反应活性和选择性差异未被详细探讨"
+      ],
+      "title": "Iron‐Catalyzed Regioselective Amidation of Pyridines via Zincke Imine Intermediates",
+      "journal": "Angewandte Chemie International Edition",
+      "date": "2026-12-21",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "5b5c61bd073a21257d95da10e0feb9394f875264c4426200d8431d045ba63544",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-22T18:45:37.230457+00:00"
+    },
+    "10.1002/tcr.70261": {
+      "summary_zh": "本文综述了过去二十年中硫和硒修饰的香豆素合成策略，重点讨论了通过环化和后期功能化构建香豆素框架的方法。文章强调了光化学和电化学方法作为替代传统热协议的激活策略，并指出含硫和硒的香豆素作为多功能杂环化合物的重要性。文章还分析了不同合成策略的底物范围、区域选择性、机理和现代技术应用。",
+      "novelty_points": [
+        "系统回顾了硫和硒修饰香豆素的合成策略，涵盖过去二十年的44项文献。",
+        "强调了光化学和电化学方法在替代传统热协议中的应用价值。",
+        "分析了含硫和硒香豆素在分子反应性、电子特性及生物活性方面的潜在影响。"
+      ],
+      "significance_zh": "该综述为硫和硒修饰香豆素的合成提供了全面的方法学总结，突出了光化学和电化学在激活策略中的作用，并揭示了这些化合物在分子反应性和生物活性方面的潜力。研究有助于推动该类化合物在药物开发和材料科学中的应用。",
+      "caveats_zh": [
+        "摘要未明确说明具体合成反应的条件和优化参数。",
+        "未提供具体实验数据或机理细节以支持某些结论。",
+        "对不同合成策略的比较和优劣分析需结合全文进一步确认。"
+      ],
+      "title": "Sulfur‐ and Selenium‐Decorated Coumarins: Synthetic Strategies Involving Cyclization and Late‐Stage Functionalization",
+      "journal": "The Chemical Record",
+      "date": "2026-12-21",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "42b41144615afc1e2624af7eee5aee3e6f83c070a3834b13a5b0f470efc86a4b",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-22T18:47:26.815532+00:00"
     }
   }
 }

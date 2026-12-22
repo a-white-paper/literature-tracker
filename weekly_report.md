@@ -1,15 +1,16 @@
 # Literature Tracker — Weekly Literature Report
 
 **Reporting period:** 2026-12-21 to 2026-12-27
-**Papers in archive for this period:** 21
+**Papers in archive for this period:** 32
 
 ## Research-topic distribution
-- Photocatalysis: 9
-- Electrochemistry: 5
-- Boron Chemistry: 3
-- Cu Catalysis: 3
+- Photocatalysis: 11
+- Electrochemistry: 10
+- Boron Chemistry: 4
+- Cu Catalysis: 4
+- Skeletal Editing: 3
 - Decarboxylative Coupling: 2
-- Skeletal Editing: 2
+- Fe Catalysis: 2
 
 ## Selected papers
 
@@ -46,7 +47,29 @@ Carbonylative cross coupling provides direct access to ketones by integrating C-
 
 该研究为芳基自由基的生成提供了一种温和、高效且具有广泛官能团耐受性的新方法，拓展了光催化在有机合成中的应用范围，特别是在复杂生物活性分子的后期修饰方面具有重要价值。
 
-### 3. Stereodivergent Control of Multiple Stereochemical Elements by Bimetallic Catalysis
+### 3. Iron‐Catalyzed Regioselective Amidation of Pyridines via Zincke Imine Intermediates
+
+- **Journal:** Angewandte Chemie International Edition
+- **Publication date:** 2026-12-21
+- **Relevance score:** 76
+- **Research tags:** Fe Catalysis
+- **DOI:** https://doi.org/10.1002/anie.5465706
+- **TOC graphic:** https://onlinelibrary.wiley.com/cms/asset/739d7c7d-ffff-4e86-8e59-9827d7fae4ec/anie75721-gra-0001-m.png
+
+**AI-assisted Chinese summary**
+
+该研究报道了一种铁催化法，通过Zincke亚胺中间体实现吡啶的区域选择性酰胺化，成功合成C3位酰胺化的吡啶衍生物，包括C2、C3、C4及二取代产物。该方法具有广泛的官能团耐受性，并能通过一步法从吡啶直接合成目标产物。机理和计算研究显示，高自旋的Fe(III)–酰亚胺自由基是关键的酰胺化物种。
+
+**Potential contributions (verify against the full paper)**
+- 利用Zincke亚胺中间体实现吡啶的区域选择性酰胺化
+- 铁催化体系在吡啶功能化中的高选择性和广泛官能团耐受性
+- 通过一步法直接从吡啶合成目标产物，简化合成流程
+
+**Research significance**
+
+该方法为吡啶的精准区域选择性功能化提供了新的催化策略，具有广泛的应用前景。铁催化体系的使用降低了成本并提高了反应的可持续性，而一步法的流程简化了合成操作，对药物合成和材料科学具有重要意义。
+
+### 4. Stereodivergent Control of Multiple Stereochemical Elements by Bimetallic Catalysis
 
 - **Journal:** Accounts of Chemical Research
 - **Publication date:** 2026-12-21
@@ -68,7 +91,42 @@ Carbonylative cross coupling provides direct access to ketones by integrating C-
 
 该研究展示了双金属催化在立体异构合成中的强大潜力，为复杂分子的立体异构多样性提供了新的方法学支持。通过双金属催化剂的协同作用，实现了对多个立体中心的精准控制，为药物化学、化学生物学和材料科学中的立体异构分子合成提供了新的思路和工具。
 
-### 4. Ligand-Induced Electronic Regulation of Cobalt(II) Phthalocyanine Enables Selective Hydroxylamine Electrosynthesis from Flue Gas
+### 5. Skeletal Editing of Pyrazolo[1,5‐a]pyridines by Carbenes to Access Pyrido[1,2‐c]pyrimidines
+
+- **Journal:** Chinese Journal of Chemistry
+- **Publication date:** 2026-12-21
+- **Relevance score:** 68
+- **Research tags:** Skeletal Editing
+- **DOI:** https://doi.org/10.1002/cjoc.70905
+- **TOC graphic:** https://onlinelibrary.wiley.com/cms/asset/e9599c81-303f-4eca-ab65-f8062de00b55/cjoc70905-toc-0001-m.png
+
+**Publisher / indexed abstract excerpt**
+
+A rhodium-catalyzed skeletal editing strategy enables direct conversion of pyrazolo[1,5- a ]pyridines into pyrido[1,2- c ]pyrimidines bearing a trifluoromethyl-substituted quaternary carbon center via single-carbon insertion using α-trifluoromethyl triftosylhydrazones. This operationally simple protocol exhibits broad substrate scope and functional group tolerance, and applicability to complex drug molecules and natural products, offering a novel strategy for the skeletal modification of N -fused heteroarenes. Comprehensive Summary Single-carbon-atom insertion has recently emerged as a powerful skeletal editing strategy for the direct diversification of N -heterocyclic frameworks. Yet, its application to bioactive N -fused heterocycles remains unexplored. Herein, we report a modular synthetic protocol that converts pyrazolo[1,5- a ]pyridine derivatives into fluoroalkylated pyrido[1,2- c 
+
+### 6. Sulfur‐ and Selenium‐Decorated Coumarins: Synthetic Strategies Involving Cyclization and Late‐Stage Functionalization
+
+- **Journal:** The Chemical Record
+- **Publication date:** 2026-12-21
+- **Relevance score:** 68
+- **Research tags:** Electrochemistry, Photocatalysis
+- **DOI:** https://doi.org/10.1002/tcr.70261
+- **TOC graphic:** https://onlinelibrary.wiley.com/cms/asset/2a4d9fe7-6fae-45ca-8790-68466698350f/tcr70261-blkfxd-0001-m.png
+
+**AI-assisted Chinese summary**
+
+本文综述了过去二十年中硫和硒修饰的香豆素合成策略，重点讨论了通过环化和后期功能化构建香豆素框架的方法。文章强调了光化学和电化学方法作为替代传统热协议的激活策略，并指出含硫和硒的香豆素作为多功能杂环化合物的重要性。文章还分析了不同合成策略的底物范围、区域选择性、机理和现代技术应用。
+
+**Potential contributions (verify against the full paper)**
+- 系统回顾了硫和硒修饰香豆素的合成策略，涵盖过去二十年的44项文献。
+- 强调了光化学和电化学方法在替代传统热协议中的应用价值。
+- 分析了含硫和硒香豆素在分子反应性、电子特性及生物活性方面的潜在影响。
+
+**Research significance**
+
+该综述为硫和硒修饰香豆素的合成提供了全面的方法学总结，突出了光化学和电化学在激活策略中的作用，并揭示了这些化合物在分子反应性和生物活性方面的潜力。研究有助于推动该类化合物在药物开发和材料科学中的应用。
+
+### 7. Ligand-Induced Electronic Regulation of Cobalt(II) Phthalocyanine Enables Selective Hydroxylamine Electrosynthesis from Flue Gas
 
 - **Journal:** Journal of the American Chemical Society
 - **Publication date:** 2026-12-22
@@ -90,7 +148,7 @@ Carbonylative cross coupling provides direct access to ketones by integrating C-
 
 该研究为选择性电还原NO制备高附加值产物提供了新策略，通过配体诱导的电子调控，有效解决了过渡金属催化剂中过还原路径的挑战。该方法在低浓度NO烟气处理中展现出潜力，有助于实现氮氧化物的资源化利用，具有重要的环境和工业应用价值。
 
-### 5. Photocatalytic Radical Desaturation Enabled by Aryl Transfer for Stereocontrolled Synthesis of Unsaturated Amides
+### 8. Photocatalytic Radical Desaturation Enabled by Aryl Transfer for Stereocontrolled Synthesis of Unsaturated Amides
 
 - **Journal:** Organic Letters
 - **Publication date:** 2026-12-21
@@ -112,7 +170,7 @@ Carbonylative cross coupling provides direct access to ketones by integrating C-
 
 该方法为不饱和酰胺的立体控制合成提供了新的策略，通过光催化体系实现了脱饱和与芳香转移的协同作用，同时具有环境友好性。该方法具有广泛的应用前景，可进行多种衍生转化，为有机合成提供了新的工具。
 
-### 6. Catalytic Photoredox Cyclization–Bromination of Alkenes
+### 9. Catalytic Photoredox Cyclization–Bromination of Alkenes
 
 - **Journal:** Organic Letters
 - **Publication date:** 2026-12-21
@@ -125,7 +183,7 @@ Carbonylative cross coupling provides direct access to ketones by integrating C-
 
 Abstract Halogenated γ-lactones and γ-lactams are valuable synthetic building blocks, but transition-metal-catalyzed cyclization/halogenation routes to them are largely restricted to 1,1-disubstituted alkenes because of competing β-hydride elimination. Here, we report a metal-free cyclization/bromination of alkenyl α-bromoesters and α-bromoamides enabled by 1–2 mol % of the organic photocatalyst 4CzIPN under a visible-light blue LED. The reaction forms a C–C and a C–Br bond in a single step and accommodates 1,2-disubstituted aryl- and alkyl-substituted alkenes, a cyclic alkene, and terminal alkenes, delivering more than 20 brominated lactones and lactams.
 
-### 7. Copper-catalyzed regio- and stereoselective hydroalkynylation of terminal alkynes with activated internal alkynes
+### 10. Copper-catalyzed regio- and stereoselective hydroalkynylation of terminal alkynes with activated internal alkynes
 
 - **Journal:** Chemical Communications
 - **Publication date:** 2026-12-21
@@ -138,7 +196,33 @@ Abstract Halogenated γ-lactones and γ-lactams are valuable synthetic building 
 
 A copper-catalyzed hydroalkynylation of unactivated terminal donor alkynes with activated internal acceptor alkynes to conjugated enynes has been achieved for the first time. Employment of a copper catalyst in the presence of a phosphonate ligand allows for a highly regio- and stereoselective cross-coupling reaction. The atom-economical carbon–carbon bond formation protocol utilizes a non-noble metal catalyst system without the requisite prefunctionalization steps, enabling the formation of a variety of bifunctional 1,3-enyne molecules.
 
-### 8. Edge-Sharing Pt(IV)-Cu(II) Oxide Configuration-Induced Antiplanar Adsorption for Selective Electrooxidation of Aromatic Alcohols
+### 11. Photocatalytic Reductive Elimination From a Main Group Center
+
+- **Journal:** Angewandte Chemie International Edition
+- **Publication date:** 2026-12-21
+- **Relevance score:** 66
+- **Research tags:** Photocatalysis
+- **DOI:** https://doi.org/10.1002/anie.9244932
+- **TOC graphic:** https://onlinelibrary.wiley.com/cms/asset/ddec801a-c680-42e2-9caa-ca95f7cf9a7c/anie75707-gra-0001-m.png
+
+**Publisher / indexed abstract excerpt**
+
+Achieving “precious metal‐like” catalysis with earth abundant elements in one of the most pressing goals in modern sustainable chemistry. However, efforts to achieve this using main group elements are hampered by difficulty achieving the elementary steps required, especially reductive elimination. We show herein that efficient reductive elimination can be easily induced from a model main group complex via simple photoredox catalysis. ABSTRACT The development of “transition metal‐like” reactivity using earth‐abundant p‐block elements is one of the most prominent and challenging goals of contemporary main group chemistry. This difficulty is exemplified by the key, catalytically relevant bond‐forming step of reductive elimination which, while often facile for transition metals, is very difficult to achieve for most main group elements. Efforts to bridge this gap have typically focused on de
+
+### 12. Enantioselective Intramolecular Radical C─H Fluorination of N‐Fluoroamides by Non‐Enzymatic Chiral Iron Catalysis
+
+- **Journal:** Angewandte Chemie International Edition
+- **Publication date:** 2026-12-21
+- **Relevance score:** 64
+- **Research tags:** Fe Catalysis
+- **DOI:** https://doi.org/10.1002/anie.8640086
+- **TOC graphic:** https://onlinelibrary.wiley.com/cms/asset/921d5b1c-f7a3-442c-b85c-746ee9afa041/anie76259-gra-0001-m.png
+
+**Publisher / indexed abstract excerpt**
+
+A chiral iron(II) catalyst for enantioselective intramolecular radical C─H fluorination was developed. The reaction proceeds through enantioselective bimolecular homolytic substitution to afford the C─H-fluorinated amide with up to 96:4 er. Furthermore, a computational study elucidated the origin of the enantioselectivity. ABSTRACT Enantioselective C─H fluorination provides a powerful strategy for accessing optically active fluorinated molecules directly from ubiquitous C─H bonds, and radical-mediated approaches have attracted particular attention. In this study, we developed an intramolecular radical C─H fluorination of N -fluoroamides using a newly designed and synthesized chiral iron catalyst (FeX* 2 - 7 ), achieving enantioselectivities of up to 96:4. We further elucidated the origin of the stereoselectivity through DFT calculations. These findings represent a significant advance in 
+
+### 13. Edge-Sharing Pt(IV)-Cu(II) Oxide Configuration-Induced Antiplanar Adsorption for Selective Electrooxidation of Aromatic Alcohols
 
 - **Journal:** Journal of the American Chemical Society
 - **Publication date:** 2026-12-21
@@ -151,7 +235,33 @@ A copper-catalyzed hydroalkynylation of unactivated terminal donor alkynes with 
 
 Abstract The electrosynthesis of high value-added organic molecules remains fundamentally challenged due to the unfavorable reactant adsorption configuration and competitive overoxidation on conventional electrocatalysts. Herein, we report a rationally designed two-dimensional metastable trigonal phase platinum(IV)-copper(II) bimetallic oxide (Tri-PtCuO 3 ) (space group: P -3 m 1 (164)), consisting of edge-sharing [PtO 6 ] and [CuO 6 ] octahedral architectures for the selective electroconversion of benzyl alcohol (BA). Detailed kinetic studies reveal that the O–H bond cleavage in BA is the rate-determining step over Tri-PtCuO 3 , and the key oxygen-centered radical intermediates (Ph–CH 2 O·) are validated by high-resolution mass spectrometry (HR-MS). For comparison, the stable phase PtO 2 (α-PtO 2 ) proceeds through the cleavage of the C–H bond in BA to generate a carbon-centered radical
 
-### 9. Elucidating Moist Air-Induced Degradation of Sodium Iron Sulfate Cathode for Sodium-Ion Batteries
+### 14. Cofactor‐Inspired Second‐Sphere Engineering of Artificial Metalloenzymes for Neutral Ammonia Synthesis
+
+- **Journal:** Angewandte Chemie International Edition
+- **Publication date:** 2026-12-21
+- **Relevance score:** 61
+- **Research tags:** Electrochemistry
+- **DOI:** https://doi.org/10.1002/anie.2640104
+- **TOC graphic:** https://onlinelibrary.wiley.com/cms/asset/3ea198b5-3ed2-4dda-8a81-b6c2f74b4134/anie75727-gra-0001-m.png
+
+**Publisher / indexed abstract excerpt**
+
+A cofactor-inspired nanozyme featuring spatially coupled yet functionally differentiated catalytic sites within individual Cu clusters was developed for efficient neutral NO 3 RR and Zn−NO 3 − battery. Exposed Cu sites mimic nitrate reductase to promote nitrate activation and water dissociation, while adjacent [3Cu-1S] motifs orchestrate the second-sphere hydration microenvironment, facilitating PCET and active hydrogen relay during downstream nitrite hydrogenation. ABSTRACT Constructing artificial metalloenzymes with precisely positioned metal centers and tailored second-sphere microenvironments remains challenging in replicating the hierarchical catalytic functions of natural enzymes. Here, we report a cofactor-inspired second-sphere engineering strategy to construct an artificial nanozyme, CuS 1 /CN, featuring atomically defined [3Cu−1S] motifs selectively anchored to ultrasmall Cu cl
+
+### 15. Unexpected Azulene‐to‐Naphthalene Rearrangement Enables the Synthesis of Nanographenes with Tunable Two‐Photon Absorption
+
+- **Journal:** Angewandte Chemie International Edition
+- **Publication date:** 2026-12-21
+- **Relevance score:** 59
+- **Research tags:** Electrochemistry
+- **DOI:** https://doi.org/10.1002/anie.8651160
+- **TOC graphic:** https://onlinelibrary.wiley.com/cms/asset/15adba28-c4f7-4952-b78b-c1653755f9d6/anie74830-gra-0001-m.png
+
+**Publisher / indexed abstract excerpt**
+
+Azulene-to-naphthalene rearrangements typically demand harsh conditions, limiting their synthetic utility. Here, an unexpected azulene-to-phenanthrene rearrangement occurs during Scholl reaction via a proton-promoted arenium-ion pathway, enabling efficient synthesis of nanographenes with tunable TPA (up to 1239 GM). This work unveils a new azulene-to-naphthalene rearrangement route and a strategy for effectively enhancing TPA capabilities. ABSTRACT Azulene, a constitutional isomer of naphthalene, has long been regarded as a stable building block for constructing defect-containing nanographenes and azulene-to-naphthalene rearrangements generally require harsh conditions. In this study, we report an unexpected azulene-to-phenanthrene rearrangement during the Scholl reaction of tetraarylated biazulene precursors. Combined experimental and computational studies suggest that this transformati
+
+### 16. Elucidating Moist Air-Induced Degradation of Sodium Iron Sulfate Cathode for Sodium-Ion Batteries
 
 - **Journal:** Journal of the American Chemical Society
 - **Publication date:** 2026-12-22
@@ -164,7 +274,7 @@ Abstract The electrosynthesis of high value-added organic molecules remains fund
 
 Abstract Moisture sensitivity severely limits the processing and practical deployment of alluaudite sodium iron sulfate cathode, yet how interfacial hydration evolves into irreversible structural failure remains poorly understood. Here, we elucidate how interfacial hydration initiates and drives the structural degradation of Na 2+2δ Fe 2−δ (SO 4 ) 3 (NFS) cathode. Atmosphere-decoupling experiments identify H 2 O, rather than O 2 or CO 2 , as the dominant degradation trigger. Time-resolved structural characterization and atomistic simulations reveal that interfacial hydration initially perturbs the local Na coordination environment near the surface, induces rearrangement of the Na sublattice, and is accompanied by a progressive loss of local Fe–O coordination order. As hydration proceeds, these localized perturbations further trigger Na/Fe redistribution and multiphase reconstruction, lea
 
-### 10. Mechanochemically Accelerated Cross-Coupling of Pinacol Alkylboronates
+### 17. Mechanochemically Accelerated Cross-Coupling of Pinacol Alkylboronates
 
 - **Journal:** Organic Letters
 - **Publication date:** 2026-12-21
@@ -177,7 +287,7 @@ Abstract Moisture sensitivity severely limits the processing and practical deplo
 
 Abstract Cross-coupling of pinacol alkylboronates with aryl halides in the presence of palladium catalysis provides an effective strategy for the formation of C(sp 3 )–C(sp 2 ) bonds. However, conventional conditions usually require prolonged reaction times (∼48 h), inert-gas techniques, significant amounts of solvents, and strong bases, which are incompatible with base-sensitive functional groups. Herein, we report the first mechanochemical protocol using ball milling that addresses these drawbacks in alkylboron cross-coupling. The reactions were dramatically accelerated by mechanochemistry and were completed within 60 min for most substrates to afford the corresponding products in good to high yields. Importantly, the entire experimental procedure could be conducted under ambient atmospheric conditions without the need for substantial quantities of anhydrous organic solvents. Furthermo
 
-### 11. Correction to “Copper-Mediated Sulfimidations of Benzylic C(sp3)−H Bonds”
+### 18. Correction to “Copper-Mediated Sulfimidations of Benzylic C(sp3)−H Bonds”
 
 - **Journal:** The Journal of Organic Chemistry
 - **Publication date:** 2026-12-21
@@ -189,7 +299,7 @@ Abstract Cross-coupling of pinacol alkylboronates with aryl halides in the prese
 
 National Natural Science Foundation of China10.13039/50110000180922101106Lingnan Normal University10.13039/501100014907ZL2021026
 
-### 12. Light-Controlled Superchaotropic Binding: Polyoxometalates Impart Photoresponsivity to Cellulose Ethers in Water
+### 19. Light-Controlled Superchaotropic Binding: Polyoxometalates Impart Photoresponsivity to Cellulose Ethers in Water
 
 - **Journal:** ChemRxiv
 - **Publication date:** 2026-12-21
@@ -210,7 +320,7 @@ National Natural Science Foundation of China10.13039/50110000180922101106Lingnan
 
 该研究为非离子性软材料赋予光响应性提供了一种通用设计原则，无需共价修饰。通过光响应性POM/纤维素醚体系，实现了粘度、凝胶-溶剂转变以及自修复、可注射等特性，拓展了光响应材料在软物质领域的应用潜力。
 
-### 13. Surface Functionalization with Redox-active Molecular Layers based on Viologens: Towards Applications in Molecular Electronics
+### 20. Surface Functionalization with Redox-active Molecular Layers based on Viologens: Towards Applications in Molecular Electronics
 
 - **Journal:** ChemRxiv
 - **Publication date:** 2026-12-21
@@ -231,7 +341,7 @@ National Natural Science Foundation of China10.13039/50110000180922101106Lingnan
 
 该研究为分子电子学领域提供了新的材料基础和方法学支持，通过利用viologens的电化学和光化学特性，开发了具有潜在应用价值的分子层结构。研究不仅揭示了电荷传输机制，还为未来在电流整流、导电开关和记忆设备等领域的应用提供了理论和技术基础。
 
-### 14. Benchmarking DFT for Photoredox Potentials of Transition-Metal Photocatalysts
+### 21. Benchmarking DFT for Photoredox Potentials of Transition-Metal Photocatalysts
 
 - **Journal:** ChemRxiv
 - **Publication date:** 2026-12-21
@@ -243,7 +353,7 @@ National Natural Science Foundation of China10.13039/50110000180922101106Lingnan
 
 Visible-light photocatalysts can initiate organic transformations by transferring an electron to or from a substrate under mild conditions. Photoexcitation makes a photocatalyst a stronger electron donor and acceptor than its ground-state counterpart. However, predicting the extent of these changes requires an accurate 0–0 excitation energy (E0-0) as well as the ground-state oxidation (E◦ ox) and reduction (E◦ red) potentials. In this work, we benchmarked 21 density functional theory methods relative to experimental reference values for 47 Ir(III), eight Os(II) and three Pt(II) complexes. The 21 methods span several rungs of Jacob’s ladder, from GGAs and meta-GGAs to global and range-separated hybrids. Among methods without range separation, increasing Hartree–Fock exchange generally reduced the underestimation of E0-0 for Ir, with little change in the mean signed error for Os. Across th
 
-### 15. Spatiotemporal programming for sustainable urea electrosynthesis via electrochemical carbon capture
+### 22. Spatiotemporal programming for sustainable urea electrosynthesis via electrochemical carbon capture
 
 - **Journal:** Nature Communications
 - **Publication date:** 2026-12-21
@@ -255,7 +365,7 @@ Visible-light photocatalysts can initiate organic transformations by transferrin
 
 Nature Communications, Published online: 21 December 2026; doi:10.1038/s41467-026-80780-6 Electrocatalytic coupling of carbon dioxide and nitrate offers a sustainable route to urea synthesis. Here, the authors report a pulsed electrochemical carbon capture strategy to enrich carbon dioxide near active sites and coordinate reactive intermediate generation for urea synthesis.
 
-### 16. Modular access to α,α-diaryl-substituted amides via organophotoredox-catalyzed cross-coupling of oxamic acid derivatives with para -quinone methides
+### 23. Modular access to α,α-diaryl-substituted amides via organophotoredox-catalyzed cross-coupling of oxamic acid derivatives with para -quinone methides
 
 - **Journal:** Chemical Communications
 - **Publication date:** 2026-12-21
@@ -268,7 +378,19 @@ Nature Communications, Published online: 21 December 2026; doi:10.1038/s41467-02
 
 Herein, we present a novel and efficient platform that expands the chemical library of α,α-diaryl substituted amides by employing para -quinone methides ( p -QMs) and oxamic acid derivatives as fundamental synthons. This protocol features mild, metal-free conditions and operational simplicity, providing a versatile and modular route to functionally enriched molecular frameworks. Preliminary mechanistic studies revealed that the excited state of 4CzIPN mainly undergoes an oxidative quenching process.
 
-### 17. Nitrogen Atom Insertion Enables Backbone Amine Functionalization of Polyethylene
+### 24. Water-tolerant Frustrated Lewis Pair Catalysis: Reductive Functionalization of N-Heteroarenes through Interrupted Reduction by Nucleophilic Substitution
+
+- **Journal:** ChemRxiv
+- **Publication date:** 2026-12-22
+- **Relevance score:** 54
+- **Research tags:** Boron Chemistry
+- **DOI:** https://doi.org/10.26434/chemrxiv.15014722/v1
+
+**Publisher / indexed abstract excerpt**
+
+Developing borane/N-heteroarene centred water-tolerant frustrated Lewis pair (FLP) systems remains a formidable challenge. Herein, we report a systematic Lewis base (LB) modification strategy that introduces electron-withdrawing leaving groups, such as chlorine, at the α-position of N-heteroarenes, enabling B(C6F5)3catalysed hydrosilylation under moisture conditions. This structural modification suppresses the Lewis basicity while enhancing the Brønsted acidity of its conjugate acid, potentially facilitating the reversible deprotonation of the H2O·B(C6F5)3 adduct and preventing catalyst poisoning under moisture. Furthermore, the chlorine substituent serves as a leaving group at a later stage, interrupting the conventional complete-reduction pathway via nucleophilic substitution with H2O or ArNH2, affording a functionalized heterocycle, such as a lactam or cyclic amidine, in a single step
+
+### 25. Nitrogen Atom Insertion Enables Backbone Amine Functionalization of Polyethylene
 
 - **Journal:** ChemRxiv
 - **Publication date:** 2026-12-21
@@ -279,56 +401,6 @@ Herein, we present a novel and efficient platform that expands the chemical libr
 **Publisher / indexed abstract excerpt**
 
 Introducing functional groups into polyethylene (PE) can expand its functionality, but preserving PE-like crystallization and material properties remains challenging. Incorporating secondary amines into the PE backbone is particularly difficult owing to limited synthetic methods. Here, we report a backbone-editing strategy enabling nitrogen atom insertion into PE to access semicrystalline polyamines containing isolated secondary amine linkages. Starting from PE bearing isolated ketone groups, a one-pot alkyl migration and hydride reduction sequence following oxime formation introduces backbone nitrogen without substantial molecular-weight reduction. The resulting polymers retain PE-type crystallinity and mechanical properties comparable to high-density polyethylene. Solid-state NMR and X-ray scattering analyses indicate partial incorporation of amine groups into crystalline domains. Thes
-
-### 18. Computational Insights into the Mechanism of the Radical SAM Enzyme Aminofutalosine Synthase (MqnE) Involved in Futalosine-Dependent Menaquinone Biosynthesis
-
-- **Journal:** ACS Omega
-- **Publication date:** 2026-12-21
-- **Relevance score:** 54
-- **Research tags:** Decarboxylative Coupling
-- **DOI:** https://doi.org/10.1021/acsomega.6c12797
-- **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c12797/1/ao6c12797_0011.png?Expires=2147483647&Signature=uwcDbdgR4EpbDtAF9rcw5ide5hDEBGHPL8FuYzhajhUAGlzOP~75c3qCwJWrfHXXyefeE4dbiK84igLj2Re4w9qa5TS-3xByl2PE4Hq~3TvkHgzKk1icJFH5HV29F1DB862iYVJTD7dpCynl3IGr~9fh5pwILlyCqB3sM1c1QjMC5CZQIfy71~PflaPmobrH8IhcC5NHqO1az1nPO9NKv3GTOlDrS102wTcZJW5Qtpfzq6t0IhE1YDJo7GXo4X7G7AX3VQr8-MHvcazYksWXx7M8S~VYQkT6IYK5nVI87uHT9-MmufOjLqHAW9SciZH-dnBCU4268vWvSYgguzKkEg__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
-
-**Publisher / indexed abstract excerpt**
-
-Abstract Aminofutalosine synthase (MqnE) is a radical SAM enzyme that catalyzes the key conversion of 3-[(1-carboxyvinyl)oxy]benzoic acid (DHC) to aminofutalosine in futalosine-dependent menaquinone biosynthesis. This radical-triggered reaction not only contains the C–C bond formation between the vinyl of DHC and 5′-deoxyadenosyl (5′-dA·) radical but also involves the C–O/C–C bond cleavage. It is unprecedented for common SAM enzymes because they typically trigger the reaction by hydrogen abstraction rather than addition to a double bond. In this work, we constructed the reactant model based on the crystal structure and performed QM/MM calculations to illuminate the catalytic mechanism of MqnE. Our calculations reveal that it is the three functional groups of substrate (DHC), including the vinyl, benzene ring and carboxyl that determine the reaction type and the complex conversion of subs
-
-### 19. 1 Structure-guided Design and Synthesis of Diarylheptanoids as Potential Connexin Hemichannel Blockers
-
-- **Journal:** ChemRxiv
-- **Publication date:** 2026-12-21
-- **Relevance score:** 48
-- **Research tags:** Skeletal Editing
-- **DOI:** https://doi.org/10.26434/chemrxiv.15014509/v1
-
-**Publisher / indexed abstract excerpt**
-
-Connexin hemichannels (Cx-HCs) are hexameric transmembrane channels that connect the cytosol to the extracellular space and whose aberrant opening contributes to inflammation and tissue damage. Small molecules able to block Cx-HCs are of interest both as pharmacological tools and as potential therapeutic leads, but the inhibitors available so far suffer from limited potency and poorly defined mechanisms of action. Starting from CVB4-57, a diarylheptanoid previously identified in our laboratory as a Cx26-HC blocker, a structure-guided approach was used to design a focused series of twenty analogs. Molecular docking was performed on the Cx26 structure 7QEV, used here as a structural template representative of the conserved N-terminal helix region of connexins rather than as a model of isoform selectivity, and was combined with the prediction of drug-like properties. Modifications were intr
-
-### 20. Ligand-Gated Double Hydroboration of α,β-Unsaturated Systems: Chemodivergent Access to Allylic Alcohols/Amines and 1,3-Diols/Amino Alcohols
-
-- **Journal:** ChemRxiv
-- **Publication date:** 2026-12-21
-- **Relevance score:** 48
-- **Research tags:** Boron Chemistry
-- **DOI:** https://doi.org/10.26434/chemrxiv.15014510/v1
-
-**Publisher / indexed abstract excerpt**
-
-Controlled hydroelementation (E ≠ H) cascades of α,β-unsaturated carbonyls and imines offer a direct, atom-economic gateway to allylic alcohols, amines, and their saturated derivatives bearing versatile sp3 C-E bonds (E = B, Si, etc.). Herein, we report a cobalt-catalyzed cascading hydroboration of these conjugated substrates operating under strict kinetic differentiation. This protocol enables the divergent synthesis of allylic products via an initial 1,2-selective hydroboration, or γ-borylated saturated alcohols and amines through a subsequent regioselective hydroboration step, by modulating the HBpin stoichiometry (1 or 3 equiv) and selecting optimal ligand systems. Extending this strategy to the asymmetric double hydroboration of enimines using a chiral phosphine ligand provides direct access to enantioenriched 1,3-aminoalcohols in moderate-to-good yields. Mechanistic investigations 
-
-### 21. Triarylbismuth( v )-enabled electron donor–acceptor activation for photocatalyst-free sulfonylative spirocyclization of bicyclo[1.1.0]butanes
-
-- **Journal:** Chemical Communications
-- **Publication date:** 2026-12-21
-- **Relevance score:** 48
-- **Research tags:** Photocatalysis
-- **DOI:** https://doi.org/10.1039/d6cc05428e
-- **TOC graphic:** https://rscj.silverchair-cdn.com/rscj/content_public/journal/cc/pap/10.1039_d6cc05428e/1/m_d6cc05428e-ga.png?Expires=2147483647&Signature=f9g~LRhiiIZKqOVPCO-UYjX5~RX5gJ5sRb2srXKQYt1emmFpZNIv9FY9MQPtgl-bJp6ayrVSiXE3sCxTqFXo0RxdV8aL0xqP2P2dM5rgfY8NZPs8XKALVV4P7VUdtEBVDwgIY~BZQ5iNnPUboB-x-6HcYOrnwEJ6PNQU7wfJyi10QccgSDaSf25VmfJ35xmN6~myZMUbvdDxfhYjbwQ0qmi13zhbHbEIb7Q3rplIhfhoMNve62Uia6Smuxlz~eJHUt7Uks7zlNg4zbU7N7cjG2o5vkx7C3Iepm~69bGqTsNm66AKmau9GbqWMxxpdsctOQu3R9jXnYK-l5Cmu5Nx~w__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
-
-**Publisher / indexed abstract excerpt**
-
-Herein, we report a triarylbismuth(V)-enabled electron donor–acceptor (EDA) activation strategy for the photocatalyst-free visible-light-induced sulfonylative spirocyclization of bicyclo[1.1.0]butanes (BCBs). Unlike their conventional role as aryl-radical precursors, triarylbismuth(V) reagents form a photoactive EDA complex with DABCO, enabling radical generation under visible light without an external photocatalyst. Using DABSO as a sulfur dioxide surrogate, this protocol proceeds under mild conditions with broad functional-group tolerance, affording diverse sulfonyl-containing spirocycles. This work identifies triarylbismuth reagents as a new class of EDA-active radical precursors and expands the utility of main-group-mediated EDA activation in visible-light synthesis.
 
 ## Interpretation notes
 
