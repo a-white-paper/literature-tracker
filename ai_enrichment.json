@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "model": "Qwen3-4B-Q4_K_M",
   "papers": {
     "10.1021/acs.orglett.6c04080": {
@@ -1264,6 +1264,69 @@
       "source_fingerprint": "97f04620900c21f958a0879d68f90bfa2a105892f2d72b5bfb570d2604d80f2b",
       "model": "Qwen3-4B-Q4_K_M",
       "updated_at": "2026-12-21T20:49:53.411691+00:00"
+    },
+    "10.1021/acs.accounts.6c00760": {
+      "summary_zh": "该综述总结了过去十年中开发双金属催化实现立体异构控制的成果。研究从邻近立体中心开始，通过Ir/Zn、Ir/Cu等双金属体系实现了立体异构的偶联反应。随后扩展到非邻近立体中心，通过Pd/Cu催化实现了更远距离的立体控制。最后，研究进一步拓展到同时控制烯烃几何构型和中心手性，实现了四种立体异构体的高效合成。双金属催化通过协调两个催化剂的活性，实现了对反应中间体的精准调控，为复杂分子的立体异构合成提供了新方法。",
+      "novelty_points": [
+        "开发了双金属催化体系，实现对多个立体中心的立体异构控制",
+        "通过双金属催化剂的协同作用，实现了对反应中间体的精准调控",
+        "拓展了立体控制的范围，从邻近到非邻近立体中心，再到几何构型与手性的联合控制"
+      ],
+      "significance_zh": "该研究展示了双金属催化在立体异构合成中的强大潜力，为复杂分子的立体异构多样性提供了新的方法学支持。通过双金属催化剂的协同作用，实现了对多个立体中心的精准控制，为药物化学、化学生物学和材料科学中的立体异构分子合成提供了新的思路和工具。",
+      "caveats_zh": [
+        "摘要未明确说明具体反应条件和催化剂配比的优化细节",
+        "未提及双金属催化体系在不同底物上的适用范围和选择性差异",
+        "未提供关于反应机理中双金属催化剂协同作用的具体分子层面解释"
+      ],
+      "title": "Stereodivergent Control of Multiple Stereochemical Elements by Bimetallic Catalysis",
+      "journal": "Accounts of Chemical Research",
+      "date": "2026-12-21",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "9a7e05260c1f1c9457651df5a69324708201c998e51d25089b41303ddebf3087",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-22T05:20:13.738343+00:00"
+    },
+    "10.1021/jacs.6c21147": {
+      "summary_zh": "该研究展示了一种通过配体诱导电子调控钴(II)卟啉配合物的策略，实现了对硝酸氮（NO）的选择性电还原，生成羟胺（NH₂OH）。通过调节外围功能基团（-COOH、-NH₂和-H），精确调控了Co中心的电子结构，有效抑制了过还原路径，提高了NH₂OH的法拉第效率。实验表明，在模拟烟气中仅含1000 ppm NO时，-COOH修饰的CoPc仍能实现68.9%的NH₂OH法拉第效率。",
+      "novelty_points": [
+        "通过配体修饰调控钴卟啉配合物的电子结构，实现对NO吸附和反应选择性的精准控制",
+        "−COOH功能化显著削弱NO的结合，抑制N–O裂解和深度质子化路径",
+        "在低浓度NO（1000 ppm）模拟烟气中仍保持较高的NH₂OH法拉第效率"
+      ],
+      "significance_zh": "该研究为选择性电还原NO制备高附加值产物提供了新策略，通过配体诱导的电子调控，有效解决了过渡金属催化剂中过还原路径的挑战。该方法在低浓度NO烟气处理中展现出潜力，有助于实现氮氧化物的资源化利用，具有重要的环境和工业应用价值。",
+      "caveats_zh": [
+        "实验条件中的NO浓度（5 vol%）与实际烟气中低浓度（1000 ppm）的差异可能影响结果的普适性",
+        "−COOH修饰对Co中心电子结构的具体影响机制仍需进一步验证",
+        "实际工业应用中需考虑烟气中其他成分对催化剂性能的干扰"
+      ],
+      "title": "Ligand-Induced Electronic Regulation of Cobalt(II) Phthalocyanine Enables Selective Hydroxylamine Electrosynthesis from Flue Gas",
+      "journal": "Journal of the American Chemical Society",
+      "date": "2026-12-22",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "3cd30462fe1c1e10d51fc58072e323a53ab93a067f5a876496cf551a75c064ab",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-22T05:20:51.514695+00:00"
+    },
+    "10.1021/acs.orglett.6c05242": {
+      "summary_zh": "本文报道了一种光催化体系，通过芳香转移和脱饱和的协同作用，实现α,β-不饱和芳基取代三级酰胺的立体控制合成。该方法以分子氢作为唯一副产物，且通过光引发的重排反应可选择性地将E型转化为Z型。该方法具有广泛的应用前景，可进行多种衍生转化。",
+      "novelty_points": [
+        "光催化体系实现脱饱和与芳香转移的协同作用",
+        "通过光引发的重排反应实现E-Z构型的立体选择性转化",
+        "以分子氢作为唯一副产物，具有环境友好优势"
+      ],
+      "significance_zh": "该方法为不饱和酰胺的立体控制合成提供了新的策略，通过光催化体系实现了脱饱和与芳香转移的协同作用，同时具有环境友好性。该方法具有广泛的应用前景，可进行多种衍生转化，为有机合成提供了新的工具。",
+      "caveats_zh": [
+        "光催化剂的具体作用机制尚需进一步明确",
+        "反应条件的优化及底物范围仍需通过完整实验验证",
+        "产物立体构型的控制是否适用于所有底物仍需进一步确认"
+      ],
+      "title": "Photocatalytic Radical Desaturation Enabled by Aryl Transfer for Stereocontrolled Synthesis of Unsaturated Amides",
+      "journal": "Organic Letters",
+      "date": "2026-12-21",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "cf39368afc4ac7a64f3a46bc7cef0a98633f59a41229148fa5c1b7957360e3ff",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-22T05:21:16.630708+00:00"
     }
   }
 }
