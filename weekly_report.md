@@ -1,13 +1,13 @@
 # Literature Tracker — Weekly Literature Report
 
 **Reporting period:** 2026-12-21 to 2026-12-27
-**Papers in archive for this period:** 45
+**Papers in archive for this period:** 51
 
 ## Research-topic distribution
-- Photocatalysis: 20
-- Electrochemistry: 12
-- Boron Chemistry: 6
-- Cu Catalysis: 6
+- Photocatalysis: 23
+- Electrochemistry: 13
+- Boron Chemistry: 7
+- Cu Catalysis: 7
 - Decarboxylative Coupling: 5
 - Skeletal Editing: 3
 - Fe Catalysis: 2
@@ -268,9 +268,18 @@ A rhodium-catalyzed skeletal editing strategy enables direct conversion of pyraz
 - **DOI:** https://doi.org/10.1021/jacs.6c16175
 - **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c16175/1/ja6c16175_0005.png?Expires=2147483647&Signature=MXnBTjlGNsAuZzSFvowKXev7jAj1EngZedef5rWFbizaVnf42O-9txyUJAF6j22lqdS7FcApnzr33pxRp1jeXVfQCbsbAWhMyftLGCFDVJss-OwLeRipJs7BMjgbcmq99mVzVy4k5cU017Z3jBOXIvQeqrxPSaedqJieD6hVU19F9I8gW8~YWfC0k0tnTDl~AZ5IUmvYaYz8tulOzUJbrNHRnhk2QLkMSuAal20TQouMhgUmN0MXYTIXZMSFyqOn37Z~ZWbY3X0HpVsWsCPTEJf8XlOpBi1if29rxCx3ZDaRQjBT28t701LnGo2uSILsNOtDSRWz7vXS8bIqafX07w__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
 
-**Publisher / indexed abstract excerpt**
+**AI-assisted Chinese summary**
 
-Abstract Electrochemical CO 2 reduction on Cu catalysts offers a promising strategy for producing multicarbon oxygenates, yet the elementary C–C coupling pathways governing oxygenate formation remain elusive. Here, we construct an Ag-modified Cu interface as a model platform to elucidate how interfacial regulation influences C–C bond formation during CO 2 electroreduction. In-situ attenuated total reflectance surface-enhanced infrared absorption spectroscopy (ATR-SEIRAS), combined with isotope-labeling experiments, reveals the potential-dependent evolution of CO-derived and hydrogenated carbon intermediates at the Ag–Cu interface. The incorporation of Ag reorganizes the local intermediate environment by redistributing adsorbed CO toward Cu terrace sites and creates an interfacial configuration favorable for CH x -CO coupling, leading to enhanced multicarbon oxygenate formation. Density f
+该研究通过构建Ag修饰的Cu界面，揭示了在CO₂电还原过程中，Ag对C–C键形成路径的调控作用。结合原位ATR-SEIRAS和同位素标记实验，发现Ag通过重新分布吸附CO到Cu台阶位，优化了中间体环境，促进CHx-CO耦合，从而增强多碳氧醇的生成。DFT计算和分子动力学模拟进一步表明，Ag通过电子和几何调控邻近Cu位点，降低了耦合路径的动能障碍。
+
+**Potential contributions (verify against the full paper)**
+- 揭示Ag对CO₂电还原中C–C耦合路径的调控机制
+- 通过原位光谱和同位素标记实验明确中间体演化过程
+- DFT计算与分子动力学模拟证实Ag对耦合路径的动能影响
+
+**Research significance**
+
+本研究阐明了Ag在CO₂电还原中作为C–C耦合路径调控剂的作用，为设计高效催化剂提供理论依据。通过揭示Ag对中间体环境的重新组织，为实现选择性生成多碳氧醇提供新思路，有助于推动CO₂电还原技术在可持续能源领域的应用。
 
 ### 14. Heterogeneous α-Fe 2 O 3 /pyridine N -oxide LMCT photocatalysis for C(sp 3 )–H functionalizations
 
@@ -281,9 +290,18 @@ Abstract Electrochemical CO 2 reduction on Cu catalysts offers a promising strat
 - **DOI:** https://doi.org/10.1039/d6gc07019a
 - **TOC graphic:** https://rscj.silverchair-cdn.com/rscj/content_public/journal/gc/pap/10.1039_d6gc07019a/1/m_d6gc07019a-ga.png?Expires=2147483647&Signature=oUMQgq-Q35wmG23~mVtIqDKq67-X6h2ifoK771k~M74wOYtD3KuEiXqcgLFVvaWVVAkgpWKbuMcDyoO7Wydu6dDHHMjDEDfkcBgDHx-DXZkKI~AD99xcPxEPmi66LuyfPo2b-ghePL~VxQFHQ1uw0oy41o7-c44wfNIXr5LA3GerdtzFmjtOoVJqHwCxhFVMOxNiZCg9qYBWsFqb-d6DUlzlF4EAhdO7kMjQYq6PgAp7h1yVlAPZjSyJfjoinfFkTdkhc5VaktGx5Uqb~YA7T50PuAscypEHWzZKbD7tEmWGKRcIcxGq0opC18PjrnF5yPEFqc1XSb68ux7MpmIenA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
 
-**Publisher / indexed abstract excerpt**
+**AI-assisted Chinese summary**
 
-Ligand-to-metal charge transfer (LMCT) photocatalysis has attracted substantial attention in recent years; however, its synthetic applications based on heterogeneous catalysts remain underdeveloped. Herein, we report an Earth-abundant α-Fe 2 O 3 -based heterogeneous photocatalytic platform for LMCT activation of pyridine N -oxides. The system enables pyridine N -oxy radical-mediated C(sp 3 )–H alkylation, hydrazination, thiolation, and Minisci-type heteroarylation across a broad range of unactivated and activated C–H substrates. By exploiting the heterogeneous α-Fe 2 O 3 /pyridine N -oxide LMCT catalysts, ortho -alkylation of pyridine N -oxides with alkynes was also accomplished. Radical-trapping experiments support the involvement of radical intermediates, while wavelength-dependent reactivity and UV–vis absorption studies are consistent with interfacial LMCT. Moreover, the heterogeneou
+本文报道了一种基于α-Fe₂O₃的异质光催化剂，用于通过LMCT机制活化吡啶N-氧化物，实现多种C(sp³)-H的官能化反应。该催化剂在多种未活化和活化的C-H底物上表现出广泛的适用性，包括烷基化、肼化、硫醇化和Minisci型异芳香化反应。此外，催化剂可重复使用六次，性能和晶体结构均保持稳定。
+
+**Potential contributions (verify against the full paper)**
+- 开发了一种基于α-Fe₂O₃的异质光催化剂，用于LMCT活化吡啶N-氧化物
+- 实现了多种C(sp³)-H官能化反应的高效转化，适用于广泛种类的C-H底物
+- 催化剂在六次循环后仍保持良好的催化性能和晶体结构
+
+**Research significance**
+
+该研究通过异质光催化剂实现了多种C-H官能化反应，为可持续合成提供了新方法。基于地球丰富资源的α-Fe₂O₃催化剂具有良好的可回收性和稳定性，为工业应用提供了潜在价值。
 
 ### 15. Photocatalytic Radical Desaturation Enabled by Aryl Transfer for Stereocontrolled Synthesis of Unsaturated Amides
 
@@ -355,9 +373,18 @@ Achieving “precious metal‐like” catalysis with earth abundant elements in 
 - **DOI:** https://doi.org/10.1021/acscatal.6c09130
 - **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/accacs/pap/10.1021_acscatal.6c09130/1/cs-2026-09130z_0007.svg?Expires=2147483647&Signature=NAcxLki8bNkQ7OyzeSOHUohPLRn-ilxyAqSkY-fPDNCOzPk~FWQPhS1VW7eZcf6lLBBbCYPz4OP4yUMm6v2aVZ0e6fIZy7oFN~hdS3oTlQFD8sbbYI~o6iDTOaFB8JG06tUzyFwbTsOpw8wG1-ulY1tO9CEnnRcgrZ-ubLqqRq2MLHIo75zy5e~V~YqESw~uH79xsTqEVXG7DZZpEDa0NQm635LdBknGKrNi7KoRHl-npdZYpXKkZ6hUcVhlmb01W4a4gbbdEj~QvzmN4tFTcplY4oDvWB4WpS0FzaWHx09uUq4C6lcpvAgL7EqIE7WyxcUyMZY2UC9VvPsdhtTe5g__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
 
-**Publisher / indexed abstract excerpt**
+**AI-assisted Chinese summary**
 
-Abstract Carbon-chain extension enables systematic modification of molecular frameworks, yet general two-carbon homologation of alcohols remains underdeveloped. Herein, we report a divergent two-carbon extension of primary, secondary, and tertiary alcohols through a radical–polar relay. Photocatalytic radical C–O bond cleavage merged with a vinylsulfonium salt enabled a subsequent nucleophilic substitution to afford divergent two-carbon insertion products with oxygen-, nitrogen-, sulfur-, and carbon-based nucleophiles. The method tolerates alkenes, esters, carbamates, acetals, and complex molecular frameworks. Both two-carbon and formal three-carbon homologation of alcohols are demonstrated. Intramolecular substitution provides substituted pyrrolidines or piperidine from amino alcohols. Quick access to fluspirilene, pimozide, and lidoflazine from 2,2-bis-4-fluorophenyl ethanol further de
+本文报道了一种通过光催化自由基-极性接力实现醇的分歧两碳延伸的方法。该方法能够将一级、二级和三级醇转化为含氧、氮、硫和碳的分歧两碳插入产物，并兼容多种官能团和复杂分子框架。同时，该方法也实现了两碳和三碳的醇延伸，并能生成取代的吡咯烷或哌啶。该方法在合成药物如氟西泮、吡莫嗪和利多氟烷方面表现出良好的应用前景。
+
+**Potential contributions (verify against the full paper)**
+- 开发了一种通过自由基-极性接力实现醇的分歧两碳延伸的新方法
+- 实现了对多种官能团和复杂分子框架的兼容性
+- 展示了两碳和三碳醇延伸的广泛适用性
+
+**Research significance**
+
+该方法为醇的系统性修饰提供了新的策略，能够生成多种类型的两碳插入产物，拓展了醇的化学转化范围。同时，该方法在药物合成中的应用也展示了其重要的实用价值。
 
 ### 20. Enantioselective Intramolecular Radical C─H Fluorination of N‐Fluoroamides by Non‐Enzymatic Chiral Iron Catalysis
 
@@ -407,35 +434,51 @@ A cofactor-inspired nanozyme featuring spatially coupled yet functionally differ
 - **DOI:** https://doi.org/10.1039/d6gc06381k
 - **TOC graphic:** https://rscj.silverchair-cdn.com/rscj/content_public/journal/gc/pap/10.1039_d6gc06381k/1/m_d6gc06381k-ga.png?Expires=2147483647&Signature=4D~FpMW8Tgf0PV2Mqw-L8MfqzygGrnKbjPa~052dc1j7G9IJWQ0lkjLJQdcfp3zigcTSuhHkj~Car1aUXZ09KM2hWWhItH9dqcgOf3~Jqqmdlw29-lZc~5YS97w0sWoySI4mJf4pssYHOMBLWcaBsogu5aLCPi4TfRK8u6QBYi9RRiX8yKrqv-RXGbDFrDeOHt7vNhVQEUKWpgVQaUTU4XkslHlr1iGC4rRH4ecLO~-GRp2Niz~H0Uei8dDEjXKA5Otz3wcaSkE2dAklVRYIlr8N2SKXdgezFFEfOrA~DpLqtoQSkWenJuiLOzfxdm1tAPMX-WszdPVBujbrl5rvRQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
 
-**Publisher / indexed abstract excerpt**
+**AI-assisted Chinese summary**
 
-Electrochemically driven organic transformations have emerged as a versatile approach for developing more sustainable synthetic methods, offering precise control over redox processes while replacing stoichiometric oxidants with electricity. In this context, an efficient electrochemical strategy for the generation of highly reactive o -quinonediimines from readily available o -phenylenediamines is reported. Anodic oxidation enables their in situ formation and subsequent cycloaddition with diverse alkenes, affording valuable tetrahydroquinoxaline cycloadducts in good to excellent yields. The broad substrate scope, together with the successful derivatization of the products, highlights the synthetic utility of this approach.
+本文报道了一种电化学策略，通过氧化生成高反应性的对-醌二亚胺，并与多种烯烃进行异构二烯加成反应，高效合成对-四氢喹唑啉环加成物。该方法利用电化学替代传统氧化剂，具有高产率和广泛底物适用性，展示了其在绿色合成中的潜力。
 
-### 24. Unexpected Azulene‐to‐Naphthalene Rearrangement Enables the Synthesis of Nanographenes with Tunable Two‐Photon Absorption
+**Potential contributions (verify against the full paper)**
+- 利用电化学方法生成高反应性的对-醌二亚胺
+- 实现对-醌二亚胺与多种烯烃的高效异构二烯加成反应
+- 合成的产物可进一步衍生化，显示广泛的应用价值
 
-- **Journal:** Angewandte Chemie International Edition
-- **Publication date:** 2026-12-21
-- **Relevance score:** 59
-- **Research tags:** Electrochemistry
-- **DOI:** https://doi.org/10.1002/anie.8651160
-- **TOC graphic:** https://onlinelibrary.wiley.com/cms/asset/15adba28-c4f7-4952-b78b-c1653755f9d6/anie74830-gra-0001-m.png
+**Research significance**
 
-**Publisher / indexed abstract excerpt**
+该研究提供了一种新的电化学驱动合成方法，通过氧化生成高反应性中间体，实现对多种烯烃的高效加成反应，生成有价值的环加成产物。这种方法具有环境友好、操作简便的优势，为绿色合成提供了新的思路。
 
-Azulene-to-naphthalene rearrangements typically demand harsh conditions, limiting their synthetic utility. Here, an unexpected azulene-to-phenanthrene rearrangement occurs during Scholl reaction via a proton-promoted arenium-ion pathway, enabling efficient synthesis of nanographenes with tunable TPA (up to 1239 GM). This work unveils a new azulene-to-naphthalene rearrangement route and a strategy for effectively enhancing TPA capabilities. ABSTRACT Azulene, a constitutional isomer of naphthalene, has long been regarded as a stable building block for constructing defect-containing nanographenes and azulene-to-naphthalene rearrangements generally require harsh conditions. In this study, we report an unexpected azulene-to-phenanthrene rearrangement during the Scholl reaction of tetraarylated biazulene precursors. Combined experimental and computational studies suggest that this transformati
+### 24. α‐Trifluoromethylated Amides: Synthetic Strategies and Emerging Applications in Biologically Active and Medicinally Relevant Molecules
 
-### 25. Sulfonium Salt-Mediated Radical C−H Thiocyanation of Carbonyl Compounds and Electron-Rich Arenes
-
-- **Journal:** The Journal of Organic Chemistry
-- **Publication date:** 2026-12-23
-- **Relevance score:** 58
+- **Journal:** European Journal of Organic Chemistry
+- **Publication date:** 2026-12-22
+- **Relevance score:** 60
 - **Research tags:** Photocatalysis
-- **DOI:** https://doi.org/10.1021/acs.joc.6c02723
-- **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/joceah/pap/10.1021_acs.joc.6c02723/1/jo-2026-027238_0010.svg?Expires=2147483647&Signature=21xjcn0O9-PvvRIb6JIf7CBV-OJio0HprhCIyPQs4WA8tV7N7ynca9VhD37LXbfSIMr3Eg4RDFN6yZx2Ku8zUaf9g4fStudHwGash9V77DuuVLzzI~gUy9Cl4dra1~~FtT7vl~hVe4Jg4EFqO7lLAZ1RfMnaWAQ9HGY5Ojik7XD14jOBX5rkpx9vBxDg08iyeENBpFPSRdpEE~4XdUw0svKnyeTFAENz2r1Z~nPpQ9atYcWReE4NaFylNBo2IJ7daEum9C6-kg3~1iEYZ-TQJArZ8slN-cg9NOkw~Ii9EEiv8wvu228Srvozq3Osk9ZUl~COCWzChWcxQF4RVzfUew__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
+- **DOI:** https://doi.org/10.1002/ejoc.71066
+
+**AI-assisted Chinese summary**
+
+本文综述了α-三氟甲基化酰胺的合成策略及其在生物活性和药物相关分子中的新兴应用。重点介绍了三氟甲基化、自由基、光化学和催化方法等现代合成途径，探讨了三氟甲基基团在α位引入对化合物物理化学和生物性质的调控作用。文章还讨论了高效、选择性的合成方法，以及三氟甲基化酰胺在药物化学和药物发现中的潜在应用。
+
+**Potential contributions (verify against the full paper)**
+- 综述了过去十年中α-三氟甲基化酰胺的合成方法学进展
+- 强调了三氟甲基基团对化合物性质的调控作用
+- 探讨了三氟甲基化酰胺在药物化学中的应用潜力
+
+**Research significance**
+
+该综述为α-三氟甲基化酰胺的合成策略提供了系统性总结，揭示了其在生物活性分子和药物开发中的重要性。通过分析不同合成方法的反应范围、选择性和操作效率，为后续研究提供了方法学指导。同时，文章突出了三氟甲基基团在调控分子性质中的独特作用，为药物设计和化学合成提供了新的视角。
+
+### 25. The Construction of Cyclopentenones Incorporating Fluorine‐Containing Quaternary Carbons via a Nickel‐Catalyzed Arylative Cyclization
+
+- **Journal:** Asian Journal of Organic Chemistry
+- **Publication date:** 2026-12-22
+- **Relevance score:** 60
+- **Research tags:** Boron Chemistry
+- **DOI:** https://doi.org/10.1002/ajoc.70618
 
 **Publisher / indexed abstract excerpt**
 
-Abstract Herein, we disclose a metal- and photocatalyst-free radical C−H thiocyanation of carbonyl compounds, anilines, phenols, and indoles enabled by sulfonium salts derived from simple and readily available sulfoxides. This method provides direct access to a series of valuable organothiocyanates under mild conditions. Gram-scale syntheses and diverse product derivatizations further demonstrate the synthetic utility of this protocol. Mechanistic investigations indicate that this transformation proceeds via a radical pathway.
+A nickel‐catalyzed and heat‐promoted cyclization of certain disubstituted malonate derivatives is described. The process provides rapid and efficient access to cyclopentenones incorporating fluorinated quaternary carbon centers. ABSTRACT The nickel‐catalyzed arylative cyclization of C2‐fluorinated and C2‐alkynylated malonates with arylboronic acids reported here provides an efficient means for accessing the title ring system. The protocol has broad substrate scope, is operationally simple and displays excellent functional group tolerance while affording cyclopentenones embodying fluorinated quaternary carbons in good yields and without any competing defluorination. The conversion likely proceeds via alkyne migratory insertion followed by reversible E/Z isomerization of the intermediate alkenyl nickel species. Furthermore, the use of chiral PHOX ligands enables the enantioselective format
 
 ## Interpretation notes
 

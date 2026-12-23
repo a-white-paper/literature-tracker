@@ -1474,6 +1474,111 @@
       "source_fingerprint": "55d26250ce401a3a74de9b338fd5d15778e652fb7b50828ec7ebb6c52168bf48",
       "model": "Qwen3-4B-Q4_K_M",
       "updated_at": "2026-12-23T04:39:20.312999+00:00"
+    },
+    "10.1021/jacs.6c16175": {
+      "summary_zh": "该研究通过构建Ag修饰的Cu界面，揭示了在CO₂电还原过程中，Ag对C–C键形成路径的调控作用。结合原位ATR-SEIRAS和同位素标记实验，发现Ag通过重新分布吸附CO到Cu台阶位，优化了中间体环境，促进CHx-CO耦合，从而增强多碳氧醇的生成。DFT计算和分子动力学模拟进一步表明，Ag通过电子和几何调控邻近Cu位点，降低了耦合路径的动能障碍。",
+      "novelty_points": [
+        "揭示Ag对CO₂电还原中C–C耦合路径的调控机制",
+        "通过原位光谱和同位素标记实验明确中间体演化过程",
+        "DFT计算与分子动力学模拟证实Ag对耦合路径的动能影响"
+      ],
+      "significance_zh": "本研究阐明了Ag在CO₂电还原中作为C–C耦合路径调控剂的作用，为设计高效催化剂提供理论依据。通过揭示Ag对中间体环境的重新组织，为实现选择性生成多碳氧醇提供新思路，有助于推动CO₂电还原技术在可持续能源领域的应用。",
+      "caveats_zh": [
+        "实验中Ag对*CO-*CO耦合势垒的影响需进一步验证",
+        "Ag修饰界面的长期稳定性及实际应用性能尚需评估",
+        "不同Ag负载量或界面结构对耦合路径的影响未被探讨"
+      ],
+      "title": "Direct Observation of Ag-Regulated CH x –CO Coupling toward Oxygenate Formation in CO 2 Electroreduction",
+      "journal": "Journal of the American Chemical Society",
+      "date": "2026-12-22",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "e9a2692f3bc9b4f5ea01aba2a81ae4c977a9e3b3d964e5814f4d7e1a894bdc93",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-23T18:38:55.342322+00:00"
+    },
+    "10.1039/d6gc07019a": {
+      "summary_zh": "本文报道了一种基于α-Fe₂O₃的异质光催化剂，用于通过LMCT机制活化吡啶N-氧化物，实现多种C(sp³)-H的官能化反应。该催化剂在多种未活化和活化的C-H底物上表现出广泛的适用性，包括烷基化、肼化、硫醇化和Minisci型异芳香化反应。此外，催化剂可重复使用六次，性能和晶体结构均保持稳定。",
+      "novelty_points": [
+        "开发了一种基于α-Fe₂O₃的异质光催化剂，用于LMCT活化吡啶N-氧化物",
+        "实现了多种C(sp³)-H官能化反应的高效转化，适用于广泛种类的C-H底物",
+        "催化剂在六次循环后仍保持良好的催化性能和晶体结构"
+      ],
+      "significance_zh": "该研究通过异质光催化剂实现了多种C-H官能化反应，为可持续合成提供了新方法。基于地球丰富资源的α-Fe₂O₃催化剂具有良好的可回收性和稳定性，为工业应用提供了潜在价值。",
+      "caveats_zh": [
+        "催化剂的反应机理仍需通过进一步实验验证",
+        "不同底物的反应活性可能存在差异，需进一步测试",
+        "催化剂的长期稳定性和实际工业应用效果尚需评估"
+      ],
+      "title": "Heterogeneous α-Fe 2 O 3 /pyridine N -oxide LMCT photocatalysis for C(sp 3 )–H functionalizations",
+      "journal": "Green Chemistry",
+      "date": "2026-12-22",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "233900587ea85e78e7b56f918142c850bc9bd2305066befc81192e42e0ed437d",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-23T18:39:27.300070+00:00"
+    },
+    "10.1021/acscatal.6c09130": {
+      "summary_zh": "本文报道了一种通过光催化自由基-极性接力实现醇的分歧两碳延伸的方法。该方法能够将一级、二级和三级醇转化为含氧、氮、硫和碳的分歧两碳插入产物，并兼容多种官能团和复杂分子框架。同时，该方法也实现了两碳和三碳的醇延伸，并能生成取代的吡咯烷或哌啶。该方法在合成药物如氟西泮、吡莫嗪和利多氟烷方面表现出良好的应用前景。",
+      "novelty_points": [
+        "开发了一种通过自由基-极性接力实现醇的分歧两碳延伸的新方法",
+        "实现了对多种官能团和复杂分子框架的兼容性",
+        "展示了两碳和三碳醇延伸的广泛适用性"
+      ],
+      "significance_zh": "该方法为醇的系统性修饰提供了新的策略，能够生成多种类型的两碳插入产物，拓展了醇的化学转化范围。同时，该方法在药物合成中的应用也展示了其重要的实用价值。",
+      "caveats_zh": [
+        "方法对特定官能团或分子结构的适用性仍需进一步验证",
+        "反应条件和催化剂选择可能影响产物的产率和选择性",
+        "对于复杂分子框架的兼容性仍需通过更多实验确认"
+      ],
+      "title": "Divergent Formal Two-Carbon Insertion of Alcohols",
+      "journal": "ACS Catalysis",
+      "date": "2026-12-22",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "dd4b5a5e92868eece4ca9427ea76e52985222e92fa241504460b5ba05fba9db2",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-23T18:39:55.828732+00:00"
+    },
+    "10.1039/d6gc06381k": {
+      "summary_zh": "本文报道了一种电化学策略，通过氧化生成高反应性的对-醌二亚胺，并与多种烯烃进行异构二烯加成反应，高效合成对-四氢喹唑啉环加成物。该方法利用电化学替代传统氧化剂，具有高产率和广泛底物适用性，展示了其在绿色合成中的潜力。",
+      "novelty_points": [
+        "利用电化学方法生成高反应性的对-醌二亚胺",
+        "实现对-醌二亚胺与多种烯烃的高效异构二烯加成反应",
+        "合成的产物可进一步衍生化，显示广泛的应用价值"
+      ],
+      "significance_zh": "该研究提供了一种新的电化学驱动合成方法，通过氧化生成高反应性中间体，实现对多种烯烃的高效加成反应，生成有价值的环加成产物。这种方法具有环境友好、操作简便的优势，为绿色合成提供了新的思路。",
+      "caveats_zh": [
+        "反应条件的具体参数未在摘要中明确说明，需进一步确认优化条件",
+        "产物衍生化的具体方法和条件未详细描述，需阅读全文确认",
+        "对底物适用性的具体范围和限制未明确，需进一步验证"
+      ],
+      "title": "Hetero-Diels–Alder reaction of alkenes and electrochemically-generated o -quinonediimines",
+      "journal": "Green Chemistry",
+      "date": "2026-12-22",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "88ad49afe7c5c0fed097b8e97b23dcfac5ced9f9d2fb639d044fb78bd29b8fe1",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-23T18:40:22.367716+00:00"
+    },
+    "10.1002/ejoc.71066": {
+      "summary_zh": "本文综述了α-三氟甲基化酰胺的合成策略及其在生物活性和药物相关分子中的新兴应用。重点介绍了三氟甲基化、自由基、光化学和催化方法等现代合成途径，探讨了三氟甲基基团在α位引入对化合物物理化学和生物性质的调控作用。文章还讨论了高效、选择性的合成方法，以及三氟甲基化酰胺在药物化学和药物发现中的潜在应用。",
+      "novelty_points": [
+        "综述了过去十年中α-三氟甲基化酰胺的合成方法学进展",
+        "强调了三氟甲基基团对化合物性质的调控作用",
+        "探讨了三氟甲基化酰胺在药物化学中的应用潜力"
+      ],
+      "significance_zh": "该综述为α-三氟甲基化酰胺的合成策略提供了系统性总结，揭示了其在生物活性分子和药物开发中的重要性。通过分析不同合成方法的反应范围、选择性和操作效率，为后续研究提供了方法学指导。同时，文章突出了三氟甲基基团在调控分子性质中的独特作用，为药物设计和化学合成提供了新的视角。",
+      "caveats_zh": [
+        "摘要未明确具体反应条件或催化剂种类",
+        "未提供具体合成方法的比较数据",
+        "未说明三氟甲基化酰胺在生物活性分子中的实际应用案例细节"
+      ],
+      "title": "α‐Trifluoromethylated Amides: Synthetic Strategies and Emerging Applications in Biologically Active and Medicinally Relevant Molecules",
+      "journal": "European Journal of Organic Chemistry",
+      "date": "2026-12-22",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "35c6b330acd70f58fa7813d9914f6362c599a6d89ee26f358cd22731edf8c646",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-23T18:40:56.842892+00:00"
     }
   }
 }
