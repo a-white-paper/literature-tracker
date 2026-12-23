@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "model": "Qwen3-4B-Q4_K_M",
   "papers": {
     "10.1021/acs.orglett.6c04080": {
@@ -1369,6 +1369,111 @@
       "source_fingerprint": "42b41144615afc1e2624af7eee5aee3e6f83c070a3834b13a5b0f470efc86a4b",
       "model": "Qwen3-4B-Q4_K_M",
       "updated_at": "2026-12-22T18:47:26.815532+00:00"
+    },
+    "10.1021/acs.orglett.6c05138": {
+      "summary_zh": "本文介绍了一种模块化方法，通过酮的gem-双功能化构建季碳中心。利用Bargellini反应将酮与异原子亲核试剂反应生成多种羧酸，随后在光催化条件下进行脱羧偶联反应，与烯烃、二硫化物和硫醇发生反应。该方法成功应用于唑、芳胺、酚和噻吩酚的转化。",
+      "novelty_points": [
+        "提出通过Bargellini反应生成羧酸并用于脱羧偶联构建季碳中心的新策略",
+        "展示光催化条件下多种官能团的兼容性，扩展了脱羧偶联的应用范围",
+        "提供一种模块化构建季碳中心的通用方法"
+      ],
+      "significance_zh": "该研究为构建季碳中心提供了一种高效且通用的策略，通过Bargellini反应与光催化脱羧偶联相结合，实现了多种官能团的兼容性，拓展了脱羧偶联反应的应用范围，对有机合成中的碳骨架构建具有重要意义。",
+      "caveats_zh": [
+        "未明确说明反应条件的具体参数，如光催化剂类型、反应时间等",
+        "未提及反应的区域选择性和立体选择性控制",
+        "未提供不同官能团在反应中的实际转化效率数据"
+      ],
+      "title": "Constructing Quaternary Carbon Centers via Decarboxylative Transformations of Bargellini Adducts",
+      "journal": "Organic Letters",
+      "date": "2026-12-22",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "c7e6a519e813316af18663556403bd94dd5a6f46278430df27ab1950fb3d756d",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-23T04:37:03.546176+00:00"
+    },
+    "10.1021/acs.joc.6c02573": {
+      "summary_zh": "本文报道了一种无需金属、可见光驱动的三组分反应，通过芳香胺、α-酮酸和多种烯烃（包括乙烯磺酸酯、乙烯硅烷、乙烯硼酸酯、N-乙烯和O-乙烯烯烃）合成2-取代喹啉。尽管这些烯烃具有不同的电子性质，但通过选择性引入乙烯基片段至C3-C4位，最终形成统一的喹啉结构。机理研究表明，该反应由α-酮酸衍生的酰基自由基引发的脱羧自由基链式反应驱动。该方法具有广泛的底物适用性和温和的反应条件，为快速构建多种2-取代喹啉库提供了平台，且部分合成化合物对革兰氏阳性菌 Bacillus subtilis 具有抗菌活性。",
+      "novelty_points": [
+        "开发了一种无需金属的可见光驱动三组分反应，用于合成2-取代喹啉",
+        "利用多种类型的烯烃（包括乙烯磺酸酯、乙烯硅烷等）作为关键反应物",
+        "揭示了脱羧自由基链式反应在喹啉合成中的关键作用"
+      ],
+      "significance_zh": "该研究提供了一种高效、绿色的合成2-取代喹啉的方法，具有广泛的底物适用性和温和的反应条件，为药物开发提供了新的化合物库。同时，部分合成化合物显示出对革兰氏阳性菌的抗菌活性，表明该方法在医药领域的潜在应用价值。",
+      "caveats_zh": [
+        "反应的底物适用性可能受特定官能团或空间位阻的影响，需进一步验证",
+        "抗菌活性的观察可能仅基于有限的化合物测试，需更多实验支持",
+        "反应机理中的自由基链式反应步骤仍需更深入的机理研究确认"
+      ],
+      "title": "Source of Vinyl Olefins for Visible-Light-Mediated Decarboxylative Synthesis of 2-Substituted Quinolines",
+      "journal": "The Journal of Organic Chemistry",
+      "date": "2026-12-22",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "62516a7c189fc524eac66b3651e6c3d72e2a1dfa71b328b4280807d3661d840b",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-23T04:37:40.168960+00:00"
+    },
+    "10.1021/acs.orglett.6c05002": {
+      "summary_zh": "本文报道了一种新的溴二氟甲基硫醇化试剂，用于通过中断的Pummerer反应合成SCF 2 Br取代的（杂）芳烃。该方法具有良好的官能团耐受性，并能够实现药理相关分子的后期官能化。",
+      "novelty_points": [
+        "开发了一种新的溴二氟甲基硫醇化试剂用于合成SCF 2 Br取代的（杂）芳烃",
+        "通过中断的Pummerer反应实现高效的官能团引入",
+        "该方法具有良好的官能团耐受性，适用于药理相关分子的后期官能化"
+      ],
+      "significance_zh": "该研究提供了一种新的合成策略，能够高效地引入SCF 2 Br官能团到（杂）芳烃中，具有良好的官能团耐受性，适用于药物分子的后期修饰，为相关领域的进一步研究提供了新的可能性。",
+      "caveats_zh": [
+        "未明确说明反应条件的具体细节",
+        "未提供关于反应选择性和区域性的具体数据",
+        "未说明该方法在实际应用中的稳定性或可扩展性"
+      ],
+      "title": "Synthesis of SCF 2 Br-Substituted (Hetero)arenes via an Interrupted Pummerer Reaction",
+      "journal": "Organic Letters",
+      "date": "2026-12-22",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "9f9dba141f0ff067ed1d86f2ec0707e38bb2bc7049c5b264cf925f6f8afe803d",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-23T04:38:03.355302+00:00"
+    },
+    "10.1021/acscatal.6c08159": {
+      "summary_zh": "该研究开发了一种铜催化体系，实现1-三氟甲基硫代（SCF₃）烯烃的区域和立体选择性烯丙基化反应，通过同时形成C(sp³)-B和C(sp³)-C(sp³)键实现双功能化。使用手性双膦配体实现不对称诱导，生成光学活性的β-硼代烷基SCF₃化合物。值得注意的是，烯丙基亲电试剂的离去基团影响产物的立体纯度和对映体纯度，其中烯丙基卤化物表现出高立体选择性。该体系还可用于1-硒代三氟甲基烯烃，生成相应的β-硼代烷基SeCF₃化合物。",
+      "novelty_points": [
+        "铜催化体系实现1-SCF₃-烯烃的区域和立体选择性烯丙基化反应",
+        "手性双膦配体实现不对称诱导，生成光学活性的β-硼代烷基SCF₃化合物",
+        "烯丙基亲电试剂的离去基团影响产物的立体纯度和对映体纯度"
+      ],
+      "significance_zh": "该方法为构建相邻α,β-立体中心的对映富集的chCF₃分子提供了新的策略，具有在药物化学和有机合成中的潜在应用价值。通过铜催化和手性配体的协同作用，实现了高选择性的双功能化反应，为复杂分子的合成提供了新的思路。",
+      "caveats_zh": [
+        "产物的立体纯度和对映体纯度依赖于烯丙基亲电试剂的离去基团，需进一步验证具体影响机制",
+        "该方法是否适用于其他类型的chCF₃或类似结构的分子尚需进一步实验验证",
+        "手性双膦配体的使用是否能推广至其他类型的不对称合成仍需进一步研究"
+      ],
+      "title": "Synthesis of Chiral ChCF 3 Molecules Bearing Adjacent α,β-Stereocenters Enabled by Copper-Catalyzed Regio- and Stereoselective Allylboration of 1-ChCF 3 -Alkenes",
+      "journal": "ACS Catalysis",
+      "date": "2026-12-22",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "c7dee4427af81383989634d32a9cfc976d10d1e3ae02fc908953b7580a0739be",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-23T04:38:44.068074+00:00"
+    },
+    "10.1021/jacs.6c18938": {
+      "summary_zh": "该研究提出了一种新型的金属基光响应CO释放分子设计策略，通过光化学碳酸酯裂解实现CO生成，突破传统金属-羰基光解模式。该策略利用光敏染料与金属中心的协同作用，通过单触发多输出机制实现CO释放、羟基自由基生成和靶向配体释放等多重效应，展示了在细胞内生成奥沙利铂的潜力。",
+      "novelty_points": [
+        "采用光化学碳酸酯裂解替代传统金属-羰基键光解，实现CO生成的可控性",
+        "构建了多输出协同反应体系，包括CO释放、自由基生成和靶向配体释放",
+        "通过光敏染料与金属中心的电子耦合，实现光激发与金属活化的协同调控"
+      ],
+      "significance_zh": "该研究为金属基光响应CO释放分子（photoCORMs）提供了新的设计范式，通过光化学碳酸酯裂解实现了CO生成与多重生物效应的耦合。这种多输出机制不仅拓展了CO释放的生物应用范围，还为金属配合物在光催化和生物医学领域的多功能整合提供了新思路。",
+      "caveats_zh": [
+        "光激发条件下CO生成的精确定量仍需进一步实验验证",
+        "多输出效应在不同细胞类型中的生物效应差异需进一步探究",
+        "金属配位环境对光敏染料与金属中心电子耦合的影响尚未完全明确"
+      ],
+      "title": "Photochemical Carbamate Scission Expands the CO-Release Paradigm in Metal-Based PhotoCORMs through Single-Trigger Multi-Output Activation",
+      "journal": "Journal of the American Chemical Society",
+      "date": "2026-12-22",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "55d26250ce401a3a74de9b338fd5d15778e652fb7b50828ec7ebb6c52168bf48",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-23T04:39:20.312999+00:00"
     }
   }
 }
