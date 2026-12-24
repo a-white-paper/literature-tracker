@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "model": "Qwen3-4B-Q4_K_M",
   "papers": {
     "10.1021/acs.orglett.6c04080": {
@@ -1579,6 +1579,69 @@
       "source_fingerprint": "35c6b330acd70f58fa7813d9914f6362c599a6d89ee26f358cd22731edf8c646",
       "model": "Qwen3-4B-Q4_K_M",
       "updated_at": "2026-12-23T18:40:56.842892+00:00"
+    },
+    "10.1021/acs.orglett.6c05168": {
+      "summary_zh": "本文报道了一种光催化自由基添加策略，用于可见光驱动的肽环化和双环化反应。通过铱催化剂，以半胱氨酸为起始原料，在温和条件下高效合成含硫代烷基的化合物，具有高产率和良好的官能团耐受性。该方法适用于短肽和多肽，可构建宏环肽和双环肽，并用于高通量筛选具有潜在生物活性的肽库，为开发新型抗菌环肽奠定基础。",
+      "novelty_points": [
+        "利用可见光驱动的自由基添加策略实现肽的立体选择性合成",
+        "开发了适用于短肽和多肽的广泛底物范围的光催化方法",
+        "通过双功能和三功能交联剂高效构建宏环和双环肽结构"
+      ],
+      "significance_zh": "该方法为可见光驱动的肽合成提供了新的策略，能够高效构建具有生物活性的宏环和双环肽库，为抗菌肽等生物活性分子的开发提供了新的工具和思路。",
+      "caveats_zh": [
+        "光催化条件的具体参数未在摘要中明确说明",
+        "交联剂的反应机理和选择性机制未详细阐述",
+        "生物活性的验证实验未在摘要中提及"
+      ],
+      "title": "Desulfurative C–C Coupling for Visible-Light-Driven Peptide Macrocyclization and Bicyclization",
+      "journal": "Organic Letters",
+      "date": "2026-12-23",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "9ca541e91bc091ce53a674b61f46565eaae2904e72ee85d5d88af74faec13bd5",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-24T04:46:11.362955+00:00"
+    },
+    "10.54963/ssi.117843": {
+      "summary_zh": "该研究探讨了气-有机界面在骨架编辑中的作用，发现通过微滴控制可实现双C–N键断裂并丢失一个碳原子，高效生成邻位亚胺（产率90%以上）。与在 bulk 中通过单C–N键断裂后环张力生成七元N-杂环的反应路径相比，气-有机界面能更高效地控制反应路径。产物保持手性（91% ee），且不依赖水含量。研究拓展了气-有机界面的反应性，为比较其与气-水界面的反应差异提供了基础。",
+      "novelty_points": [
+        "气-有机界面可实现微滴控制的骨架编辑，通过双C–N键断裂高效生成邻位亚胺",
+        "与传统bulk反应路径相比，气-有机界面能更高效地控制反应路径并丢失一个碳原子",
+        "产物保持高对映面选择性（91% ee），且不依赖水含量"
+      ],
+      "significance_zh": "该研究揭示了气-有机界面在骨架编辑中的独特作用，通过微滴控制实现高效反应路径，拓展了界面反应的反应性。研究结果为比较气-有机界面与气-水界面在不同化学环境中的反应差异提供了基础，对合成化学和生物化学中的反应控制具有重要意义。",
+      "caveats_zh": [
+        "气-有机界面的反应性是否适用于其他有机溶剂尚需进一步验证",
+        "产物手性保留的机制及水含量对反应的影响仍需深入研究",
+        "气-有机界面与气-水界面在不同化学环境中的反应差异需通过更多实验确认"
+      ],
+      "title": "Reactor-Controlled Skeletal Editing of Imidazolidines: Single-Carbon Deletion at a Gas-Organic Interface of Microdroplet versus Ring Expansion to 7-Membered N-Heterocycles in Bulk",
+      "journal": "Sustainable Science and Innovation",
+      "date": "2026-12-22",
+      "abstract_source": "unspecified",
+      "source_fingerprint": "c1c546d98c9d8df1501d04a3f7d49ee6a5236ea457014eb65ea7e798fec53f4d",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-24T04:47:19.952001+00:00"
+    },
+    "10.1021/jacs.6c20970": {
+      "summary_zh": "该研究开发了一种可激活的邻近标记荧光探针，用于长期监测急性肺炎中中性粒细胞的激活状态。探针基于血紫质骨架设计，通过中性粒细胞弹性蛋白酶（NE）激活释放荧光信号，实现对活体内中性粒细胞动态变化的长期追踪。两种探针分别含有不同的离去基团，其中基于碳酰胺的探针表现出更高的荧光响应和更高效的共价标记能力，适用于活体和体外的中性粒细胞分析。",
+      "novelty_points": [
+        "开发了可激活的邻近标记荧光探针，实现中性粒细胞激活状态的长期监测",
+        "探针基于血紫质骨架设计，通过NE激活释放荧光信号，避免传统探针的持续或扩散信号问题",
+        "两种探针具有不同的离去基团，其中碳酰胺基团探针表现出更高的荧光响应和信号保留能力"
+      ],
+      "significance_zh": "该研究提供了一种新的光学平台，能够将中性粒细胞的瞬时激活信号转化为稳定的细胞特异性信号，实现对免疫细胞在体内的长期评估。该方法为炎症和感染性疾病中活化中性粒细胞动态分析提供了新的工具，具有重要的应用价值。",
+      "caveats_zh": [
+        "探针的激活机制和信号保留时间可能受体内环境影响，需进一步验证",
+        "不同探针的性能差异可能与分子结构有关，需在更多模型中验证其适用性",
+        "活体监测的长期稳定性及信号干扰因素尚未完全明确，需结合实验数据进一步确认"
+      ],
+      "title": "Activatable Proximity Labeling Fluorescence Probe Enables Long-Term Monitoring of Neutrophils in Acute Pneumonia",
+      "journal": "Journal of the American Chemical Society",
+      "date": "2026-12-23",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "19648c51ff997162b3c590cd11c80ca7208a1d33415c99047e4279c9c6b87d7d",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-24T04:48:27.083691+00:00"
     }
   }
 }
