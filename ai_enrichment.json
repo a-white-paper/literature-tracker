@@ -1642,6 +1642,27 @@
       "source_fingerprint": "19648c51ff997162b3c590cd11c80ca7208a1d33415c99047e4279c9c6b87d7d",
       "model": "Qwen3-4B-Q4_K_M",
       "updated_at": "2026-12-24T04:48:27.083691+00:00"
+    },
+    "10.1002/anie-26-24189": {
+      "summary_zh": "该研究展示了一种利用乙炔作为C2桥梁的新型合成方法，通过催化双氢酰化反应，将醛和/formamide在单个乙炔分子作用下高效转化为1,4-二酮、1,4-二酰胺及不对称的1,4-二羰基产物。该方法具有高原子经济性，无需牺牲试剂或外部氧化剂，且适用于多种醛和formamide，实现了高选择性和高效转化。",
+      "novelty_points": [
+        "乙炔作为C2桥梁实现双功能化反应，无需牺牲试剂或外部氧化剂",
+        "催化双氢酰化反应直接生成酰基和氨基甲酰基自由基，无需脱羰基化",
+        "通过单步反应实现1,4-二羰基产物的对称与不对称合成"
+      ],
+      "significance_zh": "该研究为1,4-二羰基化合物的合成提供了新的方法学路径，通过乙炔作为C2桥梁实现高效、高选择性的双功能化反应，显著提高了原子经济性，并拓展了反应底物范围。该方法避免了传统脱羰基化和牺牲试剂的使用，为价值合成提供了新的思路。",
+      "caveats_zh": [
+        "反应条件和催化剂的具体细节未在摘要中明确说明",
+        "对不同醛和formamide的适用性及反应活性的差异需进一步验证",
+        "该方法在工业放大或连续反应中的可行性尚未被评估"
+      ],
+      "title": "Acetylene as a C2 Bridge for Modular 1,4‐Dicarbonyl Synthesis",
+      "journal": "Angewandte Chemie International Edition",
+      "date": "2026-12-23",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "8f5bacd1d044956952f21a002ad198801ddc221f8e80575c018b65535d4b9165",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-24T18:17:42.430892+00:00"
     }
   }
 }
