@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "model": "Qwen3-4B-Q4_K_M",
   "papers": {
     "10.1021/acs.orglett.6c04080": {
@@ -1663,6 +1663,90 @@
       "source_fingerprint": "8f5bacd1d044956952f21a002ad198801ddc221f8e80575c018b65535d4b9165",
       "model": "Qwen3-4B-Q4_K_M",
       "updated_at": "2026-12-24T18:17:42.430892+00:00"
+    },
+    "10.1021/acs.orglett.6c05159": {
+      "summary_zh": "本文报道了一种不对称合成方法，用于从生物质衍生原料合成(-)- Podophyllotoxin及其同源物。该方法解决了催化不对称内分子环丙烷化反应的挑战，通过Cu催化快速获得高产率和高对映体与立体选择性的1,6-二取代3-氧二氧环己烷-2-酮。环丙烷氢解后得到的2,3-trans-二取代丁酰乳内酯可作为合成多种同源物的共同中间体。",
+      "novelty_points": [
+        "开发了Cu催化不对称内分子环丙烷化反应的新方法",
+        "实现了对多种天然产物的分支合成路径",
+        "解决了双吸电子基团的diazo化合物的不对称环丙烷化难题"
+      ],
+      "significance_zh": "该研究为复杂天然产物的不对称合成提供了新的策略，特别是通过环丙烷化反应构建关键骨架。该方法具有高效率和高选择性，为后续药物开发和有机合成提供了新的工具。",
+      "caveats_zh": [
+        "反应条件和催化剂用量未详细说明",
+        "对映体选择性可能受溶剂和配体影响",
+        "同源物合成路径的通用性需进一步验证"
+      ],
+      "title": "Asymmetric Total Synthesis of (−)-Podophyllotoxin, (−)-Epipodophyllotoxin, and Congeners via Enantioselective Cyclopropanation",
+      "journal": "Organic Letters",
+      "date": "2026-12-24",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "ebc9196652c840c88fc9a9254d1ab16ebb0185d352856d8d360f176ac93a7d77",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-25T04:25:30.657125+00:00"
+    },
+    "10.1021/acscatal.6c07881": {
+      "summary_zh": "该论文综述了过渡金属催化的烯烃与炔烃的水合偶联反应，探讨了其作为高效合成方法的潜力。该反应通过形成碳-碳键并引入两个氢原子，直接从简单的不饱和烃合成结构多样、功能化的烯烃，为合成复杂分子提供了新途径。同时，文章讨论了该反应的机理、应用以及与其他催化模式（如光化学和电化学）的结合可能性。",
+      "novelty_points": [
+        "提出通过过渡金属催化实现烯烃与炔烃的水合偶联，直接生成功能化烯烃",
+        "展示该反应可避免传统交叉偶联反应中对预功能化前体的依赖",
+        "探讨了该反应在合成应用中的潜力及与其他催化模式的结合可能性"
+      ],
+      "significance_zh": "该研究为合成复杂分子提供了一种高效、经济的路线，通过过渡金属催化实现烯烃与炔烃的直接偶联，生成结构多样、功能化的烯烃。该方法避免了传统交叉偶联反应对预功能化前体的依赖，具有广泛的应用前景。同时，该反应的机理和应用探索为未来催化剂设计和反应优化提供了理论基础。",
+      "caveats_zh": [
+        "摘要未明确说明具体使用的过渡金属种类及催化机制细节",
+        "未提及反应的区域选择性和立体选择性控制方法",
+        "未提供实际合成案例或反应条件优化数据"
+      ],
+      "title": "Transition-Metal-Catalyzed Hydrodimerization of Alkenes with Alkynes",
+      "journal": "ACS Catalysis",
+      "date": "2026-12-24",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "51a618293e597fc02d8c0571c469cc3ff80896b186dcf22aeacd1e14ee29850c",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-25T04:26:26.413106+00:00"
+    },
+    "10.1021/acsomega.6c09386": {
+      "summary_zh": "本文综述了近年来甾体激素检测领域的创新方法与前沿应用，重点介绍了化学衍生化策略、新型样品前处理技术以及多技术集成趋势。内容涵盖基于官能团分类的衍生化方法、磁性固相萃取等新型前处理技术，以及衍生化与前处理、鉴定策略和检测平台的集成应用。同时讨论了该领域面临的挑战，并展望了绿色前处理、自动化高通量分析、现场检测和机器学习辅助识别等未来发展方向。",
+      "novelty_points": [
+        "提出基于官能团分类的化学衍生化策略，如氧化肟化/肼解羰基、羟基的氨基甲酸化/酰化以及铜催化叠氮-炔醇环化反应（CuAAC）点击化学衍生化",
+        "介绍磁性固相萃取（MSPE）等新型前处理技术，包括功能化磁性材料如聚苯胺/聚吡咯/硫醇自组装涂层、MOF基硼酸亲和吸附剂等",
+        "探讨多技术集成趋势，如点击化学与MSPE的结合、冷诱导相分离与串联衍生化结合、未靶向甾体组学鉴定等新兴平台"
+      ],
+      "significance_zh": "本文系统总结了甾体激素检测领域的创新方法与前沿应用，为研究人员提供了全面的技术参考，并推动该领域向更高灵敏度、选择性和通量发展。通过多技术集成和新型前处理方法，有望解决甾体激素在生物和食品基质中低浓度、结构相似、缺乏可离子化官能团等分析难题。",
+      "caveats_zh": [
+        "摘要未明确说明具体衍生化试剂的化学结构或反应条件",
+        "多技术集成方法的性能数据和实际应用效果需通过全文进一步验证",
+        "关于未来发展方向如绿色前处理和机器学习辅助识别的可行性尚需实验支持"
+      ],
+      "title": "Innovations and Frontier Applications in Steroid Hormone Detection: From Chemical Derivatization to Multitechnology Integration",
+      "journal": "ACS Omega",
+      "date": "2026-12-24",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "b5bd0c841babbe1d3cffc2f00695193b7955f47948937f3eb9be5beb0661ce2c",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-25T04:28:47.271017+00:00"
+    },
+    "10.1002/anie-26-23429": {
+      "summary_zh": "该研究报道了一种基于光电解的铁/钴协同催化体系，实现了烯烃的高效选择性氯-二氟甲基化反应。反应使用廉价的二氟乙酸作为二氟甲基自由基的前体，镁 chloride 作为氯源和支持电解质。该方法具有广泛的底物适用性，对功能团耐受性强，并可应用于药物分子的后期修饰。机制研究表明，电/钴诱导的自由基配体转移策略实现了对自由基过程的精确动力学控制，恒电压电解克服了铁与钴之间的氧化势差。",
+      "novelty_points": [
+        "开发了基于光电解的铁/钴协同催化体系，实现烯烃的高效选择性氯-二氟甲基化",
+        "利用廉价二氟乙酸作为二氟甲基自由基前体，镁 chloride 同时承担氯源和电解质功能",
+        "通过恒电压电解克服铁与钴之间的氧化势差，实现对自由基过程的精确动力学控制"
+      ],
+      "significance_zh": "该研究为烯烃的精准双功能化提供了新的催化策略，通过铁/钴协同催化和光电解技术，实现了高选择性和高效能的氯-二氟甲基化反应。该方法具有广泛的底物适用性和功能团耐受性，为药物分子的后期修饰提供了新的工具，同时为电化学催化在有机合成中的应用提供了新思路。",
+      "caveats_zh": [
+        "反应机制中自由基配体转移策略的具体作用路径尚需进一步验证",
+        "恒电压电解对铁与钴氧化势差的克服机制尚未完全明确",
+        "底物适用范围和功能团耐受性在实际应用中的表现需通过实验进一步确认"
+      ],
+      "title": "Iron/Cobalt Cooperative Catalysis Enabled Selective Chloro‐Difluoromethylation of Alkenes via Radical Ligand Transfer and Constant‐Voltage‐Driven Electrolysis",
+      "journal": "Angewandte Chemie International Edition",
+      "date": "2026-12-23",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "442a8105c629e856d697cd860e4cf3e3e0b96fcd7eb4210e77f0dea177324480",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-25T04:29:48.651091+00:00"
     }
   }
 }
