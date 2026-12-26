@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "model": "Qwen3-4B-Q4_K_M",
   "papers": {
     "10.1021/acs.orglett.6c04080": {
@@ -1768,6 +1768,69 @@
       "source_fingerprint": "6f7649214f4ee70032706dd365796e64f97cef07f05edef4d17b24ab5aa5f87c",
       "model": "Qwen3-4B-Q4_K_M",
       "updated_at": "2026-12-25T18:20:02.367553+00:00"
+    },
+    "10.1021/acs.orglett.6c04793": {
+      "summary_zh": "本文介绍了一种通过光化学铁催化实现烯烃到三氟甲基酮转化的模块化方法。该方法利用环状CF3-丙二酸丙酯作为高效且环保的三氟乙酰化试剂，在温和条件下实现广泛的底物适用性，包括未活化烯烃、电子缺乏烯烃和芳基烯烃，并具有良好的官能团兼容性。该策略还展示了在放大反应和生物活性分子合成中的应用价值。",
+      "novelty_points": [
+        "开发了一种基于光化学铁催化的三氟乙酰化方法，克服了传统方法中底物限制和反应条件苛刻的问题。",
+        "使用环状CF3-丙二酸丙酯作为高效且环保的三氟乙酰化试剂，拓宽了反应底物范围。",
+        "建立了基于协同配体到金属电荷转移/氢原子转移（LMCT/HAT）的催化体系，相较于传统SET策略更具可行性。"
+      ],
+      "significance_zh": "该方法为三氟乙酰化反应提供了一种新的模块化策略，具有温和反应条件、广泛底物适用性和良好的官能团兼容性，同时在生物活性分子合成中展现出应用价值，为相关领域提供了更可行的催化方案。",
+      "caveats_zh": [
+        "该方法的催化体系是否适用于其他类型的烯烃或不同官能团仍需进一步验证。",
+        "反应条件的具体参数（如光照强度、温度等）未在摘要中详细说明，需查阅全文确认。",
+        "三氟乙酰化试剂的环保性和实际应用中的稳定性仍需进一步评估。"
+      ],
+      "title": "A Modular Approach to Trifluoromethyl Ketones from Alkenes via Photoredox/Fe Dual Catalysis",
+      "journal": "Organic Letters",
+      "date": "2026-12-25",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "0c8a32135f800c86b110fedbce4f88c3221658050bdcd1393479ae1a551c4127",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-26T04:22:34.733243+00:00"
+    },
+    "10.1021/jacs.6c25011": {
+      "summary_zh": "该论文报道了一种电化学镍催化的转羰化反应，用于将脂肪羧酸转化为手性酮。该方法通过电化学质子耦合电子转移，将羧酸的碳原子引入镍配体的羰基中间体中，并结合手性三组分偶联反应，生成高对映选择性的手性酮。该方法为羧酸的利用提供了新的途径，具有重要的合成意义。",
+      "novelty_points": [
+        "电化学催化实现羧酸的转羰化反应，避免传统脱羧反应",
+        "结合手性三组分偶联反应生成高对映选择性的酮类产物",
+        "通过配体接力策略实现羰基生成与手性控制的协同作用"
+      ],
+      "significance_zh": "该研究开发了一种新型电化学催化策略，将羧酸转化为手性酮，为不对称合成提供了新方法。该方法突破了传统脱羧反应的局限，实现了碳原子的高效利用和手性控制，具有重要的合成学价值和应用前景。",
+      "caveats_zh": [
+        "反应条件和催化剂体系的具体参数未在摘要中明确说明",
+        "手性三组分偶联反应的立体控制机制尚需进一步验证",
+        "该方法的底物范围和适用性需要通过完整实验验证"
+      ],
+      "title": "Electrochemical Transcarbonylation of Carboxylic Acids for the Synthesis of Chiral Ketones",
+      "journal": "Journal of the American Chemical Society",
+      "date": "2026-12-25",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "87df3264ef76a7b06f43202485a03bbbe7dccf7fa9b1bc4d35201a4a66c08cef",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-26T04:23:02.212802+00:00"
+    },
+    "10.1021/acs.orglett.6c05100": {
+      "summary_zh": "本文报道了一种连续流光催化体系，利用可见光驱动的有机光还原/钴双催化剂，实现终端炔烃与甲醛的还原偶联，高效合成支链烯醇醇。该方法在THF/DMF混合溶剂中表现出良好的选择性和产率，反应时间短，易于放大，且在常温下操作，为支链烯醇醇的合成提供了实用且可扩展的途径。",
+      "novelty_points": [
+        "开发了可见光驱动的有机光还原/钴双催化体系，实现高效还原偶联",
+        "采用THF/DMF混合溶剂系统，确保反应物均匀分散与流动行为",
+        "在常温常压下操作，显著缩短反应时间并克服规模化难题"
+      ],
+      "significance_zh": "该研究为支链烯醇醇的合成提供了高效、可扩展的连续流方法，突破了传统批次工艺在反应速率、可扩展性和操作条件上的限制，具有重要的工业应用价值。",
+      "caveats_zh": [
+        "未明确说明催化剂的具体结构或反应条件的优化细节",
+        "未提供反应的底物范围或实际工业应用的验证数据",
+        "未说明光催化剂的回收与再生性能"
+      ],
+      "title": "Continuous-Flow Reductive Coupling of Terminal Alkynes with Formalin for Access to Branched Allylic Alcohols",
+      "journal": "Organic Letters",
+      "date": "2026-12-25",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "ce0db70b50f1ce5915bb3ebc624da4483ed201a5d92611ed961b01dede06701c",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-26T04:24:23.959143+00:00"
     }
   }
 }

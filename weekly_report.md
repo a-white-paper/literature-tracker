@@ -1,17 +1,17 @@
 # Literature Tracker — Weekly Literature Report
 
 **Reporting period:** 2026-12-21 to 2026-12-27
-**Papers in archive for this period:** 79
+**Papers in archive for this period:** 87
 
 ## Research-topic distribution
-- Photocatalysis: 37
-- Electrochemistry: 20
+- Photocatalysis: 42
+- Electrochemistry: 22
+- Cu Catalysis: 12
 - Boron Chemistry: 11
-- Cu Catalysis: 11
-- Decarboxylative Coupling: 6
+- Decarboxylative Coupling: 7
+- Fe Catalysis: 5
 - Skeletal Editing: 5
 - Difluoromethylation: 3
-- Fe Catalysis: 3
 
 ## Selected papers
 
@@ -91,7 +91,29 @@
 
 Carbonylative cross coupling provides direct access to ketones by integrating C-C bond formation with CO incorporation. Herein, we present a visible-light photoredox/nickel dual-catalytic decarboxylative carbonylation strategy for the direct synthesis of aryl-alkyl ketones from native carboxylic acids and aryl iodides under 1 atm CO gas. This reaction uses the carboxylic acids directly as traceless alkyl-radical precursors, thus circumventing the need for prefunctionalization to redox-active derivatives and eliminating the requirement for stoichiometric metal oxidants or reductants. A diverse array of aryl iodides, amino acid-derived carboxylic acids, and aliphatic carboxylic acids can be converted to aryl-alkyl ketones with tolerance of halides, thioethers, free hydroxyl groups, and heteroaryl motifs. Mechanistic experiments provide evidence for the involvement of carbon-centered radica
 
-### 5. Source of Vinyl Olefins for Visible-Light-Mediated Decarboxylative Synthesis of 2-Substituted Quinolines
+### 5. A Modular Approach to Trifluoromethyl Ketones from Alkenes via Photoredox/Fe Dual Catalysis
+
+- **Journal:** Organic Letters
+- **Publication date:** 2026-12-25
+- **Relevance score:** 80
+- **Research tags:** Photocatalysis, Fe Catalysis
+- **DOI:** https://doi.org/10.1021/acs.orglett.6c04793
+- **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/orlef7/pap/10.1021_acs.orglett.6c04793/1/ol6c04793_0005.svg?Expires=2147483647&Signature=K2gXfa8~VEvVErzNZG8TAQA~RCDb1Zd~wgYA78ycnjFMrQK5Xkze8ATJomOw94bR-qHGBn~t7g9dw1sjxJyh8G64ULoutZLwTraAxhz2~nLCiz8T1u~otbbZ2KKyq2l251SbLSZUyoeftCN3XbRnRnfWIO9qa1qVezcgBLBCRcRp6prPFcKVvV9eunnn9GKvLsILG8py-J0DfLSWucmh29o1lGA1Ge1NtG09KMKX8SXK6cRkduRdpNN8NQu6m0d9zCmFObzg~CxpuxSprttr4lzwJLyr5rTrbZ3RiD9ni~JD~G8z2g7iuv0cpZhxOsoxAU9o7RCX25DcDYXwgdyDDA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
+
+**AI-assisted Chinese summary**
+
+本文介绍了一种通过光化学铁催化实现烯烃到三氟甲基酮转化的模块化方法。该方法利用环状CF3-丙二酸丙酯作为高效且环保的三氟乙酰化试剂，在温和条件下实现广泛的底物适用性，包括未活化烯烃、电子缺乏烯烃和芳基烯烃，并具有良好的官能团兼容性。该策略还展示了在放大反应和生物活性分子合成中的应用价值。
+
+**Potential contributions (verify against the full paper)**
+- 开发了一种基于光化学铁催化的三氟乙酰化方法，克服了传统方法中底物限制和反应条件苛刻的问题。
+- 使用环状CF3-丙二酸丙酯作为高效且环保的三氟乙酰化试剂，拓宽了反应底物范围。
+- 建立了基于协同配体到金属电荷转移/氢原子转移（LMCT/HAT）的催化体系，相较于传统SET策略更具可行性。
+
+**Research significance**
+
+该方法为三氟乙酰化反应提供了一种新的模块化策略，具有温和反应条件、广泛底物适用性和良好的官能团兼容性，同时在生物活性分子合成中展现出应用价值，为相关领域提供了更可行的催化方案。
+
+### 6. Source of Vinyl Olefins for Visible-Light-Mediated Decarboxylative Synthesis of 2-Substituted Quinolines
 
 - **Journal:** The Journal of Organic Chemistry
 - **Publication date:** 2026-12-22
@@ -113,7 +135,7 @@ Carbonylative cross coupling provides direct access to ketones by integrating C-
 
 该研究提供了一种高效、绿色的合成2-取代喹啉的方法，具有广泛的底物适用性和温和的反应条件，为药物开发提供了新的化合物库。同时，部分合成化合物显示出对革兰氏阳性菌的抗菌活性，表明该方法在医药领域的潜在应用价值。
 
-### 6. Boron-centered carboranyl radical-mediated alkene oxycarboranylation via radical-polar crossover
+### 7. Boron-centered carboranyl radical-mediated alkene oxycarboranylation via radical-polar crossover
 
 - **Journal:** Nature Communications
 - **Publication date:** 2026-12-22
@@ -125,7 +147,29 @@ Carbonylative cross coupling provides direct access to ketones by integrating C-
 
 Alkene 1,2-difunctionalization allows rapid construction of molecular complexity. As distinctive boron-containing cage scaffolds, carboranes show great potential in medicinal chemistry and boron neutron capture therapy, yet their B-functionalization is largely restricted to nucleophilic manifolds, constraining derivative structural diversity. Herein, we report a boron-centered carboranyl radical-mediated oxidative radical-polar crossover platform for three-component alkene oxycarboranylation under mild photocatalysis, modularly affording a wide range of β -alkoxyl carboranes. Illustrating a very broad substrate scope and functional group tolerance, the protocol enables direct late-stage functionalization of pharmaceuticals, natural products, and amino acid derivatives. Gram-scale synthesis and further derivatization have also been realized. Mechanistic studies elucidate the stepwise oxid
 
-### 7. Unlocking New Reactivity of Cyclopropanes: Synergistic Photoredox and Bromide Catalysis Enabled Cycloadditions
+### 8. Electrochemical Transcarbonylation of Carboxylic Acids for the Synthesis of Chiral Ketones
+
+- **Journal:** Journal of the American Chemical Society
+- **Publication date:** 2026-12-25
+- **Relevance score:** 78
+- **Research tags:** Electrochemistry, Decarboxylative Coupling
+- **DOI:** https://doi.org/10.1021/jacs.6c25011
+- **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c25011/1/ja6c25011_0006.svg?Expires=2147483647&Signature=t5cWKD-LAZkQpXVMkpQHibRNXuCyKT~2aKsQGlssfdzWf6dCZS9C06vSaxA1wF3tQZ24vLHEfXualIvXMMeyivPaAYVJDtM62b3Yz0bJs7~CmVKgXS1VUVspzZghxd94qt9H-KKv3tLRM013IwoVzyjxRIzEPWbqM6cCCuk17kEt7zenE9-4oRCM3LpJVkjGs5V1mlA6dpu280V1-~ihvNNF20gIX20a36lK-ECClm18jOJ8d2m0zCxgD3qZlc1fIFyufmgX6cuzVA6-Nq800x7HAnbvMkPHvKoeNLIFg8BYRFKP2p1uita5AkXgCLfNPkS0UesgGtFc-F0oKqciwg__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
+
+**AI-assisted Chinese summary**
+
+该论文报道了一种电化学镍催化的转羰化反应，用于将脂肪羧酸转化为手性酮。该方法通过电化学质子耦合电子转移，将羧酸的碳原子引入镍配体的羰基中间体中，并结合手性三组分偶联反应，生成高对映选择性的手性酮。该方法为羧酸的利用提供了新的途径，具有重要的合成意义。
+
+**Potential contributions (verify against the full paper)**
+- 电化学催化实现羧酸的转羰化反应，避免传统脱羧反应
+- 结合手性三组分偶联反应生成高对映选择性的酮类产物
+- 通过配体接力策略实现羰基生成与手性控制的协同作用
+
+**Research significance**
+
+该研究开发了一种新型电化学催化策略，将羧酸转化为手性酮，为不对称合成提供了新方法。该方法突破了传统脱羧反应的局限，实现了碳原子的高效利用和手性控制，具有重要的合成学价值和应用前景。
+
+### 9. Unlocking New Reactivity of Cyclopropanes: Synergistic Photoredox and Bromide Catalysis Enabled Cycloadditions
 
 - **Journal:** Angewandte Chemie International Edition
 - **Publication date:** 2026-12-24
@@ -137,7 +181,7 @@ Alkene 1,2-difunctionalization allows rapid construction of molecular complexity
 
 (3+2) Cycloaddition of minimally-activated aryl cyclopropane with alkenes/imines was realized for the first time under synergistic bromide/photoredox catalysis. A formal radical substitution (S H 2) by bromine radical enables homolytic cleavage of the unactivated C(sp 3 )─C(sp 3 ) bonds of cyclopropanes and incorporates alkenes/imines with low nucleophilicity as cycloaddition partners. ABSTRACT (3 + 2) Cycloadditions of cyclopropanes with C═C and C═N bonds represent a straightforward approach for rapid assembly of five-membered carbo- and heterocycles. Current methods, however, rely on the presence of activating groups or redox-active substituents on the cyclopropane. In this work, we report that catalytically generated Br• can promote C─C bond cleavage of aryl cyclopropanes and facilitate annulations with C═C and C═N bonds under cooperative photoredox catalysis. In this approach, aryl c
 
-### 8. Synthesis of SCF 2 Br-Substituted (Hetero)arenes via an Interrupted Pummerer Reaction
+### 10. Synthesis of SCF 2 Br-Substituted (Hetero)arenes via an Interrupted Pummerer Reaction
 
 - **Journal:** Organic Letters
 - **Publication date:** 2026-12-22
@@ -159,7 +203,7 @@ Alkene 1,2-difunctionalization allows rapid construction of molecular complexity
 
 该研究提供了一种新的合成策略，能够高效地引入SCF 2 Br官能团到（杂）芳烃中，具有良好的官能团耐受性，适用于药物分子的后期修饰，为相关领域的进一步研究提供了新的可能性。
 
-### 9. Synthesis of Chiral ChCF 3 Molecules Bearing Adjacent α,β-Stereocenters Enabled by Copper-Catalyzed Regio- and Stereoselective Allylboration of 1-ChCF 3 -Alkenes
+### 11. Synthesis of Chiral ChCF 3 Molecules Bearing Adjacent α,β-Stereocenters Enabled by Copper-Catalyzed Regio- and Stereoselective Allylboration of 1-ChCF 3 -Alkenes
 
 - **Journal:** ACS Catalysis
 - **Publication date:** 2026-12-22
@@ -181,7 +225,7 @@ Alkene 1,2-difunctionalization allows rapid construction of molecular complexity
 
 该方法为构建相邻α,β-立体中心的对映富集的chCF₃分子提供了新的策略，具有在药物化学和有机合成中的潜在应用价值。通过铜催化和手性配体的协同作用，实现了高选择性的双功能化反应，为复杂分子的合成提供了新的思路。
 
-### 10. Redox Inversion Enables Organophotocatalytic Generation of Aryl Radicals from Aryl Boronic Acids
+### 12. Redox Inversion Enables Organophotocatalytic Generation of Aryl Radicals from Aryl Boronic Acids
 
 - **Journal:** ChemRxiv
 - **Publication date:** 2026-12-21
@@ -202,7 +246,7 @@ Alkene 1,2-difunctionalization allows rapid construction of molecular complexity
 
 该研究为芳基自由基的生成提供了一种温和、高效且具有广泛官能团耐受性的新方法，拓展了光催化在有机合成中的应用范围，特别是在复杂生物活性分子的后期修饰方面具有重要价值。
 
-### 11. Iron‐Catalyzed Regioselective Amidation of Pyridines via Zincke Imine Intermediates
+### 13. Iron‐Catalyzed Regioselective Amidation of Pyridines via Zincke Imine Intermediates
 
 - **Journal:** Angewandte Chemie International Edition
 - **Publication date:** 2026-12-21
@@ -224,7 +268,7 @@ Alkene 1,2-difunctionalization allows rapid construction of molecular complexity
 
 该方法为吡啶的精准区域选择性功能化提供了新的催化策略，具有广泛的应用前景。铁催化体系的使用降低了成本并提高了反应的可持续性，而一步法的流程简化了合成操作，对药物合成和材料科学具有重要意义。
 
-### 12. Synthesis of 2,3-Diaminosuccinic Acid Derivatives Enabled by Copper Metallaphotoredox Catalysis
+### 14. Synthesis of 2,3-Diaminosuccinic Acid Derivatives Enabled by Copper Metallaphotoredox Catalysis
 
 - **Journal:** The Journal of Organic Chemistry
 - **Publication date:** 2026-12-23
@@ -237,7 +281,20 @@ Alkene 1,2-difunctionalization allows rapid construction of molecular complexity
 
 Abstract The direct modification of natural glycine's α-C(sp 3 )−H bond is an atom- and step-efficient approach for promptly obtaining unnatural α‑amino acid scaffolds (UAAs). Although well-explored for cross-coupling paradigms, the selective dehydrodimerization of the C(sp 3 )−H bonds in glycine remains notoriously difficult and is virtually undocumented using metallaphotoredox catalysis. Through the synergistic action of organophotoredox and copper catalysts, we report herein a robust and modular dehydrodimerization strategy for the direct synthesis of 2,3-diaminosuccinic esters from readily available glycine esters. The reaction exhibits broad functional group tolerance, is scalable, and its late-stage applicability was showcased through the dehydrodimerization of various derivatives of complex natural products and pharmaceutically relevant molecules. Mechanistic interrogation, combin
 
-### 13. Copper-Catalyzed C(sp 2 )–C(sp 3 ) Suzuki Couplings of N -Heterocyclic Halides via Sequential Borylation: Revealing Borate Stabilization
+### 15. Enantioselective Synthesis of 1,n-Dicarbonyl α-Chiral Sulfones from Cycloalkanols via dual Photoredox and Organocatalytic Radical SO 2 Insertion
+
+- **Journal:** Organic Letters
+- **Publication date:** 2026-12-25
+- **Relevance score:** 72
+- **Research tags:** Photocatalysis
+- **DOI:** https://doi.org/10.1021/acs.orglett.6c05192
+- **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/orlef7/pap/10.1021_acs.orglett.6c05192/1/ol6c05192_0006.svg?Expires=2147483647&Signature=ZaHjGnbrXgbR4INCfx6Afauv8l1wI1-Lzlxj8fTVh-9RW7dwXAmpWBPj4y4jmST2WGlf9WfQ2IGAfmZNGWhABWBWk9oYsEZgvtbmSKyfLGOK~crcWm9bDL7mYgVff-MDBarLal3EzosEt374A~2WvDFdq-kB~yu2RTDQHFpZMstu4ETH~zewLkrqySlQoEUfcyDzbspPl0qgPpMSiA1faaQaMDmfSlT0jZzBjKxtvKuOE6yRxDp2RKb-kstlVYnoj4WK3AOxqXu3Wx3~5wrQ0v2MuIbwbSYhx5F73of3AaKWIApKpNAOSpOwL5yU2QB5r~IKKkU7SSIQ1gHXJhz1bg__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
+
+**Publisher / indexed abstract excerpt**
+
+Abstract Enantioselective sulfonyl radical addition to α,β-unsaturated carbonyls offers an atom- and step-economic route to α-chiral sulfones. Despite substantial progress, sulfonyl radicals bearing carbonyl groups, particularly distal ones, have remained inaccessible. Ring-opening β-scission of cycloalkanols is a powerful strategy for generating carbonyl-containing alkyl radicals, yet asymmetric transformations of these strained rings, particularly medium-sized ones, remain underdeveloped. Here, we report a dual photoredox and organocatalytic enantioselective sulfonyl radical addition to α,β-unsaturated carbonyls from cycloalkanols via SO 2 insertion. The method furnishes structurally diverse 1,n-dicarbonyl α-sulfones in good yields and with good to excellent enantioselectivities, accommodating not only cyclobutanols but also 5- to 15-membered cycloalkanols, which has been rarely engage
+
+### 16. Copper-Catalyzed C(sp 2 )–C(sp 3 ) Suzuki Couplings of N -Heterocyclic Halides via Sequential Borylation: Revealing Borate Stabilization
 
 - **Journal:** Organic Letters
 - **Publication date:** 2026-12-23
@@ -250,7 +307,7 @@ Abstract The direct modification of natural glycine's α-C(sp 3 )−H bond is an
 
 Abstract Despite the ubiquity of nitrogen heterocycles in pharmaceuticals and materials, C(sp 2 )–C(sp 3 ) Suzuki–Miyaura couplings of these motifs remain underdeveloped. Herein, we report a one-pot, copper-catalyzed sequential borylation/Suzuki coupling of readily available organohalides. Crucially, the in situ-generated t BuOBpin byproduct acts as a borate stabilizer that prolongs the lifetime of labile sp 3 - N -heterocyclic halides, enabling efficient cross-coupling. This protocol accommodates diverse sp 3 and sp 2 N -heterocycles, including piperidines, pyrrolidines, azetidines, pyridines, and pyrimidines. Overall, this study uncovers a stabilizing role of borates that will advance coupling methodologies for challenging N -heterocycles.
 
-### 14. Stereodivergent Control of Multiple Stereochemical Elements by Bimetallic Catalysis
+### 17. Stereodivergent Control of Multiple Stereochemical Elements by Bimetallic Catalysis
 
 - **Journal:** Accounts of Chemical Research
 - **Publication date:** 2026-12-21
@@ -272,7 +329,20 @@ Abstract Despite the ubiquity of nitrogen heterocycles in pharmaceuticals and ma
 
 该研究展示了双金属催化在立体异构合成中的强大潜力，为复杂分子的立体异构多样性提供了新的方法学支持。通过双金属催化剂的协同作用，实现了对多个立体中心的精准控制，为药物化学、化学生物学和材料科学中的立体异构分子合成提供了新的思路和工具。
 
-### 15. Asymmetric Total Synthesis of (−)-Podophyllotoxin, (−)-Epipodophyllotoxin, and Congeners via Enantioselective Cyclopropanation
+### 18. Photoinduced Stereoselective Radical C1,C3-Dialkylation of Sugars
+
+- **Journal:** Organic Letters
+- **Publication date:** 2026-12-25
+- **Relevance score:** 70
+- **Research tags:** Photocatalysis
+- **DOI:** https://doi.org/10.1021/acs.orglett.6c05009
+- **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/orlef7/pap/10.1021_acs.orglett.6c05009/1/ol6c05009_0007.png?Expires=2147483647&Signature=05HcoGWK19CfQiJ6POWiRBlGOuoFYDlGsa8UBmKfK~vT0fjsK1eSMAqH3UsVd9Q3u-F5YtgQ12sIasIoDjsu9KDI19XU6Q1pxZTjzM6pUBMmW5Q9hRg1pgwaStewXva6LljlunstUb1fenGW1LU4WP0yAj3aWItFrfiwjTEnYdVEDS97lIXGSDN8SeZCY9fTSZ7wvGCsboRYzYey4mH6WDK5XAxcoUCRYbz326bJZ-qs3GwS7qG2s8A0pMhuiTQtFejKXFVAn95aBQykCUiGqrT3~09WHoSUVg1S9nS8xhiGUoPjwD0KAZrVZo1mM0VNXQBNmOlb3tnVYz372B5Caw__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
+
+**Publisher / indexed abstract excerpt**
+
+Abstract Radical methods are well established for monosite sugar modification, including C -glycosylation and nonanomeric functionalization, but one-step multisite scaffold modification remains nontrivial. Herein, we report a visible-light-driven protocol for modular and stereoselective C1,C3-dialkylation and C1,C3-diselenization of carbohydrates. The key design uses C1,C3-disubstituted tetrafluoropyridyl sulfides that form EDA complexes with Hantzsch ester. This strategy further enables C1,C3-dual conjugation with amino acids, oligopeptides and various drug molecules. Preliminary mechanistic studies suggest a stepwise pathway with C3-alkylation preceding C1-alkylation.
+
+### 19. Asymmetric Total Synthesis of (−)-Podophyllotoxin, (−)-Epipodophyllotoxin, and Congeners via Enantioselective Cyclopropanation
 
 - **Journal:** Organic Letters
 - **Publication date:** 2026-12-24
@@ -294,7 +364,7 @@ Abstract Despite the ubiquity of nitrogen heterocycles in pharmaceuticals and ma
 
 该研究为复杂天然产物的不对称合成提供了新的策略，特别是通过环丙烷化反应构建关键骨架。该方法具有高效率和高选择性，为后续药物开发和有机合成提供了新的工具。
 
-### 16. Desulfurative C–C Coupling for Visible-Light-Driven Peptide Macrocyclization and Bicyclization
+### 20. Desulfurative C–C Coupling for Visible-Light-Driven Peptide Macrocyclization and Bicyclization
 
 - **Journal:** Organic Letters
 - **Publication date:** 2026-12-23
@@ -316,7 +386,7 @@ Abstract Despite the ubiquity of nitrogen heterocycles in pharmaceuticals and ma
 
 该方法为可见光驱动的肽合成提供了新的策略，能够高效构建具有生物活性的宏环和双环肽库，为抗菌肽等生物活性分子的开发提供了新的工具和思路。
 
-### 17. Reactor-Controlled Skeletal Editing of Imidazolidines: Single-Carbon Deletion at a Gas-Organic Interface of Microdroplet versus Ring Expansion to 7-Membered N-Heterocycles in Bulk
+### 21. Reactor-Controlled Skeletal Editing of Imidazolidines: Single-Carbon Deletion at a Gas-Organic Interface of Microdroplet versus Ring Expansion to 7-Membered N-Heterocycles in Bulk
 
 - **Journal:** Sustainable Science and Innovation
 - **Publication date:** 2026-12-22
@@ -337,7 +407,7 @@ Abstract Despite the ubiquity of nitrogen heterocycles in pharmaceuticals and ma
 
 该研究揭示了气-有机界面在骨架编辑中的独特作用，通过微滴控制实现高效反应路径，拓展了界面反应的反应性。研究结果为比较气-有机界面与气-水界面在不同化学环境中的反应差异提供了基础，对合成化学和生物化学中的反应控制具有重要意义。
 
-### 18. Skeletal Editing of Pyrazolo[1,5‐a]pyridines by Carbenes to Access Pyrido[1,2‐c]pyrimidines
+### 22. Skeletal Editing of Pyrazolo[1,5‐a]pyridines by Carbenes to Access Pyrido[1,2‐c]pyrimidines
 
 - **Journal:** Chinese Journal of Chemistry
 - **Publication date:** 2026-12-21
@@ -350,7 +420,7 @@ Abstract Despite the ubiquity of nitrogen heterocycles in pharmaceuticals and ma
 
 A rhodium-catalyzed skeletal editing strategy enables direct conversion of pyrazolo[1,5- a ]pyridines into pyrido[1,2- c ]pyrimidines bearing a trifluoromethyl-substituted quaternary carbon center via single-carbon insertion using α-trifluoromethyl triftosylhydrazones. This operationally simple protocol exhibits broad substrate scope and functional group tolerance, and applicability to complex drug molecules and natural products, offering a novel strategy for the skeletal modification of N -fused heteroarenes. Comprehensive Summary Single-carbon-atom insertion has recently emerged as a powerful skeletal editing strategy for the direct diversification of N -heterocyclic frameworks. Yet, its application to bioactive N -fused heterocycles remains unexplored. Herein, we report a modular synthetic protocol that converts pyrazolo[1,5- a ]pyridine derivatives into fluoroalkylated pyrido[1,2- c 
 
-### 19. Sulfur‐ and Selenium‐Decorated Coumarins: Synthetic Strategies Involving Cyclization and Late‐Stage Functionalization
+### 23. Sulfur‐ and Selenium‐Decorated Coumarins: Synthetic Strategies Involving Cyclization and Late‐Stage Functionalization
 
 - **Journal:** The Chemical Record
 - **Publication date:** 2026-12-21
@@ -372,7 +442,29 @@ A rhodium-catalyzed skeletal editing strategy enables direct conversion of pyraz
 
 该综述为硫和硒修饰香豆素的合成提供了全面的方法学总结，突出了光化学和电化学在激活策略中的作用，并揭示了这些化合物在分子反应性和生物活性方面的潜力。研究有助于推动该类化合物在药物开发和材料科学中的应用。
 
-### 20. Transition-Metal-Catalyzed Hydrodimerization of Alkenes with Alkynes
+### 24. Continuous-Flow Reductive Coupling of Terminal Alkynes with Formalin for Access to Branched Allylic Alcohols
+
+- **Journal:** Organic Letters
+- **Publication date:** 2026-12-25
+- **Relevance score:** 66
+- **Research tags:** Photocatalysis
+- **DOI:** https://doi.org/10.1021/acs.orglett.6c05100
+- **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/orlef7/pap/10.1021_acs.orglett.6c05100/1/ol6c05100_0005.svg?Expires=2147483647&Signature=ypRo6zBc2KpQyM8FxGlwhqTs7M-SEbvIxhCyLLA-3p4IqxqhHXIYtMtPVhG6aSGXS9v~B8KHnMgTcqWwgsROEe4DI0EaJuqCml701bx4obh9Wjti09MiAav7Q8R0fsa3BwLQ5Wn76UAnWgQ6aeOdXOSbAx8CC5dABGylE1xiBlXArc2Yam7DuThNkOuTrNDx1sRsWDkALTJ4D6d44dM1R2x-AEILoGV-6ABTIYg6DpT2XMMhUadjo9xB7hFhzn5juU49aYyZVcRC97I4aLg57gpT6y6HBPJJtHVyr86eKhvzukuppMZksSAzP2SQ9Zebl5y5naSzYDay-ebdU2-VlQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
+
+**AI-assisted Chinese summary**
+
+本文报道了一种连续流光催化体系，利用可见光驱动的有机光还原/钴双催化剂，实现终端炔烃与甲醛的还原偶联，高效合成支链烯醇醇。该方法在THF/DMF混合溶剂中表现出良好的选择性和产率，反应时间短，易于放大，且在常温下操作，为支链烯醇醇的合成提供了实用且可扩展的途径。
+
+**Potential contributions (verify against the full paper)**
+- 开发了可见光驱动的有机光还原/钴双催化体系，实现高效还原偶联
+- 采用THF/DMF混合溶剂系统，确保反应物均匀分散与流动行为
+- 在常温常压下操作，显著缩短反应时间并克服规模化难题
+
+**Research significance**
+
+该研究为支链烯醇醇的合成提供了高效、可扩展的连续流方法，突破了传统批次工艺在反应速率、可扩展性和操作条件上的限制，具有重要的工业应用价值。
+
+### 25. Transition-Metal-Catalyzed Hydrodimerization of Alkenes with Alkynes
 
 - **Journal:** ACS Catalysis
 - **Publication date:** 2026-12-24
@@ -393,105 +485,6 @@ A rhodium-catalyzed skeletal editing strategy enables direct conversion of pyraz
 **Research significance**
 
 该研究为合成复杂分子提供了一种高效、经济的路线，通过过渡金属催化实现烯烃与炔烃的直接偶联，生成结构多样、功能化的烯烃。该方法避免了传统交叉偶联反应对预功能化前体的依赖，具有广泛的应用前景。同时，该反应的机理和应用探索为未来催化剂设计和反应优化提供了理论基础。
-
-### 21. Repurposing Natural Rubber for Sustainable Flexible Electronics
-
-- **Journal:** Angewandte Chemie International Edition
-- **Publication date:** 2026-12-24
-- **Relevance score:** 66
-- **Research tags:** Photocatalysis
-- **DOI:** https://doi.org/10.1002/anie.4770554
-
-**AI-assisted Chinese summary**
-
-该研究将天然橡胶（NR）转化为可持续的柔性电子材料，通过光还原催化实现NR的可控功能化，生成具有发光和阻燃特性的功能弹性体。动态离子交联技术使材料具备高机械强度和可回收性，适用于柔性电子器件，如机器人运动传感器和电子皮肤。该方法避免了传统热固性材料的不可回收性问题，为可持续电子器件开发提供了新思路。
-
-**Potential contributions (verify against the full paper)**
-- 利用光还原催化实现天然橡胶的可控功能化，避免交联和降解
-- 动态离子交联技术赋予材料可回收性和机械稳定性
-- 开发出可重复使用的导电复合材料，适用于柔性电子应用
-
-**Research significance**
-
-该研究为可持续柔性电子器件的开发提供了新方法，通过将天然橡胶转化为功能材料，解决了传统热固性材料不可回收的问题。动态离子交联技术使材料具备高机械强度和可回收性，适用于机器人运动传感器和电子皮肤等应用，为电子废弃物减少和可持续电子制造提供了新路径。
-
-### 22. Activatable Proximity Labeling Fluorescence Probe Enables Long-Term Monitoring of Neutrophils in Acute Pneumonia
-
-- **Journal:** Journal of the American Chemical Society
-- **Publication date:** 2026-12-23
-- **Relevance score:** 66
-- **Research tags:** Difluoromethylation
-- **DOI:** https://doi.org/10.1021/jacs.6c20970
-- **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c20970/1/ja6c20970_0007.png?Expires=2147483647&Signature=VsT1~Gbs9zK8zlEHjmVkqE26dJSGwLpBTQrGY0P3C91PzESCaPQDM-LMozdFPMNIWl05dTzLIWoG-2Mw2jpxsFaK6j3GMoAnwfyOjdNCXdutb1EU10m-DBo~eUWiSDqjUL6Khc2ACheOvwkI7dzsvGdPJXd77UHe8Ao5CIJ1W4gby9DCOBRAbjqhiduLLXOUUBwGmeQIB~RztLkmmY0L~qEEPAtjKs1xJfx8N17pAA6Zg4HXFJAxTKfC3ifp~f-3KckWIP7kVINuRxKYkg5x7aOoXFD9kOLWrpjy2tJC6Z8zAbJUQVY3HaVSjqGQxdtdlyDZd5d5FHczoDsKbPMvNg__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
-
-**AI-assisted Chinese summary**
-
-该研究开发了一种可激活的邻近标记荧光探针，用于长期监测急性肺炎中中性粒细胞的激活状态。探针基于血紫质骨架设计，通过中性粒细胞弹性蛋白酶（NE）激活释放荧光信号，实现对活体内中性粒细胞动态变化的长期追踪。两种探针分别含有不同的离去基团，其中基于碳酰胺的探针表现出更高的荧光响应和更高效的共价标记能力，适用于活体和体外的中性粒细胞分析。
-
-**Potential contributions (verify against the full paper)**
-- 开发了可激活的邻近标记荧光探针，实现中性粒细胞激活状态的长期监测
-- 探针基于血紫质骨架设计，通过NE激活释放荧光信号，避免传统探针的持续或扩散信号问题
-- 两种探针具有不同的离去基团，其中碳酰胺基团探针表现出更高的荧光响应和信号保留能力
-
-**Research significance**
-
-该研究提供了一种新的光学平台，能够将中性粒细胞的瞬时激活信号转化为稳定的细胞特异性信号，实现对免疫细胞在体内的长期评估。该方法为炎症和感染性疾病中活化中性粒细胞动态分析提供了新的工具，具有重要的应用价值。
-
-### 23. Harnessing Structurally Simple Nitroaromatics as Dual‐Functional Photocatalysts for Visible‐Light‐Driven Coupled Alcohol Oxidation and H2O2 Production
-
-- **Journal:** Angewandte Chemie International Edition
-- **Publication date:** 2026-12-23
-- **Relevance score:** 66
-- **Research tags:** Electrochemistry, Photocatalysis
-- **DOI:** https://doi.org/10.1002/anie.2866318
-
-**Publisher / indexed abstract excerpt**
-
-From stoichiometric reagents to robust photocatalysts : Earth-abundant, structurally simple nitroarenes, engineered via heavy-atom substitution, intramolecular charge transfer, and extended π-conjugation, efficiently drive visible-light-driven H 2 O 2 production coupled with selective aerobic alcohol oxidation. This dual catalytic system operates through synergistic hydrogen atom transfer (HAT) and O 2 activation pathways, offering a sustainable platform for light-driven chemical synthesis. ABSTRACT Decarbonization of the chemical industry requires earth-abundant and low-cost photocatalysts capable of broad visible-light utilization. Herein, we report that structurally simple, inexpensive nitroaromatics serve as highly robust, dual-functional photocatalysts for simultaneous H 2 O 2 production and selective aerobic alcohol oxidation. The nitro group enables visible-light-driven hydrogen-a
-
-### 24. Ligand-Induced Electronic Regulation of Cobalt(II) Phthalocyanine Enables Selective Hydroxylamine Electrosynthesis from Flue Gas
-
-- **Journal:** Journal of the American Chemical Society
-- **Publication date:** 2026-12-22
-- **Relevance score:** 66
-- **Research tags:** Electrochemistry
-- **DOI:** https://doi.org/10.1021/jacs.6c21147
-- **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c21147/1/ja6c21147_0006.png?Expires=2147483647&Signature=VM4iOc8Ahxdlg66Qu9QQCHHl1aRaz5tq~mN7k4DFjvO-xbxKD-Jh2gZOprxZ8tndRbRphG8mcYwI43hY8fVIrxB3LeQpLsunaearYrLYmEYqJsZxYo-rCV39qZn-DKeo3kpZl77KSVFvdMJGqlN9IrLTWms1DGNyMPDX29lhQ86xXAkvWhH0QeOfUmZIA8HJlYnY~80HXOvsHDJ9FmqfPtf9UfPZgwAGI~PDf6Yo-4amak9WJCTjrAncT3MjwRDmSaIVGJiEnQlInwx0wOmJGLp2nGMw9-2kLw1vh10jRgb-GfdsFRL1bVwWXqviK~Ov0-zVsfzxf5AMK8960DxOwA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
-
-**AI-assisted Chinese summary**
-
-该研究展示了一种通过配体诱导电子调控钴(II)卟啉配合物的策略，实现了对硝酸氮（NO）的选择性电还原，生成羟胺（NH₂OH）。通过调节外围功能基团（-COOH、-NH₂和-H），精确调控了Co中心的电子结构，有效抑制了过还原路径，提高了NH₂OH的法拉第效率。实验表明，在模拟烟气中仅含1000 ppm NO时，-COOH修饰的CoPc仍能实现68.9%的NH₂OH法拉第效率。
-
-**Potential contributions (verify against the full paper)**
-- 通过配体修饰调控钴卟啉配合物的电子结构，实现对NO吸附和反应选择性的精准控制
-- −COOH功能化显著削弱NO的结合，抑制N–O裂解和深度质子化路径
-- 在低浓度NO（1000 ppm）模拟烟气中仍保持较高的NH₂OH法拉第效率
-
-**Research significance**
-
-该研究为选择性电还原NO制备高附加值产物提供了新策略，通过配体诱导的电子调控，有效解决了过渡金属催化剂中过还原路径的挑战。该方法在低浓度NO烟气处理中展现出潜力，有助于实现氮氧化物的资源化利用，具有重要的环境和工业应用价值。
-
-### 25. Photochemical Carbamate Scission Expands the CO-Release Paradigm in Metal-Based PhotoCORMs through Single-Trigger Multi-Output Activation
-
-- **Journal:** Journal of the American Chemical Society
-- **Publication date:** 2026-12-22
-- **Relevance score:** 66
-- **Research tags:** Photocatalysis, Decarboxylative Coupling
-- **DOI:** https://doi.org/10.1021/jacs.6c18938
-- **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c18938/1/ja6c18938_0007.png?Expires=2147483647&Signature=SBv9k7JhXnenseLpJqzIUEdBYBeWl5essogHXh-OMpyPWx-vUQfLcQzxAsa1ywehRjQHrTwr4zCge1ezkJ~1lQ9IvM6a-Kqh1MWub6YJsSCqgCyiRg3NOvdGAQcqbto0eEAnx6TXfgHDNCv-rGzdELENGkjt5lGENGMwJJGj-V1DVWeH2mCmjSXCqIqgCw60fTDmywhui9WpQj2tahy3Y1A4r32qj6JpO3y9vNSPXeZ4XFv~RKfn8aufUTwW2p7OsFGYLOZQnXyrc8Ei0MGgqCJtvO2a2CvbK8TeG5fvmwiOHm0Evuugm9ZSjBlbN6~~oPk5J0visDpgjGfTnOKGag__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
-
-**AI-assisted Chinese summary**
-
-该研究提出了一种新型的金属基光响应CO释放分子设计策略，通过光化学碳酸酯裂解实现CO生成，突破传统金属-羰基光解模式。该策略利用光敏染料与金属中心的协同作用，通过单触发多输出机制实现CO释放、羟基自由基生成和靶向配体释放等多重效应，展示了在细胞内生成奥沙利铂的潜力。
-
-**Potential contributions (verify against the full paper)**
-- 采用光化学碳酸酯裂解替代传统金属-羰基键光解，实现CO生成的可控性
-- 构建了多输出协同反应体系，包括CO释放、自由基生成和靶向配体释放
-- 通过光敏染料与金属中心的电子耦合，实现光激发与金属活化的协同调控
-
-**Research significance**
-
-该研究为金属基光响应CO释放分子（photoCORMs）提供了新的设计范式，通过光化学碳酸酯裂解实现了CO生成与多重生物效应的耦合。这种多输出机制不仅拓展了CO释放的生物应用范围，还为金属配合物在光催化和生物医学领域的多功能整合提供了新思路。
 
 ## Interpretation notes
 
