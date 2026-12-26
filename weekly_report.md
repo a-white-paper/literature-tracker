@@ -1,14 +1,14 @@
 # Literature Tracker — Weekly Literature Report
 
 **Reporting period:** 2026-12-21 to 2026-12-27
-**Papers in archive for this period:** 87
+**Papers in archive for this period:** 88
 
 ## Research-topic distribution
 - Photocatalysis: 42
-- Electrochemistry: 22
+- Electrochemistry: 23
 - Cu Catalysis: 12
 - Boron Chemistry: 11
-- Decarboxylative Coupling: 7
+- Decarboxylative Coupling: 8
 - Fe Catalysis: 5
 - Skeletal Editing: 5
 - Difluoromethylation: 3
@@ -179,7 +179,7 @@ Alkene 1,2-difunctionalization allows rapid construction of molecular complexity
 
 **Publisher / indexed abstract excerpt**
 
-(3+2) Cycloaddition of minimally-activated aryl cyclopropane with alkenes/imines was realized for the first time under synergistic bromide/photoredox catalysis. A formal radical substitution (S H 2) by bromine radical enables homolytic cleavage of the unactivated C(sp 3 )─C(sp 3 ) bonds of cyclopropanes and incorporates alkenes/imines with low nucleophilicity as cycloaddition partners. ABSTRACT (3 + 2) Cycloadditions of cyclopropanes with C═C and C═N bonds represent a straightforward approach for rapid assembly of five-membered carbo- and heterocycles. Current methods, however, rely on the presence of activating groups or redox-active substituents on the cyclopropane. In this work, we report that catalytically generated Br• can promote C─C bond cleavage of aryl cyclopropanes and facilitate annulations with C═C and C═N bonds under cooperative photoredox catalysis. In this approach, aryl c
+(3 + 2) Cycloadditions of cyclopropanes with C═C and C═N bonds represent a straightforward approach for rapid assembly of five-membered carbo- and heterocycles. Current methods, however, rely on the presence of activating groups or redox-active substituents on the cyclopropane. In this work, we report that catalytically generated Br• can promote C─C bond cleavage of aryl cyclopropanes and facilitate annulations with C═C and C═N bonds under cooperative photoredox catalysis. In this approach, aryl cyclopropanes devoid of electronically biased substituents engage in (3 + 2) cycloaddition reactions with alkenes and imines, providing a modular synthetic route to valuable cyclopentanes and pyrrolidines. The method features broad substrate scope, excellent functional group tolerance, mild reaction conditions, and compatibility with complex coupling partners. The synthetic utility of the annulat
 
 ### 10. Synthesis of SCF 2 Br-Substituted (Hetero)arenes via an Interrupted Pummerer Reaction
 
@@ -338,11 +338,41 @@ Abstract Despite the ubiquity of nitrogen heterocycles in pharmaceuticals and ma
 - **DOI:** https://doi.org/10.1021/acs.orglett.6c05009
 - **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/orlef7/pap/10.1021_acs.orglett.6c05009/1/ol6c05009_0007.png?Expires=2147483647&Signature=05HcoGWK19CfQiJ6POWiRBlGOuoFYDlGsa8UBmKfK~vT0fjsK1eSMAqH3UsVd9Q3u-F5YtgQ12sIasIoDjsu9KDI19XU6Q1pxZTjzM6pUBMmW5Q9hRg1pgwaStewXva6LljlunstUb1fenGW1LU4WP0yAj3aWItFrfiwjTEnYdVEDS97lIXGSDN8SeZCY9fTSZ7wvGCsboRYzYey4mH6WDK5XAxcoUCRYbz326bJZ-qs3GwS7qG2s8A0pMhuiTQtFejKXFVAn95aBQykCUiGqrT3~09WHoSUVg1S9nS8xhiGUoPjwD0KAZrVZo1mM0VNXQBNmOlb3tnVYz372B5Caw__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
 
-**Publisher / indexed abstract excerpt**
+**AI-assisted Chinese summary**
 
-Abstract Radical methods are well established for monosite sugar modification, including C -glycosylation and nonanomeric functionalization, but one-step multisite scaffold modification remains nontrivial. Herein, we report a visible-light-driven protocol for modular and stereoselective C1,C3-dialkylation and C1,C3-diselenization of carbohydrates. The key design uses C1,C3-disubstituted tetrafluoropyridyl sulfides that form EDA complexes with Hantzsch ester. This strategy further enables C1,C3-dual conjugation with amino acids, oligopeptides and various drug molecules. Preliminary mechanistic studies suggest a stepwise pathway with C3-alkylation preceding C1-alkylation.
+本文报道了一种可见光驱动的协议，实现了糖类的模块化和立体选择性的C1,C3位双烷基化与双硒化。关键设计使用了C1,C3位双取代的四氟吡啶硫醚，与Hantzsch酯形成EDA复合物，从而实现与氨基酸、寡肽和多种药物分子的C1,C3位双偶联。初步机理研究显示，反应途径为分步进行，C3位烷基化先于C1位烷基化。
 
-### 19. Asymmetric Total Synthesis of (−)-Podophyllotoxin, (−)-Epipodophyllotoxin, and Congeners via Enantioselective Cyclopropanation
+**Potential contributions (verify against the full paper)**
+- 开发了一种可见光驱动的糖类立体选择性双官能化方法
+- 利用C1,C3位双取代的四氟吡啶硫醚与Hantzsch酯形成EDA复合物
+- 实现了C1,C3位与氨基酸、寡肽和药物分子的双偶联
+
+**Research significance**
+
+该方法为糖类分子的多官能化提供了新的策略，通过可见光驱动的反应条件实现了立体选择性和模块化修饰，拓展了糖化学在药物开发和材料科学中的应用潜力。
+
+### 19. Charge Balance and Fluoride‐Mediated Interfacial Regulation for Pulsed Decarboxylative Olefination of Fatty Acids
+
+- **Journal:** Angewandte Chemie
+- **Publication date:** 2026-12-25
+- **Relevance score:** 70
+- **Research tags:** Electrochemistry, Decarboxylative Coupling
+- **DOI:** https://doi.org/10.1002/ange.1618145
+
+**AI-assisted Chinese summary**
+
+该研究开发了一种通过电化学条件调控实现脂肪酸脱羧偶联生成长链烯烃的方法。通过结合半周期电荷平衡和氟化物介导的界面质子化学控制，实现了对动态电化学条件下的高效偶联反应。机器学习分析188次实验发现，阳极与阴极半周期电荷量比的对数是关键预测参数。在优化条件下，从月桂酸中以74.9%的收率和90.1%的选择性获得C11烯烃，并成功扩展至C8-C18脂肪酸和脂类原料。
+
+**Potential contributions (verify against the full paper)**
+- 提出通过半周期电荷平衡与氟化物介导的界面质子化学协同控制实现高效偶联反应
+- 机器学习识别出阳极与阴极半周期电荷量比的对数为关键预测参数
+- 在优化条件下实现高选择性和高收率的脂肪酸脱羧偶联反应
+
+**Research significance**
+
+该研究为电化学条件下脂肪酸脱羧偶联反应提供了新的调控策略，通过电荷平衡与界面质子化学的协同控制，实现了高选择性和高收率的偶联反应。该方法不仅适用于C8-C18脂肪酸，还可扩展至脂类原料，为可再生资源的高效转化提供了新思路。
+
+### 20. Asymmetric Total Synthesis of (−)-Podophyllotoxin, (−)-Epipodophyllotoxin, and Congeners via Enantioselective Cyclopropanation
 
 - **Journal:** Organic Letters
 - **Publication date:** 2026-12-24
@@ -364,7 +394,7 @@ Abstract Radical methods are well established for monosite sugar modification, i
 
 该研究为复杂天然产物的不对称合成提供了新的策略，特别是通过环丙烷化反应构建关键骨架。该方法具有高效率和高选择性，为后续药物开发和有机合成提供了新的工具。
 
-### 20. Desulfurative C–C Coupling for Visible-Light-Driven Peptide Macrocyclization and Bicyclization
+### 21. Desulfurative C–C Coupling for Visible-Light-Driven Peptide Macrocyclization and Bicyclization
 
 - **Journal:** Organic Letters
 - **Publication date:** 2026-12-23
@@ -386,7 +416,7 @@ Abstract Radical methods are well established for monosite sugar modification, i
 
 该方法为可见光驱动的肽合成提供了新的策略，能够高效构建具有生物活性的宏环和双环肽库，为抗菌肽等生物活性分子的开发提供了新的工具和思路。
 
-### 21. Reactor-Controlled Skeletal Editing of Imidazolidines: Single-Carbon Deletion at a Gas-Organic Interface of Microdroplet versus Ring Expansion to 7-Membered N-Heterocycles in Bulk
+### 22. Reactor-Controlled Skeletal Editing of Imidazolidines: Single-Carbon Deletion at a Gas-Organic Interface of Microdroplet versus Ring Expansion to 7-Membered N-Heterocycles in Bulk
 
 - **Journal:** Sustainable Science and Innovation
 - **Publication date:** 2026-12-22
@@ -407,7 +437,7 @@ Abstract Radical methods are well established for monosite sugar modification, i
 
 该研究揭示了气-有机界面在骨架编辑中的独特作用，通过微滴控制实现高效反应路径，拓展了界面反应的反应性。研究结果为比较气-有机界面与气-水界面在不同化学环境中的反应差异提供了基础，对合成化学和生物化学中的反应控制具有重要意义。
 
-### 22. Skeletal Editing of Pyrazolo[1,5‐a]pyridines by Carbenes to Access Pyrido[1,2‐c]pyrimidines
+### 23. Skeletal Editing of Pyrazolo[1,5‐a]pyridines by Carbenes to Access Pyrido[1,2‐c]pyrimidines
 
 - **Journal:** Chinese Journal of Chemistry
 - **Publication date:** 2026-12-21
@@ -420,7 +450,7 @@ Abstract Radical methods are well established for monosite sugar modification, i
 
 A rhodium-catalyzed skeletal editing strategy enables direct conversion of pyrazolo[1,5- a ]pyridines into pyrido[1,2- c ]pyrimidines bearing a trifluoromethyl-substituted quaternary carbon center via single-carbon insertion using α-trifluoromethyl triftosylhydrazones. This operationally simple protocol exhibits broad substrate scope and functional group tolerance, and applicability to complex drug molecules and natural products, offering a novel strategy for the skeletal modification of N -fused heteroarenes. Comprehensive Summary Single-carbon-atom insertion has recently emerged as a powerful skeletal editing strategy for the direct diversification of N -heterocyclic frameworks. Yet, its application to bioactive N -fused heterocycles remains unexplored. Herein, we report a modular synthetic protocol that converts pyrazolo[1,5- a ]pyridine derivatives into fluoroalkylated pyrido[1,2- c 
 
-### 23. Sulfur‐ and Selenium‐Decorated Coumarins: Synthetic Strategies Involving Cyclization and Late‐Stage Functionalization
+### 24. Sulfur‐ and Selenium‐Decorated Coumarins: Synthetic Strategies Involving Cyclization and Late‐Stage Functionalization
 
 - **Journal:** The Chemical Record
 - **Publication date:** 2026-12-21
@@ -442,7 +472,7 @@ A rhodium-catalyzed skeletal editing strategy enables direct conversion of pyraz
 
 该综述为硫和硒修饰香豆素的合成提供了全面的方法学总结，突出了光化学和电化学在激活策略中的作用，并揭示了这些化合物在分子反应性和生物活性方面的潜力。研究有助于推动该类化合物在药物开发和材料科学中的应用。
 
-### 24. Continuous-Flow Reductive Coupling of Terminal Alkynes with Formalin for Access to Branched Allylic Alcohols
+### 25. Continuous-Flow Reductive Coupling of Terminal Alkynes with Formalin for Access to Branched Allylic Alcohols
 
 - **Journal:** Organic Letters
 - **Publication date:** 2026-12-25
@@ -463,28 +493,6 @@ A rhodium-catalyzed skeletal editing strategy enables direct conversion of pyraz
 **Research significance**
 
 该研究为支链烯醇醇的合成提供了高效、可扩展的连续流方法，突破了传统批次工艺在反应速率、可扩展性和操作条件上的限制，具有重要的工业应用价值。
-
-### 25. Transition-Metal-Catalyzed Hydrodimerization of Alkenes with Alkynes
-
-- **Journal:** ACS Catalysis
-- **Publication date:** 2026-12-24
-- **Relevance score:** 66
-- **Research tags:** Electrochemistry, Photocatalysis
-- **DOI:** https://doi.org/10.1021/acscatal.6c07881
-- **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/accacs/pap/10.1021_acscatal.6c07881/1/cs-2026-07881p_0025.svg?Expires=2147483647&Signature=ZEM1P9YwFfAN36rXip9agH08I1gA5ArxnmEirJoSKJpjwe76wFxsbHfZR5qFlEIBnkhpaEnFHxCTGYLOdEJ9Ah-vdxlQ71V-YblowuktIV1iirgaNNgVyoCErLky1CTxZHt7yKGfmcuejLJnVF2OPeLlFlxpKLgeeEd~0Oli98z-g7iELdBNI~zIPARpwcfyBsuYjLTmjmI7E1yNH~8jBbJ7SXsOZZK6JRDvoTfPcXFaHHdwICpkj9kOFmbGaFfbp-49oB13yl6-pPpXxT3g2TsbljYcXDdVHa0mA9cAHaQ3j3ybzbwhZenWll~ECgzIWqnDAbNa6uQT3XXEsTq25g__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
-
-**AI-assisted Chinese summary**
-
-该论文综述了过渡金属催化的烯烃与炔烃的水合偶联反应，探讨了其作为高效合成方法的潜力。该反应通过形成碳-碳键并引入两个氢原子，直接从简单的不饱和烃合成结构多样、功能化的烯烃，为合成复杂分子提供了新途径。同时，文章讨论了该反应的机理、应用以及与其他催化模式（如光化学和电化学）的结合可能性。
-
-**Potential contributions (verify against the full paper)**
-- 提出通过过渡金属催化实现烯烃与炔烃的水合偶联，直接生成功能化烯烃
-- 展示该反应可避免传统交叉偶联反应中对预功能化前体的依赖
-- 探讨了该反应在合成应用中的潜力及与其他催化模式的结合可能性
-
-**Research significance**
-
-该研究为合成复杂分子提供了一种高效、经济的路线，通过过渡金属催化实现烯烃与炔烃的直接偶联，生成结构多样、功能化的烯烃。该方法避免了传统交叉偶联反应对预功能化前体的依赖，具有广泛的应用前景。同时，该反应的机理和应用探索为未来催化剂设计和反应优化提供了理论基础。
 
 ## Interpretation notes
 

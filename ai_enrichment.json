@@ -1831,6 +1831,90 @@
       "source_fingerprint": "ce0db70b50f1ce5915bb3ebc624da4483ed201a5d92611ed961b01dede06701c",
       "model": "Qwen3-4B-Q4_K_M",
       "updated_at": "2026-12-26T04:24:23.959143+00:00"
+    },
+    "10.1021/acs.orglett.6c05009": {
+      "summary_zh": "本文报道了一种可见光驱动的协议，实现了糖类的模块化和立体选择性的C1,C3位双烷基化与双硒化。关键设计使用了C1,C3位双取代的四氟吡啶硫醚，与Hantzsch酯形成EDA复合物，从而实现与氨基酸、寡肽和多种药物分子的C1,C3位双偶联。初步机理研究显示，反应途径为分步进行，C3位烷基化先于C1位烷基化。",
+      "novelty_points": [
+        "开发了一种可见光驱动的糖类立体选择性双官能化方法",
+        "利用C1,C3位双取代的四氟吡啶硫醚与Hantzsch酯形成EDA复合物",
+        "实现了C1,C3位与氨基酸、寡肽和药物分子的双偶联"
+      ],
+      "significance_zh": "该方法为糖类分子的多官能化提供了新的策略，通过可见光驱动的反应条件实现了立体选择性和模块化修饰，拓展了糖化学在药物开发和材料科学中的应用潜力。",
+      "caveats_zh": [
+        "反应机制的具体细节仍需进一步验证",
+        "不同糖类底物的适用性尚未全面评估",
+        "实际应用中的立体选择性可能受环境因素影响"
+      ],
+      "title": "Photoinduced Stereoselective Radical C1,C3-Dialkylation of Sugars",
+      "journal": "Organic Letters",
+      "date": "2026-12-25",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "d87cfc1351886818eea6aa19dadbc55dc9babb62d41549d892c53f185720fa78",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-26T17:18:17.187874+00:00"
+    },
+    "10.1002/ange.1618145": {
+      "summary_zh": "该研究开发了一种通过电化学条件调控实现脂肪酸脱羧偶联生成长链烯烃的方法。通过结合半周期电荷平衡和氟化物介导的界面质子化学控制，实现了对动态电化学条件下的高效偶联反应。机器学习分析188次实验发现，阳极与阴极半周期电荷量比的对数是关键预测参数。在优化条件下，从月桂酸中以74.9%的收率和90.1%的选择性获得C11烯烃，并成功扩展至C8-C18脂肪酸和脂类原料。",
+      "novelty_points": [
+        "提出通过半周期电荷平衡与氟化物介导的界面质子化学协同控制实现高效偶联反应",
+        "机器学习识别出阳极与阴极半周期电荷量比的对数为关键预测参数",
+        "在优化条件下实现高选择性和高收率的脂肪酸脱羧偶联反应"
+      ],
+      "significance_zh": "该研究为电化学条件下脂肪酸脱羧偶联反应提供了新的调控策略，通过电荷平衡与界面质子化学的协同控制，实现了高选择性和高收率的偶联反应。该方法不仅适用于C8-C18脂肪酸，还可扩展至脂类原料，为可再生资源的高效转化提供了新思路。",
+      "caveats_zh": [
+        "实验中氟化物浓度对反应的影响机制尚需进一步验证",
+        "电荷平衡与界面质子化学的耦合控制原理需要更深入的理论阐释",
+        "在大规模反应中（如10 g规模）的稳定性与可重复性仍需进一步评估"
+      ],
+      "title": "Charge Balance and Fluoride‐Mediated Interfacial Regulation for Pulsed Decarboxylative Olefination of Fatty Acids",
+      "journal": "Angewandte Chemie",
+      "date": "2026-12-25",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "5fa2d4eed90c59b4e4564ea4b0d57b547a9a54dcf99d58f73953d924e7d904fb",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-26T17:19:14.453218+00:00"
+    },
+    "10.1021/jacs.6c21640": {
+      "summary_zh": "该研究提出了一种铜催化的定向苯环打开策略，利用吡啶作为导向基团，选择性重构非活化的苯环。通过将π共轭从单个单元扩展到多个单元，该方法实现了高效合成可调谐从可见光到近红外II区域的聚集诱导发光（AIE）材料，展现出潜在的光热治疗和成像性能。该策略为分子骨架重构和功能材料发现提供了新途径。",
+      "novelty_points": [
+        "利用吡啶作为导向基团实现对非活化苯环的定向打开",
+        "通过扩展π共轭单元实现高效合成可调谐的AIE材料",
+        "提供了一种通用的芳环打开策略，拓展分子骨架重构的范围"
+      ],
+      "significance_zh": "该研究开发了一种铜催化的定向苯环打开策略，能够有效重构非活化苯环，扩展π共轭体系，从而高效合成具有可调谐发光性能的AIE材料。该方法为分子骨架重构和功能材料的发现提供了新的思路，具有在光热治疗和生物成像领域的潜在应用价值。",
+      "caveats_zh": [
+        "未明确说明反应条件的具体参数，如温度、溶剂和催化剂负载量",
+        "未提供关于底物范围和实际应用中的稳定性数据",
+        "未详细描述AIE材料在生物体系中的具体性能表现和毒性评估"
+      ],
+      "title": "Directed Benzene Ring-Opening for Skeletal Reconstruction",
+      "journal": "Journal of the American Chemical Society",
+      "date": "2026-12-25",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "170628744ed002f62428f6c543030f4bd5e3fbc4f324712dd85cb17c86f32551",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-26T17:19:56.828560+00:00"
+    },
+    "10.1021/acscatal.6c09099": {
+      "summary_zh": "该研究展示了一种铁催化下的选择性C(sp²)-H原胺化反应，通过使用O-(二氯乙酰)羟胺三氟甲磺酸盐作为亲电胺化试剂，显著提升了电子缺乏芳烃的反应性。同时，通过两个弱配位基团的协同作用，提高了弱配位芳烃的选择性。该方法在电子缺乏和弱配位底物中的应用具有重要价值。",
+      "novelty_points": [
+        "采用O-(二氯乙酰)羟胺三氟甲磺酸盐作为亲电胺化试剂，显著提升电子缺乏芳烃的反应性",
+        "通过两个弱配位基团的协同作用，提高弱配位芳烃的选择性",
+        "铁催化体系在电子缺乏和弱配位底物中的应用具有潜在方法学贡献"
+      ],
+      "significance_zh": "该研究在铁催化C(sp²)-H原胺化反应领域取得了重要进展，特别是在电子缺乏和弱配位芳烃的反应性与选择性方面。通过引入特定试剂和协同基团，实现了对难反应底物的有效处理，为相关催化反应提供了新的思路和方法。",
+      "caveats_zh": [
+        "电子缺乏芳烃的反应性提升机制需要进一步实验验证",
+        "弱配位基团协同作用的具体作用机制尚不明确",
+        "该方法在其他类型芳烃中的适用性需通过更多实验确认"
+      ],
+      "title": "Iron-Catalyzed Site-Selective C(sp 2 )–H Primary Amination of Electron-Deficient Arenes",
+      "journal": "ACS Catalysis",
+      "date": "2026-12-25",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "288a4deb4bb05bc73f9ed9087e6d1312726d1ebdfa192a09e590259eda7e002c",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-26T17:20:38.425514+00:00"
     }
   }
 }
