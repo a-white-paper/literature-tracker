@@ -1,12 +1,12 @@
 # Literature Tracker — Weekly Literature Report
 
 **Reporting period:** 2026-12-21 to 2026-12-27
-**Papers in archive for this period:** 91
+**Papers in archive for this period:** 92
 
 ## Research-topic distribution
 - Photocatalysis: 43
 - Electrochemistry: 25
-- Cu Catalysis: 12
+- Cu Catalysis: 13
 - Boron Chemistry: 11
 - Decarboxylative Coupling: 8
 - Fe Catalysis: 5
@@ -199,9 +199,18 @@ Alkene 1,2-difunctionalization allows rapid construction of molecular complexity
 - **Research tags:** Photocatalysis
 - **DOI:** https://doi.org/10.1002/anie-26-25654
 
-**Publisher / indexed abstract excerpt**
+**AI-assisted Chinese summary**
 
-(3 + 2) Cycloadditions of cyclopropanes with C═C and C═N bonds represent a straightforward approach for rapid assembly of five-membered carbo- and heterocycles. Current methods, however, rely on the presence of activating groups or redox-active substituents on the cyclopropane. In this work, we report that catalytically generated Br• can promote C─C bond cleavage of aryl cyclopropanes and facilitate annulations with C═C and C═N bonds under cooperative photoredox catalysis. In this approach, aryl cyclopropanes devoid of electronically biased substituents engage in (3 + 2) cycloaddition reactions with alkenes and imines, providing a modular synthetic route to valuable cyclopentanes and pyrrolidines. The method features broad substrate scope, excellent functional group tolerance, mild reaction conditions, and compatibility with complex coupling partners. The synthetic utility of the annulat
+该研究揭示了环丙烷的新反应性，通过光还原催化与溴化物催化协同作用，实现了环丙烷与C=C和C=N键的[3+2]环加成反应。该方法无需环丙烷上存在电子偏向性取代基，可高效构建五元杂环化合物，具有广泛的底物适用性、良好的官能团耐受性、温和的反应条件以及与复杂偶联伙伴的兼容性。
+
+**Potential contributions (verify against the full paper)**
+- 光还原催化与溴化物催化协同促进环丙烷的C-C键断裂与环加成反应
+- 无需环丙烷上存在电子偏向性取代基即可实现[3+2]环加成反应
+- 提供了一种模块化的合成路径，用于构建有价值的环戊烷和吡咯烷衍生物
+
+**Research significance**
+
+该方法为环丙烷的高效转化提供了新策略，突破了传统方法对环丙烷取代基的依赖，拓展了[3+2]环加成反应的底物范围，具有广泛的应用前景，特别是在构建复杂有机分子方面。
 
 ### 11. Synthesis of SCF 2 Br-Substituted (Hetero)arenes via an Interrupted Pummerer Reaction
 
@@ -247,7 +256,20 @@ Alkene 1,2-difunctionalization allows rapid construction of molecular complexity
 
 该方法为构建相邻α,β-立体中心的对映富集的chCF₃分子提供了新的策略，具有在药物化学和有机合成中的潜在应用价值。通过铜催化和手性配体的协同作用，实现了高选择性的双功能化反应，为复杂分子的合成提供了新的思路。
 
-### 13. Redox Inversion Enables Organophotocatalytic Generation of Aryl Radicals from Aryl Boronic Acids
+### 13. Overriding Intrinsic Regioselectivity in Propargylic Substitution via Cu/Pd Synergistic Catalysis for Enantioselective Dienylation
+
+- **Journal:** Angewandte Chemie International Edition
+- **Publication date:** 2026-12-26
+- **Relevance score:** 76
+- **Research tags:** Cu Catalysis
+- **DOI:** https://doi.org/10.1002/anie.3614045
+- **TOC graphic:** https://onlinelibrary.wiley.com/cms/asset/a327d471-f21c-437e-8710-071ee7ba150c/anie76396-gra-0001-m.png
+
+**Publisher / indexed abstract excerpt**
+
+Cu/Pd synergistic catalysis overrides the intrinsic C1/C3-regioselectivity of propargylic electrophiles, enabling the first catalytic asymmetric C2-dienylation with carbon nucleophiles. The chiral copper catalyst controls enantioselectivity while palladium governs regioselectivity, delivering enantioenriched 1,3-dienes with high regio-, enantio-, and geometric selectivity. ABSTRACT Propargylic substitution is a fundamental strategy in asymmetric catalysis for constructing enantioenriched unsaturated molecules. Yet, the dienylation pathway via nucleophilic attack at the central carbon of propargyl/allenyl-metal intermediates has remained elusive. Here we report that Cu/Pd synergistic catalysis enables the first catalytic asymmetric dienylation with broad carbon nucleophiles, delivering enantioenriched 1,3‑dienes with good to high levels of regioselectivity (>20:1), enantioselectivity (up 
+
+### 14. Redox Inversion Enables Organophotocatalytic Generation of Aryl Radicals from Aryl Boronic Acids
 
 - **Journal:** ChemRxiv
 - **Publication date:** 2026-12-21
@@ -268,7 +290,7 @@ Alkene 1,2-difunctionalization allows rapid construction of molecular complexity
 
 该研究为芳基自由基的生成提供了一种温和、高效且具有广泛官能团耐受性的新方法，拓展了光催化在有机合成中的应用范围，特别是在复杂生物活性分子的后期修饰方面具有重要价值。
 
-### 14. Iron‐Catalyzed Regioselective Amidation of Pyridines via Zincke Imine Intermediates
+### 15. Iron‐Catalyzed Regioselective Amidation of Pyridines via Zincke Imine Intermediates
 
 - **Journal:** Angewandte Chemie International Edition
 - **Publication date:** 2026-12-21
@@ -290,7 +312,7 @@ Alkene 1,2-difunctionalization allows rapid construction of molecular complexity
 
 该方法为吡啶的精准区域选择性功能化提供了新的催化策略，具有广泛的应用前景。铁催化体系的使用降低了成本并提高了反应的可持续性，而一步法的流程简化了合成操作，对药物合成和材料科学具有重要意义。
 
-### 15. Synthesis of 2,3-Diaminosuccinic Acid Derivatives Enabled by Copper Metallaphotoredox Catalysis
+### 16. Synthesis of 2,3-Diaminosuccinic Acid Derivatives Enabled by Copper Metallaphotoredox Catalysis
 
 - **Journal:** The Journal of Organic Chemistry
 - **Publication date:** 2026-12-23
@@ -303,7 +325,7 @@ Alkene 1,2-difunctionalization allows rapid construction of molecular complexity
 
 Abstract The direct modification of natural glycine's α-C(sp 3 )−H bond is an atom- and step-efficient approach for promptly obtaining unnatural α‑amino acid scaffolds (UAAs). Although well-explored for cross-coupling paradigms, the selective dehydrodimerization of the C(sp 3 )−H bonds in glycine remains notoriously difficult and is virtually undocumented using metallaphotoredox catalysis. Through the synergistic action of organophotoredox and copper catalysts, we report herein a robust and modular dehydrodimerization strategy for the direct synthesis of 2,3-diaminosuccinic esters from readily available glycine esters. The reaction exhibits broad functional group tolerance, is scalable, and its late-stage applicability was showcased through the dehydrodimerization of various derivatives of complex natural products and pharmaceutically relevant molecules. Mechanistic interrogation, combin
 
-### 16. Enantioselective Synthesis of 1,n-Dicarbonyl α-Chiral Sulfones from Cycloalkanols via dual Photoredox and Organocatalytic Radical SO 2 Insertion
+### 17. Enantioselective Synthesis of 1,n-Dicarbonyl α-Chiral Sulfones from Cycloalkanols via dual Photoredox and Organocatalytic Radical SO 2 Insertion
 
 - **Journal:** Organic Letters
 - **Publication date:** 2026-12-25
@@ -316,7 +338,7 @@ Abstract The direct modification of natural glycine's α-C(sp 3 )−H bond is an
 
 Abstract Enantioselective sulfonyl radical addition to α,β-unsaturated carbonyls offers an atom- and step-economic route to α-chiral sulfones. Despite substantial progress, sulfonyl radicals bearing carbonyl groups, particularly distal ones, have remained inaccessible. Ring-opening β-scission of cycloalkanols is a powerful strategy for generating carbonyl-containing alkyl radicals, yet asymmetric transformations of these strained rings, particularly medium-sized ones, remain underdeveloped. Here, we report a dual photoredox and organocatalytic enantioselective sulfonyl radical addition to α,β-unsaturated carbonyls from cycloalkanols via SO 2 insertion. The method furnishes structurally diverse 1,n-dicarbonyl α-sulfones in good yields and with good to excellent enantioselectivities, accommodating not only cyclobutanols but also 5- to 15-membered cycloalkanols, which has been rarely engage
 
-### 17. Copper-Catalyzed C(sp 2 )–C(sp 3 ) Suzuki Couplings of N -Heterocyclic Halides via Sequential Borylation: Revealing Borate Stabilization
+### 18. Copper-Catalyzed C(sp 2 )–C(sp 3 ) Suzuki Couplings of N -Heterocyclic Halides via Sequential Borylation: Revealing Borate Stabilization
 
 - **Journal:** Organic Letters
 - **Publication date:** 2026-12-23
@@ -329,7 +351,7 @@ Abstract Enantioselective sulfonyl radical addition to α,β-unsaturated carbony
 
 Abstract Despite the ubiquity of nitrogen heterocycles in pharmaceuticals and materials, C(sp 2 )–C(sp 3 ) Suzuki–Miyaura couplings of these motifs remain underdeveloped. Herein, we report a one-pot, copper-catalyzed sequential borylation/Suzuki coupling of readily available organohalides. Crucially, the in situ-generated t BuOBpin byproduct acts as a borate stabilizer that prolongs the lifetime of labile sp 3 - N -heterocyclic halides, enabling efficient cross-coupling. This protocol accommodates diverse sp 3 and sp 2 N -heterocycles, including piperidines, pyrrolidines, azetidines, pyridines, and pyrimidines. Overall, this study uncovers a stabilizing role of borates that will advance coupling methodologies for challenging N -heterocycles.
 
-### 18. Stereodivergent Control of Multiple Stereochemical Elements by Bimetallic Catalysis
+### 19. Stereodivergent Control of Multiple Stereochemical Elements by Bimetallic Catalysis
 
 - **Journal:** Accounts of Chemical Research
 - **Publication date:** 2026-12-21
@@ -351,7 +373,7 @@ Abstract Despite the ubiquity of nitrogen heterocycles in pharmaceuticals and ma
 
 该研究展示了双金属催化在立体异构合成中的强大潜力，为复杂分子的立体异构多样性提供了新的方法学支持。通过双金属催化剂的协同作用，实现了对多个立体中心的精准控制，为药物化学、化学生物学和材料科学中的立体异构分子合成提供了新的思路和工具。
 
-### 19. Photoinduced Stereoselective Radical C1,C3-Dialkylation of Sugars
+### 20. Photoinduced Stereoselective Radical C1,C3-Dialkylation of Sugars
 
 - **Journal:** Organic Letters
 - **Publication date:** 2026-12-25
@@ -373,7 +395,7 @@ Abstract Despite the ubiquity of nitrogen heterocycles in pharmaceuticals and ma
 
 该方法为糖类分子的多官能化提供了新的策略，通过可见光驱动的反应条件实现了立体选择性和模块化修饰，拓展了糖化学在药物开发和材料科学中的应用潜力。
 
-### 20. Charge Balance and Fluoride‐Mediated Interfacial Regulation for Pulsed Decarboxylative Olefination of Fatty Acids
+### 21. Charge Balance and Fluoride‐Mediated Interfacial Regulation for Pulsed Decarboxylative Olefination of Fatty Acids
 
 - **Journal:** Angewandte Chemie
 - **Publication date:** 2026-12-25
@@ -394,7 +416,7 @@ Abstract Despite the ubiquity of nitrogen heterocycles in pharmaceuticals and ma
 
 该研究为电化学条件下脂肪酸脱羧偶联反应提供了新的调控策略，通过电荷平衡与界面质子化学的协同控制，实现了高选择性和高收率的偶联反应。该方法不仅适用于C8-C18脂肪酸，还可扩展至脂类原料，为可再生资源的高效转化提供了新思路。
 
-### 21. Asymmetric Total Synthesis of (−)-Podophyllotoxin, (−)-Epipodophyllotoxin, and Congeners via Enantioselective Cyclopropanation
+### 22. Asymmetric Total Synthesis of (−)-Podophyllotoxin, (−)-Epipodophyllotoxin, and Congeners via Enantioselective Cyclopropanation
 
 - **Journal:** Organic Letters
 - **Publication date:** 2026-12-24
@@ -416,7 +438,7 @@ Abstract Despite the ubiquity of nitrogen heterocycles in pharmaceuticals and ma
 
 该研究为复杂天然产物的不对称合成提供了新的策略，特别是通过环丙烷化反应构建关键骨架。该方法具有高效率和高选择性，为后续药物开发和有机合成提供了新的工具。
 
-### 22. Desulfurative C–C Coupling for Visible-Light-Driven Peptide Macrocyclization and Bicyclization
+### 23. Desulfurative C–C Coupling for Visible-Light-Driven Peptide Macrocyclization and Bicyclization
 
 - **Journal:** Organic Letters
 - **Publication date:** 2026-12-23
@@ -438,7 +460,7 @@ Abstract Despite the ubiquity of nitrogen heterocycles in pharmaceuticals and ma
 
 该方法为可见光驱动的肽合成提供了新的策略，能够高效构建具有生物活性的宏环和双环肽库，为抗菌肽等生物活性分子的开发提供了新的工具和思路。
 
-### 23. Reactor-Controlled Skeletal Editing of Imidazolidines: Single-Carbon Deletion at a Gas-Organic Interface of Microdroplet versus Ring Expansion to 7-Membered N-Heterocycles in Bulk
+### 24. Reactor-Controlled Skeletal Editing of Imidazolidines: Single-Carbon Deletion at a Gas-Organic Interface of Microdroplet versus Ring Expansion to 7-Membered N-Heterocycles in Bulk
 
 - **Journal:** Sustainable Science and Innovation
 - **Publication date:** 2026-12-22
@@ -459,7 +481,7 @@ Abstract Despite the ubiquity of nitrogen heterocycles in pharmaceuticals and ma
 
 该研究揭示了气-有机界面在骨架编辑中的独特作用，通过微滴控制实现高效反应路径，拓展了界面反应的反应性。研究结果为比较气-有机界面与气-水界面在不同化学环境中的反应差异提供了基础，对合成化学和生物化学中的反应控制具有重要意义。
 
-### 24. Skeletal Editing of Pyrazolo[1,5‐a]pyridines by Carbenes to Access Pyrido[1,2‐c]pyrimidines
+### 25. Skeletal Editing of Pyrazolo[1,5‐a]pyridines by Carbenes to Access Pyrido[1,2‐c]pyrimidines
 
 - **Journal:** Chinese Journal of Chemistry
 - **Publication date:** 2026-12-21
@@ -471,28 +493,6 @@ Abstract Despite the ubiquity of nitrogen heterocycles in pharmaceuticals and ma
 **Publisher / indexed abstract excerpt**
 
 A rhodium-catalyzed skeletal editing strategy enables direct conversion of pyrazolo[1,5- a ]pyridines into pyrido[1,2- c ]pyrimidines bearing a trifluoromethyl-substituted quaternary carbon center via single-carbon insertion using α-trifluoromethyl triftosylhydrazones. This operationally simple protocol exhibits broad substrate scope and functional group tolerance, and applicability to complex drug molecules and natural products, offering a novel strategy for the skeletal modification of N -fused heteroarenes. Comprehensive Summary Single-carbon-atom insertion has recently emerged as a powerful skeletal editing strategy for the direct diversification of N -heterocyclic frameworks. Yet, its application to bioactive N -fused heterocycles remains unexplored. Herein, we report a modular synthetic protocol that converts pyrazolo[1,5- a ]pyridine derivatives into fluoroalkylated pyrido[1,2- c 
-
-### 25. Sulfur‐ and Selenium‐Decorated Coumarins: Synthetic Strategies Involving Cyclization and Late‐Stage Functionalization
-
-- **Journal:** The Chemical Record
-- **Publication date:** 2026-12-21
-- **Relevance score:** 68
-- **Research tags:** Electrochemistry, Photocatalysis
-- **DOI:** https://doi.org/10.1002/tcr.70261
-- **TOC graphic:** https://onlinelibrary.wiley.com/cms/asset/2a4d9fe7-6fae-45ca-8790-68466698350f/tcr70261-blkfxd-0001-m.png
-
-**AI-assisted Chinese summary**
-
-本文综述了过去二十年中硫和硒修饰的香豆素合成策略，重点讨论了通过环化和后期功能化构建香豆素框架的方法。文章强调了光化学和电化学方法作为替代传统热协议的激活策略，并指出含硫和硒的香豆素作为多功能杂环化合物的重要性。文章还分析了不同合成策略的底物范围、区域选择性、机理和现代技术应用。
-
-**Potential contributions (verify against the full paper)**
-- 系统回顾了硫和硒修饰香豆素的合成策略，涵盖过去二十年的44项文献。
-- 强调了光化学和电化学方法在替代传统热协议中的应用价值。
-- 分析了含硫和硒香豆素在分子反应性、电子特性及生物活性方面的潜在影响。
-
-**Research significance**
-
-该综述为硫和硒修饰香豆素的合成提供了全面的方法学总结，突出了光化学和电化学在激活策略中的作用，并揭示了这些化合物在分子反应性和生物活性方面的潜力。研究有助于推动该类化合物在药物开发和材料科学中的应用。
 
 ## Interpretation notes
 

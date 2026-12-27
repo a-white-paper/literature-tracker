@@ -1978,6 +1978,27 @@
       "source_fingerprint": "18971bfccd0c5e1ffdbb9ec27487c8ce3ee6d6b64eec041aa2c4ab13786b6d54",
       "model": "Qwen3-4B-Q4_K_M",
       "updated_at": "2026-12-27T04:06:24.281844+00:00"
+    },
+    "10.1002/anie-26-25654": {
+      "summary_zh": "该研究揭示了环丙烷的新反应性，通过光还原催化与溴化物催化协同作用，实现了环丙烷与C=C和C=N键的[3+2]环加成反应。该方法无需环丙烷上存在电子偏向性取代基，可高效构建五元杂环化合物，具有广泛的底物适用性、良好的官能团耐受性、温和的反应条件以及与复杂偶联伙伴的兼容性。",
+      "novelty_points": [
+        "光还原催化与溴化物催化协同促进环丙烷的C-C键断裂与环加成反应",
+        "无需环丙烷上存在电子偏向性取代基即可实现[3+2]环加成反应",
+        "提供了一种模块化的合成路径，用于构建有价值的环戊烷和吡咯烷衍生物"
+      ],
+      "significance_zh": "该方法为环丙烷的高效转化提供了新策略，突破了传统方法对环丙烷取代基的依赖，拓展了[3+2]环加成反应的底物范围，具有广泛的应用前景，特别是在构建复杂有机分子方面。",
+      "caveats_zh": [
+        "反应条件的具体参数及催化剂的精确作用机制需进一步验证",
+        "底物适用范围的全面性及官能团耐受性的具体限制尚未明确",
+        "产物后续转化的多样性及实际应用案例仍需深入探索"
+      ],
+      "title": "Unlocking New Reactivity of Cyclopropanes: Synergistic Photoredox and Bromide Catalysis Enabled Cycloadditions",
+      "journal": "Angewandte Chemie International Edition",
+      "date": "2026-12-24",
+      "abstract_source": "OpenAlex",
+      "source_fingerprint": "fb6442115b45f272c79b2939e47d44f498a64e68055886156bf263e69ab742a0",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-27T17:50:41.320246+00:00"
     }
   }
 }
