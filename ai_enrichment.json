@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "model": "Qwen3-4B-Q4_K_M",
   "papers": {
     "10.1021/acs.orglett.6c04080": {
@@ -1915,6 +1915,69 @@
       "source_fingerprint": "288a4deb4bb05bc73f9ed9087e6d1312726d1ebdfa192a09e590259eda7e002c",
       "model": "Qwen3-4B-Q4_K_M",
       "updated_at": "2026-12-26T17:20:38.425514+00:00"
+    },
+    "10.1021/jacs.6c22224": {
+      "summary_zh": "该研究开发了一种新型的配对电催化体系，通过钴-镍电催化剂实现动态阴离子调控，解决了电解中的短路问题。该体系用于实现α,β-不饱和烯烃与芳基卤化物的高对映选择性反迈克尔型氢芳基化反应，采用独特的自由基路径，可在温和条件下高效生成多种产物，包括酯、磷化物、炔烃、芳烃和硅烷，并展示出在药物合成中的广泛应用。",
+      "novelty_points": [
+        "开发了基于配对电催化剂的新型钴-镍电催化体系，实现动态阴离子调控以缓解电解短路问题。",
+        "采用独特的自由基路径实现α,β-不饱和烯烃与芳基卤化物的高对映选择性反迈克尔型氢芳基化反应。",
+        "在温和条件下高效生成多种功能化产物，包括酯、磷化物、炔烃、芳烃和硅烷，展示出广泛的合成应用潜力。"
+      ],
+      "significance_zh": "该研究为不对称电合成提供了新的方法学贡献，通过配对电催化体系解决了电解短路问题，并开发了高对映选择性的反迈克尔型反应，拓宽了烯烃与芳基卤化物的偶联范围。该方法在药物和生物活性分子合成中展现出重要应用价值，为不对称合成提供了新的思路和工具。",
+      "caveats_zh": [
+        "摘要未明确说明反应的具体机理细节，需进一步阅读原文确认自由基路径的精确作用机制。",
+        "未提及反应条件的具体参数，如电压、电流密度等，可能影响实际应用中的优化。",
+        "未说明催化剂的回收与再生性能，需进一步验证其在连续反应中的稳定性与效率。"
+      ],
+      "title": "Enantioselective Anti-Michael-Type Coupling of Olefins with Aryl Halides via Paired Electrocatalysis",
+      "journal": "Journal of the American Chemical Society",
+      "date": "2026-12-26",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "e6ebea6c317cf1427b49d27df5b8c3995e2f056739818bd2ca2a61432720550f",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-27T04:02:56.629286+00:00"
+    },
+    "10.1021/jacs.6c20046": {
+      "summary_zh": "该研究探讨了不同氧堆叠序列对层状锂钴氧化物（LCO）热稳定性的影响，发现O2型LCO在高温下表现出更高的热稳定性，其氧释放起始温度高于O3型LCO。研究还发现，高度脱锂的O2型LCO在存储后仍能保持良好的放电性能，并在高能量密度电池中表现出更长的循环寿命。这些发现为设计更安全的层状氧化物正极材料提供了新见解。",
+      "novelty_points": [
+        "揭示了氧堆叠序列对LCO热重构路径和氧释放行为的显著影响",
+        "发现高度脱锂的O2型LCO在高温存储后仍保持良好电化学性能",
+        "展示了O2-LCO在高能量密度电池中的优异循环稳定性"
+      ],
+      "significance_zh": "本研究通过分析不同氧堆叠序列对层状锂钴氧化物热稳定性和电化学性能的影响，为开发更安全、高能量密度的电池正极材料提供了理论依据。研究结果表明，氧堆叠结构是调控LCO热行为和氧释放的关键因素，有助于优化正极材料设计，提升电池安全性与能量密度。",
+      "caveats_zh": [
+        "实验中使用的电池类型和测试条件可能影响结论的普适性",
+        "热稳定性与电化学性能之间的定量关系需要进一步验证",
+        "氧堆叠结构对其他层状氧化物正极材料的影响尚需系统研究"
+      ],
+      "title": "Oxygen Stacking-Dependent Thermal Stability in High-Energy-Density Layered Cathodes",
+      "journal": "Journal of the American Chemical Society",
+      "date": "2026-12-26",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "47dc502932dba1d98dd64db6a7048e8fedab3cbc6fdca2e9623d216c3a63a7b3",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-27T04:04:40.359770+00:00"
+    },
+    "10.1021/acs.inorgchem.6c04356": {
+      "summary_zh": "该研究报道了新型的三配位铜(I)配合物，其由中性N-杂环卡宾配体和中性1,10-苯anthroline衍生配体组成，用于可见光驱动的光催化。这些配合物在固态和液态中表现出磷光特性，适用于光敏剂应用，如光致异构化、原子转移自由基加成和C-H芳基化反应。",
+      "novelty_points": [
+        "开发了三配位铜(I)配合物作为光敏剂的新方法",
+        "通过调节1,10-苯anthroline配体实现了激发态性质的调控",
+        "在可见光驱动下实现了多种光催化反应"
+      ],
+      "significance_zh": "该研究为可见光驱动的光催化提供了新的光敏剂，三配位铜(I)配合物在固态和液态中均表现出良好的磷光特性，适用于多种光化学反应，如异构化、自由基加成和C-H芳基化，为光催化领域提供了新的材料选择。",
+      "caveats_zh": [
+        "激发态性质的具体机制仍需通过完整实验验证",
+        "三配位配合物在不同溶剂中的性能差异未被完全阐明",
+        "实际应用中的稳定性和反应效率需进一步评估"
+      ],
+      "title": "Phosphorescent Three-Coordinate Copper(I)- N -Heterocyclic Carbene Complexes as Photosensitizers for Visible-Light-Driven Photocatalysis",
+      "journal": "Inorganic Chemistry",
+      "date": "2026-12-24",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "18971bfccd0c5e1ffdbb9ec27487c8ce3ee6d6b64eec041aa2c4ab13786b6d54",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-27T04:06:24.281844+00:00"
     }
   }
 }
