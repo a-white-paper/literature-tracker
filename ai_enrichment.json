@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "model": "Qwen3-4B-Q4_K_M",
   "papers": {
     "10.1021/acs.orglett.6c04080": {
@@ -1999,6 +1999,90 @@
       "source_fingerprint": "fb6442115b45f272c79b2939e47d44f498a64e68055886156bf263e69ab742a0",
       "model": "Qwen3-4B-Q4_K_M",
       "updated_at": "2026-12-27T17:50:41.320246+00:00"
+    },
+    "10.26434/chemrxiv.15014912/v1": {
+      "summary_zh": "该研究通过强竞争性溶剂作用，实现了2-吡啶酮的定向脱瓦反应，克服了传统方法中因[4π + 4π]光[4π]环化反应竞争而限制的合成问题。该方法操作简便，为合成多种结构多样的Dewar吡啶酮提供了通用平台，并展示了四元环的合成与后续转化应用。",
+      "novelty_points": [
+        "强竞争性溶剂（如六氟异丙醇）有效抑制了光二聚反应，实现吡啶酮的定向脱瓦。",
+        "该方法为合成多样的Dewar吡啶酮提供了一种通用策略，展示了四元环结构的合成潜力。",
+        "结合光谱学、电子结构计算和分子动力学模拟，揭示了溶剂对光化学反应选择性的调控机制。"
+      ],
+      "significance_zh": "该研究通过竞争性溶剂作用调控光化学反应选择性，为定向合成四元环结构提供了新方法。该策略不仅拓展了吡啶酮类化合物的合成范围，也为光化学反应中选择性控制提供了理论和实践依据，具有重要的合成学意义。",
+      "caveats_zh": [
+        "溶剂选择性和反应条件对选择性的影响需要进一步验证。",
+        "光谱学和计算模拟结果是否完全反映实际反应机制尚需实验确认。",
+        "该方法在不同底物中的适用性及扩展性需通过更多实验验证。"
+      ],
+      "title": "Selective Dewarization of 2-Pyridones Enabled by Strong Competitive Solvation",
+      "journal": "ChemRxiv",
+      "date": "2026-12-28",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "2f74770df7a791478b0cefbea3ef06b82a6e81c83dc6abdf3b13a471ef500a40",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-28T22:01:12.554636+00:00"
+    },
+    "10.26434/chemrxiv.15014931/v1": {
+      "summary_zh": "该研究展示了一种电化学平台，通过协同电解实现远程官能团化，用于硅二、三、四烯醇醚的γ-、ε-和η-位的硒化和硫化。该方法使用稳定的二硫化物在未分割的电解槽中进行反应，实现了多种官能团的远程功能化，生成结构多样的有机硫和硒化合物。通过结合位置和官能团多样性，该方法符合多样性导向合成的原则。",
+      "novelty_points": [
+        "开发了一种协同电解策略，实现多种远程官能团化路径的收敛。",
+        "使用稳定的二硫化物作为试剂，在未分割的电解槽中实现高效反应。",
+        "通过电化学条件生成多种中间体，不同路径最终汇聚为目标产物。"
+      ],
+      "significance_zh": "该研究提供了一种高效、可持续的电化学方法，用于远程功能化碳酰化合物，扩展了分子多样性。通过协同电解策略，实现了多种官能团的同步引入，符合多样性导向合成的理念，为有机合成提供了新的方法学贡献。",
+      "caveats_zh": [
+        "摘要未明确说明具体反应条件和催化剂的使用情况。",
+        "未提供关于反应选择性和区域控制的详细数据。",
+        "未说明该方法在实际应用中的可扩展性和工业可行性。"
+      ],
+      "title": "One Electrochemical Platform, Multiple Activation Pathways: Convergent Paired Electrosynthesis of Remote C(sp3)–S and C(sp3)–Se Functionalized Enones",
+      "journal": "ChemRxiv",
+      "date": "2026-12-28",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "72e2e467368713d54b8e2a3111cbb19234ec2dab5a2cc4548e283694a9ba0b60",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-28T22:02:01.810943+00:00"
+    },
+    "10.1002/ejoc.71065": {
+      "summary_zh": "本文综述了锰介导的电化学合成领域的发展，强调了锰作为绿色、丰富的金属在有机合成中的应用。文章指出，电化学利用电子作为无痕氧化还原试剂，通过直接或间接机制实现多种有机转化，如C─C和C─杂原子键形成、烯烃氯磷酰化等。锰在C─H活化、(de)氢化和肽化学中表现出独特优势，且能高效、选择性地催化多种反应，条件温和。",
+      "novelty_points": [
+        "系统梳理了锰介导电化学合成的最新进展，填补了该领域的综合文献空白。",
+        "强调了锰作为可持续金属催化剂在有机转化中的独特优势与广泛适用性。",
+        "展示了锰在多种复杂反应中实现高效、选择性转化的能力，尤其在温和条件下表现突出。"
+      ],
+      "significance_zh": "该综述为电化学在有机合成中的应用提供了全面视角，突出了锰作为可持续催化剂的潜力。通过总结从1974年到2025年的研究成果，揭示了锰在多种反应中的高效性和选择性，为未来绿色合成策略的开发提供了理论支持和实践指导。",
+      "caveats_zh": [
+        "摘要未明确具体反应条件或催化剂结构细节，需结合原文进一步确认。",
+        "未提及锰催化剂在实际工业应用中的稳定性或规模化生产可行性。",
+        "部分反应机制或选择性数据可能依赖于特定实验条件，需原文验证。"
+      ],
+      "title": "Electroche(Mn)istry: Organic Electrochemical Transformations Mediated by Manganese",
+      "journal": "European Journal of Organic Chemistry",
+      "date": "2026-12-27",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "2e0ee56b53c8c67f2fff1a23c9d3ee1c594c4cf238697773858d490e4ef79334",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-28T22:03:03.511606+00:00"
+    },
+    "10.1002/anie-2026-m2412053900": {
+      "summary_zh": "文章的背封图展示了一支施工队正在改造一个并五环分子，通过特定的反应条件将其中一个脂肪桥延长一个碳原子。研究团队通过选择性捕获由并五环衍生出的苯onium离子，并利用不同的亲核试剂，成功制备出多种功能化的更高位并五环化合物。该工作展示了对分子骨架的编辑能力。",
+      "novelty_points": [
+        "利用苯onium离子作为中间体实现分子骨架的编辑",
+        "通过不同亲核试剂选择性生成多种功能化的并五环衍生物",
+        "展示了一种新的分子结构改造策略"
+      ],
+      "significance_zh": "该研究展示了通过苯onium离子介导的反应对分子骨架进行编辑的能力，为分子结构的精确调控提供了新方法。这种骨架编辑策略可能在药物开发和材料科学中具有重要应用价值，能够用于合成复杂功能化的分子结构。",
+      "caveats_zh": [
+        "反应条件和选择性机制的具体细节需要进一步验证",
+        "不同亲核试剂对产物选择性的影响尚未完全明确",
+        "该方法在更广泛分子体系中的适用性尚需进一步探索"
+      ],
+      "title": "Outside Back Cover: Phenonium‐Ion‐Mediated Skeletal Editing of Paracyclophanes",
+      "journal": "Angewandte Chemie International Edition",
+      "date": "2026-12-28",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "e8818b98bc9d82e60796880d7e52d277fbb8d219c4055dac2314844c38abdd41",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-28T22:03:43.112972+00:00"
     }
   }
 }
