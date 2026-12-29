@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "model": "Qwen3-4B-Q4_K_M",
   "papers": {
     "10.1021/acs.orglett.6c04080": {
@@ -2083,6 +2083,90 @@
       "source_fingerprint": "e8818b98bc9d82e60796880d7e52d277fbb8d219c4055dac2314844c38abdd41",
       "model": "Qwen3-4B-Q4_K_M",
       "updated_at": "2026-12-28T22:03:43.112972+00:00"
+    },
+    "10.1021/acs.joc.6c02067": {
+      "summary_zh": "本文报道了一种一锅法合成2-取代苯并噻唑的新策略，通过银催化自由基脱羧偶联反应，实现芳基硫二氟甲基化与异氰脲类环化反应的协同作用。该方法具有操作简便、条件温和、产率较高的特点，可高效合成多种2-芳基硫二氟甲基苯并噻唑衍生物，并为后续应用提供潜在价值。",
+      "novelty_points": [
+        "开发了一种银催化自由基脱羧偶联的协同反应体系",
+        "实现芳基硫二氟甲基化与异氰脲类环化反应的一步完成",
+        "提供了一种高效合成2-取代苯并噻唑的策略"
+      ],
+      "significance_zh": "该方法为合成2-取代苯并噻唑提供了一种高效、操作简便的策略，具有广泛的应用前景。通过自由基脱羧偶联反应，实现了硫二氟甲基基团的高效引入，为药物开发和材料科学提供了新的化学工具。",
+      "caveats_zh": [
+        "反应条件的具体参数（如温度、时间、溶剂）未明确说明",
+        "底物范围和反应适用性需进一步验证",
+        "产物的结构鉴定方法和表征数据未详细描述"
+      ],
+      "title": "A One-Pot Strategy to 2-Substituted Benzothiazoles via Silver-Catalyzed Radical Decarboxylative Cascade Arylthiodifluoromethylation/Cyclization of Isonitriles",
+      "journal": "The Journal of Organic Chemistry",
+      "date": "2026-12-24",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "befa9d35042b2cbde0fdae1db2417dfe009c477b21470f38e95814d89bcc417a",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-29T05:44:35.396373+00:00"
+    },
+    "10.1021/acs.orglett.6c04531": {
+      "summary_zh": "本文报道了一种构建含氮螺环结构的新方法，通过硝酸酯烯环化反应实现了对多种生物活性天然产物和药物分子中多样螺环骨架的高效构建。结合新型氧化动力学拆分与光催化甲氧基化，实现了三种erythrina生物碱的对映选择性全合成，并为未来其他高度氧化的erythrina生物碱的生物评价提供了平台。",
+      "novelty_points": [
+        "开发了一种适用于多种底物的硝酸酯烯环化反应，具有良好的功能耐受性",
+        "结合氧化动力学拆分与光催化甲氧基化实现对映选择性合成",
+        "提供了构建多种erythrina生物碱的通用平台，有助于后续生物评价"
+      ],
+      "significance_zh": "该研究为erythrina生物碱的合成提供了新的方法学工具，特别是在构建复杂螺环骨架和实现对映选择性合成方面具有重要价值。通过该方法可以高效合成多种生物活性分子，为后续的生物评价和药物开发奠定基础。",
+      "caveats_zh": [
+        "摘要未明确说明具体反应条件和催化剂种类",
+        "未提供关于氧化动力学拆分和光催化甲氧基化的详细机理信息",
+        "未说明该方法在其他类型生物碱合成中的适用性范围"
+      ],
+      "title": "Construction of Aza-Spirocycles: Enantioselective and Divergent Synthesis of Alkenoid-Type Erythrina Alkaloids",
+      "journal": "Organic Letters",
+      "date": "2026-12-28",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "554f6a3dd1e610d6c46ca05d31e1e1461565f97299f9e30e795df905b6dcd07c",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-29T05:45:02.678703+00:00"
+    },
+    "10.1021/acs.orglett.6c04836": {
+      "summary_zh": "该研究报道了一种无需过渡金属的光催化三组分交叉偶联反应，利用烯烃和偶氮化合物在395 nm光照下实现甘氨酸衍生物的α-C(sp³)-H烷基化。核心是烯烃驱动的自由基接力，生成高效的自由基交叉偶联。机制研究表明，从乙基偶氮乙酸酯衍生的亲电α-羰基自由基可被苯乙烯截获，形成热力学有利的亲核苯基自由基，进而与稳定化的α-C自由基偶联，生成多种非天然氨基酸衍生物。短肽也可兼容该协议，实现位点选择性产物生成，并表现出对人结直肠癌细胞系的体外细胞毒性。",
+      "novelty_points": [
+        "开发了一种无需过渡金属的光催化三组分交叉偶联方法",
+        "利用烯烃驱动的自由基接力实现高效自由基交叉偶联",
+        "生成多种非天然氨基酸衍生物及短肽产物，展现生物活性"
+      ],
+      "significance_zh": "该研究提供了一种新的光催化策略，能够在无需过渡金属的情况下实现多种官能团的高效偶联，拓展了光催化在有机合成中的应用范围。通过自由基接力机制，实现了对甘氨酸衍生物的高效转化，并生成具有生物活性的非天然氨基酸及短肽产物，为药物开发和生物合成提供了新思路。",
+      "caveats_zh": [
+        "反应条件和催化剂体系的具体参数需进一步验证",
+        "产物的生物活性数据可能受实验条件影响",
+        "自由基接力机制的详细步骤仍需通过实验进一步确认"
+      ],
+      "title": "Alkene-Enabled Radical Relay for Photocatalytic Three-Component Cross-Coupling with Glycine Esters and Diazo Compounds",
+      "journal": "Organic Letters",
+      "date": "2026-12-28",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "72973422bdac6ea914e4ff560afa3914c078de99a149b4e2fe4a0063a9d53ce4",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-29T05:45:34.885041+00:00"
+    },
+    "10.1021/jacs.6c20953": {
+      "summary_zh": "该研究提出了一种新的光催化策略，利用高酸性的二硫代磷酸酸作为有机催化剂，用于多种自由基反应。这些催化剂能够有效控制反应路径，通过竞争性淬灭光催化剂，实现对反应中间体的调控。研究发现，二硫代磷酸酸不仅能作为H-原子提取剂，还能作为H-原子供体，并促进烯烃的π-加成反应，从而实现均裂取代。该方法在光化学条件下实现了对底物和产物的高效区分。",
+      "novelty_points": [
+        "二硫代磷酸酸作为多功能催化剂，在多种自由基反应中表现出广泛适用性",
+        "通过竞争性淬灭光催化剂，实现对反应中间体的动态控制",
+        "在无电压依赖的情况下，实现对底物和产物的高效选择性区分"
+      ],
+      "significance_zh": "该研究为光催化领域提供了新的催化剂体系，拓展了自由基反应的催化范围。通过调控反应中间体的生成与淬灭，实现了对复杂反应路径的精准控制，为开发高效、选择性的光催化方法提供了理论基础和实践指导。",
+      "caveats_zh": [
+        "催化剂在不同反应条件下的适用范围仍需进一步验证",
+        "反应动力学控制的具体机制需要更深入的实验研究",
+        "电压独立性的实际应用效果需在不同体系中进行测试"
+      ],
+      "title": "Recasting Acid Organocatalysts for a Suite of Radical Reactions",
+      "journal": "Journal of the American Chemical Society",
+      "date": "2026-12-28",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "ed901ea4f82a867cf85eba38aceea567bb69269584f81863ca5a763646960738",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-29T05:46:38.184610+00:00"
     }
   }
 }
