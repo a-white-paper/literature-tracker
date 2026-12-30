@@ -2251,6 +2251,48 @@
       "source_fingerprint": "45a251284be07e1ae96a900a2c7418cff93c0f4fdf0afad9c42a03eefa4711e6",
       "model": "Qwen3-4B-Q4_K_M",
       "updated_at": "2026-12-30T04:48:20.192573+00:00"
+    },
+    "10.1002/anie.8259710": {
+      "summary_zh": "该研究通过制备手性氧化铋纳米螺旋（CBNs），实现了硝酸盐还原过程中氨基酸的电合成。CBNs通过手性诱导的自旋选择性效应（CISS）效应，调控自旋状态，促进自旋匹配的氢化路径，从而提高氨基酸合成效率。实验显示，L-CBNs在甘氨酸电合成中表现出81%的法拉第效率和1120 µmol h⁻¹ cm⁻²的产率，优于非手性氧化铋纳米棒和多数已报道催化剂。该策略可推广至多种α-酮酸合成多种氨基酸。",
+      "novelty_points": [
+        "利用手性诱导的自旋选择性效应（CISS）调控自旋状态，优化氢化路径以提高氨基酸合成效率。",
+        "通过胱氨酸诱导对称性打破制备手性氧化铋纳米螺旋，实现高效自旋过滤功能。",
+        "该策略可推广至多种α-酮酸合成多种氨基酸，拓展电合成应用范围。"
+      ],
+      "significance_zh": "本研究展示了手性催化剂在调控自旋依赖反应动力学方面的潜力，通过手性诱导的自旋极化策略显著提升了氨基酸电合成效率。该方法利用硝酸盐和生物质来源的α-酮酸作为原料，提供了一种可持续的氨基酸合成路径，为绿色电化学合成提供了新思路。",
+      "caveats_zh": [
+        "摘要未明确说明硝酸盐还原过程中具体氢化步骤的机理细节。",
+        "手性诱导自旋极化策略在其他氨基酸合成中的适用性需进一步验证。",
+        "实验中所用生物质来源的α-酮酸的具体种类和来源未详细说明。"
+      ],
+      "title": "Spin‐Enhanced Electrosynthesis of Amino Acids on Oxide‐Derived Chiral Bismuth Nanohelices",
+      "journal": "Angewandte Chemie International Edition",
+      "date": "2026-12-29",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "2a028cecb429825caf71c592c688fc145e204e6971edd95356ce9eca7fecc7ea",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-30T19:05:18.074442+00:00"
+    },
+    "10.1021/jacsau.6c01498": {
+      "summary_zh": "该研究报道了一种利用硅自由基和光催化实现环丙基酮单硼化合物与苯乙烯的[3+2]环加成反应的方法。通过两种互补的光催化路径生成硅自由基，实现了对环丙基酮单硼化合物的高效偶联，生成了有价值的硼取代环戊烷。该方法展示了广泛的底物适用性，包括带酯/苯基活化基团或环张力 bicyclic 环的底物。",
+      "novelty_points": [
+        "开发了一种利用硅自由基和光催化实现环丙基酮单硼化合物与苯乙烯的[3+2]环加成反应的新策略",
+        "该方法适用于低反应性环丙基酮单硼化合物，拓展了反应的底物范围",
+        "通过机理实验和DFT计算提出了可能的反应机制，涉及硅自由基的引发和转金属过程"
+      ],
+      "significance_zh": "该研究为环丙基酮单硼化合物的高效偶联提供了新的方法学，拓展了光催化在硼化学中的应用范围。通过硅自由基和光催化协同作用，实现了对低反应性底物的高效转化，为构建复杂有机分子提供了新的工具。",
+      "caveats_zh": [
+        "反应机制的具体细节仍需进一步实验验证",
+        "对于某些特殊底物的反应活性和选择性仍需通过实验确认",
+        "该方法在工业放大或实际应用中的稳定性及效率仍需进一步评估"
+      ],
+      "title": "Cycloaddition of Cyclopropyl Ketone Monoborons Enabled by Silyl Radical and Photocatalysis",
+      "journal": "JACS Au",
+      "date": "2026-12-29",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "7328f63fd477c3a356e2d624b414ebf1517ee4d6cbbca22a11938dab9c536f08",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-30T19:06:02.289424+00:00"
     }
   }
 }

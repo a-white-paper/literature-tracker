@@ -1,16 +1,16 @@
 # Literature Tracker — Weekly Literature Report
 
 **Reporting period:** 2026-12-28 to 2027-01-03
-**Papers in archive for this period:** 49
+**Papers in archive for this period:** 53
 
 ## Research-topic distribution
-- Photocatalysis: 28
-- Electrochemistry: 10
+- Photocatalysis: 30
+- Electrochemistry: 11
 - Skeletal Editing: 8
 - Boron Chemistry: 5
-- Decarboxylative Coupling: 3
+- Decarboxylative Coupling: 4
+- Cu Catalysis: 3
 - Fe Catalysis: 2
-- Cu Catalysis: 2
 
 ## Selected papers
 
@@ -194,7 +194,19 @@ Photoredox coupling reactions harnessing ⍺-(oxy/thio)acetic acids as radical p
 
 该研究展示了铁催化在交叉偶联反应中调控区域选择性的潜力，为合成复杂分子提供了新的策略。通过氢转移机制实现非传统区域选择性，为开发新型催化剂和反应条件提供了理论基础，同时降低了合成成本，具有重要的应用价值。
 
-### 11. Selective Dewarization of 2-Pyridones Enabled by Strong Competitive Solvation
+### 11. Hydroxyalkylation of Nonconjugated Alkenes via Single‐Electron Oxidation
+
+- **Journal:** Chemistry - A European Journal
+- **Publication date:** 2026-12-29
+- **Relevance score:** 68
+- **Research tags:** Photocatalysis
+- **DOI:** https://doi.org/10.1002/chem.72049
+
+**Publisher / indexed abstract excerpt**
+
+Acridinium photoredox catalysis enables the three‐component hydroxyalkylation of nonconjugated alkenes with water and electron‐deficient alkenes, affording structurally diverse alcohols bearing β‐quaternary carbon centers. Productive trapping of transient alkene radical cations by water allows the reaction to proceed even when the initial single‐electron oxidation is thermodynamically unfavorable, without relying solely on stronger excited‐state oxidants. ABSTRACT Single‐electron oxidation of alkenes provides an attractive route to oxyalkylative difunctionalization because the C─O bond formation can proceed via the nucleophilic trapping of an alkene radical cation without the need to generate highly reactive oxygen‐centered radicals that are prone to competing hydrogen‐atom transfer (HAT). The extension of this strategy to nonconjugated alkenes, however, is constrained by their high oxid
+
+### 12. Selective Dewarization of 2-Pyridones Enabled by Strong Competitive Solvation
 
 - **Journal:** ChemRxiv
 - **Publication date:** 2026-12-28
@@ -215,7 +227,7 @@ Photoredox coupling reactions harnessing ⍺-(oxy/thio)acetic acids as radical p
 
 该研究通过竞争性溶剂作用调控光化学反应选择性，为定向合成四元环结构提供了新方法。该策略不仅拓展了吡啶酮类化合物的合成范围，也为光化学反应中选择性控制提供了理论和实践依据，具有重要的合成学意义。
 
-### 12. One Electrochemical Platform, Multiple Activation Pathways: Convergent Paired Electrosynthesis of Remote C(sp3)–S and C(sp3)–Se Functionalized Enones
+### 13. One Electrochemical Platform, Multiple Activation Pathways: Convergent Paired Electrosynthesis of Remote C(sp3)–S and C(sp3)–Se Functionalized Enones
 
 - **Journal:** ChemRxiv
 - **Publication date:** 2026-12-28
@@ -236,7 +248,7 @@ Photoredox coupling reactions harnessing ⍺-(oxy/thio)acetic acids as radical p
 
 该研究提供了一种高效、可持续的电化学方法，用于远程功能化碳酰化合物，扩展了分子多样性。通过协同电解策略，实现了多种官能团的同步引入，符合多样性导向合成的理念，为有机合成提供了新的方法学贡献。
 
-### 13. Bioinspired Photocatalytic Construction of Pyridine‐Based N‐Heterocycles
+### 14. Bioinspired Photocatalytic Construction of Pyridine‐Based N‐Heterocycles
 
 - **Journal:** Angewandte Chemie International Edition
 - **Publication date:** 2026-12-29
@@ -248,7 +260,7 @@ Photoredox coupling reactions harnessing ⍺-(oxy/thio)acetic acids as radical p
 
 A biomimetic photoredox/cobalt cascade converts simple amino acids and amines into diverse pyridine-based N-heterocycles via dehydrogenation, triplet-mediated cyclization, and aromatization. This de novo strategy bypasses pre-functionalized substrates and enables late-stage modification and access to bioactive alkaloid skeletons. ABSTRACT Dehydrogenation, cyclization, and aromatization all occur in nature, but integrating these three transformations into a single chemical cascade for the synthesis of nitrogen-containing heterocycles (NCHs) remains challenging. Here we report a bioinspired photocatalytic platform that integrates acridinium photocatalysis with cobalt cocatalysis to enable a dehydrogenation/cyclization/aromatization sequence from simple amino acids, phenylethylamines, and homoallylic amines. This synergistic dual-catalytic system operates under mild, redox-neutral condition
 
-### 14. Regiodivergent Copper-Catalyzed Phosphorylation of Amido-2 H -azirines: Dual Access to Phosphorylated Enamines and N -Phosphinoyl Imines
+### 15. Regiodivergent Copper-Catalyzed Phosphorylation of Amido-2 H -azirines: Dual Access to Phosphorylated Enamines and N -Phosphinoyl Imines
 
 - **Journal:** Organic Letters
 - **Publication date:** 2026-12-29
@@ -261,7 +273,28 @@ A biomimetic photoredox/cobalt cascade converts simple amino acids and amines in
 
 Abstract We report the first synthesis of 3-amido-2 H -azirines through silver-catalyzed hydroazidation of ynamides with TMSN 3 /TBAF followed by thermal or photoinduced cyclization. These previously unexplored strained heterocycles exhibit unique reactivity in a copper-catalyzed phosphorylation that enables highly regiodivergent bond construction. Dependent solely on the substitution pattern at C2, selective formation of either C–P or N–P bonds is achieved, providing efficient access to phosphorylated primary enamines and amidine-derived phosphine oxides from a common precursor class.
 
-### 15. Outside Back Cover: Phenonium‐Ion‐Mediated Skeletal Editing of Paracyclophanes
+### 16. Spin‐Enhanced Electrosynthesis of Amino Acids on Oxide‐Derived Chiral Bismuth Nanohelices
+
+- **Journal:** Angewandte Chemie International Edition
+- **Publication date:** 2026-12-29
+- **Relevance score:** 66
+- **Research tags:** Electrochemistry
+- **DOI:** https://doi.org/10.1002/anie.8259710
+
+**AI-assisted Chinese summary**
+
+该研究通过制备手性氧化铋纳米螺旋（CBNs），实现了硝酸盐还原过程中氨基酸的电合成。CBNs通过手性诱导的自旋选择性效应（CISS）效应，调控自旋状态，促进自旋匹配的氢化路径，从而提高氨基酸合成效率。实验显示，L-CBNs在甘氨酸电合成中表现出81%的法拉第效率和1120 µmol h⁻¹ cm⁻²的产率，优于非手性氧化铋纳米棒和多数已报道催化剂。该策略可推广至多种α-酮酸合成多种氨基酸。
+
+**Potential contributions (verify against the full paper)**
+- 利用手性诱导的自旋选择性效应（CISS）调控自旋状态，优化氢化路径以提高氨基酸合成效率。
+- 通过胱氨酸诱导对称性打破制备手性氧化铋纳米螺旋，实现高效自旋过滤功能。
+- 该策略可推广至多种α-酮酸合成多种氨基酸，拓展电合成应用范围。
+
+**Research significance**
+
+本研究展示了手性催化剂在调控自旋依赖反应动力学方面的潜力，通过手性诱导的自旋极化策略显著提升了氨基酸电合成效率。该方法利用硝酸盐和生物质来源的α-酮酸作为原料，提供了一种可持续的氨基酸合成路径，为绿色电化学合成提供了新思路。
+
+### 17. Outside Back Cover: Phenonium‐Ion‐Mediated Skeletal Editing of Paracyclophanes
 
 - **Journal:** Angewandte Chemie International Edition
 - **Publication date:** 2026-12-28
@@ -282,7 +315,7 @@ Abstract We report the first synthesis of 3-amido-2 H -azirines through silver-c
 
 该研究展示了通过苯onium离子介导的反应对分子骨架进行编辑的能力，为分子结构的精确调控提供了新方法。这种骨架编辑策略可能在药物开发和材料科学中具有重要应用价值，能够用于合成复杂功能化的分子结构。
 
-### 16. Recasting Acid Organocatalysts for a Suite of Radical Reactions
+### 18. Recasting Acid Organocatalysts for a Suite of Radical Reactions
 
 - **Journal:** Journal of the American Chemical Society
 - **Publication date:** 2026-12-28
@@ -304,7 +337,7 @@ Abstract We report the first synthesis of 3-amido-2 H -azirines through silver-c
 
 该研究为光催化领域提供了新的催化剂体系，拓展了自由基反应的催化范围。通过调控反应中间体的生成与淬灭，实现了对复杂反应路径的精准控制，为开发高效、选择性的光催化方法提供了理论基础和实践指导。
 
-### 17. Pulsed Electrolysis‐Driven Dynamic Reconstruction of Mn–CoSe2 Into CoOOH@Mn–CoSe2 for Efficient H2O2 Electrosynthesis
+### 19. Pulsed Electrolysis‐Driven Dynamic Reconstruction of Mn–CoSe2 Into CoOOH@Mn–CoSe2 for Efficient H2O2 Electrosynthesis
 
 - **Journal:** Angewandte Chemie International Edition
 - **Publication date:** 2026-12-28
@@ -316,7 +349,7 @@ Abstract We report the first synthesis of 3-amido-2 H -azirines through silver-c
 
 Pulsed electrolysis drives dynamic reconstruction of hollow Mn–CoSe 2 into a double-shelled CoOOH@Mn-CoSe 2 architecture for H 2 O 2 electrosynthesis. Periodic potential switching generates a CoOOH shell as the active phase for two‑electron oxygen reduction (2e − ORR) while preserving the framework. Optimized *OOH adsorption and a lowered H 2 O 2 desorption barrier enable > 95% selectivity with enhanced stability, establishing pulsed electrolysis as an effective strategy for in situ catalyst restructuring. ABSTRACT The electrochemical two‑electron oxygen reduction (2e − ORR) represents a sustainable approach for H 2 O 2 synthesis. Pulsed ORR electroreduction has been shown to improve catalytic performance, yet the structural evolution of the catalyst under pulsed operation and its impact on the reaction pathway remain inadequately understood. Herein, we reveal that pulsed electrolysis dr
 
-### 18. Oxidative Electrosynthesis of Formamide Using Molecular Nickel Phthalocyanine Catalysts
+### 20. Oxidative Electrosynthesis of Formamide Using Molecular Nickel Phthalocyanine Catalysts
 
 - **Journal:** Angewandte Chemie International Edition
 - **Publication date:** 2026-12-28
@@ -328,7 +361,7 @@ Pulsed electrolysis drives dynamic reconstruction of hollow Mn–CoSe 2 into a d
 
 Heterogenized nickel phthalocyanine catalysts were investigated as a platform for electro-oxidative C–N coupling of ammonia and methanol to formamide. ABSTRACT Electrochemical C–N coupling from small-molecule sources, such as MeOH and NH 3 , is a rapidly growing area focused on developing sustainable routes to societally useful organonitrogen chemicals. Current investigations have primarily concentrated on reductive pathways, while oxidative pathways remain significantly less explored and understood. Further, the complexity of active sites in commonly investigated heterogeneous systems limits the understanding of the underlying mechanistic foundation eventually needed to rationally design improved systems. To address this issue, we have developed a molecular model system for the oxidative electrosynthesis of formamide. In particular, we investigated nickel phthalocyanine complexes (NiPcR
 
-### 19. Anthraquinone‐Based Donor–Acceptor Conjugated Microporous Polymers for Visible‐Light‐Driven Aerobic C(sp3)─H Oxidation
+### 21. Anthraquinone‐Based Donor–Acceptor Conjugated Microporous Polymers for Visible‐Light‐Driven Aerobic C(sp3)─H Oxidation
 
 - **Journal:** Advanced Synthesis & Catalysis
 - **Publication date:** 2026-12-28
@@ -340,7 +373,7 @@ Heterogenized nickel phthalocyanine catalysts were investigated as a platform fo
 
 Two donor–acceptor anthraquinone-based conjugated microporous polymers (AQ-CMP-1 and AQ-CMP-2) were synthesized via Sonogashira coupling and comprehensively characterized. AQ-CMP-2, possessing a larger surface area and more extended conjugation, delivered up to 91% yield in the visible-light-driven aerobic oxidation of C( sp 3 )─H bonds, exhibiting a broad substrate scope and excellent recyclability over six consecutive cycles. Two donor–acceptor (D–A)-type conjugated microporous polymers, designated AQ-CMP-1 and AQ-CMP-2, were successfully synthesized via a palladium-catalyzed Sonogashira–Hagihara cross-coupling reaction of 2,6-dibromoanthraquinone with 1,3,5-triethynylbenzene or 1,3,5- tris (4-ethynylphenyl)benzene, respectively. In these frameworks, anthraquinone moieties serve as both electron-deficient building blocks and photoactive sites, while alkyne linkers serve as π-bridges to
 
-### 20. Mechanistic Investigation of a Cu-Catalyzed Cross-Coupling of Alcohols with Diaryliodonium Salts: Correlating Electronic Effects with Ligand Field Inversion
+### 22. Mechanistic Investigation of a Cu-Catalyzed Cross-Coupling of Alcohols with Diaryliodonium Salts: Correlating Electronic Effects with Ligand Field Inversion
 
 - **Journal:** Journal of the American Chemical Society
 - **Publication date:** 2026-12-29
@@ -353,7 +386,7 @@ Two donor–acceptor anthraquinone-based conjugated microporous polymers (AQ-CMP
 
 Abstract Cu-catalyzed cross-couplings of aryl (pseudo)halides with heteroatom nucleophiles are of longstanding industrial and academic importance. Yet, despite being discovered more than a century ago, their mechanisms remain under active scrutiny, and the identities of key catalytic intermediates are often elusive. Cu(III)–aryl species are frequently invoked as intermediates arising from oxidative addition to a Cu(I) center, but evidence for their involvement─and a detailed understanding of their electronic structure─remains limited. Here, we elucidate the mechanism of a C–O bond-forming cross-coupling between diaryliodonium salts and benzyl alcohols catalyzed by the complex [(phen)CuOTf(PPh 3 )]. Combined experimental and computational studies support the formation of a Cu(III)–aryl intermediate featuring an inverted ligand field, revealing a rate-determining oxidative addition process
 
-### 21. Solvent Effects on Organic Reduction Potentials: Blind Test of a Machine-Learned Model
+### 23. Solvent Effects on Organic Reduction Potentials: Blind Test of a Machine-Learned Model
 
 - **Journal:** ChemRxiv
 - **Publication date:** 2026-12-29
@@ -365,7 +398,7 @@ Abstract Cu-catalyzed cross-couplings of aryl (pseudo)halides with heteroatom nu
 
 Choosing a solvent for electrosynthesis, photocatalysis or a flow battery requires a quick estimate of how the solvent will shift the reduction potential of a molecule. We compared AnySolv, a machine-learned solvation model, with DFT and with experiment; in most tests the prediction was recorded together with a checksum before the answer was seen. The model deviates from DFT + SMD by 13-22 mV in potential shifts between polar aprotic solvents (blind test, 1227 molecules) and is 700-27,000 times faster, at 0.08 s per energy. Against experiment it reproduces the solvent contribution to the substituent effect of 22 nitrobenzenes with an error of 21 mV, on par with SMD; for the quinones of the same data set it trails SMD, salt-containing solutions require an explicit treatment of the electrolyte, and the accuracy of the full potential is limited by the gas-phase term.
 
-### 22. Visible-Light-Induced NIS-Initiated Ring Breaking of Cyclopropene: A Route to N -Alkylation of NH -Sulfoximine
+### 24. Visible-Light-Induced NIS-Initiated Ring Breaking of Cyclopropene: A Route to N -Alkylation of NH -Sulfoximine
 
 - **Journal:** Organic Letters
 - **Publication date:** 2026-12-28
@@ -378,7 +411,7 @@ Choosing a solvent for electrosynthesis, photocatalysis or a flow battery requir
 
 Abstract We report a distinct visible-light-induced ring-opening strategy for cyclopropenes that proceeds without an external photocatalyst. The reaction is initiated by the in situ formation of an N -iodosulfoximine intermediate, which undergoes homolytic cleavage to generate iodine- and nitrogen-centered radicals. Notably, N -iodosuccinimide (NIS) serves a dual role. The method features a broad substrate scope, excellent regio- and diastereoselectivity, and practical scalability, highlighting its potential as a synthetically useful approach to cyclopropene ring opening under mild photochemical conditions.
 
-### 23. Cycloaddition of Cyclopropyl Ketone Monoborons Enabled by Silyl Radical and Photocatalysis
+### 25. Cycloaddition of Cyclopropyl Ketone Monoborons Enabled by Silyl Radical and Photocatalysis
 
 - **Journal:** JACS Au
 - **Publication date:** 2026-12-29
@@ -387,34 +420,18 @@ Abstract We report a distinct visible-light-induced ring-opening strategy for cy
 - **DOI:** https://doi.org/10.1021/jacsau.6c01498
 - **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/jaaucr/pap/10.1021_jacsau.6c01498/1/au6c01498_abs.png?Expires=2147483647&Signature=zk-ahKMPc~D7ubtAAPbRQj8zOXiB8M6Mh-1uPArZ2lM-PLhuPlp7NSmaN61HRsCUL7AFovWOWJ8JVqRbYjuJ87ZJoqUCadcpHN2dnXVhYWem~666f59K33cZpGshLzjsUPFcfu0girX9iA4BxF9AhQJMcS9cZAhKONOsHmakczV4p67r3vSGGSuTLRcLt88k5p2yVHK~PG6d-xGFbvM9wEqVt2glHxZfkqyDnw9kV7Ej7MBvubCVUjLjE3u1BYUKO8pxWV0LKT6C3Iyo~XYOaTGw2VsTa3k5Dzb9UT1Pu6QGIWiqqsIER4jXxJ031CPA0WHie6~gbMt8zfLH1fgbqQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
 
-**Publisher / indexed abstract excerpt**
+**AI-assisted Chinese summary**
 
-Abstract Silyl radicals are powerful intermediates in organic synthesis; however, the majority of their applications involve stoichiometric addition or atom abstraction reactions. We report a silyl radical-initiated, photocatalytic [3 + 2] cycloaddition of cyclopropyl ketone monoborons and styrenes. Our strategy involved the generation of silyl radicals via two complementary photocatalytic pathways. The developed approach facilitated the cycloaddition of mono-boryl-substituted cyclopropyl ketones, which inherently possess lower reactivity relative to commonly employed diactivated cyclopropyl ketones. The methodology showed good substrate scope for both cyclopropyl ketone and styrene coupling partners, delivering valuable boryl-substituted cyclopentanes. Beyond boryl cyclopropyl ketones, substrates bearing ester/phenyl as activating groups or strained bicyclic rings (housane ketone) were 
+该研究报道了一种利用硅自由基和光催化实现环丙基酮单硼化合物与苯乙烯的[3+2]环加成反应的方法。通过两种互补的光催化路径生成硅自由基，实现了对环丙基酮单硼化合物的高效偶联，生成了有价值的硼取代环戊烷。该方法展示了广泛的底物适用性，包括带酯/苯基活化基团或环张力 bicyclic 环的底物。
 
-### 24. Dihydropyridines as photoorganocatalysts in a dual nickel photocatalyzed C(sp2)–N cross-coupling reaction
+**Potential contributions (verify against the full paper)**
+- 开发了一种利用硅自由基和光催化实现环丙基酮单硼化合物与苯乙烯的[3+2]环加成反应的新策略
+- 该方法适用于低反应性环丙基酮单硼化合物，拓展了反应的底物范围
+- 通过机理实验和DFT计算提出了可能的反应机制，涉及硅自由基的引发和转金属过程
 
-- **Journal:** ChemRxiv
-- **Publication date:** 2026-12-28
-- **Relevance score:** 62
-- **Research tags:** Electrochemistry, Photocatalysis
-- **DOI:** https://doi.org/10.26434/chemrxiv.15014937/v1
+**Research significance**
 
-**Publisher / indexed abstract excerpt**
-
-1,4-Dihydropyridines (DHPs) are widely employed as hydride donors, radical precursors, and potent photoreductants, yet their intrinsic tendency toward irreversible aromatization has largely confined their use to stoichiometric processes. Herein, we show that incorporation of a cyanoaryl unit at the C4 position transforms the Hantzsch scaffold into a readily accessible and tunable photoorganocatalyst capable of catalytic turnover. The resulting DHPs absorb into the visible region and enable nickel-catalyzed C(sp2)–N cross-coupling at low catalyst loading, displaying broad compatibility with aryl chlorides, bromides, and iodides as well as structurally diverse amines. The transformation is amenable to scale-up and continuous-flow conditions. Photophysical, electrochemical, quenching, and computational studies support photoinduced reduction of nickel by the excited DHP and reveal stabilizat
-
-### 25. Iron-Mediated Alkene Radical Cation Cycloadditions: From Ground-State Oxidation to Ligand-to-Metal Charge-Transfer Photocatalysis
-
-- **Journal:** Accounts of Chemical Research
-- **Publication date:** 2026-12-28
-- **Relevance score:** 62
-- **Research tags:** Photocatalysis, Fe Catalysis
-- **DOI:** https://doi.org/10.1021/acs.accounts.6c00805
-- **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/achre4/pap/10.1021_acs.accounts.6c00805/1/ar6c00805_0007.png?Expires=2147483647&Signature=Yd6e1aO-vsyEmxF9leir5gd2MM~Ox95ic88mMWZptX91bSY65uA1-WtQt1IBK1SmgXd0ahzt5kv9FhmOlXhGyRB9WmYKH6TnRpKh1ldarFzMtnewBjNuMi3sIvL~QA4urE25TyVdIlqix7y3zVGmCGblHkVu3DW55ZPUyTHjf~6NixmRGn9SCmIY6~a2yr6N2Hbh6hNVQ8tWWBpaOgzTZCpzcOZPNJLCy7qGX35BPxWfC6JSdvTI8fGlyLXzUXZAWIL0HDivthswqC9nzTii1yVUehXur0AoPxIiAUy~snssHXn5z32aYjNnKI~OyxL-E636qVCXTxsqKkbJqJ3l9w__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
-
-**Publisher / indexed abstract excerpt**
-
-Conspectus Cycloaddition reactions are powerful methods for converting simple π-components into cyclic molecular frameworks, but their outcomes are often governed by the intrinsic electronic structures of neutral substrates. Electronically mismatched π-systems can be difficult to combine, and thermally allowed reactions can be difficult to divert from their inherent regioselectivity. Single-electron oxidation offers a direct way to alter this reactivity: conversion of an alkene into a radical cation changes its electrophilicity, spin distribution, and charge distribution, allowing bond formation through stepwise radical-polar pathways. This Account summarizes our efforts to develop iron complexes as sustainable single-electron oxidants for alkene radical cation cycloadditions with particular emphasis on how ligand design controls both oxidation power and productive reactivity.Our initial
+该研究为环丙基酮单硼化合物的高效偶联提供了新的方法学，拓展了光催化在硼化学中的应用范围。通过硅自由基和光催化协同作用，实现了对低反应性底物的高效转化，为构建复杂有机分子提供了新的工具。
 
 ## Interpretation notes
 
