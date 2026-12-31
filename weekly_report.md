@@ -1,15 +1,15 @@
 # Literature Tracker — Weekly Literature Report
 
 **Reporting period:** 2026-12-28 to 2027-01-03
-**Papers in archive for this period:** 65
+**Papers in archive for this period:** 72
 
 ## Research-topic distribution
-- Photocatalysis: 38
-- Electrochemistry: 16
+- Photocatalysis: 42
+- Electrochemistry: 17
+- Skeletal Editing: 9
 - Boron Chemistry: 8
-- Skeletal Editing: 8
 - Decarboxylative Coupling: 5
-- Cu Catalysis: 4
+- Cu Catalysis: 5
 - Fe Catalysis: 2
 
 ## Selected papers
@@ -36,7 +36,28 @@
 
 该方法为构建复杂有机分子提供了新的策略，通过光催化实现脱羧与硼迁移的协同反应，拓宽了硼迁移化学的适用范围，同时铁基催化剂的使用降低了成本并提高了反应的可持续性。
 
-### 2. Biphasic Electrochemical 1,2-Diamidation via C═C Bond Cleavage Ring Opening of 2-Phenyl-1 H -indoles
+### 2. Photoredox‐Catalyzed Regioselective 1,3‐Fluoroaroylation of Aryl Cyclopropanes
+
+- **Journal:** Angewandte Chemie International Edition
+- **Publication date:** 2026-12-30
+- **Relevance score:** 90
+- **Research tags:** Photocatalysis
+- **DOI:** https://doi.org/10.1002/anie-26-26399
+
+**AI-assisted Chinese summary**
+
+本文报道了一种光还原催化策略，用于1,3-氟芳基化反应，实现对芳基环丙烷的高效转化，生成结构多样的γ-氟代酮。该方法通过自由基-自由基交叉偶联，利用氟化物介导的环丙烷开环生成的苯基自由基与酰亚胺盐衍生的ketyl型自由基进行反应，具有高区域选择性和广谱底物适应性。该策略还可扩展至1,3-氨基芳基化反应，适用于复杂分子的后期功能化。
+
+**Potential contributions (verify against the full paper)**
+- 开发了一种光还原催化策略，实现1,3-氟芳基化反应的高效区域选择性转化
+- 通过自由基-自由基交叉偶联机制，实现碳和氟的同步引入
+- 该策略可扩展至1,3-氨基芳基化反应，适用于复杂分子的后期功能化
+
+**Research significance**
+
+该研究为1,3-碳氟化反应提供了新的催化方法，突破了传统策略的局限，实现了对复杂分子的高效后期功能化。通过光还原催化策略，实现了碳和氟的同步引入，为有机分子中氟的高效引入提供了新思路，具有重要的合成化学意义。
+
+### 3. Biphasic Electrochemical 1,2-Diamidation via C═C Bond Cleavage Ring Opening of 2-Phenyl-1 H -indoles
 
 - **Journal:** Organic Letters
 - **Publication date:** 2026-12-29
@@ -47,9 +68,9 @@
 
 **Publisher / indexed abstract excerpt**
 
-Abstract An electrochemical 1,2-diamidation via oxidative ring opening of 2-phenyl-1 H -indole in a biphasic system of ethyl acetate and water has been achieved. The approach facilitates C═C bond cleavage and C–N bond formation without the use of metal catalysts or oxidants. Cyclic voltammetry studies and control experiments suggest a radical–ionic mechanism involving ring expansion followed by ring opening. The feasibility of this approach was further demonstrated through the synthesis of a loxoprofen derivative, synthesis on a millimole scale, and diverse postsynthetic transformations. Faradaic efficiency, Eco-scale, and green metrics were also evaluated to assess the efficiency, environmental impact, and overall sustainability of the developed process.
+An electrochemical 1,2-diamidation via oxidative ring opening of 2-phenyl-1H-indole in a biphasic system of ethyl acetate and water has been achieved. The approach facilitates C═C bond cleavage and C-N bond formation without the use of metal catalysts or oxidants. Cyclic voltammetry studies and control experiments suggest a radical-ionic mechanism involving ring expansion followed by ring opening. The feasibility of this approach was further demonstrated through the synthesis of a loxoprofen derivative, synthesis on a millimole scale, and diverse postsynthetic transformations. Faradaic efficiency, Eco-scale, and green metrics were also evaluated to assess the efficiency, environmental impact, and overall sustainability of the developed process.
 
-### 3. Unlocking free sulfinimidoyl radicals enables PRE-guided cross-coupling to sulfilimines
+### 4. Unlocking free sulfinimidoyl radicals enables PRE-guided cross-coupling to sulfilimines
 
 - **Journal:** ChemRxiv
 - **Publication date:** 2026-12-29
@@ -61,7 +82,7 @@ Abstract An electrochemical 1,2-diamidation via oxidative ring opening of 2-phen
 
 Sulfinimidoyl radicals (R–S(=NR)•) remain scarcely explored, and no general method has enabled mild, controllable access to these freely diffusing species. Here we introduce 2,2,2-trifluoroethyl (TFE) sulfinimidates as redox-active precursors that undergo single-electron reduction and selective mesolytic fragmentation, enabling access to sulfinimidoyl radicals that exhibit persistent-radical character. These radicals engage in chemoselective radical–radical cross-coupling to deliver sulfilimines under kinetic behavior consistent with the persistent radical effect (PRE). The platform accommodates diverse alkyl-radical sources, with Hantzsch esters and potassium alkyltrifluoroborates activated by photoredox catalysis and abundant carboxylic acids activated by Fe–LMCT decarboxylation. Broad access to sulfilimines is achieved (104 examples, up to 93% yield), including late-stage functionaliz
 
-### 4. β‐Germanium Radical Effect Enables Site‐Selective Photocatalytic C(sp3)–H Aminoalkylation of Organogermanes
+### 5. β‐Germanium Radical Effect Enables Site‐Selective Photocatalytic C(sp3)–H Aminoalkylation of Organogermanes
 
 - **Journal:** Angewandte Chemie International Edition
 - **Publication date:** 2026-12-28
@@ -74,7 +95,7 @@ Sulfinimidoyl radicals (R–S(=NR)•) remain scarcely explored, and no general 
 
 A photocatalytic β-selective C(sp 3 )–H aminoalkylation of organogermanes is reported. Mechanistic studies and competition experiments demonstrate that the β-germyl radical effect outperforms the classic β-silyl effect: the germyl substituent stabilizes the β-carbon radical through σ–p hyperconjugation to a greater extent and endows the resulting radical with greater nucleophilic character, enabling excellent β-regiocontrol for the construction of functionalized alkylgermanium molecules. ABSTRACT Organogermanium compounds hold great promise in medicinal chemistry, yet site-selective C(sp 3 )–H functionalization of alkylgermanes remains challenging. Herein, we disclose a photocatalytic β-selective C(sp 3 )–H aminoalkylation of organogermanes enabled by a pronounced β-germanium radical effect. This protocol features mild conditions, broad substrate scope, and good functional group toleranc
 
-### 5. Construction of Aza-Spirocycles: Enantioselective and Divergent Synthesis of Alkenoid-Type Erythrina Alkaloids
+### 6. Construction of Aza-Spirocycles: Enantioselective and Divergent Synthesis of Alkenoid-Type Erythrina Alkaloids
 
 - **Journal:** Organic Letters
 - **Publication date:** 2026-12-28
@@ -96,7 +117,7 @@ A photocatalytic β-selective C(sp 3 )–H aminoalkylation of organogermanes is 
 
 该研究为erythrina生物碱的合成提供了新的方法学工具，特别是在构建复杂螺环骨架和实现对映选择性合成方面具有重要价值。通过该方法可以高效合成多种生物活性分子，为后续的生物评价和药物开发奠定基础。
 
-### 6. Visible-Light-Mediated Cleavage of the Unstrained C−N and C−O Bonds of 3-Arylidene Indolines and Benzofurans for the Synthesis of Multisubstituted Quinolines
+### 7. Visible-Light-Mediated Cleavage of the Unstrained C−N and C−O Bonds of 3-Arylidene Indolines and Benzofurans for the Synthesis of Multisubstituted Quinolines
 
 - **Journal:** The Journal of Organic Chemistry
 - **Publication date:** 2026-12-29
@@ -109,7 +130,7 @@ A photocatalytic β-selective C(sp 3 )–H aminoalkylation of organogermanes is 
 
 Abstract The present work describes a visible-light-promoted synthesis of highly substituted quinolines through single-electron oxidation of ortho -amine-tethered 3-arylidene indolines and benzofurans using Eosin Y as a photocatalyst in an anhydrous, oxygen-saturated DMSO medium. The transformation proceeds via iminium ion formation, followed by a rare photo-redox-catalyzed cleavage of the unstrained C−N bond of 3-arylidene indolines. Similarly, 3-arylidene benzofuran was also converted to corresponding quinoline derivatives through the cleavage of the C−O bond. The synthetic utility of this protocol was further expanded to the efficient access of 1,8-naphthyridine derivatives. This approach offers a large substrate scope and higher yields. Combined spectroscopic, electrochemical, and DFT studies supported the proposed mechanistic pathway.
 
-### 7. New Strategies for Radical Fluoroalkylation via the Photocatalytic Activation of Fluoroalkyl Alcohols
+### 8. New Strategies for Radical Fluoroalkylation via the Photocatalytic Activation of Fluoroalkyl Alcohols
 
 - **Journal:** Advanced Synthesis & Catalysis
 - **Publication date:** 2026-12-28
@@ -130,7 +151,7 @@ Abstract The present work describes a visible-light-promoted synthesis of highly
 
 该综述系统总结了光催化活化氟代醇生成自由基的最新进展，揭示了其在合成有机化学中的广泛应用潜力。通过多种策略生成多样化的氟代自由基，为复杂分子的后期功能化提供了高效、选择性的方法，推动了氟代化学的发展。
 
-### 8. Reductively Activatable Hydroxymethyl Radical Equivalents for Divergent Hydroxymethylation of α‐CF3 Alkenes
+### 9. Reductively Activatable Hydroxymethyl Radical Equivalents for Divergent Hydroxymethylation of α‐CF3 Alkenes
 
 - **Journal:** Chinese Journal of Chemistry
 - **Publication date:** 2026-12-28
@@ -151,7 +172,7 @@ Abstract The present work describes a visible-light-promoted synthesis of highly
 
 该研究为甲醛替代的自由基化学提供了新方法，通过可见光驱动策略实现α-CF3烯烃的分支羟甲基化，生成结构多样的氟代构建块。该方法具有良好的底物兼容性和官能团耐受性，为合成复杂氟代化合物提供了高效路径，同时避免了甲醛的直接使用和潜在毒性问题。
 
-### 9. Decarboxylative radical C–C coupling of ⍺-(oxy/thio)acetic acids with electron-poor alkenes
+### 10. Decarboxylative radical C–C coupling of ⍺-(oxy/thio)acetic acids with electron-poor alkenes
 
 - **Journal:** Organic Chemistry Frontiers
 - **Publication date:** 2027-01-01
@@ -163,7 +184,7 @@ Abstract The present work describes a visible-light-promoted synthesis of highly
 
 Photoredox coupling reactions harnessing ⍺-(oxy/thio)acetic acids as radical precursors have rarely been reported despite their abundance in organic molecules. To establish their synthetic value, an organophotocatalytic radical C–C coupling of...
 
-### 10. Electrochemical C(sp 3 )–C(sp 3 ) Bond Formation between Secondary Benzylic Trifluoroborates and 1,3-Dicarbonyl Compounds
+### 11. Electrochemical C(sp 3 )–C(sp 3 ) Bond Formation between Secondary Benzylic Trifluoroborates and 1,3-Dicarbonyl Compounds
 
 - **Journal:** Organic Letters
 - **Publication date:** 2026-12-30
@@ -172,11 +193,20 @@ Photoredox coupling reactions harnessing ⍺-(oxy/thio)acetic acids as radical p
 - **DOI:** https://doi.org/10.1021/acs.orglett.6c05048
 - **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/orlef7/pap/10.1021_acs.orglett.6c05048/1/ol6c05048_0006.svg?Expires=2147483647&Signature=jP9Bcwaqequrz69rgD1dm3yT72AOyEFAy-9IDjo6VQihr6Oe6madKBHZVQCsuACd~p5YXFuTGBffnbueJBDTfMLNaCwFsNkby0AImkvrLrlTlkDRwCdNPjLhjsVJmgtOXCt0UXrOgXnWVs0~Ww~k17B5WYIPccNxzGFb8ReWBNXzy3qKT38TY4euCxFAOPQxvX5GigAO9soSkcOEjuZpCsKZ1xVITsXH7b5NUVheGc0raSWp4xIFIw9lwnAEYksXAucoY2aZRcCuGwJC8SVB0ovPVm9~TSmJ4r1cq-sOxpouOKYgetVhqJmras~RPZ~I7gf9MYkZDYpSUf-aiG95uw__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
 
-**Publisher / indexed abstract excerpt**
+**AI-assisted Chinese summary**
 
-Abstract Electrochemical C–C bond formation with organotrifluoroborates has largely relied on radical-mediated reactions, while carbocation-mediated approaches remain limited. Herein, we report an electrochemical α-alkylation of 1,3-dicarbonyl compounds with carbocation intermediates derived from secondary benzylic and 1-adamantyl trifluoroborates under mild conditions without acid or base additives. The retained dicarbonyl motif enables divergent access to multisubstituted heterocycles and β-substituted ketones. Mechanistic studies support a predominant carbocation-mediated pathway, with a possible minor contribution from direct radical addition.
+该研究报道了一种电化学方法，利用碳阳离子中间体在温和条件下将1,3-二羰基化合物与二级苯基三氟硼酸盐和1- adamantyl三氟硼酸盐进行α-烷基化反应，无需酸或碱添加剂。保留的二羰基基团可通向多种取代的杂环化合物和β取代的酮。机理研究表明，主要途径为碳阳离子介导，可能伴随少量自由基直接加成。
 
-### 11. Nickel-Catalyzed Asymmetric Allenylic Alkylation of Indoles
+**Potential contributions (verify against the full paper)**
+- 开发了一种无需酸或碱添加剂的温和电化学条件下的C–C键形成方法
+- 利用碳阳离子中间体实现1,3-二羰基化合物的α-烷基化反应
+- 保留的二羰基基团为合成多种取代的杂环化合物和β取代的酮提供了新途径
+
+**Research significance**
+
+该研究在电化学C–C键形成领域具有重要价值，提供了一种新的反应条件和方法，能够高效合成多种取代的杂环化合物和β取代的酮，为有机合成提供了新的思路和方法。
+
+### 12. Nickel-Catalyzed Asymmetric Allenylic Alkylation of Indoles
 
 - **Journal:** ACS Catalysis
 - **Publication date:** 2026-12-29
@@ -198,7 +228,7 @@ Abstract Electrochemical C–C bond formation with organotrifluoroborates has la
 
 该方法为构建轴向手性烯丙基化吲哚提供了一种高效策略，具有广泛的应用价值。其兼容多种官能团和药物后期修饰能力，为有机合成中的手性分子构建提供了新思路，同时为复杂分子的合成提供了灵活的工具。
 
-### 12. Alkene-Enabled Radical Relay for Photocatalytic Three-Component Cross-Coupling with Glycine Esters and Diazo Compounds
+### 13. Alkene-Enabled Radical Relay for Photocatalytic Three-Component Cross-Coupling with Glycine Esters and Diazo Compounds
 
 - **Journal:** Organic Letters
 - **Publication date:** 2026-12-28
@@ -220,7 +250,7 @@ Abstract Electrochemical C–C bond formation with organotrifluoroborates has la
 
 该研究提供了一种新的光催化策略，能够在无需过渡金属的情况下实现多种官能团的高效偶联，拓展了光催化在有机合成中的应用范围。通过自由基接力机制，实现了对甘氨酸衍生物的高效转化，并生成具有生物活性的非天然氨基酸及短肽产物，为药物开发和生物合成提供了新思路。
 
-### 13. Iron-Catalyzed Cine -Reductive Cross-coupling of Alkenyl Tosylates via 1,2-Hydrogen Atom Transfer
+### 14. Iron-Catalyzed Cine -Reductive Cross-coupling of Alkenyl Tosylates via 1,2-Hydrogen Atom Transfer
 
 - **Journal:** ACS Catalysis
 - **Publication date:** 2026-12-28
@@ -242,7 +272,7 @@ Abstract Electrochemical C–C bond formation with organotrifluoroborates has la
 
 该研究展示了铁催化在交叉偶联反应中调控区域选择性的潜力，为合成复杂分子提供了新的策略。通过氢转移机制实现非传统区域选择性，为开发新型催化剂和反应条件提供了理论基础，同时降低了合成成本，具有重要的应用价值。
 
-### 14. Hydroxyalkylation of Nonconjugated Alkenes via Single‐Electron Oxidation
+### 15. Hydroxyalkylation of Nonconjugated Alkenes via Single‐Electron Oxidation
 
 - **Journal:** Chemistry - A European Journal
 - **Publication date:** 2026-12-29
@@ -254,7 +284,7 @@ Abstract Electrochemical C–C bond formation with organotrifluoroborates has la
 
 Acridinium photoredox catalysis enables the three‐component hydroxyalkylation of nonconjugated alkenes with water and electron‐deficient alkenes, affording structurally diverse alcohols bearing β‐quaternary carbon centers. Productive trapping of transient alkene radical cations by water allows the reaction to proceed even when the initial single‐electron oxidation is thermodynamically unfavorable, without relying solely on stronger excited‐state oxidants. ABSTRACT Single‐electron oxidation of alkenes provides an attractive route to oxyalkylative difunctionalization because the C─O bond formation can proceed via the nucleophilic trapping of an alkene radical cation without the need to generate highly reactive oxygen‐centered radicals that are prone to competing hydrogen‐atom transfer (HAT). The extension of this strategy to nonconjugated alkenes, however, is constrained by their high oxid
 
-### 15. Selective Dewarization of 2-Pyridones Enabled by Strong Competitive Solvation
+### 16. Selective Dewarization of 2-Pyridones Enabled by Strong Competitive Solvation
 
 - **Journal:** ChemRxiv
 - **Publication date:** 2026-12-28
@@ -275,7 +305,7 @@ Acridinium photoredox catalysis enables the three‐component hydroxyalkylation 
 
 该研究通过竞争性溶剂作用调控光化学反应选择性，为定向合成四元环结构提供了新方法。该策略不仅拓展了吡啶酮类化合物的合成范围，也为光化学反应中选择性控制提供了理论和实践依据，具有重要的合成学意义。
 
-### 16. One Electrochemical Platform, Multiple Activation Pathways: Convergent Paired Electrosynthesis of Remote C(sp3)–S and C(sp3)–Se Functionalized Enones
+### 17. One Electrochemical Platform, Multiple Activation Pathways: Convergent Paired Electrosynthesis of Remote C(sp3)–S and C(sp3)–Se Functionalized Enones
 
 - **Journal:** ChemRxiv
 - **Publication date:** 2026-12-28
@@ -296,7 +326,7 @@ Acridinium photoredox catalysis enables the three‐component hydroxyalkylation 
 
 该研究提供了一种高效、可持续的电化学方法，用于远程功能化碳酰化合物，扩展了分子多样性。通过协同电解策略，实现了多种官能团的同步引入，符合多样性导向合成的理念，为有机合成提供了新的方法学贡献。
 
-### 17. Photoinduced Trideuteromethylthiolation of Arylsulfonium Salts with TsSCD 3
+### 18. Photoinduced Trideuteromethylthiolation of Arylsulfonium Salts with TsSCD 3
 
 - **Journal:** Organic Letters
 - **Publication date:** 2026-12-30
@@ -318,7 +348,49 @@ Acridinium photoredox catalysis enables the three‐component hydroxyalkylation 
 
 该方法为硫onium盐的高效转化提供了新的策略，尤其在生成具有特定官能团的硫化物方面具有应用价值。通过光还原途径实现的反应条件温和，可能为药物和农业化学品的合成提供新的思路。
 
-### 18. Bioinspired Photocatalytic Construction of Pyridine‐Based N‐Heterocycles
+### 19. A photoinduced, FeX3-catalyzed, stereo- and regio-selective halofunctionalization of olefins with MXn via a radical-polar crossover reaction
+
+- **Journal:** Communications Chemistry
+- **Publication date:** 2026-12-30
+- **Relevance score:** 66
+- **Research tags:** Photocatalysis
+- **DOI:** https://doi.org/10.1038/s42004-026-02225-x
+
+**AI-assisted Chinese summary**
+
+该研究开发了一种绿色、安全的烯烃卤化功能化方法，利用FeX3催化剂和MXn在可见光照射下，在常温下于AcOH/CH3CN中进行，无需强氧化剂和配体。该反应具有广泛的底物范围和良好的官能团耐受性，可应用于烯烃、共轭二烯和药物活性片段。反应产率良好，且表现出高立体选择性、区域选择性和化学选择性。DFT计算支持反应机制为自由基-极性交叉过程。
+
+**Potential contributions (verify against the full paper)**
+- 利用FeX3催化剂实现常温下可见光诱导的烯烃卤化功能化
+- 无需强氧化剂和配体，提供更安全的反应条件
+- 通过自由基-极性交叉机制实现高选择性反应
+
+**Research significance**
+
+该方法为烯烃卤化功能化提供了绿色、安全、高效的替代方案，避免了传统使用有毒分子卤素的危险性。该反应在温和条件下实现高选择性，适用于多种官能团和复杂分子，具有广泛的应用前景，特别是在药物合成领域。
+
+### 20. Dynamic Interfacial *CO Reservoir Enables Synchronized C─N Coupling for Efficient Urea Electrosynthesis
+
+- **Journal:** Angewandte Chemie International Edition
+- **Publication date:** 2026-12-30
+- **Relevance score:** 66
+- **Research tags:** Electrochemistry
+- **DOI:** https://doi.org/10.1002/anie-26-26478
+
+**AI-assisted Chinese summary**
+
+该研究通过在Cu₂O纳米立方体表面引入超薄非晶CeOₓ层，实现了动态界面*CO库的构建，从而同步C和N来源的中间体，促进界面C─N偶联，实现高效尿素电合成。非晶CeOₓ纳米 confinement 同时稳定Cu⁺位点，延长*CO保留时间，增强中间体的时空重叠，提升尿素合成效率。
+
+**Potential contributions (verify against the full paper)**
+- 非晶CeOₓ纳米 confinement 作为界面调节器，同步C和N中间体的时空重叠
+- 通过稳定Cu⁺位点和延长*CO保留时间，解决电化学耦合中的动力学不匹配问题
+- 理论计算证实CeOₓ诱导的界面电荷再分布促进CO₂和NO₃⁻的差异化活化
+
+**Research significance**
+
+该研究通过界面工程策略实现了尿素电合成中C─N键同步构建，显著提升了反应效率和选择性。非晶氧化物纳米 confinement 的应用为可持续电化学合成提供了新思路，具有重要的工业应用潜力。
+
+### 21. Bioinspired Photocatalytic Construction of Pyridine‐Based N‐Heterocycles
 
 - **Journal:** Angewandte Chemie International Edition
 - **Publication date:** 2026-12-29
@@ -330,7 +402,7 @@ Acridinium photoredox catalysis enables the three‐component hydroxyalkylation 
 
 A biomimetic photoredox/cobalt cascade converts simple amino acids and amines into diverse pyridine-based N-heterocycles via dehydrogenation, triplet-mediated cyclization, and aromatization. This de novo strategy bypasses pre-functionalized substrates and enables late-stage modification and access to bioactive alkaloid skeletons. ABSTRACT Dehydrogenation, cyclization, and aromatization all occur in nature, but integrating these three transformations into a single chemical cascade for the synthesis of nitrogen-containing heterocycles (NCHs) remains challenging. Here we report a bioinspired photocatalytic platform that integrates acridinium photocatalysis with cobalt cocatalysis to enable a dehydrogenation/cyclization/aromatization sequence from simple amino acids, phenylethylamines, and homoallylic amines. This synergistic dual-catalytic system operates under mild, redox-neutral condition
 
-### 19. Regiodivergent Copper-Catalyzed Phosphorylation of Amido-2 H -azirines: Dual Access to Phosphorylated Enamines and N -Phosphinoyl Imines
+### 22. Regiodivergent Copper-Catalyzed Phosphorylation of Amido-2 H -azirines: Dual Access to Phosphorylated Enamines and N -Phosphinoyl Imines
 
 - **Journal:** Organic Letters
 - **Publication date:** 2026-12-29
@@ -343,7 +415,7 @@ A biomimetic photoredox/cobalt cascade converts simple amino acids and amines in
 
 Abstract We report the first synthesis of 3-amido-2 H -azirines through silver-catalyzed hydroazidation of ynamides with TMSN 3 /TBAF followed by thermal or photoinduced cyclization. These previously unexplored strained heterocycles exhibit unique reactivity in a copper-catalyzed phosphorylation that enables highly regiodivergent bond construction. Dependent solely on the substitution pattern at C2, selective formation of either C–P or N–P bonds is achieved, providing efficient access to phosphorylated primary enamines and amidine-derived phosphine oxides from a common precursor class.
 
-### 20. Spin‐Enhanced Electrosynthesis of Amino Acids on Oxide‐Derived Chiral Bismuth Nanohelices
+### 23. Spin‐Enhanced Electrosynthesis of Amino Acids on Oxide‐Derived Chiral Bismuth Nanohelices
 
 - **Journal:** Angewandte Chemie International Edition
 - **Publication date:** 2026-12-29
@@ -364,7 +436,7 @@ Abstract We report the first synthesis of 3-amido-2 H -azirines through silver-c
 
 本研究展示了手性催化剂在调控自旋依赖反应动力学方面的潜力，通过手性诱导的自旋极化策略显著提升了氨基酸电合成效率。该方法利用硝酸盐和生物质来源的α-酮酸作为原料，提供了一种可持续的氨基酸合成路径，为绿色电化学合成提供了新思路。
 
-### 21. Outside Back Cover: Phenonium‐Ion‐Mediated Skeletal Editing of Paracyclophanes
+### 24. Outside Back Cover: Phenonium‐Ion‐Mediated Skeletal Editing of Paracyclophanes
 
 - **Journal:** Angewandte Chemie International Edition
 - **Publication date:** 2026-12-28
@@ -385,7 +457,7 @@ Abstract We report the first synthesis of 3-amido-2 H -azirines through silver-c
 
 该研究展示了通过苯onium离子介导的反应对分子骨架进行编辑的能力，为分子结构的精确调控提供了新方法。这种骨架编辑策略可能在药物开发和材料科学中具有重要应用价值，能够用于合成复杂功能化的分子结构。
 
-### 22. Recasting Acid Organocatalysts for a Suite of Radical Reactions
+### 25. Recasting Acid Organocatalysts for a Suite of Radical Reactions
 
 - **Journal:** Journal of the American Chemical Society
 - **Publication date:** 2026-12-28
@@ -406,42 +478,6 @@ Abstract We report the first synthesis of 3-amido-2 H -azirines through silver-c
 **Research significance**
 
 该研究为光催化领域提供了新的催化剂体系，拓展了自由基反应的催化范围。通过调控反应中间体的生成与淬灭，实现了对复杂反应路径的精准控制，为开发高效、选择性的光催化方法提供了理论基础和实践指导。
-
-### 23. Pulsed Electrolysis‐Driven Dynamic Reconstruction of Mn–CoSe2 Into CoOOH@Mn–CoSe2 for Efficient H2O2 Electrosynthesis
-
-- **Journal:** Angewandte Chemie International Edition
-- **Publication date:** 2026-12-28
-- **Relevance score:** 66
-- **Research tags:** Electrochemistry
-- **DOI:** https://doi.org/10.1002/anie.3046108
-
-**Publisher / indexed abstract excerpt**
-
-Pulsed electrolysis drives dynamic reconstruction of hollow Mn–CoSe 2 into a double-shelled CoOOH@Mn-CoSe 2 architecture for H 2 O 2 electrosynthesis. Periodic potential switching generates a CoOOH shell as the active phase for two‑electron oxygen reduction (2e − ORR) while preserving the framework. Optimized *OOH adsorption and a lowered H 2 O 2 desorption barrier enable > 95% selectivity with enhanced stability, establishing pulsed electrolysis as an effective strategy for in situ catalyst restructuring. ABSTRACT The electrochemical two‑electron oxygen reduction (2e − ORR) represents a sustainable approach for H 2 O 2 synthesis. Pulsed ORR electroreduction has been shown to improve catalytic performance, yet the structural evolution of the catalyst under pulsed operation and its impact on the reaction pathway remain inadequately understood. Herein, we reveal that pulsed electrolysis dr
-
-### 24. Oxidative Electrosynthesis of Formamide Using Molecular Nickel Phthalocyanine Catalysts
-
-- **Journal:** Angewandte Chemie International Edition
-- **Publication date:** 2026-12-28
-- **Relevance score:** 66
-- **Research tags:** Electrochemistry
-- **DOI:** https://doi.org/10.1002/anie.6805525
-
-**Publisher / indexed abstract excerpt**
-
-Heterogenized nickel phthalocyanine catalysts were investigated as a platform for electro-oxidative C–N coupling of ammonia and methanol to formamide. ABSTRACT Electrochemical C–N coupling from small-molecule sources, such as MeOH and NH 3 , is a rapidly growing area focused on developing sustainable routes to societally useful organonitrogen chemicals. Current investigations have primarily concentrated on reductive pathways, while oxidative pathways remain significantly less explored and understood. Further, the complexity of active sites in commonly investigated heterogeneous systems limits the understanding of the underlying mechanistic foundation eventually needed to rationally design improved systems. To address this issue, we have developed a molecular model system for the oxidative electrosynthesis of formamide. In particular, we investigated nickel phthalocyanine complexes (NiPcR
-
-### 25. Anthraquinone‐Based Donor–Acceptor Conjugated Microporous Polymers for Visible‐Light‐Driven Aerobic C(sp3)─H Oxidation
-
-- **Journal:** Advanced Synthesis & Catalysis
-- **Publication date:** 2026-12-28
-- **Relevance score:** 66
-- **Research tags:** Photocatalysis
-- **DOI:** https://doi.org/10.1002/adsc.70990
-
-**Publisher / indexed abstract excerpt**
-
-Two donor–acceptor anthraquinone-based conjugated microporous polymers (AQ-CMP-1 and AQ-CMP-2) were synthesized via Sonogashira coupling and comprehensively characterized. AQ-CMP-2, possessing a larger surface area and more extended conjugation, delivered up to 91% yield in the visible-light-driven aerobic oxidation of C( sp 3 )─H bonds, exhibiting a broad substrate scope and excellent recyclability over six consecutive cycles. Two donor–acceptor (D–A)-type conjugated microporous polymers, designated AQ-CMP-1 and AQ-CMP-2, were successfully synthesized via a palladium-catalyzed Sonogashira–Hagihara cross-coupling reaction of 2,6-dibromoanthraquinone with 1,3,5-triethynylbenzene or 1,3,5- tris (4-ethynylphenyl)benzene, respectively. In these frameworks, anthraquinone moieties serve as both electron-deficient building blocks and photoactive sites, while alkyne linkers serve as π-bridges to
 
 ## Interpretation notes
 

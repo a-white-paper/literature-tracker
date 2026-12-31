@@ -2335,6 +2335,90 @@
       "source_fingerprint": "a7f0a1f97ac1e226c37d938edea500d27dabe52099948bb64e6bc384b2096b64",
       "model": "Qwen3-4B-Q4_K_M",
       "updated_at": "2026-12-31T04:55:09.352504+00:00"
+    },
+    "10.1002/anie-26-26399": {
+      "summary_zh": "本文报道了一种光还原催化策略，用于1,3-氟芳基化反应，实现对芳基环丙烷的高效转化，生成结构多样的γ-氟代酮。该方法通过自由基-自由基交叉偶联，利用氟化物介导的环丙烷开环生成的苯基自由基与酰亚胺盐衍生的ketyl型自由基进行反应，具有高区域选择性和广谱底物适应性。该策略还可扩展至1,3-氨基芳基化反应，适用于复杂分子的后期功能化。",
+      "novelty_points": [
+        "开发了一种光还原催化策略，实现1,3-氟芳基化反应的高效区域选择性转化",
+        "通过自由基-自由基交叉偶联机制，实现碳和氟的同步引入",
+        "该策略可扩展至1,3-氨基芳基化反应，适用于复杂分子的后期功能化"
+      ],
+      "significance_zh": "该研究为1,3-碳氟化反应提供了新的催化方法，突破了传统策略的局限，实现了对复杂分子的高效后期功能化。通过光还原催化策略，实现了碳和氟的同步引入，为有机分子中氟的高效引入提供了新思路，具有重要的合成化学意义。",
+      "caveats_zh": [
+        "反应条件和催化剂的具体参数未在摘要中明确说明，需进一步查阅原文确认",
+        "底物范围和功能团耐受性虽被提及，但具体限制条件需原文验证",
+        "该策略扩展至1,3-氨基芳基化反应的适用范围和效率需进一步实验验证"
+      ],
+      "title": "Photoredox‐Catalyzed Regioselective 1,3‐Fluoroaroylation of Aryl Cyclopropanes",
+      "journal": "Angewandte Chemie International Edition",
+      "date": "2026-12-30",
+      "abstract_source": "unspecified",
+      "source_fingerprint": "d22dbbd95ee956ea591db5c73f48ceabfbe20ddaf482110faea72edbc26f10d9",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-31T19:30:16.829402+00:00"
+    },
+    "10.1021/acs.orglett.6c05048": {
+      "summary_zh": "该研究报道了一种电化学方法，利用碳阳离子中间体在温和条件下将1,3-二羰基化合物与二级苯基三氟硼酸盐和1- adamantyl三氟硼酸盐进行α-烷基化反应，无需酸或碱添加剂。保留的二羰基基团可通向多种取代的杂环化合物和β取代的酮。机理研究表明，主要途径为碳阳离子介导，可能伴随少量自由基直接加成。",
+      "novelty_points": [
+        "开发了一种无需酸或碱添加剂的温和电化学条件下的C–C键形成方法",
+        "利用碳阳离子中间体实现1,3-二羰基化合物的α-烷基化反应",
+        "保留的二羰基基团为合成多种取代的杂环化合物和β取代的酮提供了新途径"
+      ],
+      "significance_zh": "该研究在电化学C–C键形成领域具有重要价值，提供了一种新的反应条件和方法，能够高效合成多种取代的杂环化合物和β取代的酮，为有机合成提供了新的思路和方法。",
+      "caveats_zh": [
+        "机理中自由基直接加成的贡献尚不确定，需进一步实验验证",
+        "反应条件是否适用于其他类型的三氟硼酸盐仍需进一步测试",
+        "产物的立体化学控制和反应的区域选择性仍需进一步研究"
+      ],
+      "title": "Electrochemical C(sp 3 )–C(sp 3 ) Bond Formation between Secondary Benzylic Trifluoroborates and 1,3-Dicarbonyl Compounds",
+      "journal": "Organic Letters",
+      "date": "2026-12-30",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "e64315498e36f2813d9d8f88e8e14940b853b9cf6d5acb5275ab21bb3ff4b778",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-31T19:31:20.631162+00:00"
+    },
+    "10.1038/s42004-026-02225-x": {
+      "summary_zh": "该研究开发了一种绿色、安全的烯烃卤化功能化方法，利用FeX3催化剂和MXn在可见光照射下，在常温下于AcOH/CH3CN中进行，无需强氧化剂和配体。该反应具有广泛的底物范围和良好的官能团耐受性，可应用于烯烃、共轭二烯和药物活性片段。反应产率良好，且表现出高立体选择性、区域选择性和化学选择性。DFT计算支持反应机制为自由基-极性交叉过程。",
+      "novelty_points": [
+        "利用FeX3催化剂实现常温下可见光诱导的烯烃卤化功能化",
+        "无需强氧化剂和配体，提供更安全的反应条件",
+        "通过自由基-极性交叉机制实现高选择性反应"
+      ],
+      "significance_zh": "该方法为烯烃卤化功能化提供了绿色、安全、高效的替代方案，避免了传统使用有毒分子卤素的危险性。该反应在温和条件下实现高选择性，适用于多种官能团和复杂分子，具有广泛的应用前景，特别是在药物合成领域。",
+      "caveats_zh": [
+        "反应条件的具体参数（如光强度、催化剂浓度）需进一步验证",
+        "不同MXn和FeX3催化剂的催化效率和选择性可能存在差异",
+        "自由基-极性交叉机制的详细步骤仍需通过实验进一步确认"
+      ],
+      "title": "A photoinduced, FeX3-catalyzed, stereo- and regio-selective halofunctionalization of olefins with MXn via a radical-polar crossover reaction",
+      "journal": "Communications Chemistry",
+      "date": "2026-12-30",
+      "abstract_source": "unspecified",
+      "source_fingerprint": "65b6a6a56bb53ac37a705388e49930a2bc68a25fe2b4af8aab6d4e0e4d7b3983",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-31T19:31:52.089329+00:00"
+    },
+    "10.1002/anie-26-26478": {
+      "summary_zh": "该研究通过在Cu₂O纳米立方体表面引入超薄非晶CeOₓ层，实现了动态界面*CO库的构建，从而同步C和N来源的中间体，促进界面C─N偶联，实现高效尿素电合成。非晶CeOₓ纳米 confinement 同时稳定Cu⁺位点，延长*CO保留时间，增强中间体的时空重叠，提升尿素合成效率。",
+      "novelty_points": [
+        "非晶CeOₓ纳米 confinement 作为界面调节器，同步C和N中间体的时空重叠",
+        "通过稳定Cu⁺位点和延长*CO保留时间，解决电化学耦合中的动力学不匹配问题",
+        "理论计算证实CeOₓ诱导的界面电荷再分布促进CO₂和NO₃⁻的差异化活化"
+      ],
+      "significance_zh": "该研究通过界面工程策略实现了尿素电合成中C─N键同步构建，显著提升了反应效率和选择性。非晶氧化物纳米 confinement 的应用为可持续电化学合成提供了新思路，具有重要的工业应用潜力。",
+      "caveats_zh": [
+        "实验中使用的催化剂具体制备条件和界面结构细节需进一步确认",
+        "理论计算结果是否完全反映实际反应动力学仍需实验验证",
+        "在不同电极材料或反应体系中的普适性尚未评估"
+      ],
+      "title": "Dynamic Interfacial *CO Reservoir Enables Synchronized C─N Coupling for Efficient Urea Electrosynthesis",
+      "journal": "Angewandte Chemie International Edition",
+      "date": "2026-12-30",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "7f9f1fa80e6fbc6eb7093e957a7ca71c3d662b1ea07b4ed1954182914155b35d",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-31T19:32:26.047036+00:00"
     }
   }
 }
