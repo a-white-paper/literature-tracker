@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "model": "Qwen3-4B-Q4_K_M",
   "papers": {
     "10.1021/acs.orglett.6c04080": {
@@ -2293,6 +2293,48 @@
       "source_fingerprint": "7328f63fd477c3a356e2d624b414ebf1517ee4d6cbbca22a11938dab9c536f08",
       "model": "Qwen3-4B-Q4_K_M",
       "updated_at": "2026-12-30T19:06:02.289424+00:00"
+    },
+    "10.1021/acs.orglett.6c05254": {
+      "summary_zh": "本文报道了一种铁光催化剂介导的脱羧β-多样性生成方法，通过1,2-硼迁移实现β-硼酸的C–S和C–C交叉偶联，高效合成多种一级有机硼化合物。反应通过光诱导脱羧后生成迁移的碳自由基，可被多种自由基受体捕获。该方法具有温和条件、广泛底物适用性及铁基催化体系，拓展了硼迁移化学的应用范围。",
+      "novelty_points": [
+        "铁光催化剂介导的脱羧β-多样性生成方法",
+        "1,2-硼迁移与自由基捕获机制的协同作用",
+        "铁基催化体系在硼迁移反应中的应用拓展"
+      ],
+      "significance_zh": "该方法为构建复杂有机分子提供了新的策略，通过光催化实现脱羧与硼迁移的协同反应，拓宽了硼迁移化学的适用范围，同时铁基催化剂的使用降低了成本并提高了反应的可持续性。",
+      "caveats_zh": [
+        "反应条件的具体参数及催化剂负载量未明确说明",
+        "自由基受体的种类及选择性未详细描述",
+        "底物适用范围的实验验证数据需进一步确认"
+      ],
+      "title": "Direct Decarboxylative β-Diversification via Iron-Photocatalyzed 1,2-Boron Migration",
+      "journal": "Organic Letters",
+      "date": "2026-12-30",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "152583f8d5e3a0ff1d867420af03b2efe7767976edbc65b5bb6be4d3d64a8b7b",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-31T04:53:09.110647+00:00"
+    },
+    "10.1021/acs.orglett.6c04737": {
+      "summary_zh": "该研究报道了一种无需金属的催化方法，利用4CzIPN催化剂，在390 nm波长光照下，于30–35 °C条件下，实现芳基硫onium盐与TsSCD3的三氘甲基硫化反应。该方法可高效生成带有多种官能团的芳基三氘甲基硫化物，包括农业化学品和药物衍生物。氧化反应可得到对应的磺酰亚胺和硫氧化物。实验支持了自由基中间体的参与，并提出了光还原途径。",
+      "novelty_points": [
+        "开发了一种无需金属的催化体系，用于三氘甲基硫化反应。",
+        "利用光还原途径实现硫onium盐与TsSCD3的高效偶联。",
+        "生成的产物具有广泛的官能团兼容性，适用于药物和农业化学品的合成。"
+      ],
+      "significance_zh": "该方法为硫onium盐的高效转化提供了新的策略，尤其在生成具有特定官能团的硫化物方面具有应用价值。通过光还原途径实现的反应条件温和，可能为药物和农业化学品的合成提供新的思路。",
+      "caveats_zh": [
+        "反应条件中的光照波长和温度范围未明确说明是否可调节。",
+        "自由基中间体的鉴定和光还原途径的验证需要进一步实验支持。",
+        "产物氧化后的具体转化路径和副产物未详细描述。"
+      ],
+      "title": "Photoinduced Trideuteromethylthiolation of Arylsulfonium Salts with TsSCD 3",
+      "journal": "Organic Letters",
+      "date": "2026-12-30",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "a7f0a1f97ac1e226c37d938edea500d27dabe52099948bb64e6bc384b2096b64",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2026-12-31T04:55:09.352504+00:00"
     }
   }
 }
