@@ -2461,6 +2461,48 @@
       "source_fingerprint": "aa6d85dee835aebd297e11e21becc3fa7c01cb19fd9d7e39aeb8f9a5ea637fd7",
       "model": "Qwen3-4B-Q4_K_M",
       "updated_at": "2027-01-01T05:08:50.404591+00:00"
+    },
+    "10.1038/s41929-026-01661-1": {
+      "summary_zh": "该研究报道了一种铜催化的自由基方法，用于实现1,3-二烯的区域选择性和对映选择性的双碳功能化。这一方法在过渡金属催化的不对称烯丙基功能化中仍存在发展不足，而该方法成功实现了区域和对映选择性的同步控制。",
+      "novelty_points": [
+        "开发了一种铜催化的自由基反应策略用于实现区域和对映选择性的双碳功能化",
+        "在1,3-二烯上实现了同时的区域选择性和对映选择性控制",
+        "为不对称烯丙基功能化提供了新的方法学贡献"
+      ],
+      "significance_zh": "该研究为不对称烯丙基功能化提供了新的方法学工具，通过铜催化的自由基反应实现了区域和对映选择性的同步控制，拓展了过渡金属催化的不对称反应范围，具有重要的理论和应用价值。",
+      "caveats_zh": [
+        "未明确说明反应的底物范围和适用性",
+        "未提供反应条件的详细参数和优化数据",
+        "未说明该方法在实际应用中的稳定性或可扩展性"
+      ],
+      "title": "A copper-catalysed radical approach for regiodivergent and enantioselective dicarbofunctionalization of 1,3-dienes",
+      "journal": "Nature Catalysis",
+      "date": "2026-12-29",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "7e45febc70c8408edc1d17d882dcd252597386cbf458c4d675132c4bddb14465",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2027-01-01T19:26:51.782551+00:00"
+    },
+    "10.26434/chemrxiv.15015284/v1": {
+      "summary_zh": "该研究提出通过界面极化调控氢气作为电子供体的能力，实现均相催化中的交叉亲电偶联反应。通过改变碱性条件，可显著改变氢气的还原能力，从而驱动镍、铬或铁催化的碳-碳键形成。实验表明，该方法在选择性方面优于传统方法，如锌催化、电解或光化学过程，并成功制备了药物中间体。",
+      "novelty_points": [
+        "利用界面极化调控氢气的还原能力，实现均相催化中的高效偶联反应",
+        "通过改变碱性条件，可显著调整氢气的平衡电势，提升反应选择性",
+        "提供了一种无需外加电压的通用平台，用于碳-碳键的形成"
+      ],
+      "significance_zh": "该研究展示了通过界面极化调控氢气作为电子供体的新方法，为均相催化提供了新的策略。通过调节碱性条件，可显著提升反应选择性和效率，尤其在交叉偶联反应中表现出优势。该方法无需外加电压，具有广泛的应用前景，特别是在药物合成领域。",
+      "caveats_zh": [
+        "界面极化机制的具体作用路径仍需进一步实验验证",
+        "不同金属催化剂对界面极化响应可能存在差异，需进一步测试",
+        "反应条件对氢气还原能力的影响机制尚未完全明确"
+      ],
+      "title": "Interfacial polarization makes hydrogen a tunable electron donor for homogeneous catalysis",
+      "journal": "ChemRxiv",
+      "date": "2026-12-30",
+      "abstract_source": "unspecified",
+      "source_fingerprint": "7c32c11674180c0387cb5408a3f7595d6d3107c8bc9dd9ecabbb0922eb7475fd",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2027-01-01T19:27:43.608542+00:00"
     }
   }
 }
