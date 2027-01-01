@@ -1,20 +1,33 @@
 # Literature Tracker — Weekly Literature Report
 
 **Reporting period:** 2026-12-28 to 2027-01-03
-**Papers in archive for this period:** 72
+**Papers in archive for this period:** 76
 
 ## Research-topic distribution
-- Photocatalysis: 42
-- Electrochemistry: 17
+- Photocatalysis: 43
+- Electrochemistry: 19
+- Boron Chemistry: 9
 - Skeletal Editing: 9
-- Boron Chemistry: 8
-- Decarboxylative Coupling: 5
+- Decarboxylative Coupling: 6
 - Cu Catalysis: 5
 - Fe Catalysis: 2
 
 ## Selected papers
 
-### 1. Direct Decarboxylative β-Diversification via Iron-Photocatalyzed 1,2-Boron Migration
+### 1. Electrochemical Decarboxylative Azido-Oxygenation of Acrylic Acids: Bridging Alkene Difunctionalization and Decarboxylation
+
+- **Journal:** Organic Letters
+- **Publication date:** 2026-12-31
+- **Relevance score:** 100
+- **Research tags:** Electrochemistry, Decarboxylative Coupling
+- **DOI:** https://doi.org/10.1021/acs.orglett.6c05096
+- **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/orlef7/pap/10.1021_acs.orglett.6c05096/1/ol6c05096_0009.svg?Expires=2147483647&Signature=m-NwuGTRSfzqIdSUdvpYM32n5zcXn295i0V-MFUjwo2A7kcxU7xWMvoPpVyUIvByUPtDD8MAqeklnoQQ8jGqYzZ0V18UIt~LL5XCqs3LpaVIqODhbXFp-YXfXWykBW7Xw3gOxf09Rm-9nORoF5hjDet30yzJdF3wnT4jWlFJyDopM~GBFySMPMQ5RA7DGLEJ~l4m7VqE3vOwPTqxq~ZW696JH~U9KCtYgUFkvgSM~D3eW7KThzdnHXvq~pL1Z6-ItXKA04ypvbjYKRd7q8Ql6L8B0jy5rJKbKfNmTkeP1I6C0AYbbI-IChDRvG6h~hSmvRfaztWkMnaPFBHVd4UEfQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
+
+**Publisher / indexed abstract excerpt**
+
+Abstract Electrochemical vicinal difunctionalization of alkenes and the anodic decarboxylation of carboxylic acids are two cornerstone transformations in organic electrosynthesis. However, the simultaneous realization of decarboxylation and vicinal difunctionalization within electron-deficient acrylic acid scaffolds has remained an unmet challenge due to competing reaction pathways. Herein, we report the first electrochemical decarboxylative difunctionalization of acrylic acids, enabling the direct and highly selective synthesis of α-azido ketones. This metal- and chemical-oxidant-free protocol operates under mild constant-current conditions, utilizing TMSN 3 as the azide source and aerial oxygen as the sole oxygen atom source. The reaction exhibits broad functional group tolerance across a wide range of aryl- and alkyl-substituted 2-arylacrylic acids, and its synthetic utility is demons
+
+### 2. Direct Decarboxylative β-Diversification via Iron-Photocatalyzed 1,2-Boron Migration
 
 - **Journal:** Organic Letters
 - **Publication date:** 2026-12-30
@@ -36,7 +49,7 @@
 
 该方法为构建复杂有机分子提供了新的策略，通过光催化实现脱羧与硼迁移的协同反应，拓宽了硼迁移化学的适用范围，同时铁基催化剂的使用降低了成本并提高了反应的可持续性。
 
-### 2. Photoredox‐Catalyzed Regioselective 1,3‐Fluoroaroylation of Aryl Cyclopropanes
+### 3. Photoredox‐Catalyzed Regioselective 1,3‐Fluoroaroylation of Aryl Cyclopropanes
 
 - **Journal:** Angewandte Chemie International Edition
 - **Publication date:** 2026-12-30
@@ -57,7 +70,20 @@
 
 该研究为1,3-碳氟化反应提供了新的催化方法，突破了传统策略的局限，实现了对复杂分子的高效后期功能化。通过光还原催化策略，实现了碳和氟的同步引入，为有机分子中氟的高效引入提供了新思路，具有重要的合成化学意义。
 
-### 3. Biphasic Electrochemical 1,2-Diamidation via C═C Bond Cleavage Ring Opening of 2-Phenyl-1 H -indoles
+### 4. XAT Catalysis for Photoredox 1,3-Alkenyl-carboxylation of o -Iodo-aryl Alkanes with Alkynes and CO 2 : Entry to ( E )-Hex-5-enoates
+
+- **Journal:** Organic Letters
+- **Publication date:** 2026-12-31
+- **Relevance score:** 78
+- **Research tags:** Photocatalysis
+- **DOI:** https://doi.org/10.1021/acs.orglett.6c04771
+- **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/orlef7/pap/10.1021_acs.orglett.6c04771/1/ol6c04771_0006.svg?Expires=2147483647&Signature=QB2xoD2X4O8PdLAxFdH1SDP9p6JA2HkSfoTKfKeLoOygxx~A6ouR5UogfAdwIaRiztQ9SZBu2~lV0ucinLtWDGbpmPB6fT2hWl0XMoOCA8kZ9S-fY6EFnhZ6ajGPhRAUS3uqkPztx2SxlDVGjVMZZ-Fr7-9zsIteVYGo~aEv-vdIamV6sRKB~Ko4SrIL-oIkgmGvxlB1V-o9IjN4FhRatBnEfF9G769cF3ZtoaOnoAKJsvBA5bZPVzI3Uyeu8aT81KM1eCPeIRvfCrq3rqaGPdHLVpKbMjDkn0WoGLodunEQKCpgQg8srqkHS3Ijv351kun2TQlXn-DcLOCn8ERBsA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
+
+**Publisher / indexed abstract excerpt**
+
+Abstract Selective difunctionalization of alkanes via dual C(sp 3 )–H functionalization represents a highly atom- and step-economic method with readily accessible starting materials while simultaneously incorporating two functional groups onto the alkane chains. Although these methods meet the ever-growing demands for greater sustainability and lower energy usage in chemical processes, achieving site selectivity remains a formidable challenge. Here we report an iodoarene-directed photoredox 1,3-alkenyl-carboxylation of o -iodoaryl alkanes with alkynes and CO 2 through halogen atom transfer (XAT) and dual hydrogen atom transfer (HAT). Double nonadjacent C(sp 3 )–H bonds are directly alkenylated and carboxylated, respectively, in a cross-selective directed manner to enable the conversion of o -iodoaryl alkanes into diverse ( E )-hex-5-enoates in a highly site-selective, chemoselective, and
+
+### 5. Biphasic Electrochemical 1,2-Diamidation via C═C Bond Cleavage Ring Opening of 2-Phenyl-1 H -indoles
 
 - **Journal:** Organic Letters
 - **Publication date:** 2026-12-29
@@ -70,7 +96,7 @@
 
 An electrochemical 1,2-diamidation via oxidative ring opening of 2-phenyl-1H-indole in a biphasic system of ethyl acetate and water has been achieved. The approach facilitates C═C bond cleavage and C-N bond formation without the use of metal catalysts or oxidants. Cyclic voltammetry studies and control experiments suggest a radical-ionic mechanism involving ring expansion followed by ring opening. The feasibility of this approach was further demonstrated through the synthesis of a loxoprofen derivative, synthesis on a millimole scale, and diverse postsynthetic transformations. Faradaic efficiency, Eco-scale, and green metrics were also evaluated to assess the efficiency, environmental impact, and overall sustainability of the developed process.
 
-### 4. Unlocking free sulfinimidoyl radicals enables PRE-guided cross-coupling to sulfilimines
+### 6. Unlocking free sulfinimidoyl radicals enables PRE-guided cross-coupling to sulfilimines
 
 - **Journal:** ChemRxiv
 - **Publication date:** 2026-12-29
@@ -82,7 +108,7 @@ An electrochemical 1,2-diamidation via oxidative ring opening of 2-phenyl-1H-ind
 
 Sulfinimidoyl radicals (R–S(=NR)•) remain scarcely explored, and no general method has enabled mild, controllable access to these freely diffusing species. Here we introduce 2,2,2-trifluoroethyl (TFE) sulfinimidates as redox-active precursors that undergo single-electron reduction and selective mesolytic fragmentation, enabling access to sulfinimidoyl radicals that exhibit persistent-radical character. These radicals engage in chemoselective radical–radical cross-coupling to deliver sulfilimines under kinetic behavior consistent with the persistent radical effect (PRE). The platform accommodates diverse alkyl-radical sources, with Hantzsch esters and potassium alkyltrifluoroborates activated by photoredox catalysis and abundant carboxylic acids activated by Fe–LMCT decarboxylation. Broad access to sulfilimines is achieved (104 examples, up to 93% yield), including late-stage functionaliz
 
-### 5. β‐Germanium Radical Effect Enables Site‐Selective Photocatalytic C(sp3)–H Aminoalkylation of Organogermanes
+### 7. β‐Germanium Radical Effect Enables Site‐Selective Photocatalytic C(sp3)–H Aminoalkylation of Organogermanes
 
 - **Journal:** Angewandte Chemie International Edition
 - **Publication date:** 2026-12-28
@@ -95,7 +121,7 @@ Sulfinimidoyl radicals (R–S(=NR)•) remain scarcely explored, and no general 
 
 A photocatalytic β-selective C(sp 3 )–H aminoalkylation of organogermanes is reported. Mechanistic studies and competition experiments demonstrate that the β-germyl radical effect outperforms the classic β-silyl effect: the germyl substituent stabilizes the β-carbon radical through σ–p hyperconjugation to a greater extent and endows the resulting radical with greater nucleophilic character, enabling excellent β-regiocontrol for the construction of functionalized alkylgermanium molecules. ABSTRACT Organogermanium compounds hold great promise in medicinal chemistry, yet site-selective C(sp 3 )–H functionalization of alkylgermanes remains challenging. Herein, we disclose a photocatalytic β-selective C(sp 3 )–H aminoalkylation of organogermanes enabled by a pronounced β-germanium radical effect. This protocol features mild conditions, broad substrate scope, and good functional group toleranc
 
-### 6. Construction of Aza-Spirocycles: Enantioselective and Divergent Synthesis of Alkenoid-Type Erythrina Alkaloids
+### 8. Construction of Aza-Spirocycles: Enantioselective and Divergent Synthesis of Alkenoid-Type Erythrina Alkaloids
 
 - **Journal:** Organic Letters
 - **Publication date:** 2026-12-28
@@ -117,7 +143,7 @@ A photocatalytic β-selective C(sp 3 )–H aminoalkylation of organogermanes is 
 
 该研究为erythrina生物碱的合成提供了新的方法学工具，特别是在构建复杂螺环骨架和实现对映选择性合成方面具有重要价值。通过该方法可以高效合成多种生物活性分子，为后续的生物评价和药物开发奠定基础。
 
-### 7. Visible-Light-Mediated Cleavage of the Unstrained C−N and C−O Bonds of 3-Arylidene Indolines and Benzofurans for the Synthesis of Multisubstituted Quinolines
+### 9. Visible-Light-Mediated Cleavage of the Unstrained C−N and C−O Bonds of 3-Arylidene Indolines and Benzofurans for the Synthesis of Multisubstituted Quinolines
 
 - **Journal:** The Journal of Organic Chemistry
 - **Publication date:** 2026-12-29
@@ -130,7 +156,7 @@ A photocatalytic β-selective C(sp 3 )–H aminoalkylation of organogermanes is 
 
 Abstract The present work describes a visible-light-promoted synthesis of highly substituted quinolines through single-electron oxidation of ortho -amine-tethered 3-arylidene indolines and benzofurans using Eosin Y as a photocatalyst in an anhydrous, oxygen-saturated DMSO medium. The transformation proceeds via iminium ion formation, followed by a rare photo-redox-catalyzed cleavage of the unstrained C−N bond of 3-arylidene indolines. Similarly, 3-arylidene benzofuran was also converted to corresponding quinoline derivatives through the cleavage of the C−O bond. The synthetic utility of this protocol was further expanded to the efficient access of 1,8-naphthyridine derivatives. This approach offers a large substrate scope and higher yields. Combined spectroscopic, electrochemical, and DFT studies supported the proposed mechanistic pathway.
 
-### 8. New Strategies for Radical Fluoroalkylation via the Photocatalytic Activation of Fluoroalkyl Alcohols
+### 10. New Strategies for Radical Fluoroalkylation via the Photocatalytic Activation of Fluoroalkyl Alcohols
 
 - **Journal:** Advanced Synthesis & Catalysis
 - **Publication date:** 2026-12-28
@@ -151,7 +177,7 @@ Abstract The present work describes a visible-light-promoted synthesis of highly
 
 该综述系统总结了光催化活化氟代醇生成自由基的最新进展，揭示了其在合成有机化学中的广泛应用潜力。通过多种策略生成多样化的氟代自由基，为复杂分子的后期功能化提供了高效、选择性的方法，推动了氟代化学的发展。
 
-### 9. Reductively Activatable Hydroxymethyl Radical Equivalents for Divergent Hydroxymethylation of α‐CF3 Alkenes
+### 11. Reductively Activatable Hydroxymethyl Radical Equivalents for Divergent Hydroxymethylation of α‐CF3 Alkenes
 
 - **Journal:** Chinese Journal of Chemistry
 - **Publication date:** 2026-12-28
@@ -172,7 +198,7 @@ Abstract The present work describes a visible-light-promoted synthesis of highly
 
 该研究为甲醛替代的自由基化学提供了新方法，通过可见光驱动策略实现α-CF3烯烃的分支羟甲基化，生成结构多样的氟代构建块。该方法具有良好的底物兼容性和官能团耐受性，为合成复杂氟代化合物提供了高效路径，同时避免了甲醛的直接使用和潜在毒性问题。
 
-### 10. Decarboxylative radical C–C coupling of ⍺-(oxy/thio)acetic acids with electron-poor alkenes
+### 12. Decarboxylative radical C–C coupling of ⍺-(oxy/thio)acetic acids with electron-poor alkenes
 
 - **Journal:** Organic Chemistry Frontiers
 - **Publication date:** 2027-01-01
@@ -184,7 +210,7 @@ Abstract The present work describes a visible-light-promoted synthesis of highly
 
 Photoredox coupling reactions harnessing ⍺-(oxy/thio)acetic acids as radical precursors have rarely been reported despite their abundance in organic molecules. To establish their synthetic value, an organophotocatalytic radical C–C coupling of...
 
-### 11. Electrochemical C(sp 3 )–C(sp 3 ) Bond Formation between Secondary Benzylic Trifluoroborates and 1,3-Dicarbonyl Compounds
+### 13. Electrochemical C(sp 3 )–C(sp 3 ) Bond Formation between Secondary Benzylic Trifluoroborates and 1,3-Dicarbonyl Compounds
 
 - **Journal:** Organic Letters
 - **Publication date:** 2026-12-30
@@ -206,7 +232,7 @@ Photoredox coupling reactions harnessing ⍺-(oxy/thio)acetic acids as radical p
 
 该研究在电化学C–C键形成领域具有重要价值，提供了一种新的反应条件和方法，能够高效合成多种取代的杂环化合物和β取代的酮，为有机合成提供了新的思路和方法。
 
-### 12. Nickel-Catalyzed Asymmetric Allenylic Alkylation of Indoles
+### 14. Nickel-Catalyzed Asymmetric Allenylic Alkylation of Indoles
 
 - **Journal:** ACS Catalysis
 - **Publication date:** 2026-12-29
@@ -228,7 +254,7 @@ Photoredox coupling reactions harnessing ⍺-(oxy/thio)acetic acids as radical p
 
 该方法为构建轴向手性烯丙基化吲哚提供了一种高效策略，具有广泛的应用价值。其兼容多种官能团和药物后期修饰能力，为有机合成中的手性分子构建提供了新思路，同时为复杂分子的合成提供了灵活的工具。
 
-### 13. Alkene-Enabled Radical Relay for Photocatalytic Three-Component Cross-Coupling with Glycine Esters and Diazo Compounds
+### 15. Alkene-Enabled Radical Relay for Photocatalytic Three-Component Cross-Coupling with Glycine Esters and Diazo Compounds
 
 - **Journal:** Organic Letters
 - **Publication date:** 2026-12-28
@@ -250,7 +276,7 @@ Photoredox coupling reactions harnessing ⍺-(oxy/thio)acetic acids as radical p
 
 该研究提供了一种新的光催化策略，能够在无需过渡金属的情况下实现多种官能团的高效偶联，拓展了光催化在有机合成中的应用范围。通过自由基接力机制，实现了对甘氨酸衍生物的高效转化，并生成具有生物活性的非天然氨基酸及短肽产物，为药物开发和生物合成提供了新思路。
 
-### 14. Iron-Catalyzed Cine -Reductive Cross-coupling of Alkenyl Tosylates via 1,2-Hydrogen Atom Transfer
+### 16. Iron-Catalyzed Cine -Reductive Cross-coupling of Alkenyl Tosylates via 1,2-Hydrogen Atom Transfer
 
 - **Journal:** ACS Catalysis
 - **Publication date:** 2026-12-28
@@ -272,7 +298,7 @@ Photoredox coupling reactions harnessing ⍺-(oxy/thio)acetic acids as radical p
 
 该研究展示了铁催化在交叉偶联反应中调控区域选择性的潜力，为合成复杂分子提供了新的策略。通过氢转移机制实现非传统区域选择性，为开发新型催化剂和反应条件提供了理论基础，同时降低了合成成本，具有重要的应用价值。
 
-### 15. Hydroxyalkylation of Nonconjugated Alkenes via Single‐Electron Oxidation
+### 17. Hydroxyalkylation of Nonconjugated Alkenes via Single‐Electron Oxidation
 
 - **Journal:** Chemistry - A European Journal
 - **Publication date:** 2026-12-29
@@ -284,7 +310,7 @@ Photoredox coupling reactions harnessing ⍺-(oxy/thio)acetic acids as radical p
 
 Acridinium photoredox catalysis enables the three‐component hydroxyalkylation of nonconjugated alkenes with water and electron‐deficient alkenes, affording structurally diverse alcohols bearing β‐quaternary carbon centers. Productive trapping of transient alkene radical cations by water allows the reaction to proceed even when the initial single‐electron oxidation is thermodynamically unfavorable, without relying solely on stronger excited‐state oxidants. ABSTRACT Single‐electron oxidation of alkenes provides an attractive route to oxyalkylative difunctionalization because the C─O bond formation can proceed via the nucleophilic trapping of an alkene radical cation without the need to generate highly reactive oxygen‐centered radicals that are prone to competing hydrogen‐atom transfer (HAT). The extension of this strategy to nonconjugated alkenes, however, is constrained by their high oxid
 
-### 16. Selective Dewarization of 2-Pyridones Enabled by Strong Competitive Solvation
+### 18. Selective Dewarization of 2-Pyridones Enabled by Strong Competitive Solvation
 
 - **Journal:** ChemRxiv
 - **Publication date:** 2026-12-28
@@ -305,7 +331,7 @@ Acridinium photoredox catalysis enables the three‐component hydroxyalkylation 
 
 该研究通过竞争性溶剂作用调控光化学反应选择性，为定向合成四元环结构提供了新方法。该策略不仅拓展了吡啶酮类化合物的合成范围，也为光化学反应中选择性控制提供了理论和实践依据，具有重要的合成学意义。
 
-### 17. One Electrochemical Platform, Multiple Activation Pathways: Convergent Paired Electrosynthesis of Remote C(sp3)–S and C(sp3)–Se Functionalized Enones
+### 19. One Electrochemical Platform, Multiple Activation Pathways: Convergent Paired Electrosynthesis of Remote C(sp3)–S and C(sp3)–Se Functionalized Enones
 
 - **Journal:** ChemRxiv
 - **Publication date:** 2026-12-28
@@ -326,7 +352,7 @@ Acridinium photoredox catalysis enables the three‐component hydroxyalkylation 
 
 该研究提供了一种高效、可持续的电化学方法，用于远程功能化碳酰化合物，扩展了分子多样性。通过协同电解策略，实现了多种官能团的同步引入，符合多样性导向合成的理念，为有机合成提供了新的方法学贡献。
 
-### 18. Photoinduced Trideuteromethylthiolation of Arylsulfonium Salts with TsSCD 3
+### 20. Photoinduced Trideuteromethylthiolation of Arylsulfonium Salts with TsSCD 3
 
 - **Journal:** Organic Letters
 - **Publication date:** 2026-12-30
@@ -348,7 +374,7 @@ Acridinium photoredox catalysis enables the three‐component hydroxyalkylation 
 
 该方法为硫onium盐的高效转化提供了新的策略，尤其在生成具有特定官能团的硫化物方面具有应用价值。通过光还原途径实现的反应条件温和，可能为药物和农业化学品的合成提供新的思路。
 
-### 19. A photoinduced, FeX3-catalyzed, stereo- and regio-selective halofunctionalization of olefins with MXn via a radical-polar crossover reaction
+### 21. A photoinduced, FeX3-catalyzed, stereo- and regio-selective halofunctionalization of olefins with MXn via a radical-polar crossover reaction
 
 - **Journal:** Communications Chemistry
 - **Publication date:** 2026-12-30
@@ -369,7 +395,7 @@ Acridinium photoredox catalysis enables the three‐component hydroxyalkylation 
 
 该方法为烯烃卤化功能化提供了绿色、安全、高效的替代方案，避免了传统使用有毒分子卤素的危险性。该反应在温和条件下实现高选择性，适用于多种官能团和复杂分子，具有广泛的应用前景，特别是在药物合成领域。
 
-### 20. Dynamic Interfacial *CO Reservoir Enables Synchronized C─N Coupling for Efficient Urea Electrosynthesis
+### 22. Dynamic Interfacial *CO Reservoir Enables Synchronized C─N Coupling for Efficient Urea Electrosynthesis
 
 - **Journal:** Angewandte Chemie International Edition
 - **Publication date:** 2026-12-30
@@ -390,7 +416,7 @@ Acridinium photoredox catalysis enables the three‐component hydroxyalkylation 
 
 该研究通过界面工程策略实现了尿素电合成中C─N键同步构建，显著提升了反应效率和选择性。非晶氧化物纳米 confinement 的应用为可持续电化学合成提供了新思路，具有重要的工业应用潜力。
 
-### 21. Bioinspired Photocatalytic Construction of Pyridine‐Based N‐Heterocycles
+### 23. Bioinspired Photocatalytic Construction of Pyridine‐Based N‐Heterocycles
 
 - **Journal:** Angewandte Chemie International Edition
 - **Publication date:** 2026-12-29
@@ -402,7 +428,7 @@ Acridinium photoredox catalysis enables the three‐component hydroxyalkylation 
 
 A biomimetic photoredox/cobalt cascade converts simple amino acids and amines into diverse pyridine-based N-heterocycles via dehydrogenation, triplet-mediated cyclization, and aromatization. This de novo strategy bypasses pre-functionalized substrates and enables late-stage modification and access to bioactive alkaloid skeletons. ABSTRACT Dehydrogenation, cyclization, and aromatization all occur in nature, but integrating these three transformations into a single chemical cascade for the synthesis of nitrogen-containing heterocycles (NCHs) remains challenging. Here we report a bioinspired photocatalytic platform that integrates acridinium photocatalysis with cobalt cocatalysis to enable a dehydrogenation/cyclization/aromatization sequence from simple amino acids, phenylethylamines, and homoallylic amines. This synergistic dual-catalytic system operates under mild, redox-neutral condition
 
-### 22. Regiodivergent Copper-Catalyzed Phosphorylation of Amido-2 H -azirines: Dual Access to Phosphorylated Enamines and N -Phosphinoyl Imines
+### 24. Regiodivergent Copper-Catalyzed Phosphorylation of Amido-2 H -azirines: Dual Access to Phosphorylated Enamines and N -Phosphinoyl Imines
 
 - **Journal:** Organic Letters
 - **Publication date:** 2026-12-29
@@ -415,7 +441,7 @@ A biomimetic photoredox/cobalt cascade converts simple amino acids and amines in
 
 Abstract We report the first synthesis of 3-amido-2 H -azirines through silver-catalyzed hydroazidation of ynamides with TMSN 3 /TBAF followed by thermal or photoinduced cyclization. These previously unexplored strained heterocycles exhibit unique reactivity in a copper-catalyzed phosphorylation that enables highly regiodivergent bond construction. Dependent solely on the substitution pattern at C2, selective formation of either C–P or N–P bonds is achieved, providing efficient access to phosphorylated primary enamines and amidine-derived phosphine oxides from a common precursor class.
 
-### 23. Spin‐Enhanced Electrosynthesis of Amino Acids on Oxide‐Derived Chiral Bismuth Nanohelices
+### 25. Spin‐Enhanced Electrosynthesis of Amino Acids on Oxide‐Derived Chiral Bismuth Nanohelices
 
 - **Journal:** Angewandte Chemie International Edition
 - **Publication date:** 2026-12-29
@@ -435,49 +461,6 @@ Abstract We report the first synthesis of 3-amido-2 H -azirines through silver-c
 **Research significance**
 
 本研究展示了手性催化剂在调控自旋依赖反应动力学方面的潜力，通过手性诱导的自旋极化策略显著提升了氨基酸电合成效率。该方法利用硝酸盐和生物质来源的α-酮酸作为原料，提供了一种可持续的氨基酸合成路径，为绿色电化学合成提供了新思路。
-
-### 24. Outside Back Cover: Phenonium‐Ion‐Mediated Skeletal Editing of Paracyclophanes
-
-- **Journal:** Angewandte Chemie International Edition
-- **Publication date:** 2026-12-28
-- **Relevance score:** 66
-- **Research tags:** Skeletal Editing
-- **DOI:** https://doi.org/10.1002/anie-2026-m2412053900
-
-**AI-assisted Chinese summary**
-
-文章的背封图展示了一支施工队正在改造一个并五环分子，通过特定的反应条件将其中一个脂肪桥延长一个碳原子。研究团队通过选择性捕获由并五环衍生出的苯onium离子，并利用不同的亲核试剂，成功制备出多种功能化的更高位并五环化合物。该工作展示了对分子骨架的编辑能力。
-
-**Potential contributions (verify against the full paper)**
-- 利用苯onium离子作为中间体实现分子骨架的编辑
-- 通过不同亲核试剂选择性生成多种功能化的并五环衍生物
-- 展示了一种新的分子结构改造策略
-
-**Research significance**
-
-该研究展示了通过苯onium离子介导的反应对分子骨架进行编辑的能力，为分子结构的精确调控提供了新方法。这种骨架编辑策略可能在药物开发和材料科学中具有重要应用价值，能够用于合成复杂功能化的分子结构。
-
-### 25. Recasting Acid Organocatalysts for a Suite of Radical Reactions
-
-- **Journal:** Journal of the American Chemical Society
-- **Publication date:** 2026-12-28
-- **Relevance score:** 66
-- **Research tags:** Photocatalysis
-- **DOI:** https://doi.org/10.1021/jacs.6c20953
-- **TOC graphic:** https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c20953/1/ja6c20953_0006.png?Expires=2147483647&Signature=XndHPpnG8tRQNUsK8xxp1JC~fh-aQi4JJRDWCEizrXQq8QuLl9-zyYiCJtFWzlmBaAOwjTRdZIlVR5FiXSBKDAqb6c8G~V-JG08elAtcBIHMRjqQPbJKS1eELHtmWvJqxby5dvmRZw29Ubo6TEMb6W6DZxM3qa9x8ouOn-GIv-gz2zB6xo0djsQpxvzFys-LUGDdFgzZOqDGycd9EISBXVpS6cohgFih0cnxiEwbP7GlMrYKZyCdllAxZLtpH1zjVQFE0t0YPc-5Nr9PqvjiOpG883sOMIqlOxls1f-K~H~-nkiuVtN9~HmF0cHJddLVldrEf4mW~4-28f5os3Abcw__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
-
-**AI-assisted Chinese summary**
-
-该研究提出了一种新的光催化策略，利用高酸性的二硫代磷酸酸作为有机催化剂，用于多种自由基反应。这些催化剂能够有效控制反应路径，通过竞争性淬灭光催化剂，实现对反应中间体的调控。研究发现，二硫代磷酸酸不仅能作为H-原子提取剂，还能作为H-原子供体，并促进烯烃的π-加成反应，从而实现均裂取代。该方法在光化学条件下实现了对底物和产物的高效区分。
-
-**Potential contributions (verify against the full paper)**
-- 二硫代磷酸酸作为多功能催化剂，在多种自由基反应中表现出广泛适用性
-- 通过竞争性淬灭光催化剂，实现对反应中间体的动态控制
-- 在无电压依赖的情况下，实现对底物和产物的高效选择性区分
-
-**Research significance**
-
-该研究为光催化领域提供了新的催化剂体系，拓展了自由基反应的催化范围。通过调控反应中间体的生成与淬灭，实现了对复杂反应路径的精准控制，为开发高效、选择性的光催化方法提供了理论基础和实践指导。
 
 ## Interpretation notes
 
