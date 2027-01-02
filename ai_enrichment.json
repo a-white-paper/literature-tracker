@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "model": "Qwen3-4B-Q4_K_M",
   "papers": {
     "10.1021/acs.orglett.6c04080": {
@@ -2503,6 +2503,48 @@
       "source_fingerprint": "7c32c11674180c0387cb5408a3f7595d6d3107c8bc9dd9ecabbb0922eb7475fd",
       "model": "Qwen3-4B-Q4_K_M",
       "updated_at": "2027-01-01T19:27:43.608542+00:00"
+    },
+    "10.1021/acsomega.6c12025": {
+      "summary_zh": "该研究提出了一种通过控制氨硼烷（AB） stoichiometry 实现炔烃半氢化的高效方法。利用连续流系统原位生成 stoichiometric 量的 H2，实现了对多种非选择性异质催化剂（如Pd/C、Pd/Al2O3、PdM/C）上炔烃半氢化为烯烃的高选择性控制。当AB用量增加至0.67 equiv时，可实现炔烃完全转化为烷烃。密度泛函理论计算表明，AB中H2的可控释放是高选择性的关键因素。",
+      "novelty_points": [
+        "利用氨硼烷原位生成 stoichiometric 量H2实现对异质催化剂上炔烃半氢化的选择性控制",
+        "在多种非选择性异质催化剂上均表现出高选择性，拓宽了催化剂应用范围",
+        "通过理论计算揭示了AB中H2释放对氢化反应选择性的关键作用机制"
+      ],
+      "significance_zh": "该研究开发了一种新型的炔烃半氢化策略，通过控制氨硼烷生成的H2量实现对异质催化剂的选择性调控，为高效、可控的氢化反应提供了新思路。该方法在多种催化剂体系中均表现出良好选择性，具有重要的工业应用潜力。",
+      "caveats_zh": [
+        "未明确说明反应条件（如温度、压力）对选择性的影响",
+        "未提供不同AB用量对催化剂活性的详细对比数据",
+        "未验证该方法在实际工业规模反应器中的可行性"
+      ],
+      "title": "Selective Alkyne Semihydrogenation by Stoichiometry Control of Ammonia Borane",
+      "journal": "ACS Omega",
+      "date": "2027-01-01",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "3fd1b7b163341e0720aefe1dadb654f6fcad56b3e051d914c5fb06e2a6ff3420",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2027-01-02T04:42:18.625745+00:00"
+    },
+    "10.1002/anie-26-24373": {
+      "summary_zh": "本文报道了一种高效立体选择性且无需使用叠氮化物的合成方法，用于制备抗凝血药物 fondaparinux。该方法利用铁催化糖基化反应，通过1,2-顺式氨基糖化和立体特异性糖基化两种方式构建糖苷键。DSC分析表明，这两种方法适用于大规模合成。与传统方法相比，该方法避免了叠氮化物的使用，并提高了立体选择性和合成效率。",
+      "novelty_points": [
+        "采用铁催化实现高立体选择性的糖苷键构建，无需使用叠氮化物",
+        "通过两种不同的铁催化糖基化方法构建所有糖苷键，提高合成效率",
+        "糖苷键的构建方式在多克朗规模下均表现出良好的稳定性"
+      ],
+      "significance_zh": "该研究提供了一种新的合成路径，能够高效、高立体选择性地合成抗凝血药物 fondaparinux，避免了传统方法中叠氮化物的使用和复杂步骤。该方法具有良好的放大潜力，为大规模生产提供了安全的工艺基础，同时保持了药物的生物活性。",
+      "caveats_zh": [
+        "摘要未明确说明具体反应条件和催化剂用量，需阅读全文确认细节",
+        "未提及该方法在实际工业生产中的具体应用验证",
+        "未提供与其他合成方法的性能对比数据"
+      ],
+      "title": "Highly Stereoselective and Azide‐Free Synthesis of Fondaparinux via the Iron‐Catalyzed Glycosylation Reactions",
+      "journal": "Angewandte Chemie International Edition",
+      "date": "2026-12-31",
+      "abstract_source": "publisher feed summary",
+      "source_fingerprint": "7a6184dcb088bd67c1eb70063ef18da311efecd42834f439ee0b4d36a9a2c367",
+      "model": "Qwen3-4B-Q4_K_M",
+      "updated_at": "2027-01-02T04:45:34.105626+00:00"
     }
   }
 }

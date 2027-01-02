@@ -1,12 +1,12 @@
 # Literature Tracker — Weekly Literature Report
 
 **Reporting period:** 2026-12-28 to 2027-01-03
-**Papers in archive for this period:** 80
+**Papers in archive for this period:** 81
 
 ## Research-topic distribution
 - Photocatalysis: 45
 - Electrochemistry: 20
-- Boron Chemistry: 9
+- Boron Chemistry: 10
 - Skeletal Editing: 9
 - Decarboxylative Coupling: 6
 - Cu Catalysis: 6
@@ -184,6 +184,7 @@ Abstract The present work describes a visible-light-promoted synthesis of highly
 - **Relevance score:** 72
 - **Research tags:** Photocatalysis
 - **DOI:** https://doi.org/10.1002/adsc.70980
+- **TOC graphic:** https://advanced.onlinelibrary.wiley.com/cms/asset/b29be752-35ab-464c-8749-45beaf89364b/adsc70980-blkfxd-0001-m.png
 
 **AI-assisted Chinese summary**
 
@@ -205,6 +206,7 @@ Abstract The present work describes a visible-light-promoted synthesis of highly
 - **Relevance score:** 72
 - **Research tags:** Photocatalysis
 - **DOI:** https://doi.org/10.1002/cjoc.70881
+- **TOC graphic:** https://onlinelibrary.wiley.com/cms/asset/2dbf958d-de99-4f5f-ba76-122cbaf5b6a2/cjoc70881-toc-0001-m.png
 
 **AI-assisted Chinese summary**
 
@@ -444,6 +446,7 @@ Acridinium photoredox catalysis enables the three‐component hydroxyalkylation 
 - **Relevance score:** 66
 - **Research tags:** Photocatalysis
 - **DOI:** https://doi.org/10.1002/anie-26-27377
+- **TOC graphic:** https://onlinelibrary.wiley.com/cms/asset/9a55fa08-334e-44f4-a9da-b5b31fd8ccf2/anie76490-gra-0001-m.png
 
 **Publisher / indexed abstract excerpt**
 
