@@ -5364,6 +5364,24 @@
     "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/16154169/most-recent"
   },
+  "10.1002/adsc.70983": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/032811ba-b895-412e-8606-28697ae0fa73/adsc70983-blkfxd-0001-m.png",
+    "seen": "2027-01-02",
+    "source": "https://onlinelibrary.wiley.com/feed/16154169/most-recent"
+  },
+  "10.1002/adsc.70985": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/62c16de6-2412-4787-a32e-b770a857e17c/adsc70985-blkfxd-0001-m.png",
+    "seen": "2027-01-02",
+    "source": "https://onlinelibrary.wiley.com/feed/16154169/most-recent"
+  },
+  "10.1002/adsc.70987": {
+    "evidence_version": 2,
+    "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/8c74e82b-bac1-4ee3-a609-a23e87b51f61/adsc70987-blkfxd-0001-m.png",
+    "seen": "2027-01-02",
+    "source": "https://onlinelibrary.wiley.com/feed/16154169/most-recent"
+  },
   "10.1002/adsc.70990": {
     "evidence_version": 2,
     "image": "https://advanced.onlinelibrary.wiley.com/cms/asset/c7f5b929-4b2f-4ca0-9874-faa64504540f/adsc70990-blkfxd-0001-m.png",
@@ -20709,46 +20727,58 @@
     "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/26379368/most-recent"
   },
+  "10.1002/chem.202502829": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/e94e85ed-58f7-41ef-884a-aa3f2d6f29f1/chem70326-gra-0001-m.png",
+    "seen": "2027-01-02",
+    "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
+  },
+  "10.1002/chem.71304": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/4a11d987-ef46-48d9-b36d-4a346cba38a7/chem71304-gra-0001-m.png",
+    "seen": "2027-01-02",
+    "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
+  },
   "10.1002/chem.71478": {
     "evidence_version": 2,
     "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/6e87a2c9-3074-4add-b1f2-ceef00083479/chem71478-gra-0001-m.png",
-    "seen": "2026-12-22",
+    "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
   "10.1002/chem.71581": {
     "evidence_version": 2,
     "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/05a263d6-2bd2-45d4-b4a9-9ef90ff8cc66/chem71581-gra-0001-m.png",
-    "seen": "2026-12-22",
+    "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
   "10.1002/chem.71644": {
     "evidence_version": 2,
     "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/1cc706c3-b13d-4b3f-b312-b2a2c5af4da3/chem71644-gra-0001-m.png",
-    "seen": "2026-12-22",
+    "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
   "10.1002/chem.71669": {
     "evidence_version": 2,
     "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/153edfec-e337-4a63-a257-6ac2d586d627/chem71669-gra-0001-m.png",
-    "seen": "2026-12-22",
+    "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
   "10.1002/chem.71690": {
     "evidence_version": 2,
     "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/f602b09a-6237-48c9-a27c-58d411973d1f/chem71690-gra-0001-m.png",
-    "seen": "2026-12-22",
+    "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
   "10.1002/chem.71752": {
     "evidence_version": 2,
     "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/9479bb01-df33-452f-b77e-16628fe7e6b9/chem71752-gra-0001-m.png",
-    "seen": "2026-12-22",
+    "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
   "10.1002/chem.71800": {
     "evidence_version": 2,
     "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/bf3beabc-6be3-4f24-97e0-a749e3585de3/chem71800-gra-0001-m.png",
-    "seen": "2026-12-22",
+    "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
   "10.1002/chem.71801": {
@@ -20857,7 +20887,7 @@
   "10.1002/chem.71875": {
     "evidence_version": 2,
     "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/18314a57-7090-4a4f-a907-cf131acf5a5b/chem71875-gra-0001-m.png",
-    "seen": "2026-12-22",
+    "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
   "10.1002/chem.71876": {
@@ -21032,8 +21062,8 @@
   },
   "10.1002/chem.71908": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/f5a750ba-34c1-4ff7-80f4-6dc284e04461/chem71908-gra-0001-m.png",
-    "seen": "2026-12-23",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/60c5d39c-8bea-4190-81c6-58eeb6c57f09/chem71908-gra-0001-m.png",
+    "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
   "10.1002/chem.71909": {
@@ -21141,7 +21171,7 @@
   "10.1002/chem.71926": {
     "evidence_version": 2,
     "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/108b4dc8-9e94-4a51-adff-76f7d448035f/chem71926-gra-0001-m.png",
-    "seen": "2026-12-23",
+    "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
   "10.1002/chem.71927": {
@@ -21158,8 +21188,8 @@
   },
   "10.1002/chem.71929": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/a4a794f7-ce6a-4904-b055-8ed33c8227ee/chem71929-gra-0001-m.png",
-    "seen": "2026-12-30",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/1bc88729-480c-4022-949e-81d65e8f93f2/chem71929-gra-0001-m.png",
+    "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
   "10.1002/chem.71930": {
@@ -21176,7 +21206,7 @@
   },
   "10.1002/chem.71933": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/17bf2f5a-4ed0-4fa0-9c7c-97cd69ce5213/chem71933-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/69c96a1f-ac82-43e2-b9e6-5d506db242ce/chem71933-gra-0001-m.png",
     "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
@@ -21206,8 +21236,8 @@
   },
   "10.1002/chem.71938": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/d20e5780-b96a-4614-9013-4354af7b99c9/chem71938-gra-0001-m.png",
-    "seen": "2026-12-30",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/f72ca00a-9242-48df-bebf-a5eb384a1c85/chem71938-gra-0001-m.png",
+    "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
   "10.1002/chem.71939": {
@@ -21224,7 +21254,7 @@
   },
   "10.1002/chem.71941": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/f233d15c-abf0-4f30-abaf-70004d0ec33e/chem71941-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/64431b72-0d67-4a33-8ff9-4d56b23f8a48/chem71941-gra-0001-m.png",
     "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
@@ -21296,20 +21326,20 @@
   },
   "10.1002/chem.71953": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/353f06f6-2459-4ba1-a377-5fd58fbce092/chem71953-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/d4939921-7782-4a25-ae7e-21e34fb99390/chem71953-gra-0001-m.png",
     "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
   "10.1002/chem.71954": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/c17a9100-fa7f-4538-9498-4e548cf2f200/chem71954-gra-0001-m.png",
-    "seen": "2026-12-23",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/0c64bde7-3b87-492c-baf3-d06fe6a62734/chem71954-gra-0001-m.png",
+    "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
   "10.1002/chem.71955": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/e04d5f64-7eb6-496b-a173-a685e027a506/chem71955-gra-0001-m.png",
-    "seen": "2026-12-24",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/0368ed1d-4a31-4921-9ff7-aa8b5db78c89/chem71955-gra-0001-m.png",
+    "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
   "10.1002/chem.71956": {
@@ -21332,20 +21362,20 @@
   },
   "10.1002/chem.71959": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/553d8b0e-d8ed-4a75-baa1-35e49c60210f/chem71959-gra-0001-m.png",
-    "seen": "2026-12-24",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/41a15eee-8d90-401f-94b7-378218032436/chem71959-gra-0001-m.png",
+    "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
   "10.1002/chem.71960": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/3099e479-063b-4733-b577-fe11da7c1582/chem71960-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/f2a13405-a406-4b49-92d9-0a1f938485b8/chem71960-gra-0001-m.png",
     "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
   "10.1002/chem.71961": {
     "evidence_version": 2,
     "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/e6a77763-e9ab-4751-9ea6-a3f553b31f38/chem71961-gra-0001-m.png",
-    "seen": "2026-12-24",
+    "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
   "10.1002/chem.71962": {
@@ -21380,13 +21410,13 @@
   },
   "10.1002/chem.71967": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/fd385757-fa5b-4d4f-92c3-1c6d88d83d5e/chem71967-gra-0001-m.png",
-    "seen": "2026-12-24",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/97357ab9-30de-4f6a-adff-fa5291fba27a/chem71967-gra-0001-m.png",
+    "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
   "10.1002/chem.71969": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/cb165b77-059e-48bc-a868-fa58dee6da2f/chem71969-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/8350e71a-18ea-4589-90f5-0b27807440c7/chem71969-gra-0001-m.png",
     "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
@@ -21404,8 +21434,8 @@
   },
   "10.1002/chem.71972": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/52fdc6a8-6630-4ef3-bd1f-092a16f11160/chem71972-gra-0001-m.png",
-    "seen": "2026-12-24",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/d68ce8c3-5fdb-43fb-99f5-c2dff879b903/chem71972-gra-0001-m.png",
+    "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
   "10.1002/chem.71973": {
@@ -21422,8 +21452,8 @@
   },
   "10.1002/chem.71975": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/164500f6-c58f-4e7d-a884-d408c6b2d193/chem71975-gra-0001-m.png",
-    "seen": "2026-12-24",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/c6cb3f64-8e95-4e0c-8d2c-6b2e11b94464/chem71975-gra-0001-m.png",
+    "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
   "10.1002/chem.71976": {
@@ -21434,7 +21464,7 @@
   },
   "10.1002/chem.71977": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/667059dd-8261-4dc9-85bd-b0a2669d4d5e/chem71977-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/c9101ad6-67ae-4b6f-8a76-d5097f1b47f6/chem71977-gra-0001-m.png",
     "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
@@ -21446,74 +21476,74 @@
   },
   "10.1002/chem.71979": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/bb01e6eb-6bb1-402c-8d41-ac4973aa9096/chem71979-gra-0001-m.png",
-    "seen": "2026-12-23",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/abb759b1-50bc-48de-96c6-a3fb9a14d20e/chem71979-gra-0001-m.png",
+    "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
   "10.1002/chem.71980": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/c7327902-6d12-4195-af50-02c744a51c46/chem71980-gra-0001-m.png",
-    "seen": "2026-12-24",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/d351e293-8890-4e55-96df-0802ae2cd5c4/chem71980-gra-0001-m.png",
+    "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
   "10.1002/chem.71981": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/a9d8a5ea-e27c-4c86-814d-8d3f3a932180/chem71981-gra-0001-m.png",
-    "seen": "2026-12-26",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/c1e9f0e0-436d-401a-b98f-57aea2371e47/chem71981-gra-0001-m.png",
+    "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
   "10.1002/chem.71982": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/1955201c-a661-43dd-881a-fdb1e81cf109/chem71982-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/f3852a1a-bf02-4984-8860-1fe51e03b0b5/chem71982-gra-0001-m.png",
     "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
   "10.1002/chem.71983": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/31348cc6-9532-427c-8fc5-0a180f42439e/chem71983-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/b8504eae-897b-419d-9eb0-6c584feb4cb1/chem71983-gra-0001-m.png",
     "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
   "10.1002/chem.71984": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/6551dc34-4a8b-4ede-b60b-4b6ede3cd56a/chem71984-gra-0001-m.png",
-    "seen": "2026-12-30",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/fa90d67e-d4eb-49f4-9e9d-bd7604690ae3/chem71984-gra-0001-m.png",
+    "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
   "10.1002/chem.71985": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/40a0ad0a-79a8-42e7-8570-c146dbab926b/chem71985-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/67b793b6-5f7d-46d9-ab61-af16e3a62a41/chem71985-gra-0001-m.png",
     "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
   "10.1002/chem.71986": {
     "evidence_version": 2,
     "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/3c5916c8-6e9a-4fbd-b218-4dcb3818993b/chem71986-gra-0001-m.png",
-    "seen": "2026-12-26",
+    "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
   "10.1002/chem.71987": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/fc908b03-5e73-456d-a4a0-28158117a7c3/chem71987-gra-0001-m.png",
-    "seen": "2026-12-26",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/7653560a-ac97-4e44-b230-3e6069e5396e/chem71987-gra-0001-m.png",
+    "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
   "10.1002/chem.71988": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/4dd7b1f3-b9c1-4eee-a1eb-b638d83a1623/chem71988-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/e4bcf8ae-d1f7-4ed5-a4c8-98ba10fa6b70/chem71988-gra-0001-m.png",
     "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
   "10.1002/chem.71989": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/f1877c89-c97c-495d-85da-78351fe1102d/chem71989-gra-0001-m.png",
-    "seen": "2026-12-30",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/5beb9241-f2c9-4f41-9e5b-c1b2e9a99cc8/chem71989-gra-0001-m.png",
+    "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
   "10.1002/chem.71990": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/3ecf2600-3c14-4726-b308-6b855dfa5f29/chem71990-gra-0001-m.png",
-    "seen": "2026-12-30",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/87552eb1-7b18-442b-a469-137fffed229e/chem71990-gra-0001-m.png",
+    "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
   "10.1002/chem.71991": {
@@ -21524,7 +21554,7 @@
   },
   "10.1002/chem.71992": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/62fd6423-a260-4965-8132-f9844ebf4a19/chem71992-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/7ede0f4c-16ca-4ae0-b003-9929f710d29a/chem71992-gra-0001-m.png",
     "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
@@ -21536,20 +21566,19 @@
   },
   "10.1002/chem.71994": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/6810470b-b372-4735-b2af-834be08978d6/chem71994-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/3082199f-5a22-45fc-bde7-65d880c86c61/chem71994-gra-0001-m.png",
     "seen": "2027-01-02",
-    "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent",
-    "verified": "2026-12-13"
+    "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
   "10.1002/chem.71996": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/b4e7ea98-d5cf-4779-a0a7-295cf974bac4/chem71996-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/00bf27e0-6567-4515-a9a1-cf565ccd50c0/chem71996-gra-0001-m.png",
     "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
   "10.1002/chem.71998": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/bb90b5e0-ce8e-40d3-a12f-aec34c5c23e5/chem71998-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/8c467fd0-f381-4fb8-96cc-e2c17ca49350/chem71998-gra-0001-m.png",
     "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
@@ -21573,7 +21602,7 @@
   },
   "10.1002/chem.72002": {
     "evidence_version": 2,
-    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/2d0e3760-4f21-4abd-8fc4-cbf001cc5b60/chem72002-gra-0001-m.png",
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/81fb4ea4-36d3-4393-b810-4f8c46c2b63a/chem72002-gra-0001-m.png",
     "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/15213765/most-recent"
   },
@@ -23787,6 +23816,12 @@
     "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/10990690/most-recent"
   },
+  "10.1002/ejoc.71083": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/b7f7ee87-ff38-46b3-96b8-e3bfb674f888/ejoc71083-blkfxd-0001-m.png",
+    "seen": "2027-01-02",
+    "source": "https://onlinelibrary.wiley.com/feed/10990690/most-recent"
+  },
   "10.1002/ejoc.71084": {
     "evidence_version": 2,
     "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/0ab4a340-c86c-4032-86ea-9f8ccb9eacfb/ejoc71084-blkfxd-0001-m.png",
@@ -23796,6 +23831,12 @@
   "10.1002/ejoc.71085": {
     "evidence_version": 2,
     "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/7ef74089-83fe-482c-85d4-26cc202fac8a/ejoc71085-blkfxd-0001-m.png",
+    "seen": "2027-01-02",
+    "source": "https://onlinelibrary.wiley.com/feed/10990690/most-recent"
+  },
+  "10.1002/ejoc.71086": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/b9130a5c-1af3-4e42-a2e2-9c0343ebede8/ejoc71086-blkfxd-0001-m.png",
     "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/10990690/most-recent"
   },
@@ -23844,6 +23885,24 @@
   "10.1002/ejoc.71097": {
     "evidence_version": 2,
     "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/dff78e39-29cc-45da-bdfe-2d8bf9d3aa6a/ejoc71097-blkfxd-0001-m.png",
+    "seen": "2027-01-02",
+    "source": "https://onlinelibrary.wiley.com/feed/10990690/most-recent"
+  },
+  "10.1002/ejoc.71098": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/e2420df8-c7aa-4e82-989c-c8dc4053b696/ejoc71098-blkfxd-0001-m.png",
+    "seen": "2027-01-02",
+    "source": "https://onlinelibrary.wiley.com/feed/10990690/most-recent"
+  },
+  "10.1002/ejoc.71099": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/03323d41-c65b-40f1-add2-c32f0e597c70/ejoc71099-blkfxd-0001-m.png",
+    "seen": "2027-01-02",
+    "source": "https://onlinelibrary.wiley.com/feed/10990690/most-recent"
+  },
+  "10.1002/ejoc.71102": {
+    "evidence_version": 2,
+    "image": "https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/ac86ab92-797c-43d5-9aa7-71ef7fa0d0a2/ejoc71102-blkfxd-0001-m.png",
     "seen": "2027-01-02",
     "source": "https://onlinelibrary.wiley.com/feed/10990690/most-recent"
   },
